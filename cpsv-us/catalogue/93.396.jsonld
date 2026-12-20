@@ -1,0 +1,82 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-396",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-396",
+      "title": "Cancer Biology Research",
+      "description": "To provide fundamental information on the cause and nature of cancer in people, with the expectation that this will result in better methods of prevention, detection and diagnosis, and treatment of neoplastic diseases. Cancer Biology Research includes the following research programs: cancer cell biology; cancer immunology, hematology and etiology; DNA and chromosomal aberrations; tumor biology and metastasis; and structural biology and molecular applications.",
+      "assistanceListingNumber": "93.396",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-396-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/327621cbe2b44aaf9d27cdb169411d5d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.396",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-396-website",
+        "fed:channel/national-institutes-of-health/al-93-396-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-396-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-396-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The awardee will be a university, college, hospital, public agency, nonprofit research institution or for-profit organization that submits an application and receives a grant for support of research by a named principal investigator. To be eligible for funding, a grant application must be approved for scientific merit and program relevance by a scientific review group and a national advisory council."
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-396-website",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-396-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://dcb.nci.nih.gov/",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-396-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-396-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 240-276-6038.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

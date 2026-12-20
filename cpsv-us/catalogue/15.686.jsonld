@@ -1,0 +1,82 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-686",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-686",
+      "title": "National Fish Habitat Partnership",
+      "description": "To comprehensively address the causes of fish habitat decline by working together with partners to maximize the impact of limited funding for fish habitat conservation. Under NFHP, Federal, State, Tribal, and privately-raised funds are leveraged through 20 Fish Habitat Partnerships to address the fish habitat challenges. More information about the Fish Habitat Partnerships and their partners can be found online at www.fishhabitat.org. Each partnership supports distinct habitat or species based conservation priorities.",
+      "assistanceListingNumber": "15.686",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-686-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b38fb8d803c74ad0b96137767b07ec15/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.686",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-686-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-686-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-686-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-686-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Limited to entities associated with a Fish Habitat Partnership recognized by the National Fish Habitat Partnership Board."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-686-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-686-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applications are submitted directly to the appropriate Fish Habitat Partnership. Application process and forms are specific to each partnership. For a complete list of Fish Habitat Partnerships and contact information see https://www.fishhabitat.org/the-partnerships/.",
+      "endpointURL": "https://www.fws.gov/program/national-fish-habitat-partnership",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-686-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-686-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-358-2435.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

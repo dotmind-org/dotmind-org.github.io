@@ -1,0 +1,108 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-916",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-916",
+      "title": "Watershed Rehabilitation Program",
+      "description": "To provide technical and financial assistance to rehabilitate dams originally constructed with assistance of USDA Watershed Programs. Rehabilitation must extend the life of the dam and meet applicable safety and performance standards. Priority is given to dams that maximize risk reduction and that could result in loss of life if the dam should fail.",
+      "assistanceListingNumber": "10.916",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-916-applicant-eligibility",
+        "fed:req/natural-resources-conservation-service/al-10-916-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1012",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/a96ffa2d138f463d9f72597999d14c03/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.916",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-916-website",
+        "fed:channel/natural-resources-conservation-service/al-10-916-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-916-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-916-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Sponsoring local organizations for existing watershed projects that include dams that were originally constructed with assistance from one of the following water resource programs: Public Law 78-534, Section 13 of the Flood Control Act of 1944; Public Law 156-67, the pilot watershed program authorized under the heading Flood Prevention of the Department of Agriculture Appropriation Act of 1954; Public Law 83-566, the Watershed Protection and Flood Prevention Act of 1954; and Subtitle H of Title XV of the Agriculture and Flood Act of 1981, commonly known as the Resource Conservation and Development Program."
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-916-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-916-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Any State agency, county or groups of counties, municipality, town or township, soil and water conservation district, flood prevention or flood control district, Indian tribe or tribal organization, or any other nonprofit agency with authority under State law to carry out, maintain, and operate watershed works of improvement may become a sponsoring local organization for a watershed rehabilitation project."
+    },
+    {
+      "id": "fed:law/16-usc-1012",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1012",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1012"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-916-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-916-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.nrcs.usda.gov/programs-initiatives/watershed-rehabilitation",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-916-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-916-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-819-6587.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-housing-service/al-10-433",
+      "type": "PublicService",
+      "identifier": "rural-housing-service.al-10-433",
+      "title": "Rural Housing Preservation Grants",
+      "description": "To assist very low- and low-income rural residents individual homeowners, rental property owners (single/multi-unit) or by providing the consumer cooperative housing projects (co-ops) the necessary assistance to repair or rehabilitate their dwellings. These objectives will be accomplished through the establishment of repair/rehabilitation, projects run by eligible applicants. This program is intended to make use of and leverage any other available housing programs which provide resources to very low and low-income rural residents to bring their dwellings up to development standards.",
+      "assistanceListingNumber": "10.433",
+      "competentAuthority": [
+        "fed:org/rural-housing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/rural-housing-service/al-10-433-applicant-eligibility",
+        "fed:req/rural-housing-service/al-10-433-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1480"
+      ],
+      "source": [
+        "https://sam.gov/fal/c230fc5f11f0425982c509981d933861/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.433",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-housing-service/al-10-433-website",
+        "fed:channel/rural-housing-service/al-10-433-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-housing-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-housing-service",
+      "prefLabel": "RURAL HOUSING SERVICE",
+      "title": "RURAL HOUSING SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-housing-service"
+    },
+    {
+      "id": "fed:req/rural-housing-service/al-10-433-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-housing-service.al-10-433-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Must be a State or political subdivision, public nonprofit corporation, Indian tribal corporations, authorized to receive and administer housing preservation grants, private nonprofit corporation, or a consortium of such eligible entities. Applicants must provide assistance under this program to persons residing in eligible rural areas available online at eligbility.sc.egov.usda.gov. Assistance is authorized for eligible applicants in the United States, Puerto Rico, Virgin Islands, and the territories and possessions of the United States."
+    },
+    {
+      "id": "fed:req/rural-housing-service/al-10-433-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-housing-service.al-10-433-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Very low and low-income rural individuals and families who are homeowners and need resources to bring their housing up to code standards, rental property owners, or co-ops."
+    },
+    {
+      "id": "fed:law/42-usc-1480",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1480",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1480"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-433-website",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-433-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rd.usda.gov/programs-services/housing-preservation-grants",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-433-phone",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-433-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 515-418-2188.",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    }
+  ]
+}

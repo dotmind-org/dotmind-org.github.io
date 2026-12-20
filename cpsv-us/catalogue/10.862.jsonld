@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-862",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-862",
+      "title": "Rural Decentralized Water Systems Grant Program",
+      "description": "To make grants to private, nonprofit organizations to finance the construction, refurbishing and servicing of individually-owned household water well and/or wastewater systems in rural areas for individuals with low or moderate income.",
+      "assistanceListingNumber": "10.862",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-862-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a61e1ad6687243429f8196ffe1d07623/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.862",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-utilities-service/al-10-862-website",
+        "fed:channel/rural-utilities-service/al-10-862-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-862-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-862-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An applicant must be a private organization, organized as a non-profit corporation. The applicant must have the legal capacity and authority to perform the obligations of the grant. The applicant must have sufficient expertise and experience in lending activities and promoting the safe and productive use of individually-owned household water well systems and ground water."
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-862-website",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-862-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/all-programs/water-environmental-programs",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-862-phone",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-862-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-690-1078.",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    }
+  ]
+}

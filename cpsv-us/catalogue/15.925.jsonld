@@ -1,0 +1,74 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-925",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-925",
+      "title": "National Maritime Heritage Grants",
+      "description": "The National Maritime Heritage Grants Program provides matching grants for education and preservation projects designed to preserve historic maritime resources and to increase public awareness and appreciation for the maritime heritage of the United States. The grants will help State, Tribal, and local governments and private nonprofit organizations preserve and interpret their maritime heritage.",
+      "assistanceListingNumber": "15.925",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-925-applicant-eligibility",
+        "fed:req/national-park-service/al-15-925-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/593d6af1621142a181eeb1e44fe84159/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.925",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-park-service/al-15-925-website"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-925-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-925-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State, local, tribal governments and private nonprofit institutions/organizations are eligible to apply. Individuals are not eligible applicants."
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-925-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-925-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Any State or local government or private non-profit institution/organization will benefit directly from grant funds. It is intended that the general public will ultimately benefit from the information conveyed by the funded projects."
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-925-website",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-925-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Funding announcements for this program, along with registration procedures, application packages and instructions, points of contact, and procedures for submitting applications will be available on www.grants.gov. Applicants may visit the National Maritime Heritage Grants Program website at https://www.nps.gov/orgs/1220/maritime-heritage-grants.htm for more information.",
+      "endpointURL": "https://go.nps.gov/maritimegrants",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    }
+  ]
+}

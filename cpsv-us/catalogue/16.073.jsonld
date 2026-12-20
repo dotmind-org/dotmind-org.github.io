@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/community-oriented-policing-service/al-16-073",
+      "type": "PublicService",
+      "identifier": "community-oriented-policing-service.al-16-073",
+      "title": "COPS Anti-Heroin Task Force Program",
+      "description": "The Anti-Heroin Task Force (AHTF) program advances public safety by making competitive grants to State law enforcement agencies in States with high per capita rates of primary treatment admissions, for the purpose of locating or investigating illicit activities, through Statewide collaboration, relating to the distribution of heroin, fentanyl, or carfentanil, or relating to the unlawful distribution of prescription opioids.",
+      "assistanceListingNumber": "16.073",
+      "competentAuthority": [
+        "fed:org/community-oriented-policing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/community-oriented-policing-service/al-16-073-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/34-usc-10381"
+      ],
+      "source": [
+        "https://sam.gov/fal/c0d3b84ea7da4c5b86089ac78c6edbc1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.073",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/community-oriented-policing-service/al-16-073-website",
+        "fed:channel/community-oriented-policing-service/al-16-073-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/community-oriented-policing-service",
+      "type": "PublicOrganisation",
+      "identifier": "community-oriented-policing-service",
+      "prefLabel": "COMMUNITY ORIENTED POLICING SERVICE",
+      "title": "COMMUNITY ORIENTED POLICING SERVICE",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/community-oriented-policing-service/al-16-073-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "community-oriented-policing-service.al-16-073-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are state law enforcement agencies with primary authority over state seizures of heroin, fentanyl, and other opioids."
+    },
+    {
+      "id": "fed:law/34-usc-10381",
+      "type": "LegalResource",
+      "uscCitation": "34 U.S.C. 10381",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/34/10381"
+      ]
+    },
+    {
+      "id": "fed:channel/community-oriented-policing-service/al-16-073-website",
+      "type": "Channel",
+      "identifier": "community-oriented-policing-service.al-16-073-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: - Search using the Assistance Listing Title and the Funding Opportunity Number from the solicitation. - Select “Apply for Grants” under the “Applicants” column. Enter your email address to be notified of any changes to the opportunity package before the closing date. Click the Workspace icon to use Grants.gov Workspace. - Within 24 hours of JustGrants receiving an application from Grants.gov, the user submitting the application in Grants.gov and SAM E-Biz POC will receive an email to register for a JustGrants account. The email is from DOJ’s secure user management system (DIAMD) and will include instructions on how to create an account. To ensure that you receive these emails and that they are not flagged as spam, we recommend adding DIAMD-NoReply@usdoj.gov to the trusted sender list in your email settings. The E-Biz POC at the applicant organization serves as the Entity Administrator and must log in to JustGrants to confirm the entity’s profile, add users, and assign the two required Authorized Representatives (Law Enforcement Executive/Program Official and Government Executive/Financial Official). The Authorized Representatives are officials who have ultimate and final responsibility for all programmatic and financial decisions for your agency, as the legal recipient. - The Application Submitter will complete the application by entering data into web-based forms, uploading attachments, and accepting assurances and certifications. Before you submit your application, each section much be completed and free of validation errors. If not, please return to each identified page using the table of contents on the right side of the page. If any required fields are unanswered, they will be flagged with warning messages. In this case, answer these required fields. - Once all sections are completed, the application submitter will submit the application.",
+      "endpointURL": "https://www.cops.usdoj.gov",
+      "ownedBy": [
+        "fed:org/community-oriented-policing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/community-oriented-policing-service/al-16-073-phone",
+      "type": "Channel",
+      "identifier": "community-oriented-policing-service.al-16-073-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 1-800-421-6770.",
+      "ownedBy": [
+        "fed:org/community-oriented-policing-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-058",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-058",
+      "title": "Federal and State Technology Partnership Program",
+      "description": "The purpose of the FAST program is to strengthen the technological competitiveness of small business concerns in the U.S.",
+      "assistanceListingNumber": "59.058",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-058-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-657d",
+        "fed:law/pl-116-93"
+      ],
+      "source": [
+        "https://sam.gov/fal/66f6c93ffdad4e26b55e56ad93183435/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.058",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-058-website",
+        "fed:channel/small-business-administration/al-59-058-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-058-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-058-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Not applicable"
+    },
+    {
+      "id": "fed:law/15-usc-657d",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 657d",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/657d"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-93",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-93",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/93"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-058-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-058-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sbir.gov",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-058-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-058-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-731-8503.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-620",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-620",
+      "title": "Urban Indian Health Program (Education and Research)",
+      "description": "Cooperative Agreement provides services and advocacy for Urban Indian Organizations including: (1) public policy; (2) research and data; ( 3) training and technical assistance; (4) education, public relations and marketing.",
+      "assistanceListingNumber": "93.620",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/indian-health-service/al-93-620-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/fe9c9fe549f245df8b3e6cf39f93e44b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.620",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/indian-health-service/al-93-620-website",
+        "fed:channel/indian-health-service/al-93-620-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-620-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-620-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized)."
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-620-website",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-620-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ihs.gov/dgm",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-620-phone",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-620-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3014435204.",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/maritime-administration/al-20-802",
+      "type": "PublicService",
+      "identifier": "maritime-administration.al-20-802",
+      "title": "Federal Ship Financing Guarantees",
+      "description": "To finance eligible vessels and shipyards to promote the growth and modernization of the U.S. Merchant Marine and U.S. shipyards. The Federal Ship Financing Program (commonly referred to as \"Title XI\" based on the part of the Merchant Marine Act of 1936 that established the program) provides long-term loans by the Maritime Administration (MARAD). Through these loans, the Title XI Program encourages U.S. shipowners to obtain new vessels and recondition existing vessels with U.S. shipyards cost effectively. It also assists U.S. shipyards with modernizing their facilities for building and repairing vessels to strengthen competitiveness and support increased productivity.",
+      "assistanceListingNumber": "20.802",
+      "competentAuthority": [
+        "fed:org/maritime-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "requirements": [
+        "fed:req/maritime-administration/al-20-802-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d03009ddff4d4504bafb155c10c2dc3b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.802",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/maritime-administration",
+      "type": "PublicOrganisation",
+      "identifier": "maritime-administration",
+      "prefLabel": "MARITIME ADMINISTRATION",
+      "title": "MARITIME ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "maritime-administration"
+    },
+    {
+      "id": "fed:req/maritime-administration/al-20-802-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "maritime-administration.al-20-802-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An individual, corporation, partnership, limited partnership, limited liability company, joint venture, association, joint-stock company, trust, unincorporated organization or other acceptable legal business entity, government, or any agency or political subdivision thereof seeking to finance the construction, reconstruction or reconditioning of an eligible vessel or finance modernization of a domestic shipyard."
+    }
+  ]
+}

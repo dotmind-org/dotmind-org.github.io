@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-069",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-069",
+      "title": "SBA Emerging Leaders initiative",
+      "description": "Emerging Leaders is a free educational series that provides executives with the organizational framework and resources to build sustainable businesses and support economic development within underserved communities.",
+      "assistanceListingNumber": "59.069",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-069-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-069-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5aff1bc8191046359796e51b57fba182/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.069",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-069-website",
+        "fed:channel/small-business-administration/al-59-069-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-069-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-069-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Existing small business owners that meet criteria, this training is for established business owners and is not for start-ups or people who are thinking about starting a business. The Emerging Leaders Initiative advanced training series is open to small business owners and executives that have annual revenues of at least $400,000.00, have been in business for at least 3 years, and have at least one employee, other than self."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-069-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-069-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Existing small business owners"
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-069-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-069-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov/emergingleaders",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-069-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-069-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-205-6052.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

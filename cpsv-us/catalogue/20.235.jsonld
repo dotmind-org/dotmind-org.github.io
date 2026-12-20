@@ -1,0 +1,110 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-motor-carrier-safety-administration/al-20-235",
+      "type": "PublicService",
+      "identifier": "federal-motor-carrier-safety-administration.al-20-235",
+      "title": "Commercial Motor Vehicle Operator Safety Training Grants",
+      "description": "Expand the number of commercial driver’s license (CDL) holders possessing enhanced operator safety training to help reduce the severity and number of crashes on U.S. roads involving commercial motor vehicles, as defined in 49 U.S.C. 31301, and to assist current or former members of the U.S. Armed Forces, including National Guard and Reservists to obtain a CDL.",
+      "assistanceListingNumber": "20.235",
+      "competentAuthority": [
+        "fed:org/federal-motor-carrier-safety-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/federal-motor-carrier-safety-administration/al-20-235-applicant-eligibility",
+        "fed:req/federal-motor-carrier-safety-administration/al-20-235-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-31103-31104",
+        "fed:law/pl-114-94"
+      ],
+      "source": [
+        "https://sam.gov/fal/d27e9ba03f5146d28d22604e4079dc7c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.235",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-motor-carrier-safety-administration/al-20-235-website",
+        "fed:channel/federal-motor-carrier-safety-administration/al-20-235-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-motor-carrier-safety-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-motor-carrier-safety-administration",
+      "prefLabel": "FEDERAL MOTOR CARRIER SAFETY ADMINISTRATION",
+      "title": "FEDERAL MOTOR CARRIER SAFETY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-motor-carrier-safety-administration"
+    },
+    {
+      "id": "fed:req/federal-motor-carrier-safety-administration/al-20-235-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-motor-carrier-safety-administration.al-20-235-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants must be accredited by a government organization such as the Department of Education."
+    },
+    {
+      "id": "fed:req/federal-motor-carrier-safety-administration/al-20-235-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-motor-carrier-safety-administration.al-20-235-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible applicants must be accredited by a government organization such as the Department of Education."
+    },
+    {
+      "id": "fed:law/49-usc-31103-31104",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 31103, 31104",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/31103"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/94"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-motor-carrier-safety-administration/al-20-235-website",
+      "type": "Channel",
+      "identifier": "federal-motor-carrier-safety-administration.al-20-235-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fmcsa.dot.gov/mission/grants",
+      "ownedBy": [
+        "fed:org/federal-motor-carrier-safety-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-motor-carrier-safety-administration/al-20-235-phone",
+      "type": "Channel",
+      "identifier": "federal-motor-carrier-safety-administration.al-20-235-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 366-0621.",
+      "ownedBy": [
+        "fed:org/federal-motor-carrier-safety-administration"
+      ]
+    }
+  ]
+}

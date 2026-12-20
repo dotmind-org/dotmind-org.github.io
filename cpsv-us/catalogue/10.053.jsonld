@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-053",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-053",
+      "title": "Dairy Indemnity Payment Program",
+      "description": "To protect dairy operations and manufacturers of dairy products who through no fault of their own, are directed to remove their milk or dairy products from commercial markets because of contamination from pesticides which have been approved for use by the Federal government. Dairy operations can also be indemnified because of contamination with chemicals or toxic substances, nuclear radiation or fallout. Affected dairy operations provide documentation of the dumped milk losses and are paid through DIPP for the full value of the dumped milk. Additionally, DIPP has the authority to indemnify cows that are permanently contaminated due to a chemical contamination. DIPP has successfully compensated dairy operations for many decades for dumped milk losses due to contamination issues.",
+      "assistanceListingNumber": "10.053",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/insurance"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-053-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-450j-450l"
+      ],
+      "source": [
+        "https://sam.gov/fal/1498a0d2731f46b793719bb95878ae4e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.053",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-053-website",
+        "fed:channel/farm-service-agency/al-10-053-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-053-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-053-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Dairy operation whose milk has been removed from the market by a public agency because of residue of any violating substance in such milk. Manufacturers of dairy products whose product has been removed from the market by a public agency because of pesticide residue in such product. This program is also available in Puerto Rico."
+    },
+    {
+      "id": "fed:law/7-usc-450j-450l",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 450j-450l",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/450j-450l"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-053-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-053-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fsa.usda.gov/programs-and-services/price-support/Index",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-053-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-053-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-9011.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-962",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-962",
+      "title": "Geographic Programs - Columbia River Basin Restoration (CRBR) Program",
+      "description": "To support the protection and restoration of the Columbia River Basin, Congress established the Columbia River Basin Restoration Program (CRBRP) per Clean Water Act Section 123, implemented by the U.S. Environmental Protection Agency (EPA). CRBRP promotes ecosystem protection and restoration activities and strategies by working with federal agencies, states, tribes, regional water pollution control agencies and entities, local governments, non-governmental entities and soil and water conservation districts to improve water quality and support environmental protection and restoration. The Infrastructure Investment and Jobs Act (IIJA) is being used to fund additional cooperative agreements throughout the Columbia River Basin for toxic reduction projects. The Columbia River Basin Restoration Program is grounded in statutory direction to assess trends in water quality, as well as to collect, characterize, and assess data on water quality to identify possible causes of environmental problems; administer a grant program; and establish the Columbia River Basin Restoration Working Group. In accordance with Clean Water Act Section 123, the Program provides grants for projects that assist in eliminating or reducing pollution, cleaning up contaminated sites, improving water quality, monitoring to evaluate trends, reducing runoff, protecting habitat, or promoting citizen engagement or knowledge.",
+      "assistanceListingNumber": "66.962",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-962-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/33-usc-1275",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/c7bf125e6d9c4be2af497055102b3342/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.962",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-962-website",
+        "fed:channel/environmental-protection-agency/al-66-962-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-962-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-962-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. State Government (including the District of Columbia), Local, Nonprofit Organization, Federally Recognized Indian/Native American/Alaska Native Tribal Government, Other."
+    },
+    {
+      "id": "fed:law/33-usc-1275",
+      "type": "LegalResource",
+      "uscCitation": "33 U.S.C. 1275",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/33/1275"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-962-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-962-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/columbiariver/about-epas-work-columbia-river-basin",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-962-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-962-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (206) 553-0325.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

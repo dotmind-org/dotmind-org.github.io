@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/maritime-administration/al-20-806",
+      "type": "PublicService",
+      "identifier": "maritime-administration.al-20-806",
+      "title": "State Maritime Schools",
+      "description": "To educate and train future merchant marine officers at the State Maritime Academies (SMA). The education and training of these students prepares them to graduate and enter the maritime industry in numerous capacities, including crewing merchant vessels, maritime opportunities ashore and also to be available during national emergencies or contingencies.",
+      "assistanceListingNumber": "20.806",
+      "competentAuthority": [
+        "fed:org/maritime-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/maritime-administration/al-20-806-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/46-usc-51501-51511"
+      ],
+      "source": [
+        "https://sam.gov/fal/040e5357602646e4ac6dd0b1608aacf9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.806",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/maritime-administration/al-20-806-website",
+        "fed:channel/maritime-administration/al-20-806-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/maritime-administration",
+      "type": "PublicOrganisation",
+      "identifier": "maritime-administration",
+      "prefLabel": "MARITIME ADMINISTRATION",
+      "title": "MARITIME ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "maritime-administration"
+    },
+    {
+      "id": "fed:req/maritime-administration/al-20-806-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "maritime-administration.al-20-806-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State institutions of higher education. Assistance is limited to one maritime academy in any one State."
+    },
+    {
+      "id": "fed:law/46-usc-51501-51511",
+      "type": "LegalResource",
+      "uscCitation": "46 U.S.C. 51501 - 51511",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/46/51501"
+      ]
+    },
+    {
+      "id": "fed:channel/maritime-administration/al-20-806-website",
+      "type": "Channel",
+      "identifier": "maritime-administration.al-20-806-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.dot.gov",
+      "ownedBy": [
+        "fed:org/maritime-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/maritime-administration/al-20-806-phone",
+      "type": "Channel",
+      "identifier": "maritime-administration.al-20-806-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023665469.",
+      "ownedBy": [
+        "fed:org/maritime-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-railroad-administration/al-20-321",
+      "type": "PublicService",
+      "identifier": "federal-railroad-administration.al-20-321",
+      "title": "Railroad Safety Technology Grants",
+      "description": "To facilitate the deployment of train control technologies, train control component technologies, processor-based technologies, electronically controlled pneumatic brakes, rail integrity inspection systems, rail integrity warning systems, switch position indicators and monitors, remote control power switch technologies, track integrity circuit technologies, and other new or novel railroad safety technology.",
+      "assistanceListingNumber": "20.321",
+      "competentAuthority": [
+        "fed:org/federal-railroad-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/federal-railroad-administration/al-20-321-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-20158",
+        "fed:law/pl-114-113"
+      ],
+      "source": [
+        "https://sam.gov/fal/3166c7a60a294910be354f2b30d33e9c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.321",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-railroad-administration/al-20-321-website",
+        "fed:channel/federal-railroad-administration/al-20-321-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-railroad-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-railroad-administration",
+      "prefLabel": "FEDERAL RAILROAD ADMINISTRATION",
+      "title": "FEDERAL RAILROAD ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-railroad-administration"
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-321-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-321-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Profit organization, Interstate, Intrastate, State, Local"
+    },
+    {
+      "id": "fed:law/49-usc-20158",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 20158",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/20158"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-113",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-113",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/113"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-321-website",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-321-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://railroads.dot.gov",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-321-phone",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-321-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023089789.",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    }
+  ]
+}

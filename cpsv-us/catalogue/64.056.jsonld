@@ -1,0 +1,68 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-affairs-department/al-64-056",
+      "type": "PublicService",
+      "identifier": "veterans-affairs-department.al-64-056",
+      "title": "Legal Services for Homeless Veterans and Veterans At-Risk for Homelessness Grant Program",
+      "description": "To provide legal services grants to public and non-profit private entities who will provide legal services to Veterans experiencing homelessness or Veterans at-risk for homelessness.",
+      "assistanceListingNumber": "64.056",
+      "competentAuthority": [
+        "fed:org/veterans-affairs-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/veterans-affairs-department/al-64-056-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3edeec0f35ba43419c4671cad155de6f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.056",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/veterans-affairs-department/al-64-056-website"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/veterans-affairs-department",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-affairs-department",
+      "prefLabel": "Department of Veterans Affairs",
+      "title": "Department of Veterans Affairs",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "veterans-affairs-department"
+    },
+    {
+      "id": "fed:req/veterans-affairs-department/al-64-056-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-affairs-department.al-64-056-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible entity must be a public or nonprofit private entity with the capacity to effectively administer a legal services grant. A public entity includes local government, state government, federally recognized Indian tribal government. A nonprofit private entity is an entity that meets the requirements of 26 U.S.S. 501 (c)(3)(6) or (19)."
+    },
+    {
+      "id": "fed:channel/veterans-affairs-department/al-64-056-website",
+      "type": "Channel",
+      "identifier": "veterans-affairs-department.al-64-056-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.va.gov/homeless/lsv/",
+      "ownedBy": [
+        "fed:org/veterans-affairs-department"
+      ]
+    }
+  ]
+}

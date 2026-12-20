@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-976",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-976",
+      "title": "Rice Production Program",
+      "description": "RPP provides assistance to rice producers that planted or were prevented from planting rice in crop year 2022 in order to offset higher than normal production costs.",
+      "assistanceListingNumber": "10.976",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-976-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e109016cb5624b92aa3c2ddd7bd3338b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.976",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-976-website",
+        "fed:channel/farm-service-agency/al-10-976-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-976-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-976-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An eligible producer is a person, partnership, association, corporation, estate, trust, or other legal entity that produces rice as a landowner, landlord, tenant, or sharecropper. In addition, to be eligible for RPP, a producer must be a citizen of the United States; resident alien; partnership organized under State Law; corporation, limited liability company, or other organizational structure organized under State Law; or Indian Tribe or Tribal organization."
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-976-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-976-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/news-events/news/05-05-2023/usda-announces-signup-new-rice-production-program",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-976-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-976-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027200448.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

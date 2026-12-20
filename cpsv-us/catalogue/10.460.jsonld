@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/risk-management-agency/al-10-460",
+      "type": "PublicService",
+      "identifier": "risk-management-agency.al-10-460",
+      "title": "Risk Management Education Partnerships",
+      "description": "To deliver training and information as well as outreach activities in the management of production, marketing, financial, legal and human risk to the U.S. agricultural producers with a priority to producers of crops not insurable with Federal crop insurance, specialty crops, and underserved commodities.",
+      "assistanceListingNumber": "10.460",
+      "competentAuthority": [
+        "fed:org/risk-management-agency"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/risk-management-agency/al-10-460-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/9e4458202b3747fa8adcd93b4595df52/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.460",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/risk-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "risk-management-agency",
+      "prefLabel": "Risk Management Agency",
+      "title": "Risk Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "risk-management-agency"
+    },
+    {
+      "id": "fed:req/risk-management-agency/al-10-460-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "risk-management-agency.al-10-460-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include State departments of agriculture, universities, non-profit agricultural organization and other public or private organizations with the capacity to lead a local program of risk management education for farmers and ranchers in an RMA Region. Individuals are not eligible applicants. Although an applicant may be eligible to compete for an award based on its status as an eligible entity, other factors may exclude an applicant from receiving Federal assistance under this program (e.g. debarment and suspension; a determination of non-performance on a prior contract, cooperative agreement, grant, or partnership; a determination of a violation of applicable ethical standards."
+    }
+  ]
+}

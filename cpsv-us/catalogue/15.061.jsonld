@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-061",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-061",
+      "title": "Indian Job Placement United Sioux Tribes Development Corporation",
+      "description": "To provide job development, counseling, social adjustment guidance, and referrals to job training programs and other assistance programs through the United Sioux Tribes Development Corporation, located in Pierre, South Dakota.",
+      "assistanceListingNumber": "15.061",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-061-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-061-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/9a95434e52d84e069f7b76d8c72173e2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.061",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-061-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-061-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Application to administer the program is limited to the United Sioux Tribes Development Corporation. Individual American Indian applicants must be a member of a Federally Recognized Indian Tribe, be in need of financial assistance, and reside on or near an Indian reservation under the jurisdiction of the Bureau of Indian Affairs."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-061-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-061-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Must be an American Indian member of a Federally Recognized Indian Tribe and reside on or near an Indian reservation under the jurisdiction of the Bureau of Indian Affairs. Complete information on beneficiary eligibility is found in 25 CFR, Parts 26 and 27."
+    }
+  ]
+}

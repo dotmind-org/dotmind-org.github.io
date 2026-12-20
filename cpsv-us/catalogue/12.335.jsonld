@@ -1,0 +1,64 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/spawar/al-12-335",
+      "type": "PublicService",
+      "identifier": "spawar.al-12-335",
+      "title": "Navy Command, Control, Communications, Computers, Intelligence, Surveillance, and Reconnaissance",
+      "description": "To support basic and applied research at educational, nonprofit, or commercial research institutions, which have potential for leading to the improvement of military operations or dual-use application, and to support training and stimulation of future researchers in science and engineering disciplines. This support may take the form of grants or cooperative agreements.",
+      "assistanceListingNumber": "12.335",
+      "competentAuthority": [
+        "fed:org/spawar"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/spawar/al-12-335-applicant-eligibility",
+        "fed:req/spawar/al-12-335-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-84"
+      ],
+      "source": [
+        "https://sam.gov/fal/e40426931167488cbbb53d1226ab6b0f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.335",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/spawar",
+      "type": "PublicOrganisation",
+      "identifier": "spawar",
+      "prefLabel": "SPAWAR",
+      "title": "SPAWAR",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/spawar/al-12-335-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "spawar.al-12-335-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Grants cannot be awarded to individuals."
+    },
+    {
+      "id": "fed:req/spawar/al-12-335-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "spawar.al-12-335-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Grants cannot be awarded to individuals."
+    },
+    {
+      "id": "fed:law/pl-111-84",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-84",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/84"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/insular-affairs/al-15-082",
+      "type": "PublicService",
+      "identifier": "insular-affairs.al-15-082",
+      "title": "American Samoa Operations",
+      "description": "The Office of Insular Affairs carries out the Secretary of the Interior's responsibilities for U.S.-affiliated insular areas. The American Samoa Government (ASG) does not have sufficient local revenues to fund the entire operating costs of its government. The purpose of this program activity is to fund the difference between ASG's budget needs and local revenues. The Department defines “budget needs” as the cost of maintaining current programs and services.",
+      "assistanceListingNumber": "15.082",
+      "competentAuthority": [
+        "fed:org/insular-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/insular-affairs/al-15-082-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/074e9bc2af654fb4bc1432012d55204b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.082",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/insular-affairs/al-15-082-website",
+        "fed:channel/insular-affairs/al-15-082-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/insular-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "insular-affairs",
+      "prefLabel": "INSULAR AFFAIRS",
+      "title": "INSULAR AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/insular-affairs/al-15-082-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "insular-affairs.al-15-082-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Government of the U.S. Territory of American Samoa"
+    },
+    {
+      "id": "fed:channel/insular-affairs/al-15-082-website",
+      "type": "Channel",
+      "identifier": "insular-affairs.al-15-082-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The amounts and the specific purposes are set forth in the annual appropriation act signed by the President. The Government of American Samoa provides applications for those specified amounts and purposes.",
+      "endpointURL": "http://www.doi.gov/oia",
+      "ownedBy": [
+        "fed:org/insular-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/insular-affairs/al-15-082-phone",
+      "type": "Channel",
+      "identifier": "insular-affairs.al-15-082-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-219-8536.",
+      "ownedBy": [
+        "fed:org/insular-affairs"
+      ]
+    }
+  ]
+}

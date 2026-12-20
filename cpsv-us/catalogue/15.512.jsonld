@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-512",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-512",
+      "title": "Central Valley Improvement Act, Title XXXIV",
+      "description": "The purposes of the Central Valley Project Improvement Act (CVPIA) are (1) to protect, restore, and enhance fish, wildlife, and associated habitats in the Central Valley and Trinity River basins of California, (2) to address impacts of the Central Valley Project on fish, wildlife, and associated habitats, (3) to improve the operational flexibility of the Central Valley Project, (4) to increase water-related benefits provided by the Central Valley Project to the State of California through expanded use of voluntary water transfers and improved water conservation, (5) to contribute to the State of California’s interim and long-term efforts to protect the San Francisco Bay/Sacramento-San Joaquin Delta Estuary, and (6) to achieve a reasonable balance among competing demands for use of Central Valley Project water, including the requirements of fish and wildlife, agricultural, municipal and industrial and power contractors.",
+      "assistanceListingNumber": "15.512",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-512-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-512-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-69"
+      ],
+      "source": [
+        "https://sam.gov/fal/9b7657a1c13449268fa4bc01f42d197b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.512",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-512-website",
+        "fed:channel/bureau-of-reclamation/al-15-512-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-512-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-512-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State of California or an agency or subdivision thereof, Indian tribes, or nonprofit entities concerned with restoration, protection, or enhancement of fish, wildlife, habitat, or environmental values that are able to assist in implementing any action authorized by the title in an efficient, timely, and cost effective manner, [Section 9404(e) of PL 102-575, Title XXXIV]"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-512-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-512-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Anyone/General Public"
+    },
+    {
+      "id": "fed:law/pl-117-69",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-69",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/69"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-512-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-512-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Funding opportunity announcements for this program, along with registration procedures, application packages and instructions, SF-424 forms and any other forms to be used to submit application information, points of contact, and procedures for submitting applications will be available on www.grants.gov.",
+      "endpointURL": "http://www.usbr.gov/mp/cvpia",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-512-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-512-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (916) 978-5360.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

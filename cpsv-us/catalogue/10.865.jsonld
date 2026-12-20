@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-865",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-865",
+      "title": "Biorefinery Assistance",
+      "description": "The program provide loan guarantees for the development, construction, and retrofitting of commercial-scale biorefineries as well as biobased product manufacturing facilities.",
+      "assistanceListingNumber": "10.865",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-865-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-8103"
+      ],
+      "source": [
+        "https://sam.gov/fal/6891362b375349cf926dcec99078d660/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.865",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-865-website",
+        "fed:channel/rural-business-cooperative-service/al-10-865-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-865-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-865-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible entities under the program include: individuals, entities, Indian tribes, or units of State or local government, corporations, farm cooperatives, farmer cooperative organizations, associations of agricultural producers, National Laboratories, institutions of higher education, rural electric cooperatives, public power entities, or consortia of any of those entities."
+    },
+    {
+      "id": "fed:law/7-usc-8103",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 8103",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/8103"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-865-website",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-865-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/biorefinery-renewable-chemical-and-biobased-product-manufacturing-assistance",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-865-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-865-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-841-6097.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

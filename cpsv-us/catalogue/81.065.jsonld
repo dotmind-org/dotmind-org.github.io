@@ -1,0 +1,74 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-065",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-065",
+      "title": "Nuclear Legacy Cleanup Program",
+      "description": "For nuclear waste disposal activities to carry out the purposes of the Nuclear Waste Policy Act of 1982, Public Law 97–425, as amended (NWPA); to conduct appropriate activities and participate in licensing activities in accordance with the NWPA.",
+      "assistanceListingNumber": "81.065",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-065-applicant-eligibility",
+        "fed:req/energy-department/al-81-065-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0e0b8478ca044f2d9ee89e8a0ee2df55/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.065",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-065-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-065-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-065-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Local governments, elected officials and affected Indian Tribes surrounding DOE facilities. Designation of a local government or Tribe as an \"Affected Unite of Local Government\" or \"Affected Tribe is done pursuant to the NWPA."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-065-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-065-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States, affected units of local government and affected American Indian Tribes will benefit, as well as the cleanup work at the Department of Energy."
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-065-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-065-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 513-614-1516. How to apply, as stated in SAM.gov: Direct Payments require no application. Applicant may omit the letter of inquiry and submit a proposal instead.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

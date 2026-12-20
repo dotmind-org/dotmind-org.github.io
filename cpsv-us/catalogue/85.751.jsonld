@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/inter-american-foundation/al-85-751",
+      "type": "PublicService",
+      "identifier": "inter-american-foundation.al-85-751",
+      "title": "IAF Assistance for Overseas Programs",
+      "description": "The primary objectives of the IAF Assistance for Programs Overseas in Latin America and the Caribbean program is to: (1) Strengthen the bonds of friendship and understanding among the peoples in the Western Hemisphere; (2) Support self-help efforts designed to enlarge the opportunities for individual development; (3) Stimulate and assist effective and ever wider participation of the people in the development process; (4) Encourage the establishment and growth of democratic institutions, private and governmental, appropriate to the requirements of the individual sovereign nations of the Western Hemisphere.",
+      "assistanceListingNumber": "85.751",
+      "competentAuthority": [
+        "fed:org/inter-american-foundation"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/inter-american-foundation/al-85-751-applicant-eligibility",
+        "fed:req/inter-american-foundation/al-85-751-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-2151-2431"
+      ],
+      "source": [
+        "https://sam.gov/fal/7756795883d046ee865449ceb0c9f3cb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=85.751",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/inter-american-foundation",
+      "type": "PublicOrganisation",
+      "identifier": "inter-american-foundation",
+      "prefLabel": "Inter-American Foundation",
+      "title": "Inter-American Foundation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "inter-american-foundation"
+    },
+    {
+      "id": "fed:req/inter-american-foundation/al-85-751-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "inter-american-foundation.al-85-751-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Non-Government - General."
+    },
+    {
+      "id": "fed:req/inter-american-foundation/al-85-751-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "inter-american-foundation.al-85-751-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Minority group, Specialized group (e.g. health professionals, students, veterans), Small business, Private nonprofit institution/organization, Profit organization, Other private institution/organization, Black, American Indian, Other Non-White, Migrant, Women, Disabled (e.g. Deaf, Blind, Physically Disabled), Mentally Disabled, Preschool, School, Infant (0-5), Child (6-15), Youth (16-21), Senior Citizen (60+), Unemployed, Major Metropolis (over 250,000), Other Urban, Rural, Education (0-8), Education (9-12), Education (13+)."
+    },
+    {
+      "id": "fed:law/22-usc-2151-2431",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 2151-2431",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/2151"
+      ]
+    }
+  ]
+}

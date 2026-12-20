@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-556",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-556",
+      "title": "Special Milk Program for Children",
+      "description": "To provide subsidies to schools and institutions to encourage the consumption of fluid milk by children.",
+      "assistanceListingNumber": "10.556",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-556-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-556-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1772"
+      ],
+      "source": [
+        "https://sam.gov/fal/9943a093fc6347adb5972f00c3665028/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.556",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-556-website",
+        "fed:channel/food-and-nutrition-service/al-10-556-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-556-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-556-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The State, including the District of Columbia, or U.S. Territory as applicable, administers this program. Public and nonprofit private school of high school grade or under, and public and private nonprofit residential and nonresidential child care institutions, except Job Corps centers, may participate in this program upon request if they do not participate in a meal service program authorized under the Richard B. Russell National School Lunch Act or the Child Nutrition Act of 1966. This generally includes nonprofit nursery schools, child care centers, settlement houses and summer camps. Schools with split session kindergarten and pre-kindergarten programs can receive subsidies for milk served to children in the split session kindergartens and pre-kindergartens that do not have access to another meal service program operating in the school. All schools and child care institutions that participate must agree to operate this program on a nonprofit basis for all children without regard to race, sex (including gender identity and sexual orientation), color, national origin, age or disability."
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-556-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-556-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All children enrolled in participating schools and institutions who do not have access to other Child Nutrition Programs, may participate in this program."
+    },
+    {
+      "id": "fed:law/42-usc-1772",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1772",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1772"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-556-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-556-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: All participating entities do so vis a federal state agreement.",
+      "endpointURL": "http://www.fns.usda.gov",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-556-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-556-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 305-2054.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

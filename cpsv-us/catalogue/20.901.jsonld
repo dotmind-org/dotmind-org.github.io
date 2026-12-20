@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-the-secretary/al-20-901",
+      "type": "PublicService",
+      "identifier": "office-of-the-secretary.al-20-901",
+      "title": "Payments for Essential Air Services",
+      "description": "The program provides subsidies to air carriers to serve eligible communities as designated by Congress .",
+      "assistanceListingNumber": "20.901",
+      "competentAuthority": [
+        "fed:org/office-of-the-secretary"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-the-secretary/al-20-901-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-41731-41748",
+        "fed:law/pl-118-63"
+      ],
+      "source": [
+        "https://sam.gov/fal/fd7d812e7f674fea819a0b09e6da869b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.901",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-the-secretary/al-20-901-website",
+        "fed:channel/office-of-the-secretary/al-20-901-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-the-secretary",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-the-secretary",
+      "prefLabel": "OFFICE OF THE SECRETARY",
+      "title": "OFFICE OF THE SECRETARY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-the-secretary/al-20-901-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-the-secretary.al-20-901-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The list of eligible municipalities are established by statue and. An air carrier selected to serve these municipalities must be found fit and be selected by the Department to perform the subsidized service."
+    },
+    {
+      "id": "fed:law/49-usc-41731-41748",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 41731-41748",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/41731"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-63",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-63",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/63"
+      ],
+      "description": "To amend title 49, United States Code, to reauthorize and improve the Federal Aviation Administration and other civil aviation programs, and for other purposes."
+    },
+    {
+      "id": "fed:channel/office-of-the-secretary/al-20-901-website",
+      "type": "Channel",
+      "identifier": "office-of-the-secretary.al-20-901-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.dot.gov/policy/aviation-policy/small-community-rural-air-service/essential-air-service",
+      "ownedBy": [
+        "fed:org/office-of-the-secretary"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-the-secretary/al-20-901-phone",
+      "type": "Channel",
+      "identifier": "office-of-the-secretary.al-20-901-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 366-3156.",
+      "ownedBy": [
+        "fed:org/office-of-the-secretary"
+      ]
+    }
+  ]
+}

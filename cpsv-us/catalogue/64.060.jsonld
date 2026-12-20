@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-affairs-department/al-64-060",
+      "type": "PublicService",
+      "identifier": "veterans-affairs-department.al-64-060",
+      "title": "Legal Services for Veterans - Legal Assistance for Access to VA Programs (LSV-A) Grant Program",
+      "description": "To award legal assistance grants to nonprofit and public entities that will provide certain legal assistance to Veterans and former service members of the U.S. Armed Forces, to help them gain access to VA benefits.",
+      "assistanceListingNumber": "64.060",
+      "competentAuthority": [
+        "fed:org/veterans-affairs-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/veterans-affairs-department/al-64-060-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-283"
+      ],
+      "source": [
+        "https://sam.gov/fal/cb1fb0dfc3544cf6b40fcac7692fde5a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.060",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/veterans-affairs-department",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-affairs-department",
+      "prefLabel": "Department of Veterans Affairs",
+      "title": "Department of Veterans Affairs",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "veterans-affairs-department"
+    },
+    {
+      "id": "fed:req/veterans-affairs-department/al-64-060-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-affairs-department.al-64-060-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:law/pl-116-283",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-283",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/283"
+      ]
+    }
+  ]
+}

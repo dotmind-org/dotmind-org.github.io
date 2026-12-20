@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/defense-pow-mia-accounting-agency-dpaa/al-12-740",
+      "type": "PublicService",
+      "identifier": "defense-pow-mia-accounting-agency-dpaa.al-12-740",
+      "title": "Past Conflict Accounting",
+      "description": "The United States has made a sacred promise to its citizens that it will bring home with dignity all those who have served. The Defense POW/MIA Accounting Agency (DPAA) is responsible for determining the fate of our missing and, where possible, recovering and identifying those who have made the ultimate sacrifice on behalf of a grateful nation. This program facilitates efforts to provide the fullest possible accounting for missing Department of Defense personnel from past conflicts and to provide answers to their families and the nation. This effort has a direct impact on the readiness, recruitment, and morale of the active forces.",
+      "assistanceListingNumber": "12.740",
+      "competentAuthority": [
+        "fed:org/defense-pow-mia-accounting-agency-dpaa"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/defense-pow-mia-accounting-agency-dpaa/al-12-740-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-1501a"
+      ],
+      "source": [
+        "https://sam.gov/fal/240d2f6c3f67454b93c81a632d57c955/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.740",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/defense-pow-mia-accounting-agency-dpaa/al-12-740-website",
+        "fed:channel/defense-pow-mia-accounting-agency-dpaa/al-12-740-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/defense-pow-mia-accounting-agency-dpaa",
+      "type": "PublicOrganisation",
+      "identifier": "defense-pow-mia-accounting-agency-dpaa",
+      "prefLabel": "DEFENSE POW-MIA ACCOUNTING AGENCY (DPAA)",
+      "title": "DEFENSE POW-MIA ACCOUNTING AGENCY (DPAA)",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/defense-pow-mia-accounting-agency-dpaa/al-12-740-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "defense-pow-mia-accounting-agency-dpaa.al-12-740-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants can be any private entity. A private entity is defined as any self-sustaining, non-Federal person or organization, established, operated, and controlled by any individual(s) acting outside the scope of any official capacity as officers, employees, or agents of the Federal Government"
+    },
+    {
+      "id": "fed:law/10-usc-1501a",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 1501a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/1501a"
+      ]
+    },
+    {
+      "id": "fed:channel/defense-pow-mia-accounting-agency-dpaa/al-12-740-website",
+      "type": "Channel",
+      "identifier": "defense-pow-mia-accounting-agency-dpaa.al-12-740-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.dpaa.mil",
+      "ownedBy": [
+        "fed:org/defense-pow-mia-accounting-agency-dpaa"
+      ]
+    },
+    {
+      "id": "fed:channel/defense-pow-mia-accounting-agency-dpaa/al-12-740-phone",
+      "type": "Channel",
+      "identifier": "defense-pow-mia-accounting-agency-dpaa.al-12-740-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: Office: 703-699-1191.",
+      "ownedBy": [
+        "fed:org/defense-pow-mia-accounting-agency-dpaa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-on-violence-against-women/al-16-016",
+      "type": "PublicService",
+      "identifier": "office-on-violence-against-women.al-16-016",
+      "title": "Culturally and Linguistically Specific Services Program",
+      "description": "To enhance culturally specific services for victims of domestic violence, dating violence, sexual assault, and stalking.",
+      "assistanceListingNumber": "16.016",
+      "competentAuthority": [
+        "fed:org/office-on-violence-against-women"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-on-violence-against-women/al-16-016-applicant-eligibility",
+        "fed:req/office-on-violence-against-women/al-16-016-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/34-usc-20124",
+        "fed:law/pl-109-162"
+      ],
+      "source": [
+        "https://sam.gov/fal/6dbf65165d5a46539f6c5dcae9d57352/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.016",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-on-violence-against-women/al-16-016-website",
+        "fed:channel/office-on-violence-against-women/al-16-016-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-on-violence-against-women",
+      "type": "PublicOrganisation",
+      "identifier": "office-on-violence-against-women",
+      "prefLabel": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "title": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-016-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-016-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Community-based programs whose primary purpose is providing culturally specific services to victims of domestic violence, dating violence, sexual assault, and stalking; and community-based programs whose primary purpose is providing culturally specific services who can partner with a program having demonstrated expertise in serving victims of domestic violence, dating violence, sexual assault, and stalking."
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-016-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-016-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Community and faith-based programs."
+    },
+    {
+      "id": "fed:law/34-usc-20124",
+      "type": "LegalResource",
+      "uscCitation": "34 U.S.C. 20124",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/34/20124"
+      ]
+    },
+    {
+      "id": "fed:law/pl-109-162",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-162",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/162"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-016-website",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-016-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicants must apply through the on-line Grants.gov portal and the Department of Justice's JustGrants System.",
+      "endpointURL": "https://www.justice.gov/ovw",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-016-phone",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-016-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023076026.",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    }
+  ]
+}

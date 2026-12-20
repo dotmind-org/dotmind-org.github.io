@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-public-and-indian-housing/al-14-856",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-856",
+      "title": "Lower Income Housing Assistance Program Section 8 Moderate Rehabilitation",
+      "description": "The Moderate Rehabilitation (Mod Rehab) program was designed in 1978 to be an expansion of the rental certificate program. The rental certificate program was initially amended to permit moderate levels of rehabilitation to upgrade and preserve the nation's housing stock.",
+      "assistanceListingNumber": "14.856",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-856-applicant-eligibility",
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-856-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-260",
+        "fed:law/pl-116-94",
+        "fed:law/pl-117-103",
+        "fed:law/pl-117-328"
+      ],
+      "source": [
+        "https://sam.gov/fal/2ac1b75f508449febcaaa60a05977eae/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.856",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-public-and-indian-housing",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-public-and-indian-housing",
+      "prefLabel": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "title": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-856-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-856-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An authorized Public Housing Agency (any State, county, municipality or other governmental entity or public body (or agency or instrumentality thereof)."
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-856-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-856-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Very low-income families (whose income does not exceed 50 percent of the median income for the area as determined by the Secretary with adjustments for smaller and larger families) and, on an exception basis, lower income families (whose income does not exceed 80 percent of the median income for the area adjusted for small and large families). A very low income or, on an exception basis, lower income single person who is elderly, disabled or handicapped, displaced, or the remaining member of an eligible tenant family is also eligible."
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/94"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-103",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-103",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/103"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    }
+  ]
+}

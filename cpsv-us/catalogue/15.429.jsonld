@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-revenue-00024/al-15-429",
+      "type": "PublicService",
+      "identifier": "natural-resources-revenue-00024.al-15-429",
+      "title": "State Select",
+      "description": "ONRR shares 90 percent of oil and gas royalties with the State to be paid monthly subject to late disbursement interest.",
+      "assistanceListingNumber": "15.429",
+      "competentAuthority": [
+        "fed:org/natural-resources-revenue-00024"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-revenue-00024/al-15-429-applicant-eligibility",
+        "fed:req/natural-resources-revenue-00024/al-15-429-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ebf7b0ac746345deb47d18e567eb245f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.429",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-revenue-00024/al-15-429-website",
+        "fed:channel/natural-resources-revenue-00024/al-15-429-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-revenue-00024",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-revenue-00024",
+      "prefLabel": "NATURAL RESOURCES REVENUE (00024)",
+      "title": "NATURAL RESOURCES REVENUE (00024)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-revenue-office"
+    },
+    {
+      "id": "fed:req/natural-resources-revenue-00024/al-15-429-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-revenue-00024.al-15-429-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Revenue from public land leasing will trigger automatic payment disbursements computed in accordance with the law."
+    },
+    {
+      "id": "fed:req/natural-resources-revenue-00024/al-15-429-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-revenue-00024.al-15-429-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "ONRR distributes these funds to state governments for leased lands within the State and the State government has sole discretion in their use in accordance with the enabling legislation."
+    },
+    {
+      "id": "fed:channel/natural-resources-revenue-00024/al-15-429-website",
+      "type": "Channel",
+      "identifier": "natural-resources-revenue-00024.al-15-429-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: No application is necessary.",
+      "endpointURL": "http://www.ONRR.gov",
+      "ownedBy": [
+        "fed:org/natural-resources-revenue-00024"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-revenue-00024/al-15-429-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-revenue-00024.al-15-429-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 513-0600.",
+      "ownedBy": [
+        "fed:org/natural-resources-revenue-00024"
+      ]
+    }
+  ]
+}

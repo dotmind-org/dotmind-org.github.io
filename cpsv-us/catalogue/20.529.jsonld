@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-transit-administration/al-20-529",
+      "type": "PublicService",
+      "identifier": "federal-transit-administration.al-20-529",
+      "title": "Bus Testing",
+      "description": "The purpose of the program is to provide assistance for testing new transit bus models and reporting on their maintainability, reliability, safety, performance (including braking performance), structural integrity, fuel economy, emissions, and noise performance characteristics. Per 49 U.S.C Section 5318(e), amounts appropriated or otherwise made available under this chapter may be obligated or expended to acquire a new bus model only if that model is tested at the Bus Testing Facility and the bus achieved a passing test score based upon the performance standards for maintainability, reliability, performance (including braking performance), structural integrity, fuel economy, emissions, noise, and safety. The program is administered under FTA’s implementing regulation at 49 CFR Part 665, commonly referred to as the Bus Testing Regulation.",
+      "assistanceListingNumber": "20.529",
+      "competentAuthority": [
+        "fed:org/federal-transit-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/federal-transit-administration/al-20-529-applicant-eligibility",
+        "fed:req/federal-transit-administration/al-20-529-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/109756b6237843699fcf6c2f93d198aa/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.529",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/federal-transit-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-transit-administration",
+      "prefLabel": "FEDERAL TRANSIT ADMINISTRATION",
+      "title": "FEDERAL TRANSIT ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-transit-administration"
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-529-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-529-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Manufacturers (OEMs) can submit bus models for testing. FTA’s Bus Testing Program explicitly supports transit vehicle manufacturers."
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-529-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-529-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Same as eligible applicant."
+    }
+  ]
+}

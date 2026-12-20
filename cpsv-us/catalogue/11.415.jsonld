@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-415",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-415",
+      "title": "Fisheries Finance Program",
+      "description": "Provides direct loans for certain fisheries costs. Vessel financing available for the purchase of used vessels or the reconstruction of vessels (limited to reconstructions that do not add to fishing capacity). Refinancing available for existing debt obligations. FFP loans are not issued for purposes which could contribute to over capitalization of the fishing industry. Finance or refinance fisheries shore side facilities or Aqua cultural facilities. Provides Individual Fishing Quota (IFQ) financing (at the request of a Fishery Management Council). IFQ financing available at this time to first time purchasers and small vessel operators in the Halibut Sablefish fisheries. Provides long term fishery buy back financing (at the request of a Fishery Management Council or Governor) to purchase and retire fishing permits and/or fishing vessels in overcapitalized fisheries.",
+      "assistanceListingNumber": "11.415",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-415-applicant-eligibility",
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-415-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/46-usc-1271-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/811554f9a6714d6f8490bd9b04691cdd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.415",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-415-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-415-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-415-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-415-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicant must possess the ability, experience, financial resources, and other qualifications necessary to operate successfully and repay the debt."
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-415-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-415-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Commercial fishermen, processors or distributors of fishery products."
+    },
+    {
+      "id": "fed:law/46-usc-1271-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "46 U.S.C. 1271 et seq",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/46/1271"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-415-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-415-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fisheries.noaa.gov/national/funding-financial-services/fisheries-finance-program",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-415-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-415-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3017132390.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-community-planning-and-development/al-14-024",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-024",
+      "title": "Community Development Block Grant- PRICE Competition",
+      "description": "The Community Development Block Grant - Preservation and Reinvestment Initiative for Community Enhancement (CDBG-PRICE) competition provides competitive grant funds to help preserve and revitalize manufactured housing and eligible manufactured housing communities and assist in the redevelopment of manufactured housing communities as replacement housing that is affordable.",
+      "assistanceListingNumber": "14.024",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-community-planning-and-development/al-14-024-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-5301-et-seq",
+        "fed:law/pl-117-328",
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/201140fca7364a1db106bebaab510cef/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.024",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-024-website",
+        "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-024-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-community-planning-and-development",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-community-planning-and-development",
+      "prefLabel": "ASSISTANT SECRETARY FOR COMMUNITY PLANNING AND DEVELOPMENT",
+      "title": "ASSISTANT SECRETARY FOR COMMUNITY PLANNING AND DEVELOPMENT",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-community-planning-and-development/al-14-024-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-024-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include States, units of general local government, CDFIs, Indian Tribes (as such term is defined in section 4 of the Native American Housing Assistance and Self-Determination Act of 1996 ((NAHASDA) (25 U.S.C. 4103)), resident-owned Manufactured Housing Communities, Cooperatives, Nonprofit Entities (including consortia of non-profit entities), or other entities approved by the Secretary, including entities that partner with one or several residents of such eligible communities or that propose to implement a grant program that would assist residents of such eligible communities."
+    },
+    {
+      "id": "fed:law/42-usc-5301-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 5301 et seq",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/5301"
+      ],
+      "description": "Housing and Community Development Act"
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ],
+      "description": "Consolidated Appropriations Act 2023"
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ],
+      "description": "Appropriations Act of 2024"
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-024-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-024-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hud.gov/hud-partners/community-cdbg",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-024-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-024-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-402-4105.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ]
+    }
+  ]
+}

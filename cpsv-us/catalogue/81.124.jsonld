@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-124",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-124",
+      "title": "Predictive Science Academic Alliance Program",
+      "description": "(1) To focus on development and demonstration of modeling/simulation technologies and methodologies through the structure of Multidisciplinary Simulation Centers, Single-Disciplinary Centers, and Focus Investigatory Centers to solve open science and engineering problems relevant to NNSA Defense Programs missions; (2) to promote and sustain scientific interactions between the academic community and scientists at the NNSA laboratories; (3) and to train scientists in specific areas of long-term research relevant to NNSA stockpile stewardship.",
+      "assistanceListingNumber": "81.124",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-124-applicant-eligibility",
+        "fed:req/energy-department/al-81-124-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/46dfe12fd6264bd6935d5c01930c21b6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.124",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-124-website",
+        "fed:channel/energy-department/al-81-124-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-124-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-124-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants (either prime or sub applicant) must be an institution of higher education in any state, federal district, or United States territory. Prime applicants must provide an educational program for which the institution awards a professional doctoral degree (e.g. Doctor of Philosophy or PhD)."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-124-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-124-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Only institutions of higher education in any state, federal district, or United States territory."
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-124-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-124-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applications should be submitted as specified in the notice of funding opportunity posted at http://www.grants.gov.",
+      "endpointURL": "https://psaap.llnl.gov/",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-124-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-124-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2025868081.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

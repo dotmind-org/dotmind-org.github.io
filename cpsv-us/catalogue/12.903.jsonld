@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-security-agency-nsa/al-12-903",
+      "type": "PublicService",
+      "identifier": "national-security-agency-nsa.al-12-903",
+      "title": "GenCyber Grants Program",
+      "description": "The GenCyber Program provides summer cybersecurity camp experiences for students and teachers at the Secondary level. The goals of the GenCyber program are to: - Ignite, sustain, and increase awareness of Secondary cybersecurity content and cybersecurity postsecondary and career opportunities for participants through year-round engagement; - Increase student opportunities in cybersecurity college and career readiness pathways at the secondary level by promoting various experiences; and - Develop student readiness for academic success while fostering lifelong skills in navigating digital spaces safely and responsibly. GenCyber camps are open to participants at no cost.",
+      "assistanceListingNumber": "12.903",
+      "competentAuthority": [
+        "fed:org/national-security-agency-nsa"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-security-agency-nsa/al-12-903-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/48d92a44903f471aa8f209d7da71c1c4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.903",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-security-agency-nsa/al-12-903-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-security-agency-nsa",
+      "type": "PublicOrganisation",
+      "identifier": "national-security-agency-nsa",
+      "prefLabel": "NATIONAL SECURITY AGENCY (NSA)",
+      "title": "NATIONAL SECURITY AGENCY (NSA)",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/national-security-agency-nsa/al-12-903-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-security-agency-nsa.al-12-903-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Must be a designated National Center of Academic Excellence in Cybersecurity (CAE) to apply for a coalition grant. CAEs will lead a coalition of partners to carry out the camps program. Not-for-profits may partner with the CAE to potentially receive grant funding. The principal investigator and program staff must be U.S. citizens or permanent residents of the United States. Program eligibility will be determined under the GenCyber Program. Additional requirements will be identified in the annual solicitation."
+    },
+    {
+      "id": "fed:channel/national-security-agency-nsa/al-12-903-phone",
+      "type": "Channel",
+      "identifier": "national-security-agency-nsa.al-12-903-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 410-854-8994. How to apply, as stated in SAM.gov: An annual request for proposals is issued and posted to the GenCyber webpage (https://public.cyber.mil/gencyber/ ). Guidelines and requirements for submitting a proposal are outlined on the webpage at the time of the request. Principal investigators submit proposals for the support of conducting a GenCyber program electronically per the guidelines posted via https://public.cyber.mil/gencyber/",
+      "ownedBy": [
+        "fed:org/national-security-agency-nsa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-047",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-047",
+      "title": "Indian Education Facilities, Operations, and Maintenance",
+      "description": "To provide funds to BIE funded elementary schools, secondary schools and peripheral dormitories for facilities operations and maintenance.",
+      "assistanceListingNumber": "15.047",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-047-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-047-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/92aa5b93559c4382b63a22d681767b3a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.047",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-047-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-047-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-047-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-047-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments or tribal organizations currently served by a Bureau of Indian Education (BIE) funded elementary school, secondary school or peripheral dormitory."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-047-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-047-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and occupants and visitors of BIE funded elementary or secondary schools or peripheral dormitories."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-047-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-047-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Initial applications for status as a contract school must contain the information specified in 25 CFR, Part 900, Subpart C, \"Contract Proposal Contents.\" Initial applications for status as a grant school should be developed in accordance with 25 U.S.C. 2501 et seq.",
+      "endpointURL": "https://www.bie.edu/",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-047-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-047-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 208-7658.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

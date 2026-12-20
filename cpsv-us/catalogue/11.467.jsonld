@@ -1,0 +1,103 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-467",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-467",
+      "title": "Meteorologic and Hydrologic Modernization Development",
+      "description": "To maintain a cooperative university and Federal partnerships to conduct meteorological training, education, professional development, and research and development on issues common to the hydrometeorological community, and to reduce the impact of tsunamis through hazard assessment, warning guidance, and mitigation.",
+      "assistanceListingNumber": "11.467",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-467-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-313",
+        "fed:law/49-usc-44720"
+      ],
+      "source": [
+        "https://sam.gov/fal/dc46a52880ab4ba8b7752f007181411c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.467",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-467-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-467-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-467-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-467-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are accredited Federally recognized institutions of higher learning, consortia of these institutions, agencies of State or local governments including school systems, quasi-public institutions, consultants, and companies involved in using and developing meteorological or hydrologic forecasts or forecast methodology. In addition, the National Tsunami Hazard Mitigation Program (NTHMP) funding provides resources to reduce the impact of tsunamis through hazard assessment, warning guidance, and mitigation."
+    },
+    {
+      "id": "fed:law/15-usc-313",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 313",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/313"
+      ]
+    },
+    {
+      "id": "fed:law/49-usc-44720",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 44720",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/44720"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-467-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-467-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.noaa.gov",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-467-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-467-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 801-896-4372.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

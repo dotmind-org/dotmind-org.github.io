@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-secret-service/al-97-142",
+      "type": "PublicService",
+      "identifier": "us-secret-service.al-97-142",
+      "title": "National Computer Forensics Institute Facility Expansion Grant Program",
+      "description": "The objective is the expansion of the National Computer Forensics Institute's (NCFI) current facility at Hoover, Alabama. This grant is for the creation of three 35-person classrooms, a 250-person auditorium, and 20 administrative offices for additional staffing.",
+      "assistanceListingNumber": "97.142",
+      "competentAuthority": [
+        "fed:org/us-secret-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/us-secret-service/al-97-142-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/253c14bd83f94725929eefc77f3d9da6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.142",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-secret-service/al-97-142-website",
+        "fed:channel/us-secret-service/al-97-142-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-secret-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-secret-service",
+      "prefLabel": "U.S. SECRET SERVICE",
+      "title": "U.S. SECRET SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "secret-service"
+    },
+    {
+      "id": "fed:req/us-secret-service/al-97-142-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-secret-service.al-97-142-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must have legal authority to modify NCFI's existing facility at the Public Safety Center in Hoover, Alabama."
+    },
+    {
+      "id": "fed:channel/us-secret-service/al-97-142-website",
+      "type": "Channel",
+      "identifier": "us-secret-service.al-97-142-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The completion and submittal of the \"Environmental Project Information Questionnaire\" will be required as part of the application process. Contact the headquarters office for application deadlines.",
+      "endpointURL": "https://www.secretservice.gov",
+      "ownedBy": [
+        "fed:org/us-secret-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-secret-service/al-97-142-phone",
+      "type": "Channel",
+      "identifier": "us-secret-service.al-97-142-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-355-3146.",
+      "ownedBy": [
+        "fed:org/us-secret-service"
+      ]
+    }
+  ]
+}

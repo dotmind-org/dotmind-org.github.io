@@ -1,0 +1,162 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/irs/ein-application",
+      "type": "PublicService",
+      "identifier": "irs.ein-application",
+      "title": "Apply for an Employer Identification Number (EIN)",
+      "description": "Businesses, tax-exempt organisations, trusts, estates and other entities get a nine-digit federal tax identification number from the IRS. The service is free; online is the preferred method.",
+      "keyword": ["EIN", "employer identification number", "SS-4", "tax ID"],
+      "competentAuthority": ["fed:org/irs"],
+      "serviceKind": ["usv:service-kind/identifier"],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "providedByHISP": true,
+      "audience": ["usv:audience/business", "usv:audience/nonprofit"],
+      "spatial": ["country:USA"],
+      "language": ["lang:ENG"],
+      "events": ["fed:event/starting-a-business"],
+      "requirements": ["fed:req/irs/responsible-party"],
+      "rules": ["fed:rule/irs/one-ein-per-entity"],
+      "inputs": ["fed:evidence/irs/ss-4"],
+      "outputs": ["fed:output/irs/ein"],
+      "costs": ["fed:cost/irs/ein-free"],
+      "processingTime": "PT0S",
+      "channels": [
+        "fed:channel/irs/ein-online",
+        "fed:channel/irs/ein-fax",
+        "fed:channel/irs/ein-mail",
+        "fed:channel/irs/ein-phone-international"
+      ],
+      "representation": ["fed:representation/irs/third-party-designee"],
+      "legalResources": ["fed:law/26-usc-6109", "fed:law/26-cfr-301-6109-1"],
+      "source": [
+        "https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online",
+        "https://www.irs.gov/instructions/iss4"
+      ],
+      "lastVerified": "2026-12-19"
+    },
+
+    {
+      "id": "fed:org/irs",
+      "type": "PublicOrganisation",
+      "identifier": "irs",
+      "prefLabel": "Internal Revenue Service",
+      "title": "Internal Revenue Service",
+      "spatial": ["country:USA"],
+      "federalRegisterAgency": "internal-revenue-service",
+      "page": ["https://www.irs.gov/"]
+    },
+
+    {
+      "id": "fed:event/starting-a-business",
+      "type": "BusinessEvent",
+      "identifier": "starting-a-business",
+      "title": "Starting a business",
+      "category": ["usv:business-event/starting-a-business"]
+    },
+
+    {
+      "id": "fed:req/irs/responsible-party",
+      "type": "Requirement",
+      "identifier": "irs.responsible-party",
+      "title": "A responsible party who is an individual",
+      "fulfils": ["fed:rule/irs/one-ein-per-entity"]
+    },
+    {
+      "id": "fed:rule/irs/one-ein-per-entity",
+      "type": "Rule",
+      "identifier": "irs.one-ein-per-entity",
+      "title": "Who may apply",
+      "description": "Unless the applicant is a government entity, the responsible party must be a natural person. Apply only once per entity, using one method, so the entity does not receive more than one EIN.",
+      "implements": ["fed:law/26-cfr-301-6109-1"]
+    },
+
+    {
+      "id": "fed:evidence/irs/ss-4",
+      "type": "Evidence",
+      "identifier": "irs.ss-4",
+      "title": "Form SS-4, Application for Employer Identification Number",
+      "formNumber": "SS-4",
+      "ombControlNumber": "1545-0003",
+      "page": ["https://www.irs.gov/FormSS4"]
+    },
+
+    {
+      "id": "fed:output/irs/ein",
+      "type": "Output",
+      "identifier": "irs.ein",
+      "title": "Employer Identification Number and EIN assignment notice"
+    },
+
+    {
+      "id": "fed:cost/irs/ein-free",
+      "type": "Cost",
+      "identifier": "irs.ein-free",
+      "description": "The IRS does not charge for an EIN. Third-party sites that charge are not the IRS.",
+      "value": 0,
+      "currency": "cur:USD",
+      "definedBy": "fed:org/irs"
+    },
+
+    {
+      "id": "fed:channel/irs/ein-online",
+      "type": "Channel",
+      "identifier": "irs.ein-online",
+      "category": ["usv:channel-type/online"],
+      "description": "Internet EIN application, for applicants whose principal place of business is in the U.S. or a U.S. territory. The EIN is issued at the end of the session.",
+      "endpointURL": "https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online",
+      "processingTime": "PT0S",
+      "ownedBy": ["fed:org/irs"]
+    },
+    {
+      "id": "fed:channel/irs/ein-fax",
+      "type": "Channel",
+      "identifier": "irs.ein-fax",
+      "category": ["usv:channel-type/fax"],
+      "description": "Fax a completed Form SS-4 to 855-641-6935. If a return fax number is given, the IRS faxes back the EIN.",
+      "inputs": ["fed:evidence/irs/ss-4"],
+      "processingTime": "P4D",
+      "ownedBy": ["fed:org/irs"]
+    },
+    {
+      "id": "fed:channel/irs/ein-mail",
+      "type": "Channel",
+      "identifier": "irs.ein-mail",
+      "category": ["usv:channel-type/mail"],
+      "description": "Mail Form SS-4 to Internal Revenue Service, Attn: EIN Operation, Cincinnati, OH 45999.",
+      "inputs": ["fed:evidence/irs/ss-4"],
+      "processingTime": "P4W",
+      "ownedBy": ["fed:org/irs"]
+    },
+    {
+      "id": "fed:channel/irs/ein-phone-international",
+      "type": "Channel",
+      "identifier": "irs.ein-phone-international",
+      "category": ["usv:channel-type/phone"],
+      "description": "For applicants whose principal place of business is outside the U.S.: 267-941-1099, Monday to Friday, 6 a.m. to 11 p.m. Eastern time.",
+      "ownedBy": ["fed:org/irs"]
+    },
+
+    {
+      "id": "fed:representation/irs/third-party-designee",
+      "type": "Representation",
+      "representativeType": "usv:representative-type/third-party-designee",
+      "description": "The applicant can authorise a third-party designee on Form SS-4 to receive the EIN and answer questions about the application.",
+      "authorizationForm": ["fed:evidence/irs/ss-4"]
+    },
+
+    {
+      "id": "fed:law/26-usc-6109",
+      "type": "LegalResource",
+      "uscCitation": "26 U.S.C. 6109",
+      "page": ["https://www.govinfo.gov/link/uscode/26/6109"]
+    },
+    {
+      "id": "fed:law/26-cfr-301-6109-1",
+      "type": "LegalResource",
+      "cfrCitation": "26 CFR 301.6109-1",
+      "page": ["https://www.ecfr.gov/current/title-26/section-301.6109-1"]
+    }
+  ]
+}

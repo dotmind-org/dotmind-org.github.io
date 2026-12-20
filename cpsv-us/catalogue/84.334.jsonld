@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-postsecondary-education/al-84-334",
+      "type": "PublicService",
+      "identifier": "office-of-postsecondary-education.al-84-334",
+      "title": "Gaining Early Awareness and Readiness for Undergraduate Programs",
+      "description": "Provides 6-or 7-year grants to States and Partnerships to provide support, and maintain a commitment, to eligible students from low-income backgrounds, including students with disabilities, to assist the students in obtaining a secondary school diploma (or its recognized equivalent) and to prepare for, and succeed in, postsecondary education. GEAR UP has two major service components. All projects provide a comprehensive set of early intervention services including mentoring, tutoring, academic and career counseling, services to increase parental involvement, and other college preparation activities like exposure to college campuses and financial aid information and assistance. Some projects provide college scholarships to participating students.",
+      "assistanceListingNumber": "84.334",
+      "competentAuthority": [
+        "fed:org/office-of-postsecondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-postsecondary-education/al-84-334-applicant-eligibility",
+        "fed:req/office-of-postsecondary-education/al-84-334-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/75b2259bc7424993a6f73f4a79793965/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.334",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-postsecondary-education/al-84-334-website",
+        "fed:channel/office-of-postsecondary-education/al-84-334-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-postsecondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-postsecondary-education",
+      "prefLabel": "Office of Postsecondary Education",
+      "title": "Office of Postsecondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-334-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-334-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "A State, or a partnership consisting of one or more local educational agencies and one or more degree granting institutions of higher education."
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-334-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-334-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Low-income students and students in high-poverty schools."
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-334-website",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-334-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: In any fiscal year in which funds are available for new awards, the Department of Education publishes a notice in the Federal Register inviting applications and establishing a deadline date.",
+      "endpointURL": "http://www.ed.gov/programs/gearup/index.html",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-334-phone",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-334-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202)987-0429.",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    }
+  ]
+}

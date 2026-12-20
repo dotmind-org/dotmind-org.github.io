@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-revenue-00024/al-15-433",
+      "type": "PublicService",
+      "identifier": "natural-resources-revenue-00024.al-15-433",
+      "title": "Flood Control Act Lands",
+      "description": "ONRR shares 75 percent of mineral leasing revenue with the State, paid monthly.",
+      "assistanceListingNumber": "15.433",
+      "competentAuthority": [
+        "fed:org/natural-resources-revenue-00024"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-revenue-00024/al-15-433-applicant-eligibility",
+        "fed:req/natural-resources-revenue-00024/al-15-433-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/33-usc-701c-3-191-a"
+      ],
+      "source": [
+        "https://sam.gov/fal/ad02a76761b34704a76203686063059e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.433",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-revenue-00024/al-15-433-website",
+        "fed:channel/natural-resources-revenue-00024/al-15-433-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-revenue-00024",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-revenue-00024",
+      "prefLabel": "NATURAL RESOURCES REVENUE (00024)",
+      "title": "NATURAL RESOURCES REVENUE (00024)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-revenue-office"
+    },
+    {
+      "id": "fed:req/natural-resources-revenue-00024/al-15-433-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-revenue-00024.al-15-433-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Revenue from acquired Flood Control land leasing will trigger automatic payment distribution computed in accordance with the law."
+    },
+    {
+      "id": "fed:req/natural-resources-revenue-00024/al-15-433-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-revenue-00024.al-15-433-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "ONRR distributes these funds to state governments for leased lands within a state, and the State governments has sole discretion in their use in accordance with the enabling legislation."
+    },
+    {
+      "id": "fed:law/33-usc-701c-3-191-a",
+      "type": "LegalResource",
+      "uscCitation": "33 U.S.C. 701c-3, 191(a)",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/33/701c-3"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-revenue-00024/al-15-433-website",
+      "type": "Channel",
+      "identifier": "natural-resources-revenue-00024.al-15-433-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: No application is necessary.",
+      "endpointURL": "http://www.ONRR.gov",
+      "ownedBy": [
+        "fed:org/natural-resources-revenue-00024"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-revenue-00024/al-15-433-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-revenue-00024.al-15-433-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 513-0600.",
+      "ownedBy": [
+        "fed:org/natural-resources-revenue-00024"
+      ]
+    }
+  ]
+}

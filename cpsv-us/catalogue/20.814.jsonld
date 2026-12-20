@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/maritime-administration/al-20-814",
+      "type": "PublicService",
+      "identifier": "maritime-administration.al-20-814",
+      "title": "Assistance to Small Shipyards",
+      "description": "To award grants for capital improvements and related infrastructure improvements at qualified shipyards that will facilitate the efficiency, cost effectiveness, and quality of domestic ship construction for commercial and Federal Government use.",
+      "assistanceListingNumber": "20.814",
+      "competentAuthority": [
+        "fed:org/maritime-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/maritime-administration/al-20-814-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-110-417"
+      ],
+      "source": [
+        "https://sam.gov/fal/f6f2e3f2ea1a466aa31f68490e1b96fd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.814",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/maritime-administration",
+      "type": "PublicOrganisation",
+      "identifier": "maritime-administration",
+      "prefLabel": "MARITIME ADMINISTRATION",
+      "title": "MARITIME ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "maritime-administration"
+    },
+    {
+      "id": "fed:req/maritime-administration/al-20-814-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "maritime-administration.al-20-814-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Either a shipyard or a State or local government on behalf of a shipyard can apply. The shipyard must be one in a single geographical location, located in or near a maritime community, that (1) is a small business concern within the meaning of section 3 of the Small Business Act (15 U.S.C. 632); and (2) does not have more than 600 production employees. Other factors taken into account when grants are awarded will be (a) the economic circumstances and conditions of the maritime community near to which a shipyard is located; and (B) the local, State and regional economy in which such community is located."
+    },
+    {
+      "id": "fed:law/pl-110-417",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-417",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/417"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-051",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-051",
+      "title": "Alzheimer's Disease Demonstration Grants to States",
+      "description": "To expand the availability of diagnostic and support services for persons with Alzheimer's Disease and Related Dementias (ADRD), their families, and their caregivers, as well as to improve the responsiveness of the home and community-based care system to persons with dementia. ADSSPS grantees continue to implement two types of ADSSP projects, dementia capability and translation projects. Dementia capability grants require states to help ensure that people with dementia and their family caregivers have access to a home and community-based services system. Such a system identifies those with dementia, ensures that program staff have appropriate dementia care training, and assures delivery of quality home and community-based services. Evidence-based grants require states to demonstrate how existing evidence-based interventions designed to help people with ADRD and their family caregivers can be translated into effective supportive service programs at the community level.",
+      "assistanceListingNumber": "93.051",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-051-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/436f14005e544662b61ea318e332f577/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.051",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-051-website",
+        "fed:channel/administration-for-community-living-acl/al-93-051-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-051-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-051-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State government agencies are eligible for grant awards; the applicant agency is encouraged to have the support and active involvement of the Single State Agency on Aging. Only one application per State will be funded, however, multiple state and local agencies are encouraged to collaborate in planning and carrying out the project."
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-051-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-051-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acl.gov",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-051-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-051-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 795-7342.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

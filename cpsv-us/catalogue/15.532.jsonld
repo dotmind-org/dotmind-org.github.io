@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-532",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-532",
+      "title": "Central Valley, Trinity River Division, Trinity River Fish and Wildlife Management",
+      "description": "To address impacts of the Central Valley Project (CVP) on fish, wildlife, and associated habitats in the Trinity River basin of California by protecting, restoring, and enhancing such habitats and to address other identified adverse environmental impacts of the Central Valley Project.",
+      "assistanceListingNumber": "15.532",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-532-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-532-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/6c1c5dbac7554964846984b95812a56d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.532",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-532-website",
+        "fed:channel/bureau-of-reclamation/al-15-532-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-532-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-532-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State and local entities, public nonprofit institutions/organizations, other public institutions/organizations, Federally recognized Indian Tribal governments, small businesses, profit organizations, private nonprofit institutions/organizations, quasi- public nonprofit institutions/organizations, and other private institutions/organizations."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-532-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-532-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public, public institutions/organizations, Federally recognized Indian Tribal Governments, small businesses, profit organizations, private nonprofit institutions/organizations, quasi-public nonprofit institutions/organizations, and other private institutions/organizations."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-532-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-532-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: A Notice of Funding Opportunity (NOFO) will be posted at Grants.gov as funding is made available by the Bureau of Reclamation. Applications shall include: 1) A detailed written technical proposal that should include information such as a scope of work which separates the work into major tasks, the approach proposed to accomplish the work, type of personnel who will participate in accomplishing the work, background and location of applicant, any equipment that will be utilized by the project applicant, experience in this type of work, an estimate of the costs and/or cost savings, any economic benefit, and any other information that may be useful for proposal evaluation. 2) A detailed cost proposal including a budget covering salaries and wages, fringe benefits, travel, equipment, supplies, subcontracts, indirect cost rates, funding sources and commitments, cost-sharing, and a breakdown of costs by task. In addition, applicants must submit all applicable SF 424 forms, which are referenced in the NOFO.",
+      "endpointURL": "http://www.usbr.gov/mp/ncao/",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-532-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-532-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 530-623-1811.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

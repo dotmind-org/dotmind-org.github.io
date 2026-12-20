@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-census-bureau/al-11-016",
+      "type": "PublicService",
+      "identifier": "us-census-bureau.al-11-016",
+      "title": "Statistical, Research, and Methodology Assistance",
+      "description": "The objective of the Census Bureau’s Federal Financial Assistance Program is to support and advance statistical, research, and methodological activities through cooperative agreements with qualified entities.",
+      "assistanceListingNumber": "11.016",
+      "competentAuthority": [
+        "fed:org/us-census-bureau"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/us-census-bureau/al-11-016-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/13-usc-1-et-seq",
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/884e979afb444846a84497d700ee0ea3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.016",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-census-bureau/al-11-016-website",
+        "fed:channel/us-census-bureau/al-11-016-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-census-bureau",
+      "type": "PublicOrganisation",
+      "identifier": "us-census-bureau",
+      "prefLabel": "U. S. Census Bureau",
+      "title": "U. S. Census Bureau",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "census-bureau"
+    },
+    {
+      "id": "fed:req/us-census-bureau/al-11-016-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-census-bureau.al-11-016-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Activities under this program must relate to the Census Bureau’s mission to serve as the leading source of quality data about the nation's people and economy that honors privacy, protects confidentiality, and is guided by scientific objectivity, and research-based innovation."
+    },
+    {
+      "id": "fed:law/13-usc-1-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "13 U.S.C. 1 et. seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/13/1"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    },
+    {
+      "id": "fed:channel/us-census-bureau/al-11-016-website",
+      "type": "Channel",
+      "identifier": "us-census-bureau.al-11-016-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.census.gov",
+      "ownedBy": [
+        "fed:org/us-census-bureau"
+      ]
+    },
+    {
+      "id": "fed:channel/us-census-bureau/al-11-016-phone",
+      "type": "Channel",
+      "identifier": "us-census-bureau.al-11-016-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-763-4628.",
+      "ownedBy": [
+        "fed:org/us-census-bureau"
+      ]
+    }
+  ]
+}

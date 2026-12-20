@@ -1,0 +1,109 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-569",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-569",
+      "title": "Community Services Block Grant",
+      "description": "The objectives of the Community Services Block Grant (CSBG) are to provide assistance to states and local communities, working through a network of community action agencies (CAAs) and other neighborhood-based organizations, for the reduction of poverty, the revitalization of low-income communities, and the empowerment of low-income families and individuals in rural and urban areas to become fully self-sufficient.",
+      "assistanceListingNumber": "93.569",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-569-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-569-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-9901-9920",
+        "fed:law/pl-105-285"
+      ],
+      "source": [
+        "https://sam.gov/fal/0a1737035788495b8298c2a0dcd8369e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.569",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-569-website",
+        "fed:channel/administration-for-children-and-families/al-93-569-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-569-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-569-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Secretary is authorized to make CSBG awards to states. This includes each of the 50 states, the District of Columbia, the Commonwealth of Puerto Rico, Guam, the Virgin Islands, American Samoa, and the Commonwealth of the Northern Mariana Islands. The Secretary also provides assistance directly to the governing body of an Indian Tribe or Tribal organization upon application by the tribe. Only state-recognized tribes, as evidenced by a statement to that effect by the Governor, or tribes formally recognized by the Secretary of the Interior, under the procedure for such recognition in 25 CFR Part 54, are eligible to receive direct awards. In order for a private nonprofit or public organization to be considered an eligible entity, they must administer the CSBG program through a tripartite board as described in 42 USC 9910 that fully participates in the development, planning, implementation, and evaluation of the program to serve low-income communities. For the discretionary T/TA cooperative agreements: Eligible entities include CSBG eligible entities, or statewide or local organizations or associations, with demonstrated expertise in providing training to individuals and organizations on methods of effectively addressing the needs of low-income families and communities. Applications from individuals (including sole proprietorships) and foreign entities are not eligible. Faith-based and community organizations that meet the eligibility requirements are eligible to receive awards."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-569-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-569-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries are low-income individuals and families. The official poverty line, as established annually by the Secretary of Health and Human Services (HHS), is used as a criterion of eligibility in CSBG. For FY 2025, the HHS Poverty Guidelines set the poverty line at $32,150 for a family of four in the contiguous United States. When a state determines that it serves the objectives of the block grant, it may revise the income limit, not to exceed a certain percentage of the official poverty line. Historically, the percentage has been set at 125%. However, Congressional appropriations made since FY2020 allow states to revise the percentage to 200% of the official poverty line. This has not been changed by Congressional action as of FY2026."
+    },
+    {
+      "id": "fed:law/42-usc-9901-9920",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 9901-9920",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/9901"
+      ]
+    },
+    {
+      "id": "fed:law/pl-105-285",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 105-285",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/105/public/285"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-569-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-569-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://acf.gov/ocs/programs/community-services-block-grant-csbg",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-569-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-569-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 401-5020.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-local-defense-community-cooperation/al-12-003",
+      "type": "PublicService",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-003",
+      "title": "Community Economic Adjustment Assistance for Responding to Threats to the Resilience of a Military Installation",
+      "description": "Provide assistance to states and communities to work with nearby installations to plan and design critical infrastructure and address other threats to the local missions that emanate off-post, maintaining or enhancing the readiness and lethality of Department of War military installations.",
+      "assistanceListingNumber": "12.003",
+      "competentAuthority": [
+        "fed:org/office-of-local-defense-community-cooperation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-local-defense-community-cooperation/al-12-003-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-115-232"
+      ],
+      "source": [
+        "https://sam.gov/fal/4d8a06a106c54d7fbf9762d6e795446d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.003",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-local-defense-community-cooperation/al-12-003-website",
+        "fed:channel/office-of-local-defense-community-cooperation/al-12-003-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-local-defense-community-cooperation",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-local-defense-community-cooperation",
+      "prefLabel": "OFFICE OF LOCAL DEFENSE COMMUNITY COOPERATION",
+      "title": "OFFICE OF LOCAL DEFENSE COMMUNITY COOPERATION",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-local-defense-community-cooperation/al-12-003-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-003-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Interstate, Intrastate, State (includes District of Columbia, public institutions of higher education and hospitals), Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals)."
+    },
+    {
+      "id": "fed:law/pl-115-232",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-232",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/232"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-local-defense-community-cooperation/al-12-003-website",
+      "type": "Channel",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-003-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://oldcc.gov/our-programs/installation-readiness",
+      "ownedBy": [
+        "fed:org/office-of-local-defense-community-cooperation"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-local-defense-community-cooperation/al-12-003-phone",
+      "type": "Channel",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-003-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-697-2161.",
+      "ownedBy": [
+        "fed:org/office-of-local-defense-community-cooperation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-491",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-491",
+      "title": "Response to Water Emergencies for Systems that Ensure Clean Water (American Relief Act, 2025, Public Law 118-158)",
+      "description": "To assist in responding to clean water emergencies for systems that ensure clean water. Pursuant to the American Relief Act, 2025, Public Law (P.L.) 118-158, this assistance program provides grant funding for projects and activities to protect the health or welfare of persons affected by a clean water emergency. Eligible applicants include States or territories in EPA Regions 3 and 4 impacted by Hurricanes Helene and Milton. Funding is for projects and activities that support clean water emergencies, including but not limited to: (1) emergency response and preparedness; (2) water infrastructure repairs; (3) planning assistance for receiving other sources of funding to address water emergencies; (4) operations and maintenance of facilities to respond to emergencies; (5) establishing monitoring capabilities to respond to emergency situations and/or; (6) making capital and managerial improvements, as necessary, to return eligible facilities to conditions in which systems can feasibly sustain their operations in the event of an emergency. Funding priorities will be for projects and activities in emergency situations affecting systems that are necessary for preventing, limiting, or mitigating a substantial danger to public health.",
+      "assistanceListingNumber": "66.491",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-491-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-491-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-118-158"
+      ],
+      "source": [
+        "https://sam.gov/fal/972dd17b4af048e1ae053276f31d8da8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.491",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-491-website",
+        "fed:channel/environmental-protection-agency/al-66-491-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-491-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-491-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Assistance under this program is available to States in EPA Regions 3 and 4 affected by hurricanes Helene and Milton. The American Relief Act, 2025, P.L. 118-158 appropriates funding for assistance agreements to address clean water emergencies in States or territories in EPA Regions 3 and 4 impacted by Hurricanes Helene and Milton, provided that funds are used to protect the health or welfare of persons affected by a clean water emergency."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-491-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-491-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State, Other public institution/organization, Anyone/general public"
+    },
+    {
+      "id": "fed:law/pl-118-158",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-158",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/158"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-491-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-491-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Issuing office will provide location of application procedure details as appropriate.",
+      "endpointURL": "https://www.epa.gov/water-infrastructure",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-491-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-491-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-250-8740.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

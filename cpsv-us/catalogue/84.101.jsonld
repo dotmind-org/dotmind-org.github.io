@@ -1,0 +1,106 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-career-technical-and-adult-education/al-84-101",
+      "type": "PublicService",
+      "identifier": "office-of-career-technical-and-adult-education.al-84-101",
+      "title": "Career and Technical Education - Grants to Native Americans and Alaska Natives",
+      "description": "To make grants, cooperative agreements, or enter into contracts with Indian tribes, tribal organizations, and Alaska Native entities, to plan, conduct, and administer programs or portions of programs authorized by and consistent with the Carl D. Perkins Career and Technical Education Act of 2006, as amended by the Strengthening Career and Technical Education for the 21st Century Act (Perkins V).",
+      "assistanceListingNumber": "84.101",
+      "competentAuthority": [
+        "fed:org/office-of-career-technical-and-adult-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-career-technical-and-adult-education/al-84-101-applicant-eligibility",
+        "fed:req/office-of-career-technical-and-adult-education/al-84-101-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/20-usc-2326",
+        "fed:law/pl-115-224"
+      ],
+      "source": [
+        "https://sam.gov/fal/5604d8a18fb740c89a6ac3cb8fd5ee51/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.101",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-career-technical-and-adult-education/al-84-101-website",
+        "fed:channel/office-of-career-technical-and-adult-education/al-84-101-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-career-technical-and-adult-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-career-technical-and-adult-education",
+      "prefLabel": "Office of Career, Technical, and Adult Education",
+      "title": "Office of Career, Technical, and Adult Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-career-technical-and-adult-education/al-84-101-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-career-technical-and-adult-education.al-84-101-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally recognized Indian tribes, tribal organizations, Alaska Native entities, and Bureau-funded schools (except for a Bureau-funded school proposing to use its award to support secondary school CTE programs), and consortia of any of these entities may apply. (Please see the Special Authority in section 116(b)(3) of Perkins V for the provision relating to secondary schools operated or supported by the Bureau of Indian Education)."
+    },
+    {
+      "id": "fed:req/office-of-career-technical-and-adult-education/al-84-101-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-career-technical-and-adult-education.al-84-101-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally recognized Indian tribes, tribal organizations, and Alaska Natives, and Bureau-funded schools except for Bureau-funded schools proposing to use their grants to support secondary school CTE programs."
+    },
+    {
+      "id": "fed:law/20-usc-2326",
+      "type": "LegalResource",
+      "uscCitation": "20 U.S.C. 2326",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/20/2326"
+      ]
+    },
+    {
+      "id": "fed:law/pl-115-224",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-224",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/224"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-career-technical-and-adult-education/al-84-101-website",
+      "type": "Channel",
+      "identifier": "office-of-career-technical-and-adult-education.al-84-101-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 34 CFR part 75 applies to this program. Application notices and Application Packages are published in the Federal Register. Applications must be prepared and submitted in accordance with program announcements and Application Packages are published in the Federal Register.",
+      "endpointURL": "http://cte.ed.gov/grants/discretionary-grants",
+      "ownedBy": [
+        "fed:org/office-of-career-technical-and-adult-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-career-technical-and-adult-education/al-84-101-phone",
+      "type": "Channel",
+      "identifier": "office-of-career-technical-and-adult-education.al-84-101-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 245-7094.",
+      "ownedBy": [
+        "fed:org/office-of-career-technical-and-adult-education"
+      ]
+    }
+  ]
+}

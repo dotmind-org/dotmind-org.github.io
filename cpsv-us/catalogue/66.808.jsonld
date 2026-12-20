@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-808",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-808",
+      "title": "Solid Waste Management Assistance Grants",
+      "description": "To promote the use of integrated solid waste management systems to solve solid waste generation and management problems at the local, regional and national levels. Funding Priority - Fiscal Year 2025: Partnerships - Establishing and developing partnerships with states, local governments and other non-profit organizations to assist them in advancing their waste management programs, including recycling and reduction of wastes, appropriate management of wastes that are generated, and developing integrated waste management plans.",
+      "assistanceListingNumber": "66.808",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-808-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-808-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b8b41904007f487bbbdbe5e15af25f7a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.808",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-808-website",
+        "fed:channel/environmental-protection-agency/al-66-808-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-808-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-808-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Interstate Organization, U.S. State Government (including the District of Columbia), State, Local, Nonprofit Organization, Other, Federally Recognized Indian/Native American/Alaska Native Tribal Government."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-808-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-808-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and local governments, Tribes, U.S. territories and possessions, the public, and interstate agencies."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-808-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-808-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/smm",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-808-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-808-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-566-0816.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-351",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-351",
+      "title": "Research Infrastructure Programs",
+      "description": "The Office of Research Infrastructure Programs (ORIP) is a program office in the Division of Program Coordination, Planning, and Strategic Initiatives (DPCPSI) dedicated to supporting research infrastructure and related research resource programs. ORIP consists of the Division of Comparative Medicine (DCM) and the Division of Construction and Instruments (DCI).",
+      "assistanceListingNumber": "93.351",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-351-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/55e6f3288fbd46148aef481c55cac117/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.351",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-351-website",
+        "fed:channel/national-institutes-of-health/al-93-351-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-351-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-351-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Institutions of higher education, hospitals, and other institutions and organizations, both nonprofit and for-profit, seeking to establish, continue, or enlarge programs consistent with the objectives of the program. To be eligible for instrumentation and equipment programs, applications must be Private nonprofit institutions/organizations, Public nonprofit institutions/organizations. Applicants for NRSA must be citizens of the United States or be admitted to the United States for permanent residency. Applicants must be nominated and sponsored by a public or private nonprofit institution with staff and facilities suitable for the proposed research training. Nonprofit domestic organizations may apply for the institutional NRSA. Research Career Development: Applications may be submitted on behalf of candidates by domestic, nonfederal organizations, public or private institutions of higher education."
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-351-website",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-351-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://orip.nih.gov/",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-351-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-351-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-435-0744.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

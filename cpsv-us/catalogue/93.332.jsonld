@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-medicare-and-medicaid-services/al-93-332",
+      "type": "PublicService",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-332",
+      "title": "Cooperative Agreement to Support Navigators in Federally-facilitated Exchanges",
+      "description": "Each year, the Centers for Medicare & Medicaid Services (CMS) awards funding to organizations who serve as Navigators in states with a Federally-facilitated Exchange (FFE). This posting reflects a 5-year funding opportunity, which began August 27, 2024 and runs through August 26, 2029. Funded projects are expected to operate as Navigators year-round, using the funding from CMS to conduct outreach and education in their communities—raising awareness among the remaining uninsured about the coverage options available to them, help consumers find affordable coverage that meets their needs primarily in the Health Insurance Marketplace, and to assist consumers beyond the enrollment process—ensuring they're equipped with the tools and resources needed to utilize and maintain their health coverage all year. Navigators are required to provide targeted assistance to underserved and vulnerable populations within their FFE service area (state).",
+      "assistanceListingNumber": "93.332",
+      "competentAuthority": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-medicare-and-medicaid-services/al-93-332-applicant-eligibility",
+        "fed:req/centers-for-medicare-and-medicaid-services/al-93-332-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/75ce6e25e65f4e3cbb0dc8bac5b2e95c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.332",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-332-website",
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-332-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-medicare-and-medicaid-services",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-medicare-and-medicaid-services",
+      "prefLabel": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "title": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-medicare-medicaid-services"
+    },
+    {
+      "id": "fed:req/centers-for-medicare-and-medicaid-services/al-93-332-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-332-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This funding opportunity is open to individuals, public and private entities, and consortia capable of carrying out the program requirements at https://www.ecfr.gov/current/title-45/section-155.210 and meeting the terms and conditions of the award that will be issued to awarded applicants. Examples of eligible entities include: • Community and consumer-focused nonprofit groups • Trade, industry, and professional associations • Institutions of higher education • Indian tribes and tribal organizations (American Indian/Alaskan Native) • State or local human service agencies Examples of eligible entities include: • Community and consumer-focused nonprofit groups • Trade, industry, and professional associations • Institutions of higher education • Indian tribes and tribal organizations (American Indian/Alaskan Native) • State or local human service agencies"
+    },
+    {
+      "id": "fed:req/centers-for-medicare-and-medicaid-services/al-93-332-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-332-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Navigators are required to assist all consumers who contact them seeking assistance with health care enrollment and post enrollment needs through the federal Marketplace. For purposes of this funding opportunity, Navigators are expected to target priority populations (vulnerable or underserved) who are members of communities which have been historically disenfranchised and disproportionately impacted by health disparities and inequities. Priority populations are often affected by social determinants of health (SDOH)— geographic location (e.g., rural or urban), gender, or sexual orientation and health-related social needs (HRSNs) — housing instability, housing quality, food insecurity, employment, personal safety, lack of transportation, and affordable utilities), all of which can have a major impact on people’s health, well-being, and quality of life."
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-332-website",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-332-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.cms.gov/CCIIO/Programs-and-Initiatives/Health-Insurance-Marketplaces/assistance.html",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-332-phone",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-332-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-492-4319.",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    }
+  ]
+}

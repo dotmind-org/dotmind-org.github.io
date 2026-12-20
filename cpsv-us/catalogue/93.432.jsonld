@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-432",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-432",
+      "title": "ACL Centers for Independent Living",
+      "description": "To support a Statewide network of centers for independent living (centers or CILs) and provide financial assistance to centers that comply with the standards and assurances in section 725(b) and (c) of the Rehabilitation Act of 1973, as amended (Rehabilitation Act) consistent with the design included in the State Plan for Independent Living for establishing a statewide network of centers. Centers are consumer-controlled, community-based, cross-disability, nonresidential, private nonprofit agencies that are operated in local communities by individuals with disabilities and provide an array of IL services that are designed to enhance independence and productivity of individuals with significant disabilities and to promote their full inclusion and integration into the mainstream of American society.",
+      "assistanceListingNumber": "93.432",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-432-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/9ec8a126a8ae48299db71a496f8299c0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.432",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-432-website",
+        "fed:channel/administration-for-community-living-acl/al-93-432-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-432-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-432-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private non-profit organizations. An eligible agency under the CIL program is a consumer-controlled, community-based, cross-disability, nonresidential, private nonprofit agency or a state agency in states in which no eligible private non-profit organization applies for a grant. A State’s allotment for IL Part C funds is determined according to a population-based formula. To the extent funds are available, the Rehabilitation Act requires the Administrator to make awards based on a statutory order of priorities to the extent funds are available: (1) The Administrator shall support existing centers for independent living, as described in subsection (c), that comply with the standards and assurances set forth in section 725, at the level of funding for the previous year. (2) The Administrator shall provide for a cost-of-living increase for such existing centers for independent living. (3) The Administrator shall fund new centers for independent living, as described in subsection (d), that comply with the standards and assurances set forth in section 725."
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-432-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-432-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acl.gov/Programs/AoD/ILA/Index.aspx",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-432-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-432-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027957446.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

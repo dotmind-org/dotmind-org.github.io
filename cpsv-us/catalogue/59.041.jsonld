@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-041",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-041",
+      "title": "504 Certified Development Loans",
+      "description": "To assist small business concerns by providing long-term, fixed-rate financing for fixed assets through the sale of debentures to private investors.",
+      "assistanceListingNumber": "59.041",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-041-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-041-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/61228f6e4c6446c389dd3ca1278155f3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.041",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-041-website",
+        "fed:channel/small-business-administration/al-59-041-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-041-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-041-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Small Business is based the size standard on either number of employees or annual receipts based on the North American Industry Classification system (NAICS)"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-041-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-041-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Small Business is based the size standard on either number of employees or annual receipts based on the North American Industry Classification system (NAICS)"
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-041-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-041-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov/",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-041-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-041-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-604-5032.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/asst-secretary-for-housing-federal-housing-commissioner/al-14-135",
+      "type": "PublicService",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-135",
+      "title": "Mortgage Insurance Rental and Cooperative Housing for Moderate Income Families and Elderly, Market Interest Rate",
+      "description": "Section 221(d)(4) insures mortgage loans to facilitate the new construction or substantial rehabilitation of multifamily rental or cooperative housing for moderate-income families, elderly, and the handicapped. Single Room Occupancy (SRO) projects may also be insured under this section. (See program 14.184).",
+      "assistanceListingNumber": "14.135",
+      "competentAuthority": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-135-applicant-eligibility",
+        "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-135-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f149a9e427c44cbf86626767a5975240/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.135",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-135-website",
+        "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-135-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/asst-secretary-for-housing-federal-housing-commissioner",
+      "type": "PublicOrganisation",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner",
+      "prefLabel": "ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER",
+      "title": "ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-135-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-135-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public, profit-motivated sponsors, limited distribution, nonprofit cooperative, builder-seller, investor-sponsor, and general mortgagors."
+    },
+    {
+      "id": "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-135-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-135-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All families are eligible to occupy dwellings in a structure whose mortgage is insured under the program, subject to normal tenant selection. There are no income limits. Projects may be designed specifically for the elderly and handicapped."
+    },
+    {
+      "id": "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-135-website",
+      "type": "Channel",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-135-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hud.gov/program_offices/housing/mfh",
+      "ownedBy": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ]
+    },
+    {
+      "id": "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-135-phone",
+      "type": "Channel",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-135-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024022579.",
+      "ownedBy": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ]
+    }
+  ]
+}

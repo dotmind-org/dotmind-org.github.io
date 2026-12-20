@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-530",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-530",
+      "title": "Healthy Fluid Milk Incentive",
+      "description": "Healthy Fluid Milk Incentives (HFMI) Cooperative Agreement Project for Fiscal Year (FY) 2025 to support project(s) to increase the purchase of fluid milk among low-income consumers participating in the Supplemental Nutrition Assistance Program (SNAP) by providing incentives at the point of purchase. The total funding amount available for FNS to support this program in FY 2025 is $3,000,000.",
+      "assistanceListingNumber": "10.530",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-530-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-530-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-2026a-note"
+      ],
+      "source": [
+        "https://sam.gov/fal/ac53041845db4b0282e3980e043585da/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.530",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-530-website",
+        "fed:channel/food-and-nutrition-service/al-10-530-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-530-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-530-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Healthy Milk Incentive: Governmental entities (State, local, territory, or tribal agencies), All non-profit organizations must include their 501(c)(3) determination letter issued by the Internal Revenue Service (IRS)."
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-530-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-530-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Ultimately benefits SNAP participants."
+    },
+    {
+      "id": "fed:law/7-usc-2026a-note",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 2026a note",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/2026a"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-530-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-530-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fns.usda.gov/snap/",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-530-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-530-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-605-0800.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

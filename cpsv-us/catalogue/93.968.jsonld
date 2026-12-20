@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-medicare-and-medicaid-services/al-93-968",
+      "type": "PublicService",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-968",
+      "title": "Achieving Healthcare Efficiency through Accountable Design (AHEAD) Model",
+      "description": "The Achieving Healthcare Efficiency through Accountable Design (AHEAD) Model (referred to as “AHEAD” or the “AHEAD Model”), is a voluntary, state-based alternative payment and service delivery model. It focuses on preventative care, empowering patients, protecting taxpayers, and increasing choice and competition. The AHEAD Model will test a flexible framework that includes statewide or sub-state accountability targets for: • All-payers and Medicare fee-for-service cost growth. • Primary care investment. • Population health outcomes.",
+      "assistanceListingNumber": "93.968",
+      "competentAuthority": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-medicare-and-medicaid-services/al-93-968-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/42bdfe43c8d3433981c10c68ce7a6b61/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.968",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-968-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-medicare-and-medicaid-services",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-medicare-and-medicaid-services",
+      "prefLabel": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "title": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-medicare-medicaid-services"
+    },
+    {
+      "id": "fed:req/centers-for-medicare-and-medicaid-services/al-93-968-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-968-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Application to the NOFO will be open to all 50 US states, Washington, DC, and Puerto Rico"
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-968-phone",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-968-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 410.746.0228.",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    }
+  ]
+}

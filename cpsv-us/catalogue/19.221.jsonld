@@ -1,0 +1,56 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-near-eastern-affairs/al-19-221",
+      "type": "PublicService",
+      "identifier": "bureau-of-near-eastern-affairs.al-19-221",
+      "title": "Regional Democracy Program",
+      "description": "To support democracy and human rights in the Near East region.",
+      "assistanceListingNumber": "19.221",
+      "competentAuthority": [
+        "fed:org/bureau-of-near-eastern-affairs"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-near-eastern-affairs/al-19-221-applicant-eligibility",
+        "fed:req/bureau-of-near-eastern-affairs/al-19-221-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1ebb31a8e2e14e688fdfbadd9af0ce16/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.221",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-near-eastern-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-near-eastern-affairs",
+      "prefLabel": "Bureau of Near Eastern Affairs",
+      "title": "Bureau of Near Eastern Affairs",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-near-eastern-affairs/al-19-221-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-near-eastern-affairs.al-19-221-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Non-profit, for-profit organizations interested in partnering with the NEA/AC to promote democratic principles in the Near East."
+    },
+    {
+      "id": "fed:req/bureau-of-near-eastern-affairs/al-19-221-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-near-eastern-affairs.al-19-221-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Any award made using State/NEA funds requires the full complement of standard federal forms and budget documents, CVs of main program staff, as dictated by the U.S. Department of State, Bureau of Administration, and the relevant OMB circulars. See www.grants.gov for specific announcement. OMB Circular No. A-87 applies to this program."
+    }
+  ]
+}

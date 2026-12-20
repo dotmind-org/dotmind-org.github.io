@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-585",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-585",
+      "title": "FNS Food Safety Grants",
+      "description": "The Food and Nutrition Service’s Food Safety Branch provides funding to support its mission of increasing awareness, visibility, and impact of food safety on USDA nutrition assistance programs.",
+      "assistanceListingNumber": "10.585",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-585-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-585-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/37951330cffa4dd98385f5262503228f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.585",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-585-website",
+        "fed:channel/food-and-nutrition-service/al-10-585-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-585-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-585-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Assistance may be used to conduct research or perform other tasks to benefit FNS nutrition assistance programs in the area of food safety. Eligible entities include universities and colleges that are publicly funded and operate under the auspices of state or regional governments, and private institutions of higher education"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-585-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-585-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "FNS nutrition assistance program decision makers, FNS nutrition assistance program providers, and FNS nutrition assistance program recipients"
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-585-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-585-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fns.usda.gov/fns/food_safety.htm",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-585-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-585-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7033052231.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

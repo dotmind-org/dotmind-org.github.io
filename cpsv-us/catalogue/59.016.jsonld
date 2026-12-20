@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-016",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-016",
+      "title": "Surety Bond Guarantees",
+      "description": "To guarantee surety bonds issued by Treasury listed surety companies for small businesses unable to obtain a bond under reasonable terms without an SBA guarantee. The guarantees range up to 90% and cover direct losses and expenses incurred by an SBA-approved participating surety should the small business default on the contract.",
+      "assistanceListingNumber": "59.016",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/insurance"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-016-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-016-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-108-447"
+      ],
+      "source": [
+        "https://sam.gov/fal/18635836fe224efb9e263d7b16b595eb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.016",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-016-website",
+        "fed:channel/small-business-administration/al-59-016-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-016-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-016-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Guarantees are limited to those surety companies holding certificates of authority from the Secretary of the Treasury as an acceptable surety for bonds on Federal contracts. Specific criteria apply to the Prior Approval and PSB Sureties."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-016-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-016-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "For most contracts, a small business is eligible for bond guarantees issued by the surety bond program if it qualifies as a small business under Code of Federal Regulations Subpart 121, Size Eligibility Provisions and Standards. To learn more, visit www.sba.gov/size-standards."
+    },
+    {
+      "id": "fed:law/pl-108-447",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 108-447",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/108/public/447"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-016-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-016-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov/osg",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-016-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-016-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-401-8275.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/acc-apg/al-12-025",
+      "type": "PublicService",
+      "identifier": "acc-apg.al-12-025",
+      "title": "Native American Consultation to Identify Sacred Sites and Traditional Cultural Properties",
+      "description": "Work with Tribal representatives to identify sacred sites and traditional cultural properties (TCP) and achieve consensus on best cultural resources protection practices. Gain tribal insight and input on the development of the Cultural Resources Management Program environmental protection policies and historic preservation treatment standards to ensure sacred sites and TCPs on are appropriately managed.",
+      "assistanceListingNumber": "12.025",
+      "competentAuthority": [
+        "fed:org/acc-apg"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/acc-apg/al-12-025-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/793f1c4af1cf444b93f70dfd906a184d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.025",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/acc-apg/al-12-025-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/acc-apg",
+      "type": "PublicOrganisation",
+      "identifier": "acc-apg",
+      "prefLabel": "ACC-APG",
+      "title": "ACC-APG",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/acc-apg/al-12-025-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "acc-apg.al-12-025-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Department or Agency of a U.S. State Government, U.S. Territory (or Possession) Government (including freely-associated states), Federally Recognized Indian/Native American/Alaska Native Tribal Government."
+    },
+    {
+      "id": "fed:channel/acc-apg/al-12-025-phone",
+      "type": "Channel",
+      "identifier": "acc-apg.al-12-025-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 5205331464.",
+      "ownedBy": [
+        "fed:org/acc-apg"
+      ]
+    }
+  ]
+}

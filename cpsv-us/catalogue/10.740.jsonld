@@ -1,0 +1,59 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-740",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-740",
+      "title": "Youth Conservation Corps and Public Land Corps",
+      "description": "The Public Lands Corps will provide experience, education, and employment opportunities for members between the ages of 16 and 30, or up to 35 for veterans. Members will participate in meaningful, paid, on-the ground activities while advancing the conservation and stewardship of public lands. Project activities may be performed to support wildfire risk reduction, trails and recreation management, habitat restoration, research, or other Forest Service programmatic areas.",
+      "assistanceListingNumber": "10.740",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-740-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1721"
+      ],
+      "source": [
+        "https://sam.gov/fal/1a9fd66d4563413081b50b8b51c0c91d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.740",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-740-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-740-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Partners interested in entering into a Youth Conservation Corps or Public Lands Corps agreement with the Forest Service may be any nonprofit organization, state or local government, or governing body of any Indian Tribe that: offers meaningful, full-time, productive work in a natural and cultural resource setting through conservation projects; provides a variety of work experience, life skills, education, training, and support services; provides participants with the opportunity to develop citizenship values and skills through service to their community and the United States; and provides participants with a living allowance, stipend, or wages."
+    },
+    {
+      "id": "fed:law/16-usc-1721",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1721",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1721"
+      ]
+    }
+  ]
+}

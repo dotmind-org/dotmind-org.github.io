@@ -1,0 +1,108 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-public-and-indian-housing/al-14-896",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-896",
+      "title": "Family Self-Sufficiency Program",
+      "description": "To promote the development of local strategies to coordinate the use of assistance under the Housing Choice Voucher, Public Housing and Project-Based Rental Assistance programs with public and private resources to enable participating families to increase earned income and financial literacy, reduce or eliminate the need for welfare assistance, and make progress toward economic independence and self-sufficiency. Public Housing FSS and HCV FSS were separate programs for many years. They were combined into one FSS program in FY14. PBRA became eligible to be funded with the implementation of the FSS Final Rule in May 2022.",
+      "assistanceListingNumber": "14.896",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-896-applicant-eligibility",
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-896-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-328",
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/509e4237e21a457bb12770246bbb3488/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.896",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-896-website",
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-896-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-public-and-indian-housing",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-public-and-indian-housing",
+      "prefLabel": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "title": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-896-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-896-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public Housing Authorities (PHAs) (not including NAHASDA funding)"
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-896-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-896-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals and families who are participants in the Housing Choice Voucher program, Public Housing program or Project-Based Rental Assistance program are eligible to receive benefits from the FSS program."
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-896-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-896-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. A Notice of Funding Opportunity (NOFO) prescribing the specific information to be submitted will be posted on Grants.gov by HUD Headquarters. HUD provides the application and standard forms for this program.",
+      "endpointURL": "https://www.hud.gov/program_offices/public_indian_housing/programs/hcv/fss",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-896-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-896-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024020000.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-966",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-966",
+      "title": "Historic Preservation Fund Grants-in-Aid for Competitive Grants",
+      "description": "The objectives of the competitive grant programs under this Assistance Listing are broad but are all generally intended to provide funding to document and preserve cultural resources that are important to American history. Following Congressional guidance, specific grant programs emphasize social, cultural, or historic themes and target funding to historic events like the struggle for civil and equal rights in the United States, documenting and preserving the stories of underrepresented communities, or preserving sites associated with the founding of the nation. Examples of grant programs could include: African American Civil Rights, Paul Bruhn Historic Revitalization, History of Equal Rights, Semiquincentennial, Underrepresented Communities, Tribal Heritage, and future competitive grant programs as may be created by Congress.",
+      "assistanceListingNumber": "15.966",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-966-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/54-usc-3001-et-seq",
+        "fed:law/54-usc-3029"
+      ],
+      "source": [
+        "https://sam.gov/fal/d5207c8fbe804d2c8de277e14a8a2f2e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.966",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-park-service/al-15-966-website",
+        "fed:channel/national-park-service/al-15-966-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-966-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-966-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are defined as applicants in either appropriations law or approved spending plans developed for the programs. Eligible projects must be for sites listed in or eligible for the National Register of Historic Places. If not listed, projects must prepare a nomination and secure listing by the NPS prior to the completion of the grant project. State governments, territorial governments, units of local government, Certified Local Governments, public institutions of higher education, the District of Columbia government, nonprofits, Federally recognized Tribes, Alaska Native Corporations, Native Hawaiian Organizations, and 3 specific foreign countries (the Republic of the Marshall Islands, the Republic of Palau, and the Federated States of Micronesia). Some programs may not be open to all these entities dependent on Congressional direction. In limited circumstances and when authorized by Congress, individuals and federal agencies may be eligible."
+    },
+    {
+      "id": "fed:law/54-usc-3001-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "54 U.S.C. 3001 et seq",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/54/3001"
+      ]
+    },
+    {
+      "id": "fed:law/54-usc-3029",
+      "type": "LegalResource",
+      "uscCitation": "54 U.S.C. 3029",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/54/3029"
+      ]
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-966-website",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-966-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Standard Forms in the SF-424 series are required along with other forms approved by the Office of Management and Budget, as necessary. Funding announcements for all grants under this Assistance Listing number, along with application procedures, packages, and instructions, points of contact, and procedures for submitting applications will be made available on Grants.gov when applications are being accepted. This Assistance Listing covers multiple grant programs. Each grant program will have its own schedule during which applications are opened, accepted, reviewed, and awarded. Generally, applications will be accepted on grants.gov for 60 days.",
+      "endpointURL": "https://www.nps.gov/subjects/historicpreservationfund/project-grants.htm",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-966-phone",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-966-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023542020.",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    }
+  ]
+}

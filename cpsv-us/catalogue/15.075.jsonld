@@ -1,0 +1,76 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-075",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-075",
+      "title": "Blackfeet Water Rights Settlement",
+      "description": "In 2016, the Blackfeet Water Rights Settlement passed (PL 114-322) and the Blackfeet Tribe along with Reclamation and BIA have obligations to fulfill.",
+      "assistanceListingNumber": "15.075",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-075-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-114-322"
+      ],
+      "source": [
+        "https://sam.gov/fal/00cff30f899142808bd6cf6829b837cd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.075",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-075-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-075-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-075-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Blackfeet Tribe"
+    },
+    {
+      "id": "fed:law/pl-114-322",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-322",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/322"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-075-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-075-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 406-247-7322.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

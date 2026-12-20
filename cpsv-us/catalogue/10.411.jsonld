@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-housing-service/al-10-411",
+      "type": "PublicService",
+      "identifier": "rural-housing-service.al-10-411",
+      "title": "Rural Housing Site Loans",
+      "description": "To assist public or private nonprofit organizations interested in providing sites for housing; to acquire and develop land in rural areas to be subdivided as adequate building sites and sold on a cost development basis to families eligible for low and very low income loans, cooperatives, and broadly based nonprofit rural rental housing applicants.",
+      "assistanceListingNumber": "10.411",
+      "competentAuthority": [
+        "fed:org/rural-housing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/rural-housing-service/al-10-411-applicant-eligibility",
+        "fed:req/rural-housing-service/al-10-411-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/140aae35cc5942baaa7180d92ac7ec10/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.411",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-housing-service/al-10-411-website",
+        "fed:channel/rural-housing-service/al-10-411-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-housing-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-housing-service",
+      "prefLabel": "RURAL HOUSING SERVICE",
+      "title": "RURAL HOUSING SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-housing-service"
+    },
+    {
+      "id": "fed:req/rural-housing-service/al-10-411-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-housing-service.al-10-411-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "A private or public nonprofit organization that will provide the developed sites to qualified borrowers on a cost of development basis in open country and towns of 10,000 population or less and places up to 25,000 population under certain conditions. Applicants from towns of 10,000 to 25,000 population should check with local RD office to determine if agency can serve them. Assistance is available to eligible applicants in States, Puerto Rico, the Virgin Islands, Guam, and the Northern Marianas."
+    },
+    {
+      "id": "fed:req/rural-housing-service/al-10-411-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-housing-service.al-10-411-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Sites developed with Section 524 loans must be for housing low and very low income families and may be sold to families, nonprofit organizations, public agencies and cooperatives eligible for assistance under any Section of Title V of the Housing Act of 1949, or under any other law which provides financial assistance. Sites developed with"
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-411-website",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-411-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/rural-housing-site-loans",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-411-phone",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-411-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 253-384-6907.",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-061",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-061",
+      "title": "Prescott Grant Program",
+      "description": "The Prescott Grant Program provides grants or cooperative agreements to eligible stranding network participants for (1) recovery and treatment (i.e., rehabilitation) of stranded marine mammals; (2) data collection from living or dead stranded marine mammals, and (3) facility upgrades, operation costs, and staffing needs directly related to the recovery and treatment of stranded marine mammals and the collection of data from living or dead stranded marine mammals.",
+      "assistanceListingNumber": "11.061",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-061-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1421-f-1"
+      ],
+      "source": [
+        "https://sam.gov/fal/ed2975b2b1bf4382bfe474fc47e8b3c4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.061",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-061-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-061-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-061-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-061-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All applicants must submit a Prescott Letter of Eligibility with the application in order to be considered for an award. The Prescott Letter of Eligibility states that you and/or your organization are either a Stranding or Entanglement Response Network participant in good standing, or collaborating with a Stranding or Entanglement Response Network member. In addition, the Letter of Eligibility must state whether you are a new applicant who has never had a Prescott application accepted and reviewed during the technical review process of a previous Prescott competition"
+    },
+    {
+      "id": "fed:law/16-usc-1421-f-1",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1421 f-1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1421"
+      ],
+      "description": "16 U.S.C. §1421f–1. John H. Prescott Marine Mammal Rescue Assistance Grant Program"
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-061-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-061-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fisheries.noaa.gov/grant/john-h-prescott-marine-mammal-rescue-assistance-grant-program#:~:text=and%20three%20tribes.-,The%20Prescott%20Grant%20Program%20provides%20grants%20or%20cooperative%20agreements%20to,upgrades%2C%20operation%20costs%2C%20and%20staffing",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-061-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-061-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3014278771.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

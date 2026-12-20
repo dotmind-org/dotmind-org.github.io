@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/southwest-border-regional-commission/al-90-900",
+      "type": "PublicService",
+      "identifier": "southwest-border-regional-commission.al-90-900",
+      "title": "Southwest Border Regional Commission - Economic and Infrastructure Development Grants",
+      "description": "The mission of the Commission is to provide grant funding and programs to economically distressed and persistent poverty communities to carry out infrastructure improvements and economic development across the Southwest region, which encompasses some of the highest poverty rates in the United States. The federal-state partnership comprises the Federal Co-Chair and the four Governors of the participating States of Texas, New Mexico, Arizona, and Texas. From participating states, one Governor is selected as the State Co-Chair. The State Alternates’ offices are the coordinators for the Governors for SBRC investments. All activities funded by the SBRC must advance the Commission’s Five-Year Strategic Plan. The responsibility for the development of plans and programs authorized under the enabling statute is vested in the Commission. The Commission establishes general policies and procedures and the allocation of funds among the programs and states. SBRC activities and projects must align with one or more of the five strategic goals identified in the SBRC five-year strategic plan: (1) Addressing Barriers to Growth and Opportunity, (2) Amplify Regional Comparative Advantage, (3) Generate Workforce Development and Economic Mobility, (4) Build Economically Resilient and Self-Sustaining Communities, (5) Maximize Investment Efficiency and Impact. Additional information regarding these goals and associated objectives can be found at sbrc.gov.",
+      "assistanceListingNumber": "90.900",
+      "competentAuthority": [
+        "fed:org/southwest-border-regional-commission"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/southwest-border-regional-commission/al-90-900-applicant-eligibility",
+        "fed:req/southwest-border-regional-commission/al-90-900-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5f221291755e4764b09801f552c04176/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=90.900",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/southwest-border-regional-commission/al-90-900-website",
+        "fed:channel/southwest-border-regional-commission/al-90-900-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/southwest-border-regional-commission",
+      "type": "PublicOrganisation",
+      "identifier": "southwest-border-regional-commission",
+      "prefLabel": "SOUTHWEST BORDER REGIONAL COMMISSION",
+      "title": "SOUTHWEST BORDER REGIONAL COMMISSION",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/southwest-border-regional-commission/al-90-900-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "southwest-border-regional-commission.al-90-900-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "1.) State governments of Arizona, California, New Mexico, and Texas 2.) Local governments within the commission's region 3.) Other political subdivisions of States (institutions of higher learning, regional planning commissions, specialty districts, and authorities of the state) 4.) Federally recognized Indian Tribe - Indian tribe means any Indian tribe, band, nation, or other organized group or community, including any Alaska Native village or regional or village corporation as defined in or established pursuant to the Alaska Native Claims Settlement Act (43 U.S.C. Chapter 33), which is recognized as eligible for the special programs and services provided by the United States to Indians because of their status as Indians (25 U.S.C. 450b(e)). See annually published Bureau of Indian Affairs list of Indian Entities Recognized and Eligible to Receive Services 5.) Nonprofit entities. The term' nonprofit entity' means any organization described in section 501(c) of the Internal Revenue Code of 1986 and exempt from taxation under 501(a) of that Code. The nonprofit entity must be able to demonstrate they have federal grant experience, federally acceptable accounting practices and principles, and organizational capacity related to economic development."
+    },
+    {
+      "id": "fed:req/southwest-border-regional-commission/al-90-900-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "southwest-border-regional-commission.al-90-900-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Funds awarded under this listing must benefit individuals and communities located in the SBRC region of Arizona, California, New Mexico, and Texas. A complete listing of the regional footprint can be found on sbrc.gov."
+    },
+    {
+      "id": "fed:channel/southwest-border-regional-commission/al-90-900-website",
+      "type": "Channel",
+      "identifier": "southwest-border-regional-commission.al-90-900-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicants are encouraged to work closely with the State Member offices and Local Development Districts to ensure the project proposals demonstrate local support and align with state and SBRC strategic plans found in sbrc.gov. Grant administration costs are eligible under the EID Grant Program, and an applicant may apply in partnership with a Local Development District to assist in qualified grant administrative work. Applicants are required to submit a pre-application via sbrc.gov. Applicants with additional questions may submit them to info@sbrc.gov.",
+      "endpointURL": "https://sbrc.gov/",
+      "ownedBy": [
+        "fed:org/southwest-border-regional-commission"
+      ]
+    },
+    {
+      "id": "fed:channel/southwest-border-regional-commission/al-90-900-phone",
+      "type": "Channel",
+      "identifier": "southwest-border-regional-commission.al-90-900-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 9567639840.",
+      "ownedBy": [
+        "fed:org/southwest-border-regional-commission"
+      ]
+    }
+  ]
+}

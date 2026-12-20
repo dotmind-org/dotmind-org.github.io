@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-to-monitor-and-combat-trafficking-in-persons/al-19-019",
+      "type": "PublicService",
+      "identifier": "office-to-monitor-and-combat-trafficking-in-persons.al-19-019",
+      "title": "International Programs to Combat Human Trafficking",
+      "description": "The mission of the TIP Office is to combat human trafficking (a/k/a modern slavery) by employing a “3 Ps” strategy: preventing trafficking in persons, protecting and assisting trafficking victims, and prosecuting traffickers and others who profit from trafficking in persons. Additionally, the TIP Office focuses on a 4th-P, partnerships to effectuate this strategy.",
+      "assistanceListingNumber": "19.019",
+      "competentAuthority": [
+        "fed:org/office-to-monitor-and-combat-trafficking-in-persons"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant",
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/office-to-monitor-and-combat-trafficking-in-persons/al-19-019-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f0906cf0d07048a8b5a5e093f310ba57/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.019",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-to-monitor-and-combat-trafficking-in-persons/al-19-019-website",
+        "fed:channel/office-to-monitor-and-combat-trafficking-in-persons/al-19-019-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-to-monitor-and-combat-trafficking-in-persons",
+      "type": "PublicOrganisation",
+      "identifier": "office-to-monitor-and-combat-trafficking-in-persons",
+      "prefLabel": "Office to Monitor and Combat Trafficking in Persons",
+      "title": "Office to Monitor and Combat Trafficking in Persons",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-to-monitor-and-combat-trafficking-in-persons/al-19-019-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-to-monitor-and-combat-trafficking-in-persons.al-19-019-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "US-based and foreign NGOs, International Organizations, For-Profit Organizations, and Universities and Institutions of Higher Learning may apply."
+    },
+    {
+      "id": "fed:channel/office-to-monitor-and-combat-trafficking-in-persons/al-19-019-website",
+      "type": "Channel",
+      "identifier": "office-to-monitor-and-combat-trafficking-in-persons.al-19-019-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.state.gov/bureaus-offices/under-secretary-for-foreign-assistance-humanitarian-affairs-and-religious-freedom/bureau-of-democracy-human-rights-and-labor/office-to-monitor-and-combat-trafficking-in-persons/",
+      "ownedBy": [
+        "fed:org/office-to-monitor-and-combat-trafficking-in-persons"
+      ]
+    },
+    {
+      "id": "fed:channel/office-to-monitor-and-combat-trafficking-in-persons/al-19-019-phone",
+      "type": "Channel",
+      "identifier": "office-to-monitor-and-combat-trafficking-in-persons.al-19-019-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 312-9893.",
+      "ownedBy": [
+        "fed:org/office-to-monitor-and-combat-trafficking-in-persons"
+      ]
+    }
+  ]
+}

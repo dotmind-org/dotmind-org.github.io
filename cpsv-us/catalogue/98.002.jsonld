@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agency-for-international-development/al-98-002",
+      "type": "PublicService",
+      "identifier": "agency-for-international-development.al-98-002",
+      "title": "Cooperative Development Program (CDP)",
+      "description": "Deliver the quality and magnitude of support necessary for CDOs to attract the financial, human, institutional and financial resources necessary to significantly enhance their impact on cooperative development worldwide, contributing to self-reliant cooperative enterprises that meet the evolving needs of their members and contribute to the quality of member lives, their communities and nation.",
+      "assistanceListingNumber": "98.002",
+      "competentAuthority": [
+        "fed:org/agency-for-international-development"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/agency-for-international-development/al-98-002-applicant-eligibility",
+        "fed:req/agency-for-international-development/al-98-002-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e820d2cbec354545bb971e86ca1ecb2c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=98.002",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/agency-for-international-development",
+      "type": "PublicOrganisation",
+      "identifier": "agency-for-international-development",
+      "prefLabel": "Agency for International Development",
+      "title": "Agency for International Development",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agency-for-international-development"
+    },
+    {
+      "id": "fed:req/agency-for-international-development/al-98-002-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agency-for-international-development.al-98-002-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants eligible are U.S. cooperatives and recognized cooperative development organizations (CDOs) that are organically-linked to cooperatives and groups of cooperatives and whose demonstrated capabilities are broadly consistent with USAID's strategic objectives."
+    },
+    {
+      "id": "fed:req/agency-for-international-development/al-98-002-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agency-for-international-development.al-98-002-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Cooperatives and their members in USAID eligible countries."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-280",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-280",
+      "title": "National Institutes of Health Extramural Loan Repayment Program",
+      "description": "To attract and retain health professionals to research careers by offering educational loan repayment for participants who agree by written contract to engage in qualified research in a qualifying nonprofit institution for a minimum of two years. There are six subcategories of research: contraception or infertility research, pediatric research, minority health disparities research, clinical research, clinical research for individuals from disadvantaged backgrounds, and research in emerging areas critical to human health.",
+      "assistanceListingNumber": "93.280",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-280-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-288-2",
+        "fed:law/pl-114-255"
+      ],
+      "source": [
+        "https://sam.gov/fal/859f278d33744ad3943dd88335f72734/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.280",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-280-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-280-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "(1) A U.S. citizen, U.S. national, or permanent resident of the United States; (2) Have a Ph.D., M.D., D.O., D.D.S., D.M.D., D.P.M., Pharm.D., D.C., N.D., O.D. or equivalent doctoral degree from an accredited institution; (3) Have total qualifying educational loan debt equal to or in excess of 20 percent of their institutional base salary on the date of program eligibility (the effective date that a loan repayment contract has been executed by the NIH Director or designee); (4) Conduct qualifying research supported by a domestic nonprofit foundation, nonprofit professional association, or other nonprofit institution, or a U.S. or other government agency (State or local); (5) Engage in qualified research for at least 50 percent of their time, i.e., not less than 20 hours per week based on a 40 hour week. (6) Agree to conduct research for which funding is not prohibited by Federal law, regulation, or HHS/NIH policy, and in accordance with applicable Federal, State and local law (e.g., applicable human subject protection regulations); and (8) Sign and submit to the NIH Director, at the time of application submission, a contract agreeing to engage in qualified research in a qualifying institution for a minimum of 2 years. Full-time employees of Federal Government agencies are ineligible to apply for Extramural LRP benefits. Part-time Federal employees who engage in qualifying research as part of their nonfederal duties for at least 20 hours per week based on a 40 hour week, and who are not compensated as a Federal employee for their research, are eligible to apply for loan repayment if they meet all other eligibility requirements."
+    },
+    {
+      "id": "fed:law/42-usc-288-2",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 288-2",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/288-2"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-255",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-255",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/255"
+      ]
+    }
+  ]
+}

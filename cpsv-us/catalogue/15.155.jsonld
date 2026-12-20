@@ -1,0 +1,56 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-155",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-155",
+      "title": "Office of the Special Trustee for American Indians, Field Operations",
+      "description": "The objectives of these Office of the Special Trustee (OST) grants will be to support and initiate a wide range of projects that facilitate Trust Improvement and Reform, including but not limited to the areas of Probate/Estates, Individual and Tribal Financial Empowerment, Trust Asset Management, Investments, and Trust administration processes generally.",
+      "assistanceListingNumber": "15.155",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-155-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-155-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/944c32714e364d39ac529a208fc5ea52/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.155",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-155-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-155-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are: Indian tribes; Alaska Native Corporations; Indian or Alaska Native Foundations; Indian or Alaska Native non-profits; qualifying corporations; qualifying contractors; qualifying individual consultants, Law Schools accredited by a recognized body or bodies or state agency, Legal Aid organizations and ULCs. Schools must be located in the 50 states or the District of Columbia."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-155-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-155-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries will include organizations that will provide direct and defined service to Tribal and Individual beneficiaries. Eligible beneficiaries are: Alaska Native Corporations; Indian or Alaska Native Foundations; Indian or Alaska Native non-profits; qualifying corporations; qualifying contractors; Law Schools accredited by a recognized body or bodies or state agency, Legal Aid organizations and ULCs. Schools must be located in the 50 states or the District of Columbia. Project participants must be in an accredited program, a citizen of the United States, a non-citizen national of the United States or a foreign national who possesses a visa permitting permanent residence in the United States. Tribal Government Beneficiaries: Federally Recognized Tribal Governments’ Legal Aid and Assistance programs that are qualified to perform the work specified in the Grant Notice."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-147",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-147",
+      "title": "National Earthquake Hazards Reduction Program (NEHRP) Multi-State and National Assistance (MSNEA) Grant Program",
+      "description": "The National Earthquake Hazards Reduction Program (NEHRP) Multi-State and National Earthquake Assistance (MSNEA) grant program makes funds available to nonprofit organizations and institutions of higher education that possess the critical skills necessary to develop and implement regional (multi-state) and/or national earthquake risk mitigation activities. FEMA recognizes that earthquakes cannot be prevented, but their impacts on life, property, and the economy can be managed. The MSNEA grant program prioritizes reducing the risks to life and property from future earthquakes in the U.S. through the establishment and maintenance of an effective earthquake hazards reduction program. All activities funded by the MSNEA grant program must be consistent with the NEHRP vision, mission, and strategic goals.",
+      "assistanceListingNumber": "97.147",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-147-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-147-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d8983b03809549519e41bc5ccacbcc0f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.147",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-147-website",
+        "fed:channel/federal-emergency-management-agency/al-97-147-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-147-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-147-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility is restricted to those nonprofit organizations and institutions of higher education, with a demonstrated capability and capacity to develop, promote and deliver national and/or multi-state seismic risk reduction activities referenced in Appendix A (Allowable Activities) and a demonstrated ability to work collaboratively with staff and leadership at the highest levels of state and federal governments."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-147-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-147-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "This NOFO and any subsequent Federal awards create no rights or causes of action for any participant or beneficiary."
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-147-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-147-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Registering and applying for an award under this program is a multi-step process and requires time to complete. Read the instructions below about registering to apply for FEMA funds. Applicants should read the registration instructions carefully and prepare the information requested before beginning the registration process. Reviewing and assembling the required information before beginning the registration process will alleviate last-minute searches for required information. The registration process can take up to four weeks to complete. To ensure an application meets the deadline, applicants are advised to start the required steps well in advance of their submission. Organizations must have an UEI number, an EIN, an active SAM registration and Grants.gov account to apply for a federal award under this funding opportunity. Applications are processed through the FEMA GO system. To access the system, go to https://go.fema.gov/. Hard copies of the NOFO can be downloaded at Grants.gov or obtained via email from the Awarding Office points of contact listed in Section G of the NOFO, “DHS Awarding Agency Contact Information” or by TTY (800) 462-7585. For a list of steps to apply for assistance, refer to the official Notice of Funding Opportunity on Grants.gov.",
+      "endpointURL": "https://www.fema.gov/emergency-managers/risk-management/earthquake",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-147-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-147-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027171601.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-931",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-931",
+      "title": "Agricultural Conservation Easement Program",
+      "description": "To establish an agricultural conservation easement program for the conservation of eligible land and natural resources through easements or other interests in the land. The Agricultural Conservation Easement Program (ACEP) is comprised of two components – Agricultural Land Easements (ALE) and Wetland Reserve Easements (WRE). The ACEP-ALE component provides funding to eligible entities to purchase conservation easements to protect the agricultural use and future viability, and related conservation values of eligible land by limiting nonagricultural uses of that land; and to protect grazing uses and related conservation values by restoring or conserving eligible land. The ACEP-WRE component provides funding for the purchase of conservation easements held by NRCS, and to restore, protect, and enhance wetlands on eligible land.",
+      "assistanceListingNumber": "10.931",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-931-applicant-eligibility",
+        "fed:req/natural-resources-conservation-service/al-10-931-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-714b-and-714c",
+        "fed:law/16-usc-3865-3865d"
+      ],
+      "source": [
+        "https://sam.gov/fal/77f41261bce84033af791128b38e1a43/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.931",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-931-website",
+        "fed:channel/natural-resources-conservation-service/al-10-931-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-931-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-931-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For ACEP-ALE an eligible entity that is an Indian Tribe, State government, local government, or a nongovernmental organization which has a farmland or grassland protection program that purchases agricultural land easements for the purpose of protecting agriculture use and related conservation values, including grazing uses and related conservation values, by limiting conversion to nonagricultural uses of the land, and that has pending offers may apply for funds. This program is available in all 50 States, Puerto Rico, the Virgin Islands, Guam, American Samoa, and the Mariana Islands. Individual landowners must apply through the local agency or organization that handles the farmland or grassland protection program. For ACEP-WRE, private landowners, including individual landowners, partnerships, associations, corporations, estates, trusts, and other business or legal entities, and Indian tribes are eligible to apply. This program is available in all 50 States, Puerto Rico, the Virgin Islands, Guam, American Samoa, and the Mariana Islands."
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-931-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-931-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All landowners applying for ACEP must be in compliance with the Wetland Compliance (WC) and Highly Erodible Land (HEL) provisions of the Farm Bill and, within the exception of fiscal year 2014, meet the Adjusted Gross Income (AGI) limitations in the Farm Bill, and file a Farm Operating Plan. For ACEP-ALE, applications are submitted by an eligible entity who will be the participant in the program. For ACEP-WRE, only private landowners, partnerships, associations, corporations, estates, trusts, other business or legal entities and, Indian tribes may submit applications for easements."
+    },
+    {
+      "id": "fed:law/15-usc-714b-and-714c",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 714b and 714c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/714b"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-3865-3865d",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 3865-3865d",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/3865-3865d"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-931-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-931-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nrcs.usda.gov/programs-initiatives/acep-agricultural-conservation-easement-program",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-931-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-931-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-6168.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

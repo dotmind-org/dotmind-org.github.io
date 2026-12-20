@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-203",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-203",
+      "title": "Payments to Agricultural Experiment Stations Under the Hatch Act",
+      "description": "To assist State Agricultural Experiment Stations, the District of Columbia, and the U.S. Insular Areas in conducting agricultural research programs. These activities are broad and include research on all aspects of agriculture, including soil and water conservation and use; plant and animal production, protection, and health; processing, distribution, safety, marketing, and utilization of food and agricultural products; forestry, including range management and range products; multiple use of forest rangelands, and urban forestry; aquaculture; home economics and family life; human nutrition; rural and community development; sustainable agriculture; molecular biology; and biotechnology. Research may be conducted on problems of local, state, regional, or national concern. Not less than 25 percent of the total Hatch Act of 1887 (7 U.S.C. 361c(c)(3)) funding is allotted to the states for cooperative research employing multidisciplinary approaches in which a State agricultural experiment station, working with another State agricultural experiment station, the Agricultural Research Service, or a college or university, cooperates to solve problems that concern more than one state. These funds are designated as the “Multistate Research Fund.” Funds are allocated on a pro rata basis and allocations are adjusted to support national and regional projects. These projects and their associated budgets are reviewed and approved annually.",
+      "assistanceListingNumber": "10.203",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-203-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-361a-i"
+      ],
+      "source": [
+        "https://sam.gov/fal/f4b1f226f07145349ecd0e052b6f5c60/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.203",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-203-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-203-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-203-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-203-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The following list of State Agricultural Experiment Stations located in the 50 States, the District of Columbia, and the Insular Areas in accordance with the Hatch Act of 1887 (7 U.S.C. 361a-i) are eligible for this program. Award recipients may subcontract to organizations not eligible to apply provided the subcontracts are necessary for the conduct of the project. Failure to meet an eligibility criterion by the time of application deadline may result in the application being excluded from consideration, or even though an application may have been reviewed, will preclude NIFA from making an award. 1. University of Alaska Fairbanks 2. Auburn University 3. University of Arkansas 4. American Samoa Community College 5. University of Arizona 6. University of California 7. Colorado State University 8. University of Connecticut 9. Connecticut Agricultural Experiment Station 10. University of the District of Columbia 11. University of Delaware 12. University of Florida 13. University of Georgia 14. University of Guam 15. University of Hawaii 16. Iowa State University 17. University of Idaho 18. University of Illinois 19. Purdue University 20. Kansas State University 21. University of Kentucky 22. Louisiana State University 23. University of Massachusetts 24. University of Maryland 25. University of Maine 26. Michigan State University 27. University of Minnesota 28. University of Missouri 29. Northern Marianas College 30. Mississippi State University 31. Montana State University 32. North Carolina State University 33. North Dakota State University 34. University of Nebraska 35. University System of New Hampshire 36. Rutgers, The State University of New Jersey 8 37. New Mexico State University 38. Nevada System of Higher Education 39. Cornell University – Ithaca 40. Cornell University – Geneva 41. Ohio State University 42. Oklahoma State University 43. Oregon State University 44. Pennsylvania State University 45. College of Micronesia 46. Puerto Rico Agricultural Extension 47. University of Rhode Island 48. Clemson University 49. South Dakota State University 50. University of Tennessee 51. Texas A&M 52. Utah State University 53. Virginia Polytechnic Institute and State University 54. University of the Virgin Islands 55. University of Vermont 56. Washington State University 57. University of Wisconsin 58. West Virginia University 59. University of Wyoming"
+    },
+    {
+      "id": "fed:law/7-usc-361a-i",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 361a-i",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/361a-i"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-203-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-203-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://nifa.usda.gov/program/hatch-act-1887",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-203-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-203-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 816-894-7229.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

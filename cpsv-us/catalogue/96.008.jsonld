@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/social-security-administration/al-96-008",
+      "type": "PublicService",
+      "identifier": "social-security-administration.al-96-008",
+      "title": "Social Security - Work Incentives Planning and Assistance Program",
+      "description": "To comply with the Ticket-to-Work and Work Incentives Improvement Act (TWWIIA) which was passed in December 1999, and reauthorized by the Social Security Protection Act of 2004, which requires the SSA to establish a community-based work incentives planning and assistance program. The purpose of the program is to support beneficiaries who want to return to work to make a successful and profitable transition to the workforce. Beneficiaries that continue to work improve their economic independence and financial security. WIPA projects help beneficiaries take advantage of our work incentives programs, which may delay or reduce the effect of work on monetary benefits and health insurance. Additionally, WIPA projects act as repositories for information about other work incentives, benefits counseling services, and other resources that may help beneficiaries succeed in their work attempts, or may assist beneficiaries to improve financial stability as they return to work.",
+      "assistanceListingNumber": "96.008",
+      "competentAuthority": [
+        "fed:org/social-security-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/social-security-administration/al-96-008-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-106-170"
+      ],
+      "source": [
+        "https://sam.gov/fal/7892220accc548fd943319561c6799ae/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=96.008",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/social-security-administration/al-96-008-website",
+        "fed:channel/social-security-administration/al-96-008-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/social-security-administration",
+      "type": "PublicOrganisation",
+      "identifier": "social-security-administration",
+      "prefLabel": "Social Security Administration",
+      "title": "Social Security Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "social-security-administration"
+    },
+    {
+      "id": "fed:req/social-security-administration/al-96-008-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "social-security-administration.al-96-008-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants applying for cooperative agreement funds may include State or local governments (excluding any State administering the State Medicaid program), public or private organizations, or nonprofit or for-profit organizations (for-profit organizations may apply with the understanding that no cooperative agreement funds may be paid as profit to any awardee), as well as Native American tribal organizations that the Commissioner determines is qualified to provide work incentives planning and assistance to all SSDI and SSI beneficiaries with disabilities, within the targeted geographic area. These may include Centers for Independent Living established under Title VII of the Rehabilitation Act of 1973, protection and advocacy organizations, Native American tribal entities, client assistance programs established in accordance with Section 112 of the Rehabilitation Act of 1973, State Developmental Disabilities Councils established in accordance with Section 124 of the Developmental Disabilities Assistance and Bill of Rights Act, and State agencies administering the State program funded under Part A of Title IV of the Act. The Commissioner may also award a cooperative agreement to a State or local Workforce Investment Board, a Department of Labor (DOL) One-Stop Career Center System established under the Workforce Improvement Act of 1998, or a State Vocational Rehabilitation agency. Cooperative agreements may not be awarded to any individual, the Social Security Administration Field Offices, any State agency administrating the State Medicaid program under Title XIX of the Act, any entity that the Commissioner determines would have a conflict of interest if the entity were to receive a cooperative agreement under the Work Incentives Planning and Assistance (WIPA) Program or any organization described in Section 501(c)(4) of the Internal Revenue Code of 1968 that engages in lobbying (in accordance with Section 18 of the Lobbying Disclosure Act of 1995, 2 U.S.C. 1611)."
+    },
+    {
+      "id": "fed:law/pl-106-170",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-170",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/170"
+      ]
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-008-website",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-008-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ssa.gov",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-008-phone",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-008-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 4109659469.",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    }
+  ]
+}

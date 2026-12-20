@@ -1,0 +1,64 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-the-secretary-of-state/al-19-301",
+      "type": "PublicService",
+      "identifier": "office-of-the-secretary-of-state.al-19-301",
+      "title": "The Secretary's Office of the Global Partnership Initiative (S/GPI) Grant Programs",
+      "description": "Support the foreign assistance goals and objectives of the Department of State, Secretary's Office of the Global Partnership Initiative (S/GPI), as delineated in the FY Bureau Strategic and Resouce Plan and other strategic planning documents. This program is for all grant awards for the entire fiscal year funded through State/S/GPI. See individual announcements in www.grants.gov",
+      "assistanceListingNumber": "19.301",
+      "competentAuthority": [
+        "fed:org/office-of-the-secretary-of-state"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/office-of-the-secretary-of-state/al-19-301-applicant-eligibility",
+        "fed:req/office-of-the-secretary-of-state/al-19-301-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-161"
+      ],
+      "source": [
+        "https://sam.gov/fal/64ce24f916c345239a54b44d16e8e2d3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.301",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/office-of-the-secretary-of-state",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-the-secretary-of-state",
+      "prefLabel": "Office of the Secretary of State",
+      "title": "Office of the Secretary of State",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-the-secretary-of-state/al-19-301-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-the-secretary-of-state.al-19-301-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Uses of assistance vary according to the individual award. Please see www.grants.gov for specific announcement."
+    },
+    {
+      "id": "fed:req/office-of-the-secretary-of-state/al-19-301-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-the-secretary-of-state.al-19-301-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "U.S. Department of State, Secretary's Office of the Global Partnership Initiative, issues grants to domestic and international entities that implement programs abroad. Primary beneficiaries are residents of any community abroad where program activities are taking place. See www.grants.gov for specific application."
+    },
+    {
+      "id": "fed:law/pl-111-161",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-161",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/161"
+      ]
+    }
+  ]
+}

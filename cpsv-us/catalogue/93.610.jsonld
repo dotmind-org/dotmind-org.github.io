@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-medicare-and-medicaid-services/al-93-610",
+      "type": "PublicService",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-610",
+      "title": "Innovation In Behavioral Health",
+      "description": "The CMS Innovation Center is announcing a new NOFO focusing on improving the quality of care for people with behavioral health needs.",
+      "assistanceListingNumber": "93.610",
+      "competentAuthority": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-medicare-and-medicaid-services/al-93-610-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c5db493ba72c4061be73d5e1d5a75ca4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.610",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-610-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-medicare-and-medicaid-services",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-medicare-and-medicaid-services",
+      "prefLabel": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "title": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-medicare-medicaid-services"
+    },
+    {
+      "id": "fed:req/centers-for-medicare-and-medicaid-services/al-93-610-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-610-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are all 50 states, Washington DC, and territories. Eligible U.S. territories include American Samoa, Guam, the Northern Mariana Islands, Puerto Rico, and the United States Virgin Islands."
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-610-phone",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-610-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 877-267-2323.",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    }
+  ]
+}

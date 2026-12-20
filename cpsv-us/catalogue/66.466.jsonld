@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-466",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-466",
+      "title": "Geographic Programs - Chesapeake Bay Program",
+      "description": "The Chesapeake Bay is a national treasure and unique as North America's largest and most biologically diverse estuary. The objective of the Chesapeake Bay Program’s competitive assistance agreements is to fund activities that support achievement of the goals and outcomes of the Chesapeake Bay Watershed Agreement. Funding priorities include, but are not limited to, implementation projects that support water quality improvement and environmental stewardship, coordination of the Chesapeake Bay Program partnership, monitoring and modeling of the Chesapeake Bay and its ecosystem, and advancement of data science that helps inform decision-making. EPA supports advancement of these priorities by funding cooperative agreements, which support the partnership in carrying out the Chesapeake Bay Watershed Agreement and fulfilling the statutory requirements of the Chesapeake Bay Program Office under Clean Water Act Section 117. Additionally, EPA funds cooperative agreements to intermediary organizations for the purposes of carrying out the Small Watershed Grants (SWG) grants program, which supports protection and improvement of local waterways while building citizen-based resource stewardship; and the Innovative Nutrient and Sediment Reduction (INSR) grants program, which supports regional innovative solutions to reduce or eliminate nutrient and sediment pollution. More information regarding the Chesapeake Bay Program can be found at https://www.chesapeakebay.net .",
+      "assistanceListingNumber": "66.466",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-466-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/6492e3a730624e5dabe7c2d03cdbf0e8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.466",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-466-website",
+        "fed:channel/environmental-protection-agency/al-66-466-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-466-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-466-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other, U.S. State Government (including the District of Columbia), Interstate Organization, State, Other Local Government Consortium, Regional Organization (Intrastate), or Other Local Government Combination, Federally Recognized Indian/Native American/Alaska Native Tribal Government, Local."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-466-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-466-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/grants/grants-your-region-information-specific-epa-region-3#current",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-466-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-466-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 410-267-5765.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

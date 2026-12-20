@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-180",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-180",
+      "title": "Meat and Poultry Inspection Readiness Grants – Supplemental Funding",
+      "description": "To assist eligible meat and poultry slaughter and processing facilities with costs incurred in making improvements and carrying out other planning activities necessary to obtain a Federal “Grant of Inspection” under the Federal Meat Inspection Act (FMIA) or the Poultry Products Inspection Act (PPIA); or to operate as a State-inspected facility that is compliant with FMIA or PPIA under the respective Cooperative Interstate Shipment (CIS) program. The MPIRG focused on: Improving meat and poultry slaughter and processing capacity and efficiency; Developing new and expanding existing markets; Increasing capacity and better meeting consumer and producer demand; Maintaining strong inspection and food safety standards; Obtaining a larger commercial presence; and Increasing access to slaughter/processing facilities for smaller farms and ranches, new and beginning farmers and ranchers, socially disadvantaged producers, veteran producers, and/or underserved communities",
+      "assistanceListingNumber": "10.180",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-180-applicant-eligibility",
+        "fed:req/agricultural-marketing-service/al-10-180-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/21-usc-473"
+      ],
+      "source": [
+        "https://sam.gov/fal/04a6b0e97dcf41529bc2006d2c17d4f7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.180",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-180-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-180-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-180-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-180-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Consistent with 21 U.S.C. § 473, meat or poultry slaughter or processing facilities must be conducting business and processing eligible meat or poultry products at the location seeking a GOI or CIS at the time they submit the grant application to be eligible for the program."
+    },
+    {
+      "id": "fed:law/21-usc-473",
+      "type": "LegalResource",
+      "uscCitation": "21 U.S.C. 473",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/21/473"
+      ]
+    }
+  ]
+}

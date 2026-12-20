@@ -1,0 +1,102 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-567",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-567",
+      "title": "Colorado River System Conservation Pilot",
+      "description": "This program supports conservation projects that create “system water” through voluntary compensated reductions in water use or provides environmental benefits or restoration of ecosystems or habitats in the Colorado River Basin. Includes Drought Contingency Planning activities to enhance conservation through expanded measurement and monitoring.",
+      "assistanceListingNumber": "15.567",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-567-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-567-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-113-235",
+        "fed:law/pl-117-169",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/c3f47b2f3f984f5ca3805bda9ab142d0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.567",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-567-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-567-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-567-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility of the Upper Colorado River Commission established through PL 117-328."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-567-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-567-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Pursuant to PL 117-328, participation in the Pilot Program is limited to Entitlement Holders in the Lower Colorado Division States and Colorado River Water Users in the Upper Colorado River Basin."
+    },
+    {
+      "id": "fed:law/pl-113-235",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 113-235",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/113/public/235"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-169",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-169",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/169"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-567-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-567-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 801-524-3669. How to apply, as stated in SAM.gov: Single source award per requirements under PL 117-328",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

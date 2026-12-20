@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/appalachian-regional-commission/al-23-011",
+      "type": "PublicService",
+      "identifier": "appalachian-regional-commission.al-23-011",
+      "title": "Appalachian Research, Technical Assistance, and Demonstration Projects",
+      "description": "To expand the knowledge of the region to the fullest extent possible by means of research (including investigations, studies, technical assistance and demonstration projects) in order to assist the Commission in accomplishing the objectives of the Act, and implementation of the ARC strategic plan.",
+      "assistanceListingNumber": "23.011",
+      "competentAuthority": [
+        "fed:org/appalachian-regional-commission"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/appalachian-regional-commission/al-23-011-applicant-eligibility",
+        "fed:req/appalachian-regional-commission/al-23-011-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/8b76a9da386c740a9cfb7452e502df1d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=23.011",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/appalachian-regional-commission/al-23-011-website",
+        "fed:channel/appalachian-regional-commission/al-23-011-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/appalachian-regional-commission",
+      "type": "PublicOrganisation",
+      "identifier": "appalachian-regional-commission",
+      "prefLabel": "Appalachian Regional Commission",
+      "title": "Appalachian Regional Commission",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "appalachian-regional-commission"
+    },
+    {
+      "id": "fed:req/appalachian-regional-commission/al-23-011-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "appalachian-regional-commission.al-23-011-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Qualified candidates with subject matter experience who respond to Commission issued requests for proposals that are advertised on the Appalachian Regional Commission website (www.arc.gov)."
+    },
+    {
+      "id": "fed:req/appalachian-regional-commission/al-23-011-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "appalachian-regional-commission.al-23-011-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States and local public bodies."
+    },
+    {
+      "id": "fed:channel/appalachian-regional-commission/al-23-011-website",
+      "type": "Channel",
+      "identifier": "appalachian-regional-commission.al-23-011-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Candidates with subject matter expertise can respond to publicly advertised requests for proposals. Requests for proposals are located on the ARC website: www.arc.gov. The Commission reviews and prioritizes research projects to be completed each year.",
+      "endpointURL": "http://www.arc.gov",
+      "ownedBy": [
+        "fed:org/appalachian-regional-commission"
+      ]
+    },
+    {
+      "id": "fed:channel/appalachian-regional-commission/al-23-011-phone",
+      "type": "Channel",
+      "identifier": "appalachian-regional-commission.al-23-011-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-884-7668.",
+      "ownedBy": [
+        "fed:org/appalachian-regional-commission"
+      ]
+    }
+  ]
+}

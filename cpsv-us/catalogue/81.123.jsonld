@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-123",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-123",
+      "title": "National Nuclear Security Administration (NNSA) Minority Serving Institutions (MSI) Program",
+      "description": "The Minority Serving Institution Partnership Program's primary focus is to build a sustainable workforce pathway between Minority Serving Institutions (MSIs) and the DOE/NNSA’s sites/plants/laboratories in STEM disciplines, heightening awareness of the NNSA and its sites, plants and laboratories to MSIs with a common interest in STEM research fields.",
+      "assistanceListingNumber": "81.123",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-123-applicant-eligibility",
+        "fed:req/energy-department/al-81-123-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a017c13b4a794126997145b9ed2a480b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.123",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-123-website",
+        "fed:channel/energy-department/al-81-123-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-123-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-123-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Historically Black Colleges and Universities (HBCUs), Hispanic Serving Institutions (HSIs), Tribal Colleges and Universities (TCUs), Asian American and Native American Pacific Islander Serving Institutions (AANAPISIs), Community Colleges, and all other minority serving institutions."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-123-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-123-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The general public, scientists, researchers, student/trainee, graduate students, institutions of higher learning, NNSA, and other US government agencies will benefit. Elementary, Middle and high school students will also benefit due to the institutions of higher learning's programs supported by NNSA."
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-123-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-123-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Application forms and instructions are available upon request from the Office of Learning and Career Management, Leadership and Workforce Development Division (NA-MB-41); National Nuclear Administration (NNSA) U.S. Department of Energy, 1000 Independence Avenue, S.W., Washington, D.C. 20585; phone: (202) 586-2418.",
+      "endpointURL": "https://www.energy.gov/nnsa/nnsa-minority-serving-institution-partnership-program-msipp",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-123-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-123-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2025862418.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

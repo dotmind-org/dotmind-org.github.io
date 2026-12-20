@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-550",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-550",
+      "title": "Transitional Living for Homeless Youth",
+      "description": "The primary goal of the Transitional Living Program (TLP) and Maternity Group Homes (MGH) is to help runaway and homeless youth and/or pregnant or parenting runaway and homeless youth between the ages of 16 to under 22 establish sustainable living and well-being for themselves and, if applicable, their dependent child(ren).",
+      "assistanceListingNumber": "93.550",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-550-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/34-usc-11221"
+      ],
+      "source": [
+        "https://sam.gov/fal/64ca8d2fa635471eb797f074edd2a8c7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.550",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-550-website",
+        "fed:channel/administration-for-children-and-families/al-93-550-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-550-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-550-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public (state and local) and private nonprofit entities (including faith-based and community organizations) and coordinated networks of such entities, are eligible to apply unless they are part of the juvenile justice system. For profit organizations are not eligible. Private institutions of higher education must be non-profit entities. Priority will be given to public and non-profit private agencies that have experience in providing shelter and services to youth experiencing homelessness and their young families. Applications from individuals (including sole proprietorships) and foreign entities are not eligible. Faith-based and community organizations that meet the eligibility requirements are eligible to receive awards. States, localities, private entities, and coordinated networks of such entities are eligible to apply for a Transitional Living Program or Maternity Group Home award unless they are part of the law enforcement structure or the juvenile justice system. Federally recognized Indian organizations are also eligible to apply for awards as private, nonprofit agencies."
+    },
+    {
+      "id": "fed:law/34-usc-11221",
+      "type": "LegalResource",
+      "uscCitation": "34 U.S.C. 11221",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/34/11221"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-550-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-550-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.gov/fysb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-550-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-550-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 205-9560.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-near-eastern-affairs/al-19-600",
+      "type": "PublicService",
+      "identifier": "bureau-of-near-eastern-affairs.al-19-600",
+      "title": "Bureau of Near Eastern Affairs",
+      "description": "Support the foreign assistance goals and objectives of the Department of State, Bureau of Near Eastern Affairs (NEA), as delineated in the FY Bureau Strategic and Resource Plan. This program is for all grant awards for the entire fiscal year funded through State/NEA/AC.",
+      "assistanceListingNumber": "19.600",
+      "competentAuthority": [
+        "fed:org/bureau-of-near-eastern-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-near-eastern-affairs/al-19-600-applicant-eligibility",
+        "fed:req/bureau-of-near-eastern-affairs/al-19-600-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-110-161"
+      ],
+      "source": [
+        "https://sam.gov/fal/e601244c6e664d79bed0b80cb9868abc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.600",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-near-eastern-affairs/al-19-600-website"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-near-eastern-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-near-eastern-affairs",
+      "prefLabel": "Bureau of Near Eastern Affairs",
+      "title": "Bureau of Near Eastern Affairs",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-near-eastern-affairs/al-19-600-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-near-eastern-affairs.al-19-600-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "U.S. or foreign non-profit organizations; for-profit organizations; private institutions of higher education, public or state institutions of higher education; public international organizations; and small businesses with functional and regional experience. Each solicitation outlines who is eligible and what types of experience are needed to apply for funding."
+    },
+    {
+      "id": "fed:req/bureau-of-near-eastern-affairs/al-19-600-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-near-eastern-affairs.al-19-600-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "U.S. or foreign non-profit organizations; for-profit organizations; private institutions of higher education, public or state institutions of higher education; public international organizations; and small businesses with functional and regional experience. Each solicitation outlines who is eligible and what types of experience are needed to apply for funding. Any award made using State/NEA funds requires the full complement of standard federal forms and budget documents, CVs of main program staff, as dictated by the U.S. Department of State, Bureau of Administration, and relevant 2 CFR. See www.grants.gov for specific announcement."
+    },
+    {
+      "id": "fed:law/pl-110-161",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-161",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/161"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-near-eastern-affairs/al-19-600-website",
+      "type": "Channel",
+      "identifier": "bureau-of-near-eastern-affairs.al-19-600-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: NEA/AC solicits proposals via program announcements posted on www.grants.gov and on the websites of NEA/AC, and posts in the region. NEA Bureau programming implementers are selected through open competitions, directed, or limited solicitations. Occasionally, NEA/AC will issue sole source awards. NEA/AC also enters into a limited number of Interagency Acquisition Agreements with other U.S.G. Federal agencies. See www.grants.gov for specific announcement.",
+      "endpointURL": "http://www.state.gov/p/nea",
+      "ownedBy": [
+        "fed:org/bureau-of-near-eastern-affairs"
+      ]
+    }
+  ]
+}

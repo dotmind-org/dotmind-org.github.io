@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-054",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-054",
+      "title": "National Family Caregiver Support, Title VI, Part C, Grants To Indian Tribes And Native Hawaiians",
+      "description": "To assist Indian Tribal and Native Hawaiian Organizations in providing multifaceted systems of support services for: (1) Family caregivers; and (2) grandparents or older individuals who are relative caregivers. Services to be provided include: information to caregivers about available services; assistance to caregivers in gaining access to the services; individual counseling and caregiver training to assist the caregivers in making decisions and solving problems relating to their caregiving roles; respite care to enable caregivers to be temporarily relieved from their caregiving responsibilities; and supplemental services, on a limited basis, to complement the care provided by caregivers.",
+      "assistanceListingNumber": "93.054",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-054-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-106-501"
+      ],
+      "source": [
+        "https://sam.gov/fal/4b8ceef80e614c6291b18c6a35bf708a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.054",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-054-website",
+        "fed:channel/administration-for-community-living-acl/al-93-054-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-054-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-054-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Indian Tribal and Native Hawaiian Organizations with approved applications under Title VI, Parts A and B."
+    },
+    {
+      "id": "fed:law/pl-106-501",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-501",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/501"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-054-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-054-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acl.gov",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-054-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-054-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-795-7342.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

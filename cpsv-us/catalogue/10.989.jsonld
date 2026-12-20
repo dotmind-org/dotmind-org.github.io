@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-989",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-989",
+      "title": "On-Farm Stored Commodity Loss Program",
+      "description": "On -Farm Stored Commodity Loss Program (OFSCLP) assists producers of on-farm stored commodities recovering from losses due to storms and disasters that occurred in calendar years 2023 and 2024.",
+      "assistanceListingNumber": "10.989",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/individual",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-989-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/9d35056adda747a985d99e75bddb00f0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.989",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-989-website",
+        "fed:channel/farm-service-agency/al-10-989-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-989-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-989-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible for OFSCLP, in addition to completing the application, a producer must be a Citizen of the United States; Resident alien, which for purposes of OFSCLP means “lawful alien” as defined in 7 CFR part 1400; Partnership organized under State law consisting solely of citizens of the United States or resident aliens; Corporation, limited liability company, or other organizational structure organized under State law consisting solely of citizens of the United States or resident aliens; or Indian Tribe or Tribal organization, as defined in section 4(b) of the Indian Self Determination and Education Assistance Act (25 U.S.C. 5304). Applicants must also submit the following items within 1 year of the OFSCLP application deadline, for each applicable program year, to be eligible for payment: Form AD-2047, Customer Data Worksheet, for new customers or existing customers who need to update their customer profile; Form CCC-901, Member Information for Legal Entities, if applicable; Form CCC-902, Farm Operating Plan for an individual or legal entity as provided in 7 CFR part 1400; Form AD-1026, Highly Erodible Land Conservation (HELC) and Wetland Conservation (WC) Certification, for the OFSCLP applicant and applicable affiliates as provided in 7 CFR part 12; and Form FSA-510, Request for an Exception to the $125,000 Payment Limitation for Certain Programs, accompanied by a certification from a certified public accountant or attorney as to that person’s or legal entity's certification, for participants and members of legal entities to be eligible for the increased payment limitation of $250,000, if applicable."
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-989-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-989-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-989-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-989-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-690-2350.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

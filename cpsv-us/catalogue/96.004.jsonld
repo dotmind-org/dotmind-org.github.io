@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/social-security-administration/al-96-004",
+      "type": "PublicService",
+      "identifier": "social-security-administration.al-96-004",
+      "title": "Social Security Survivors Insurance",
+      "description": "Social Security helps survivors by providing income for the families of workers who die.",
+      "assistanceListingNumber": "96.004",
+      "competentAuthority": [
+        "fed:org/social-security-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/social-security-administration/al-96-004-applicant-eligibility",
+        "fed:req/social-security-administration/al-96-004-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-401-433"
+      ],
+      "source": [
+        "https://sam.gov/fal/ec5f2b2af1bb4b60951c69ec177bb1e7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=96.004",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/social-security-administration/al-96-004-website",
+        "fed:channel/social-security-administration/al-96-004-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/social-security-administration",
+      "type": "PublicOrganisation",
+      "identifier": "social-security-administration",
+      "prefLabel": "Social Security Administration",
+      "title": "Social Security Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "social-security-administration"
+    },
+    {
+      "id": "fed:req/social-security-administration/al-96-004-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "social-security-administration.al-96-004-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Survivor family members."
+    },
+    {
+      "id": "fed:req/social-security-administration/al-96-004-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "social-security-administration.al-96-004-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Widows, widowers, and surviving divorced spouses age 60 or over are entitled as long as the worker met the insurance requirements. Widows, widowers, and surviving divorced spouses also qualify at any age if they have entitled children of the worker under age 16 or disabled children in their care; unmarried children: under age 18, under age 19 and a full-time student in elementary or secondary school or age 18 or older and under a disability which began before age 22; and dependent parents age 62 and over. To claim benefits as disabled widows, widowers, or surviving divorced spouses, individuals ages 50-59 must show that they have a disability that started no later than 7 years after the insured died or 7 years after certain other events. \"Disability\" currently has the same meaning for these entitlements as it does for workers who claim disability insurance (see 96.001). As in worker disability claims, there is also a 5-month waiting period after the disability began before benefits begin and entitlement to Medicare after 24 months of entitlement to benefits. Children of the worker claiming benefits because of disability are also subject to the definition of disability used for workers and must show that they have been disabled since before they reached age 22. There is no waiting period for these benefits."
+    },
+    {
+      "id": "fed:law/42-usc-401-433",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 401-433",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/401"
+      ]
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-004-website",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-004-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Call toll free at 1 (800) 772-1213 or telephone or visit the local Social Security Office. Individuals meeting the eligibility requirements can file an application at the local SSA office. Once an individual provides the required evidence or proof, an SSA employee will process the application and award benefits. Benefits are paid monthly and for a month on the past. A benefit due for January is paid on February as long as the survivor individual was alive for the full month of January.",
+      "endpointURL": "http://www.socialsecurity.gov",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-004-phone",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-004-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 1-800-772-1213.",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    }
+  ]
+}

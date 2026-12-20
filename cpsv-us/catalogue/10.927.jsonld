@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-927",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-927",
+      "title": "Emergency Watershed Protection Program - Disaster Relief Appropriations Act",
+      "description": "The objective of the EWP Program is to assist sponsors, landowners, and operators in implementing emergency recovery measures for runoff retardation and erosion prevention to relieve imminent hazards to life and property created by a natural disaster that causes a sudden impairment of a watershed.",
+      "assistanceListingNumber": "10.927",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-927-applicant-eligibility",
+        "fed:req/natural-resources-conservation-service/al-10-927-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-2204",
+        "fed:law/33-usc-701b-1",
+        "fed:law/pl-104-127",
+        "fed:law/pl-113-2"
+      ],
+      "source": [
+        "https://sam.gov/fal/1157107b3ecf4deda7a6e8165902ba3f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.927",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-927-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-927-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For this appropriation, only applicants affected by Hurricane Sandy and only in those areas declared as a major disaster are eligible for assistance through the EWP program. Public and private landowners are eligible for assistance but must be represented by a project sponsor. Project sponsor means a State government or a State agency or a legal subdivision thereof, local unit of government, or any Native American tribe or tribal organization as defined in section 4 of the Indian Self-Determination and Education Assistance Act (25 U.S.C. 450b), with a legal interest in or responsibility for the values threatened by a watershed emergency; is capable of obtaining necessary land rights, and permits; and is capable of carrying out any operation and maintenance responsibilities that may be required. Sponsors are also responsible for furnishing the local cost share and for accomplishing the installation of work. Work can be done either through Federal or local contracts."
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-927-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-927-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Local communities benefit from EWP assistance to recover from impacts of a natural disaster."
+    },
+    {
+      "id": "fed:law/16-usc-2204",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2204",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2204"
+      ]
+    },
+    {
+      "id": "fed:law/33-usc-701b-1",
+      "type": "LegalResource",
+      "uscCitation": "33 U.S.C. 701b-1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/33/701b-1"
+      ]
+    },
+    {
+      "id": "fed:law/pl-104-127",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 104-127",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/104/public/127"
+      ]
+    },
+    {
+      "id": "fed:law/pl-113-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 113-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/113/public/2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-708",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-708",
+      "title": "Community Wood Energy and Wood Innovation Program",
+      "description": "Provide assistance to supplement the capital costs for: 1) Installing a wood energy system that utilizes wood and wood biomass (including residuals) as the primary fuels source. 2) Building an innovative wood products facility which can include the facility, equipment, and/or equipment systems. Projects that support the wood energy program may include: 1) Single facility central heating systems. 2) District heating systems that service several buildings. 3) Combined heat and electric systems where thermal is the primary energy output. Projects that support the wood innovations program may include: 1) Building components or systems that use large, panelized wood construction, including mass timber 2) Wood products derived from nanotechnology or other new technology processes 3) Other innovative wood products that use low-value, low-quality wood. Projects should support one or more criteria: 1) Latest technology boiler controls or control systems. 2) Carried out in a location where markets are needed for the low value, low quality wood. 3) Carried out in a location with limited access to natural gas pipelines; 4) Include the use of or retrofitting (or both) of existing sawmill facilities located in a location where the average annual unemployment rate exceeded the national average unemployment rate by more than 1 percent during the previous calendar year; or carried out in a location where the project would aid with forest restoration.",
+      "assistanceListingNumber": "10.708",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-708-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-8113"
+      ],
+      "source": [
+        "https://sam.gov/fal/324e3c72d4b947d18768bac345dd2255/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.708",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-708-website",
+        "fed:channel/forest-service/al-10-708-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-708-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-708-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. State Government (including the District of Columbia), U.S. Territory (or Possession) Government (including freely-associated states), Interstate Organization, Federally Recognized Indian/Native American/Alaska Native Tribal Government, Municipality or Township government (inclusive of cities, towns, boroughs (except in Alaska), and villages), County Government (inclusive of boroughs in Alaska, parishes and other governmental entities with geographic regional control and authority), Other Local Government Consortium, Regional Organization (Intrastate), or Other Local Government Combination, Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized), Other Special Disctrict Government, For-Profit Organization, Nonprofit Organization."
+    },
+    {
+      "id": "fed:law/7-usc-8113",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 8113",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/8113"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-708-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-708-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/science-technology/energy-forest-products/wood-innovation",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-708-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-708-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (804) 813-0207.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

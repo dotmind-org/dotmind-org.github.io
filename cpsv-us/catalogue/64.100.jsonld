@@ -1,0 +1,45 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-benefits-administration/al-64-100",
+      "type": "PublicService",
+      "identifier": "veterans-benefits-administration.al-64-100",
+      "title": "Automobiles and Adaptive Equipment for Certain Disabled Veterans and Members of the Armed Forces",
+      "description": "Provide financial assistance to certain disabled servicepersons and Veterans toward the purchase price of an automobile or other conveyance and an additional amount for adaptive equipment deemed necessary to insure the eligible person will be able to operate or make use of the automobile or other conveyance. Provide adaptive equipment only for certain other disabled Veterans.",
+      "assistanceListingNumber": "64.100",
+      "competentAuthority": [
+        "fed:org/veterans-benefits-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/veterans-benefits-administration/al-64-100-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/965956943f8c4ad39f5370a2542a79f9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.100",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/veterans-benefits-administration",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-benefits-administration",
+      "prefLabel": "Veterans Benefits Administration",
+      "title": "Veterans Benefits Administration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/veterans-benefits-administration/al-64-100-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-benefits-administration.al-64-100-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Veterans with honorable service and servicepersons on active duty having a service-connected disability due to loss or permanent loss of use (LOU) in one or both feet, one or both hands, or a permanent impairment of vision of in both eyes to a prescribed degree or a severe burn injury defined as disability caused by deep partial thickness or full thickness burns resulting in scar formation that causes contractures and limits motion of one or more extremities or the trunk and precludes effective operation of an automobile or amyotrophic lateral sclerosis (ALS). Eligibility for an automobile grant may be based on functional as well as organic LOU of an extremity or blindness. Eligibility based on burn injury only applies to claims filed on or after October 1, 2011. For adaptive equipment only, eligibility also exists if there is service-connected ankylosis of one or both knees or one or both hips (see 38 U.S.C. 3902(b)(2) for more information). Servicepersons on active duty also qualify under the same criteria as Veterans."
+    }
+  ]
+}

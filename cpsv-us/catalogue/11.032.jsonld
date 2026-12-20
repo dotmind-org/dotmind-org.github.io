@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-telecommunications-and-information-administration/al-11-032",
+      "type": "PublicService",
+      "identifier": "national-telecommunications-and-information-administration.al-11-032",
+      "title": "State Digital Equity Planning and Capacity Grant",
+      "description": "The State Digital Equity Planning and Capacity Grant Programs were established by Section 60304 of the Infrastructure Investment and Jobs Act of 2021, Public Law 117-58. In May 2025, the Administration announced the termination of the awards made under this assistant listing number due to lack of alignment with the Administration's priorities.",
+      "assistanceListingNumber": "11.032",
+      "competentAuthority": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-telecommunications-and-information-administration/al-11-032-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/17ab3b7ea7c24c0a94d4f7e8b02a8332/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.032",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-telecommunications-and-information-administration/al-11-032-website",
+        "fed:channel/national-telecommunications-and-information-administration/al-11-032-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-telecommunications-and-information-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-telecommunications-and-information-administration",
+      "prefLabel": "National Telecommunications and Information Administration",
+      "title": "National Telecommunications and Information Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-telecommunications-and-information-administration"
+    },
+    {
+      "id": "fed:req/national-telecommunications-and-information-administration/al-11-032-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-telecommunications-and-information-administration.al-11-032-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Each state of the United States, the District of Columbia, and Puerto Rico (collectively “States”) are eligible to apply for grants under this program. The governor or equivalent official of each State that wishes to be awarded a grant shall select an administering entity for that State to receive and administer the grant. Separately, territories or possessions of the United States that are not defined as States for purposes of this program, as well as Indian Tribes, Alaska Native entities, and Native Hawaiian organizations, are eligible to enter into contracts or cooperative agreements with NTIA to carry out the activities contemplated in this program."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/national-telecommunications-and-information-administration/al-11-032-website",
+      "type": "Channel",
+      "identifier": "national-telecommunications-and-information-administration.al-11-032-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ntia.gov",
+      "ownedBy": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-telecommunications-and-information-administration/al-11-032-phone",
+      "type": "Channel",
+      "identifier": "national-telecommunications-and-information-administration.al-11-032-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024822048.",
+      "ownedBy": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ]
+    }
+  ]
+}

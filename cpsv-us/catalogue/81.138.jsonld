@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-138",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-138",
+      "title": "State Heating Oil and Propane Program",
+      "description": "State Heating Oil and Propane Program (SHOPP) is a joint data collection effort between heating oil and propane consuming States across the United States and the U.S. Department of Energy/U.S. Energy Information Administration (EIA).",
+      "assistanceListingNumber": "81.138",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-138-applicant-eligibility",
+        "fed:req/energy-department/al-81-138-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/31-usc-6304"
+      ],
+      "source": [
+        "https://sam.gov/fal/75613557bc2743ecbc4827384feebcb1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.138",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-138-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-138-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "SHOPP is a joint data collection effort between States that consume heating oil and propane for residential heating purposes across the United States and the U.S. Department of Energy/Energy Information Administration (EIA)."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-138-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-138-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries are States and their agencies that have the resources to conduct the program, and whose residents consume heating oil and/or propane for residential purposes."
+    },
+    {
+      "id": "fed:law/31-usc-6304",
+      "type": "LegalResource",
+      "uscCitation": "31 U.S.C. 6304",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/31/6304"
+      ]
+    }
+  ]
+}

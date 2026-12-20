@@ -1,0 +1,102 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/mine-safety-and-health-administration/al-17-603",
+      "type": "PublicService",
+      "identifier": "mine-safety-and-health-administration.al-17-603",
+      "title": "Brookwood-Sago Grant",
+      "description": "To provide mine safety and health training and education programs for workers and mine operators, to better identify, avoid, and prevent unsafe working conditions in and around mines. To establish and implement education and training programs, or to develop training materials for employers and miners, concerning safety and health topics in mines, as determined appropriate by Mine Safety and Health Administration (MSHA).",
+      "assistanceListingNumber": "17.603",
+      "competentAuthority": [
+        "fed:org/mine-safety-and-health-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/mine-safety-and-health-administration/al-17-603-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/30-usc-965",
+        "fed:law/pl-109-236"
+      ],
+      "source": [
+        "https://sam.gov/fal/9eeaa0677e7b4d2e98cfa0bd335a8c86/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.603",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/mine-safety-and-health-administration/al-17-603-website",
+        "fed:channel/mine-safety-and-health-administration/al-17-603-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/mine-safety-and-health-administration",
+      "type": "PublicOrganisation",
+      "identifier": "mine-safety-and-health-administration",
+      "prefLabel": "Mine Safety and Health Administration",
+      "title": "Mine Safety and Health Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "mine-safety-and-health-administration"
+    },
+    {
+      "id": "fed:req/mine-safety-and-health-administration/al-17-603-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "mine-safety-and-health-administration.al-17-603-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any organization within the United States, nonprofit public and private organizations."
+    },
+    {
+      "id": "fed:law/30-usc-965",
+      "type": "LegalResource",
+      "uscCitation": "30 U.S.C. 965",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/30/965"
+      ]
+    },
+    {
+      "id": "fed:law/pl-109-236",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-236",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/236"
+      ]
+    },
+    {
+      "id": "fed:channel/mine-safety-and-health-administration/al-17-603-website",
+      "type": "Channel",
+      "identifier": "mine-safety-and-health-administration.al-17-603-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.msha.gov",
+      "ownedBy": [
+        "fed:org/mine-safety-and-health-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/mine-safety-and-health-administration/al-17-603-phone",
+      "type": "Channel",
+      "identifier": "mine-safety-and-health-administration.al-17-603-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (304) 860-8785.",
+      "ownedBy": [
+        "fed:org/mine-safety-and-health-administration"
+      ]
+    }
+  ]
+}

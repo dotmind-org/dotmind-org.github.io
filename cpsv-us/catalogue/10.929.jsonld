@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-929",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-929",
+      "title": "Water Bank Program",
+      "description": "To preserve and improve major wetlands as habitat for migratory waterfowl and other wildlife, conserve surface waters, reduce soil and wind erosion, contribute to flood control, improve water quality, improve subsurface moisture, and enhance the natural beauty of the landscape.",
+      "assistanceListingNumber": "10.929",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-929-applicant-eligibility",
+        "fed:req/natural-resources-conservation-service/al-10-929-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1301-1311"
+      ],
+      "source": [
+        "https://sam.gov/fal/b0f67ce4b2d4462784b29c77865e2d03/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.929",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-929-website",
+        "fed:channel/natural-resources-conservation-service/al-10-929-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-929-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-929-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must have land in Minnesota, North Dakota and South Dakota."
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-929-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-929-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Landowners and operators of specified types of wetlands in designated important migratory waterfowl nesting, breeding and feeding areas. Program is offered in Minnesota, North Dakota and South Dakota."
+    },
+    {
+      "id": "fed:law/16-usc-1301-1311",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1301-1311",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1301"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-929-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-929-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.nrcs.usda.gov/wps/portal/nrcs/detail/national/programs/financial",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-929-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-929-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-690-2191.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

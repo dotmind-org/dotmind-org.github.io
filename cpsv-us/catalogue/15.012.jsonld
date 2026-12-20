@@ -1,0 +1,59 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-012",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-012",
+      "title": "Outdoor Schools in National Parks",
+      "description": "The collaboration between the National Park Service and Outdoor Schools are highly effective in promoting field-science and stewardship through delivering on-site day use and residential environmental education programs. Outdoor Schools work closely with universities, K-12 schools, professional societies, and diverse research and educational groups on standards and delivery methods.",
+      "assistanceListingNumber": "15.012",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-012-applicant-eligibility",
+        "fed:req/national-park-service/al-15-012-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0d67f1cb18e54859bc6fa31ee77a8e48/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.012",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-012-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-012-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicant may be State and local agencies, public or private nonprofit institutions/organizations, Federally recognized Indian tribal governments, State colleges and universities, public and private colleges and universities."
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-012-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-012-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Educators will bring real-world, place-based science to students in accordance with state education standards."
+    }
+  ]
+}

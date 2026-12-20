@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-236",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-236",
+      "title": "Bioproduct Pilot Program",
+      "description": "This competitive program will support research activities related to studying the benefits of using materials derived from covered agricultural commodities in the production of construction and consumer products.",
+      "assistanceListingNumber": "10.236",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-236-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-7624"
+      ],
+      "source": [
+        "https://sam.gov/fal/bbc09ea355204d078b211297bf8745dc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.236",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-236-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-236-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Qualified institutions are bioproduct research facilities that meet all of the following criteria: (1) is funded, in part, by a State; (2) is located within a reasonable distance, not to exceed 3 miles, of the primary residence hall of an institution of higher education. An institution of higher education is defined in Section 1001(a) of the Higher Education Act of 1965 (20 U.S.C. 1001(a))). (3) provides students opportunities to engage in research activities; and (4) provides opportunities for an institution of higher education to collaborate with private enterprise."
+    },
+    {
+      "id": "fed:law/7-usc-7624",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 7624",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/7624"
+      ]
+    }
+  ]
+}

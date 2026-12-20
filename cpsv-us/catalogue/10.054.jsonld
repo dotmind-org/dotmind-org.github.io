@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-054",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-054",
+      "title": "Emergency Conservation Program",
+      "description": "The Emergency Conservation Program (ECP) helps farmers and ranchers recover from natural disasters by sharing the cost of emergency work. The program provides assistance to, repair farmland damaged by floods, hurricanes, tornadoes, wildfires, or other disasters, stop soil erosion due to a natural disaster event and improve water conservation during severe drought. Funding depends on availability.",
+      "assistanceListingNumber": "10.054",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-054-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-2201-2205"
+      ],
+      "source": [
+        "https://sam.gov/fal/05707263c4764d058eed785186749620/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.054",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-054-website",
+        "fed:channel/farm-service-agency/al-10-054-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-054-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-054-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any agricultural producer who as owner, landlord, tenant, or sharecropper on a farm or ranch, including associated groups, and bears a part of the cost of an approved conservation practice in a disaster area, is eligible to apply for cost-share conservation assistance. This program is also available in American Samoa, Guam, Commonwealth of the Northern Mariana Islands, Puerto Rico, and the Virgin Islands."
+    },
+    {
+      "id": "fed:law/16-usc-2201-2205",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2201-2205",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2201"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-054-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-054-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.ecfr.gov/current/title-7/part-701",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-054-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-054-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-0996.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

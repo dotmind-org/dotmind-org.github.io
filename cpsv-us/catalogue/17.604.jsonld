@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/mine-safety-and-health-administration/al-17-604",
+      "type": "PublicService",
+      "identifier": "mine-safety-and-health-administration.al-17-604",
+      "title": "Safety and Health Grants",
+      "description": "To provide mine safety and health training and education to miners, mine operators, and other individuals who may work at a mine; and to develop training and other programs (to include research and equipment development) to improve health and safety conditions at mines.",
+      "assistanceListingNumber": "17.604",
+      "competentAuthority": [
+        "fed:org/mine-safety-and-health-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/mine-safety-and-health-administration/al-17-604-applicant-eligibility",
+        "fed:req/mine-safety-and-health-administration/al-17-604-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a06639303c10464b97a7cb63e61d3e52/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.604",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/mine-safety-and-health-administration",
+      "type": "PublicOrganisation",
+      "identifier": "mine-safety-and-health-administration",
+      "prefLabel": "Mine Safety and Health Administration",
+      "title": "Mine Safety and Health Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "mine-safety-and-health-administration"
+    },
+    {
+      "id": "fed:req/mine-safety-and-health-administration/al-17-604-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "mine-safety-and-health-administration.al-17-604-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Grantees are selected by the agency. As a discretionary award MSHA has the authority to sole-source fund projects are granted by 30 U.S.C. § 962."
+    },
+    {
+      "id": "fed:req/mine-safety-and-health-administration/al-17-604-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "mine-safety-and-health-administration.al-17-604-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Cooperative agreement is limited to select applicants per the authority granted by 30 U.S.C. § 962."
+    }
+  ]
+}

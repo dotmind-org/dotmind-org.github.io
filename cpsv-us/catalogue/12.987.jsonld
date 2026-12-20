@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/acc-apg/al-12-987",
+      "type": "PublicService",
+      "identifier": "acc-apg.al-12-987",
+      "title": "Upper San Pedro Partnership Support",
+      "description": "To support execution of the Partnership’s long-range planning document Memorandum of Understanding (MOU) which was adopted by the Partnership Advisory Commission (PAC) on 14 November 2007 and amended 01 January 2024.",
+      "assistanceListingNumber": "12.987",
+      "competentAuthority": [
+        "fed:org/acc-apg"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/acc-apg/al-12-987-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5795abb28d0f447b8de182c79027800d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.987",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/acc-apg/al-12-987-website",
+        "fed:channel/acc-apg/al-12-987-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/acc-apg",
+      "type": "PublicOrganisation",
+      "identifier": "acc-apg",
+      "prefLabel": "ACC-APG",
+      "title": "ACC-APG",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/acc-apg/al-12-987-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "acc-apg.al-12-987-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Solicit and award cooperative agreement for implementing water conservation, reuse, or recharge projects in support of Endangered Species Act compliance in the SV subwatershed of the Upper San Pedro Basin. Projects may include design/construction of rainwater harvesting systems, stormwater recharge systems, installation of water conservation devices, and other measures to reduce groundwater usage or increase aquifer recharge in the SV subwatershed. Administer the Partnership’s Water Conservation Business Grant Program to include issuing grant funds to those businesses and institutions that are selected by the Partnership’s Retail Work Group to receive a water conservation business grant or to those businesses that provide labor and/or materials to implement grant projects."
+    },
+    {
+      "id": "fed:channel/acc-apg/al-12-987-website",
+      "type": "Channel",
+      "identifier": "acc-apg.al-12-987-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://uppersanpedropartnership.org/",
+      "ownedBy": [
+        "fed:org/acc-apg"
+      ]
+    },
+    {
+      "id": "fed:channel/acc-apg/al-12-987-phone",
+      "type": "Channel",
+      "identifier": "acc-apg.al-12-987-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 5205331464.",
+      "ownedBy": [
+        "fed:org/acc-apg"
+      ]
+    }
+  ]
+}

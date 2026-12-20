@@ -1,0 +1,47 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/general-services-administration/al-39-003",
+      "type": "PublicService",
+      "identifier": "general-services-administration.al-39-003",
+      "title": "Donation of Federal Surplus Personal Property",
+      "description": "To donate Federal personal property no longer required for Federal use to eligible non-federal entities in order to maximize the use of Federal property.",
+      "assistanceListingNumber": "39.003",
+      "competentAuthority": [
+        "fed:org/general-services-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/general-services-administration/al-39-003-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b48dccc993a74a9494e22ebcdcbc63ad/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=39.003",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/general-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "general-services-administration",
+      "prefLabel": "General Services Administration",
+      "title": "General Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "general-services-administration"
+    },
+    {
+      "id": "fed:req/general-services-administration/al-39-003-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "general-services-administration.al-39-003-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "(a)Applicants other than public airports need to have eligibility determined by their local State Agency for Surplus Property (SASP), established in each state, territory, and the District of Columbia. Public airports need to contact their local Federal Aviation Administration regional office. (b)State participation via the SASP is based upon the acceptance by the General Services Administration (GSA) of a State plan of operation as being in conformance with 40 U.S.C. 549. This State plan must establish a State agency which is responsible for the distribution of Federal surplus personal property to eligible recipients within the State on a fair and equitable basis. Eligible donee categories for the distribution of property through the State Agencies for Surplus Property are defined as: (1) Public agencies which include any (i) State or department, agency, or instrumentality thereof; (ii) political subdivision of the State, including any unit of local government or economic development district, or any department, agency or instrumentality thereof; (iii) instrumentality created by compact or other agreement between State or political subdivisions; (iv) multijurisdictional sub-State district established by or pursuant to State law; and (v) Indian tribe, band, group, pueblo, or community located on a State reservation. Eligibility for public agencies is determined by the State Agency for Surplus Property. (2) Nonprofit, tax-exempt activities such as schools, colleges, universities, libraries, historic light stations, schools for the mentally challenged or physically challenged, educational radio or TV stations, child care centers, museums, medical institutions, hospitals, clinics, health centers, drug abuse treatment centers, providers of assistance to the homeless, providers of assistance to the impoverished and programs for older individuals. (3) Service educational activities as determined by the Deputy Under Secretary of Defense (L/SCI). (4) Public airports. Eligibility is determined by the Federal Aviation Administration. (5) Veterans organizations recognized by the Secretary of Veterans Affairs under section 5902 of title 38. (6) certain 8(a) and VOSB organizations."
+    }
+  ]
+}

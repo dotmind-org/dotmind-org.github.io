@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-the-secretary/al-20-939",
+      "type": "PublicService",
+      "identifier": "office-of-the-secretary.al-20-939",
+      "title": "Safe Streets and Roads for All",
+      "description": "The SS4A program funds regional, local, and Tribal initiatives through grants to prevent roadway fatalities and serious injuries.",
+      "assistanceListingNumber": "20.939",
+      "competentAuthority": [
+        "fed:org/office-of-the-secretary"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-the-secretary/al-20-939-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/bc391167fd7a460ebfd8a1a4908e1646/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.939",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-the-secretary/al-20-939-website",
+        "fed:channel/office-of-the-secretary/al-20-939-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-the-secretary",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-the-secretary",
+      "prefLabel": "OFFICE OF THE SECRETARY",
+      "title": "OFFICE OF THE SECRETARY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-the-secretary/al-20-939-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-the-secretary.al-20-939-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible funding recipients include: Metropolitan Planning Organizations; political subdivisions of a State (e.g., city, county, town, state university, etc..); Federally recognized Tribal governments; and multijurisdictional groups of entities comprised of the above. Local governments are eligible funding recipients, but State-designated Indian Tribes are not eligible funding recipients."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-the-secretary/al-20-939-website",
+      "type": "Channel",
+      "identifier": "office-of-the-secretary.al-20-939-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.transportation.gov/grants/SS4A",
+      "ownedBy": [
+        "fed:org/office-of-the-secretary"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-the-secretary/al-20-939-phone",
+      "type": "Channel",
+      "identifier": "office-of-the-secretary.al-20-939-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023664114.",
+      "ownedBy": [
+        "fed:org/office-of-the-secretary"
+      ]
+    }
+  ]
+}

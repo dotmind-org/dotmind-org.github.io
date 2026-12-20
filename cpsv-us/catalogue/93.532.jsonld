@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/substance-abuse-and-mental-health-services-administration/al-93-532",
+      "type": "PublicService",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-532",
+      "title": "Center for Mental Health Services Projects of Regional and National Significance",
+      "description": "The Center for Mental Health Services (CMHS) projects for regional and national significance support states, tribes and communities through grants and cooperative agreements. CMHS supports prevention, treatment, and recovery for Americans with mental health conditions. CMHS aims to improve the health and wellbeing of individuals, families, and communities; and for all people to live fulfilling, independent, and productive lives. This is achieved through (1) knowledge development and application projects for prevention, treatment, and rehabilitation, and the conduct or support of evaluations of such projects; (2) training and technical assistance programs; (3) targeted capacity response programs; and (4) systems change grants including statewide family network grants and client-oriented and consumer run self-help activities, which may include technical assistance centers.",
+      "assistanceListingNumber": "93.532",
+      "competentAuthority": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/substance-abuse-and-mental-health-services-administration/al-93-532-applicant-eligibility",
+        "fed:req/substance-abuse-and-mental-health-services-administration/al-93-532-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0f1f41409e1a4ec18465aaf3f599863f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.532",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-532-website",
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-532-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/substance-abuse-and-mental-health-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "substance-abuse-and-mental-health-services-administration",
+      "prefLabel": "Substance Abuse and Mental Health Services Administration",
+      "title": "Substance Abuse and Mental Health Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "substance-abuse-and-mental-health-services-administration"
+    },
+    {
+      "id": "fed:req/substance-abuse-and-mental-health-services-administration/al-93-532-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-532-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Domestic private and public non-profit organizations, including faith-based organizations; Public organizations; States (including the District of Columbia, U.S. Territories, and Pacific Jurisdictions); Political sub-divisions of States; Consortia of political subdivisions of States; Public or private institutions of higher education; Indian tribes or tribal organizations (as defined in Section 5304 of Title 25); Federally recognized Tribal governments; Health facilities and hospitals; Programs operated in accordance with a contract or award with the Indian Health Service; State or local education agency; Tribal education agency"
+    },
+    {
+      "id": "fed:req/substance-abuse-and-mental-health-services-administration/al-93-532-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-532-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible Beneficiary types include Grant recipients, individuals served by the grant projects, and other non-profits."
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-532-website",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-532-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.samhsa.gov/",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-532-phone",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-532-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2402761418.",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    }
+  ]
+}

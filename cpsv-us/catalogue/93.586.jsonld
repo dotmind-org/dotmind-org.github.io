@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-586",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-586",
+      "title": "State Court Improvement Program",
+      "description": "This program provides funding to state and tribal courts to improve the quality of court processes and legal representation. The program provides courts flexibility to design assessments which identify barriers to timely and effective decision-making, highlight practices which are not fully successful, examine areas they find to be in need of correction or added attention, and then implement reforms which address specific needs. State courts are required to collaborate with the state child welfare agency and tribes in this work. The program also provides funding for tribal court recipients through discretionary awards.",
+      "assistanceListingNumber": "93.586",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-586-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-586-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/6b1956cd18864a53975cb122eb7d645f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.586",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-586-website",
+        "fed:channel/administration-for-children-and-families/al-93-586-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-586-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-586-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The highest state courts in each of the 50 states, the District of Columbia, Puerto Rico and the U.S. Virgin Islands are eligible to apply for funding. The term \"highest state court\" means the judicial tribunal which is the ultimate court of appeals in the state. Tribal courts of federally recognized Tribes may apply for awards."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-586-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-586-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Families and children who are served by state and tribal courts in proceedings related to foster care, guardianship and adoption."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-586-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-586-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acf.hhs.gov/cb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-586-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-586-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 401-9353.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

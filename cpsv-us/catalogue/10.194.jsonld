@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-194",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-194",
+      "title": "Commodity Credit Corporation (CCC) Funding to Alleviate Emergency Supply Chain Disruption in the Commodity Supplemental Food Program (CSFP)",
+      "description": "Commodity Credit Corporation (CCC) Funding to Alleviate Emergency Supply Chain Disruption in the Commodity Supplemental Food Program (CSFP) provides CSFP State agencies and Indian Tribal Organizations (ITOs) with funding to purchase of domestically grown and produced foods. These funds enable State agencies to alleviate supply chain challenges and national warehouse delays, which are impacting CSFP inventory levels and more broadly, the availability of a sufficient variety and quantity of food resources for participants.",
+      "assistanceListingNumber": "10.194",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-194-applicant-eligibility",
+        "fed:req/agricultural-marketing-service/al-10-194-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/fa1cde95925c44bcaede8f15d07338f5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.194",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/agricultural-marketing-service/al-10-194-website",
+        "fed:channel/agricultural-marketing-service/al-10-194-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-194-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-194-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State agency means the agency designated by the State to administer the Commodity Supplement Food Program (CSFP) at the State level; an Indian tribe or tribal organization recognized by the Department of the Interior that administers the program for a specified tribe or tribes; or, the appropriate area office of the Indian Health Service of the Department of Health and Human Services."
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-194-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-194-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Public or private non-profit organizations, such as food banks, food pantries, and soup kitchens, which provide food assistance to low-income persons."
+    },
+    {
+      "id": "fed:channel/agricultural-marketing-service/al-10-194-website",
+      "type": "Channel",
+      "identifier": "agricultural-marketing-service.al-10-194-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://fns.usda.gov/",
+      "ownedBy": [
+        "fed:org/agricultural-marketing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/agricultural-marketing-service/al-10-194-phone",
+      "type": "Channel",
+      "identifier": "agricultural-marketing-service.al-10-194-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7033052674.",
+      "ownedBy": [
+        "fed:org/agricultural-marketing-service"
+      ]
+    }
+  ]
+}

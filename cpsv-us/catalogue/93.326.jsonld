@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-326",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-326",
+      "title": "Strengthening Public Health through Surveillance, Epidemiologic Research, Disease Detection and Prevention",
+      "description": "CDC’s global health efforts are to assist Ministries of Health and other international partners to plan, effectively manage and conduct public health research in the intent of public health protection; achieve US Government program and international organization goals to improve health; including surveillance, intervention and prevention in global health programs that focus on leading causes of global health security, mortality, morbidity and disability including infectious diseases including bacterial, viral and parasitic diseases , non-communicable diseases, injury and violence, environmental health, generate and apply new knowledge to achieve public health goals and strengthen public health systems and capacity.",
+      "assistanceListingNumber": "93.326",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-326-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e94672af2dcb4e57b1024075d4921ea1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.326",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-326-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-326-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-326-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Dependent on the Notice of Funding Opportunity (NOFO), eligibility may range from open, competitive, limited or single eligibility in accordance with authorizing legislation. May include non-profit organizations who may be domestic, international or Ministries of Health. Domestic academic institutions, community organizations, universities"
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-326-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-326-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 4046397618.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

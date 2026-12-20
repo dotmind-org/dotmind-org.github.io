@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-ocean-energy-management/al-15-408",
+      "type": "PublicService",
+      "identifier": "bureau-of-ocean-energy-management.al-15-408",
+      "title": "Bureau of Ocean Energy Management Renewable Energy",
+      "description": "The Renewable Energy Program oversees the leasing of areas on the outer continental shelf for development of renewable energy facilities. The program not only supports decisions made within the Department of the Interior, but also provides coastal states and local governments with the information necessary to ensure that all stages of offshore renewable energy projects are conducted in a manner to protect both the human and natural environments. The Outer Continental Shelf Lands Act (OCSLA) Section 1345 authorizes the use of cooperative agreements with affected states to meet the requirements of OCSLA, including sharing information, joint utilization of available expertise, formation of joint monitoring arrangements to carry out applicable Federal and state laws, regulations, and stipulations relevant to outer continental shelf operations both onshore and offshore.",
+      "assistanceListingNumber": "15.408",
+      "competentAuthority": [
+        "fed:org/bureau-of-ocean-energy-management"
+      ],
+      "serviceKind": [
+        "usv:service-kind/information"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-ocean-energy-management/al-15-408-applicant-eligibility",
+        "fed:req/bureau-of-ocean-energy-management/al-15-408-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/802a1e0edcef4dcda7996fa3abc65e8e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.408",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-ocean-energy-management/al-15-408-website",
+        "fed:channel/bureau-of-ocean-energy-management/al-15-408-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-ocean-energy-management",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-ocean-energy-management",
+      "prefLabel": "BUREAU OF OCEAN ENERGY MANAGEMENT",
+      "title": "BUREAU OF OCEAN ENERGY MANAGEMENT",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "ocean-energy-management-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-ocean-energy-management/al-15-408-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-ocean-energy-management.al-15-408-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State agencies and public universities may apply. More than one institution may collaborate in the preparation of an application for assistance."
+    },
+    {
+      "id": "fed:req/bureau-of-ocean-energy-management/al-15-408-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-ocean-energy-management.al-15-408-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Research scientists, Federal, state and local decision makers, Native American Organizations, and the general public will ultimately benefit from the program."
+    },
+    {
+      "id": "fed:channel/bureau-of-ocean-energy-management/al-15-408-website",
+      "type": "Channel",
+      "identifier": "bureau-of-ocean-energy-management.al-15-408-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards apply to this program. Proposals must include a full statement of work, estimated budget, and resumes. Applicants shall post their applications as specified in the Notice of Funding Opportunity (NOFO). NOFOs will be posted on https://www.grants.gov/ Grants.gov. and enroll in a new database GrantSolutions https://home.grantsolutions.gov/home/. The standard SF-424 application forms required by OMB Circular A-102, 2 CFR Part 215.12, and the Department of the Interior Code of Federal Regulations at 43 CFR Part 12, Subparts C and F, or its revisions, must be used.",
+      "endpointURL": "http://www.boem.gov/",
+      "ownedBy": [
+        "fed:org/bureau-of-ocean-energy-management"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-ocean-energy-management/al-15-408-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-ocean-energy-management.al-15-408-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-787-1730.",
+      "ownedBy": [
+        "fed:org/bureau-of-ocean-energy-management"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-air-force/al-12-840",
+      "type": "PublicService",
+      "identifier": "dept-of-the-air-force.al-12-840",
+      "title": "Civil Air Patrol Program",
+      "description": "The purposes of the Civil Air Patrol are: to encourage and aid citizens of the United States in contributing their efforts, services, and resources in developing aviation and in maintaining air supremacy; to encourage and develop by example the voluntary contribution of private citizens to the public welfare; to provide aviation education and training especially to its senior and cadet members; to encourage and foster civil aviation in local communities; to provide an organization of private citizens with adequate facilities to assist in meeting local and national emergencies; and to assist the Department of the Air Force in fulfilling its noncombat programs and missions. See CAP site, https://www.gocivilairpatrol.com/ for more information.",
+      "assistanceListingNumber": "12.840",
+      "competentAuthority": [
+        "fed:org/dept-of-the-air-force"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-air-force/al-12-840-applicant-eligibility",
+        "fed:req/dept-of-the-air-force/al-12-840-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/396ed605d2234630a028329f5ffb8e8d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.840",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-air-force/al-12-840-website",
+        "fed:channel/dept-of-the-air-force/al-12-840-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-air-force",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-air-force",
+      "prefLabel": "DEPT OF THE AIR FORCE",
+      "title": "DEPT OF THE AIR FORCE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "air-force-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-air-force/al-12-840-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-air-force.al-12-840-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any awards under this program will be made on a noncompetitive basis to the Civil Air Patrol, a nonprofit corporation that is federally chartered under 10 U.S.C. 9491-9498."
+    },
+    {
+      "id": "fed:req/dept-of-the-air-force/al-12-840-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-air-force.al-12-840-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiary identified in statute"
+    },
+    {
+      "id": "fed:channel/dept-of-the-air-force/al-12-840-website",
+      "type": "Channel",
+      "identifier": "dept-of-the-air-force.al-12-840-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.gocivilairpatrol.com",
+      "ownedBy": [
+        "fed:org/dept-of-the-air-force"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-air-force/al-12-840-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-air-force.al-12-840-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 571-256-2427.",
+      "ownedBy": [
+        "fed:org/dept-of-the-air-force"
+      ]
+    }
+  ]
+}

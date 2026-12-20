@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/corporation-for-national-and-community-service/al-94-012",
+      "type": "PublicService",
+      "identifier": "corporation-for-national-and-community-service.al-94-012",
+      "title": "AmeriCorps September 11th National Day of Service and Remembrance Grants 94.012",
+      "description": "The purpose of the September 11th National Day of Service and Remembrance grant funding is to mobilize more Americans to engage in service activities that meet vital community needs and honor and pay tribute to those who lost their lives on September 11, 2001, their families, and those who rose in service as a result of that tragedy. The grantee also has the opportunity to enhance support for families of victims from a devastating loss.",
+      "assistanceListingNumber": "94.012",
+      "competentAuthority": [
+        "fed:org/corporation-for-national-and-community-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/corporation-for-national-and-community-service/al-94-012-applicant-eligibility",
+        "fed:req/corporation-for-national-and-community-service/al-94-012-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a824c1299cbb47839e45e91b59cfa0e1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=94.012",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/corporation-for-national-and-community-service/al-94-012-website",
+        "fed:channel/corporation-for-national-and-community-service/al-94-012-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/corporation-for-national-and-community-service",
+      "type": "PublicOrganisation",
+      "identifier": "corporation-for-national-and-community-service",
+      "prefLabel": "Corporation for National and Community Service",
+      "title": "Corporation for National and Community Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "corporation-for-national-and-community-service"
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-012-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-012-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "See program's Notice of Funding Opportunity."
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-012-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-012-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "See program's Notice of Funding Opportunity."
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-012-website",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-012-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://americorps.gov",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-012-phone",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-012-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-606-3836.",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    }
+  ]
+}

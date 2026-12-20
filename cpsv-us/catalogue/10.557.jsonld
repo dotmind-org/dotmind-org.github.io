@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-557",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-557",
+      "title": "WIC Special Supplemental Nutrition Program for Women, Infants, and Children",
+      "description": "To provide income-eligible pregnant, breastfeeding and postpartum women, infants, and children up to age five who are determined to be at nutritional risk with supplemental nutritious foods, nutrition education, and referrals to health and social services at no cost. WIC also promotes and supports breastfeeding as the feeding method of choice for infants, provides substance abuse education and promotes immunization and other aspects of healthy living. For Formula Grants, the Food and Nutrition Service (FNS) makes funds available to participating State health agencies and Indian Tribal Organizations (ITOs) that, in turn, distribute the funds to participating local agencies. State and local agencies use WIC funds to pay the costs of specified supplemental foods provided to WIC participants, and to pay for specified nutrition services and administration (NSA) costs, including the cost of nutrition assessments, blood tests for anemia, nutrition education, breastfeeding promotion and support, and health care referrals. For Project Grants, FNS makes funding available to carry out WIC outreach, innovation, and program modernization efforts to increase participation and redemption of benefits. Projects may focus on reducing disparities in program delivery, improving WIC service delivery, improving the WIC shopping experience, and increasing awareness of the Program’s benefits and services.",
+      "assistanceListingNumber": "10.557",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-557-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1786"
+      ],
+      "source": [
+        "https://sam.gov/fal/35e2e5193fee4ae7b2cb94ad3b51cd9f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.557",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-557-website",
+        "fed:channel/food-and-nutrition-service/al-10-557-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-557-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-557-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "A local agency is eligible to apply to deliver locally the services of the WIC Program, provided that: (1) it serves a population of low-income women, infants, and children at nutritional risk; and (2) it is a public or private nonprofit health or human service agency. All local agencies must apply through the responsible State, Indian Tribal Organization or U.S. Territory agency. Project grants may be available to a WIC State agency, businesses, small businesses, nonprofits having a 501(c)(3) status with the IRS, institutions of higher education and for profit organizations other than small businesses, public and State controlled institutions of higher education and private institutions of higher education. All applications must be submitted via the Grants.gov portal."
+    },
+    {
+      "id": "fed:law/42-usc-1786",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1786",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1786"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-557-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-557-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fns.usda.gov/wic",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-557-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-557-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7033052746.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

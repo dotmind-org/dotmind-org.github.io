@@ -1,0 +1,73 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-highway-traffic-safety-administration/al-20-606",
+      "type": "PublicService",
+      "identifier": "national-highway-traffic-safety-administration.al-20-606",
+      "title": "National Driver Register",
+      "description": "The NDR maintains the computerized database known as the Problem Driver Pointer System (PDPS) which contains information on individuals whose privilege to operate a motor vehicle has been revoked, suspended, canceled, or denied or who have been convicted of serious traffic-related offenses. The purpose of the NDR is to assist chief driver licensing officials of participating States in exchanging information about the motor vehicle driving records of individuals. NHTSA is authorized by statute to enter into an agreement with an organization that represents the interests of the states to provide services to States to manage, administer, and operate the NDR’s IT system and user assistance functions.",
+      "assistanceListingNumber": "20.606",
+      "competentAuthority": [
+        "fed:org/national-highway-traffic-safety-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-highway-traffic-safety-administration/al-20-606-applicant-eligibility",
+        "fed:req/national-highway-traffic-safety-administration/al-20-606-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/99467c1a72024ed095a79ce89bf6baac/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.606",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-highway-traffic-safety-administration/al-20-606-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-highway-traffic-safety-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-highway-traffic-safety-administration",
+      "prefLabel": "NATIONAL HIGHWAY TRAFFIC SAFETY ADMINISTRATION",
+      "title": "NATIONAL HIGHWAY TRAFFIC SAFETY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-highway-traffic-safety-administration"
+    },
+    {
+      "id": "fed:req/national-highway-traffic-safety-administration/al-20-606-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-highway-traffic-safety-administration.al-20-606-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Designations: an organization that represents the interests of the States."
+    },
+    {
+      "id": "fed:req/national-highway-traffic-safety-administration/al-20-606-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-highway-traffic-safety-administration.al-20-606-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The beneficiary eligibility is the same as the applicant eligibility."
+    },
+    {
+      "id": "fed:channel/national-highway-traffic-safety-administration/al-20-606-phone",
+      "type": "Channel",
+      "identifier": "national-highway-traffic-safety-administration.al-20-606-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023669557.",
+      "ownedBy": [
+        "fed:org/national-highway-traffic-safety-administration"
+      ]
+    }
+  ]
+}

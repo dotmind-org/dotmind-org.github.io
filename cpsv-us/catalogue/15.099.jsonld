@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/doi-departmental-offices/al-15-099",
+      "type": "PublicService",
+      "identifier": "doi-departmental-offices.al-15-099",
+      "title": "Abandoned Hardrock Mine Reclamation (AHMR/AML) Grants",
+      "description": "The U.S. Department of the Interior has been authorized to establish an Abandoned Hardrock Mine Reclamation (AHMR) Program under the Infrastructure Investment and Jobs Act (IIJA). This program is separate and not inclusive of the Office of Surface Mining Reclamation and Enforcement’s (OSMRE) Abandoned Mine Lands Program. Over the decades, extractive industry activities have left behind a number of underground and aboveground mines and features that pose physical safety hazards and have degraded the environment impacting local communities. The program provides project grants to assist States, U.S. Territories, and Federally Recognized Indian Tribal Governments with mitigating the physical safety and contaminant risks associated with hardrock, non-coal abandoned mine sites and features. The AHMR Program's outcomes include enhancing public safety and improving water, soil, and air quality by reducing or eliminating the physical safety of past hardrock mining activities on State, Tribal, and private lands.",
+      "assistanceListingNumber": "15.099",
+      "competentAuthority": [
+        "fed:org/doi-departmental-offices"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/doi-departmental-offices/al-15-099-applicant-eligibility",
+        "fed:req/doi-departmental-offices/al-15-099-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f1cc593934ab4681acd23320059f4d08/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.099",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/doi-departmental-offices/al-15-099-website",
+        "fed:channel/doi-departmental-offices/al-15-099-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/doi-departmental-offices",
+      "type": "PublicOrganisation",
+      "identifier": "doi-departmental-offices",
+      "prefLabel": "DEPARTMENTAL OFFICES",
+      "title": "DEPARTMENTAL OFFICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/doi-departmental-offices/al-15-099-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "doi-departmental-offices.al-15-099-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, U.S. Territories, and Federally Recognized Indian Tribal Governments with non-coal abandoned mine lands are eligible. Hardrock AML sites that are being addressed through other programs, including but not limited to the U.S. Environmental Protection Agency’s Superfund Program [e.g., removal actions and National Priorities List (NPL) sites], the U.S. Department of Energy Defense-Related Uranium Mines (DRUM) program, or sites already funded by the Office of Surface Mining and Reclamation’s (OMSRE) Abandoned Mine Lands program grants are not eligible for this grant."
+    },
+    {
+      "id": "fed:req/doi-departmental-offices/al-15-099-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "doi-departmental-offices.al-15-099-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The public will directly benefit from the activities conducted under this program. Benefits will include reclamation and remediation of sites to return lands to productive uses. Many of these sites are in rural areas with diminished economic opportunities for residents. Local contractors are engaged to restore lands to productive uses and to increase site safety in affected areas. This program also bolsters economic development in local communities impacted by job losses in the mining industry."
+    },
+    {
+      "id": "fed:channel/doi-departmental-offices/al-15-099-website",
+      "type": "Channel",
+      "identifier": "doi-departmental-offices.al-15-099-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The Directed Announcement will be made available for this listing as posted through GrantSolutions at www.grantsolutions.gov. 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards apply to this program. Submission of a complete technical proposal and project budget is mandatory by the due date identified in the funding opportunity. In addition, applicants must submit all applicable SF 424 application forms and documents referenced in the funding opportunity announcement.",
+      "endpointURL": "https://www.doi.gov/oepc/abandoned-hardrock-mine-reclamation-ahmr-program",
+      "ownedBy": [
+        "fed:org/doi-departmental-offices"
+      ]
+    },
+    {
+      "id": "fed:channel/doi-departmental-offices/al-15-099-phone",
+      "type": "Channel",
+      "identifier": "doi-departmental-offices.al-15-099-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 771-216-6799.",
+      "ownedBy": [
+        "fed:org/doi-departmental-offices"
+      ]
+    }
+  ]
+}

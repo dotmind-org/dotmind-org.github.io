@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/asst-secretary-for-housing-federal-housing-commissioner/al-14-195",
+      "type": "PublicService",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-195",
+      "title": "Project-Based Rental Assistance (PBRA)",
+      "description": "To provide rental assistance to very low income individuals and families enabling them to live in affordable decent, safe and sanitary housing.",
+      "assistanceListingNumber": "14.195",
+      "competentAuthority": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-195-applicant-eligibility",
+        "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-195-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/08fcd60d298b4c2980c73386659eacfe/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.195",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-195-website",
+        "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-195-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/asst-secretary-for-housing-federal-housing-commissioner",
+      "type": "PublicOrganisation",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner",
+      "prefLabel": "ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER",
+      "title": "ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-195-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-195-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "No funding is available to new applicants. Funding is currently available only for the owners of record of projects with an existing expiring project-based Section 8 contract. The project must meet minimum decent, safe, and sanitary standards."
+    },
+    {
+      "id": "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-195-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-195-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Families currently receiving assistance as long as their income does not exceed 80 percent of area median income adjusted for smaller or larger families."
+    },
+    {
+      "id": "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-195-website",
+      "type": "Channel",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-195-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://portal.hud.gov/hudportal/HUD?src=/program_offices/housing/mfh/mfhsec8",
+      "ownedBy": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ]
+    },
+    {
+      "id": "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-195-phone",
+      "type": "Channel",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-195-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024022651.",
+      "ownedBy": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-851",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-851",
+      "title": "Rural Telecommunications Loans",
+      "description": "This program provides loans for the construction, maintenance, improvement, and expansion of telecommunications services (telephone and broadband) in rural areas. In facilitating the construction of new and improved infrastructure, the program will fuel long-term rural economic development and opportunities in rural America.",
+      "assistanceListingNumber": "10.851",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-851-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-921-922-924-and-930-940"
+      ],
+      "source": [
+        "https://sam.gov/fal/f1e1a46e018e4bf0bac872669fb1c329/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.851",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-utilities-service/al-10-851-website",
+        "fed:channel/rural-utilities-service/al-10-851-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-851-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-851-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Telephone companies or cooperatives, nonprofit associations, limited dividend associations, mutual associations or public bodies including those located in the U.S. Territories and countries included in the Compact of Free Association Act of 1985, providing or proposing to provide telecommunications service to meet the needs of rural areas."
+    },
+    {
+      "id": "fed:law/7-usc-921-922-924-and-930-940",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 921, 922-924, and 930-940",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/921"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-851-website",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-851-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/telecommunications-infrastructure-loans-loan-guarantees",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-851-phone",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-851-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-9554.",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    }
+  ]
+}

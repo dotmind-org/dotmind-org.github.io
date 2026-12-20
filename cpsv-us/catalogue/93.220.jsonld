@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-220",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-220",
+      "title": "National Institutes of Health Intramural Loan Repayment Program",
+      "description": "To recruit and retain health professionals performing research in fields required by the NIH to carry out its mission by providing educational loan repayment for participants with substantial amounts of educational debt relative to income, who agree by written contract to engage in laboratory or clinical research as employees of the NIH for a minimum period of two years for AIDS or Clinical Research or three years for General Research.",
+      "assistanceListingNumber": "93.220",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-220-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-288-1",
+        "fed:law/pl-114-255"
+      ],
+      "source": [
+        "https://sam.gov/fal/a7ed124ec9d9487da8acfe61b982ec1c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.220",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-220-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-220-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants must: (1) Be a citizen, national, or permanent resident of the United States; (2) possess a M.D., Ph.D., D.O., D.D.S., D.M.D., D.V.M., D.P.M., A.D.N., B.S.N., or equivalent degree, or hold the position of Physician Assistant; (3) have qualified educational debt, which results from governmental or commercial loans obtained to support their undergraduate and/or graduate education, in excess of 20 percent of their annual NIH salary on the program eligibility date; (4) be appointed to the NIH Intramural Research Program under any temporary or permanent employment mechanism, so long as the employment has the potential to last the required minimum period; (5) not be under any existing service obligation to Federal, State, or other entities, until such obligation is discharged or unless it is deferred during the period of program service; (6) submit an application to participate in the Intramural Loan Repayment Program; and (7) sign and submit to the NIH Director, at the time of application submission, a contract agreeing to engage in research as an employee of the NIH for a minimum of 2 years (AIDS, Clinical) or 3 years (General)."
+    },
+    {
+      "id": "fed:law/42-usc-288-1",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 288-1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/288-1"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-255",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-255",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/255"
+      ]
+    }
+  ]
+}

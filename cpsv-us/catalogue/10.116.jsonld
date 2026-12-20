@@ -1,0 +1,85 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-116",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-116",
+      "title": "The Margin Protection Program",
+      "description": "MPP-Dairy offers a protection plan which provides payments to dairy operations when the difference between the all-milk price and the average feed cost falls below a certain, producer selected, dollar amount. Producers will be eligible for a basic level of margin protection for a small administrative fee, and be able to purchase greater coverage for a premium. The Secretary of Agriculture (Secretary) will use administrative fees collected to cover administrative costs incurred to carry out the margin protection program. Not renewed with Agriculture Improvement Act of 2018; see Dairy Margin Coverage (Assistance Listing 10.127).",
+      "assistanceListingNumber": "10.116",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/insurance"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-116-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-9051",
+        "fed:law/pl-113-79"
+      ],
+      "source": [
+        "https://sam.gov/fal/13edfcc5e38a414eb07be774c32e35cb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.116",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-116-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-116-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-116-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All dairy operations in the U.S. shall be eligible to participate in the MPP-Dairy program to receive margin protection payments. A dairy operation must produce milk from cows in the U.S. and must be commercially marketing milk produced at the time of enrollment and continue to market milk for the duration of the program. A dairy operation may participate in the MPP-Dairy program or the Livestock Gross Margin for Dairy (LGM-Dairy) but not both. LGM-Dairy is operated by the Risk Management Agency of the U.S. Department of Agriculture (USDA). However since the MPP-Dairy program is made available after potential applicants under MPP-Dairy have applied for coverage under LGM-Dairy, for the open enrollment period established for the 2014 and 2015 calendar year coverage only, a producer with coverage under LGM-Diary that would like to participate in the MPP-Dairy program must register to participate in the MPP-Dairy program during the open enrollment period established for calendar 2014 and 2015 and agree not to extend or obtain new LGM-Dairy coverage."
+    },
+    {
+      "id": "fed:law/7-usc-9051",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 9051",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/9051"
+      ]
+    },
+    {
+      "id": "fed:law/pl-113-79",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 113-79",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/113/public/79"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-116-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-116-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-1919.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-064",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-064",
+      "title": "Species Recovery Grant Program",
+      "description": "Species Recovery Grants are authorized under section 6 of the Endangered Species Act. Species Recovery Grants support management, research, monitoring, and/or outreach activities that have direct conservation benefits for listed species under the ESA. Recently delisted species, proposed, and candidate species are also eligible.",
+      "assistanceListingNumber": "11.064",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-064-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1535"
+      ],
+      "source": [
+        "https://sam.gov/fal/6f218302e5a5430aa30f215ca7b1ed53/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.064",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-064-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-064-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-064-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-064-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "1) For States: State agencies that have entered, or that enter within 30 days of the grant proposal deadline, into an agreement with NOAA Fisheries under section 6(c) of the ESA. (The terms \"state\" and \"state agency\" are used as defined in section 3 of the ESA.) 2) For Tribes: Federally-recognized tribes and organizations of federally-recognized tribes, such as the Alaska Eskimo Whaling Commission, that have delegated authority to represent a federally recognized tribe on matters relating to ESA listed, candidate, or proposed species"
+    },
+    {
+      "id": "fed:law/16-usc-1535",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1535",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1535"
+      ],
+      "description": "16 U.S. Code § 1535 - Cooperation with States"
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-064-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-064-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fisheries.noaa.gov/grant/species-recovery-grants-states",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-064-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-064-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3014278771.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

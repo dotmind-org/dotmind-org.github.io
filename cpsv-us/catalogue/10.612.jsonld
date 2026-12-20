@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-612",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-612",
+      "title": "USDA Local and Regional Food Aid Procurement Program",
+      "description": "Through the Local and Regional Food Aid Procurement (LRP) Program, FAS partners with private voluntary organizations, cooperatives, and the World Food Program to implement field-based projects that provide development assistance and emergency relief using locally procured commodities.",
+      "assistanceListingNumber": "10.612",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-612-applicant-eligibility",
+        "fed:req/foreign-agricultural-service/al-10-612-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1726c",
+        "fed:law/pl-110-246"
+      ],
+      "source": [
+        "https://sam.gov/fal/71016a3a6e934e4688fb3d2d830937ce/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.612",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/foreign-agricultural-service/al-10-612-website",
+        "fed:channel/foreign-agricultural-service/al-10-612-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-612-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-612-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "A private voluntary organization or cooperative; or an intergovernmental organization."
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-612-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-612-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The LRP Program focuses on developing countries in which the national government of the recipient country is fully committed to achieving the goals of the World Declaration on Education for All and is taking steps to improve the quality and availability of education."
+    },
+    {
+      "id": "fed:law/7-usc-1726c",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1726c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1726c"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-246",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-246",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/246"
+      ]
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-612-website",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-612-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fas.usda.gov/programs/local-and-regional-food-aid-procurement",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-612-phone",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-612-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-1008.",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    }
+  ]
+}

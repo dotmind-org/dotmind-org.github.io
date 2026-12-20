@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-490",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-490",
+      "title": "Centers of Excellence for Stormwater Control Infrastructure Technologies Grant Program",
+      "description": "To improve the effectiveness, cost efficiency, and protection of public safety and water quality. Pursuant to 33 U.S.C. 1302f(b), stormwater infrastructure technology, this assistance program provides grant funding to establish and maintain Centers of Excellence for Stormwater Infrastructure Technologies (CESITs), to be located in various regions throughout the United States. Funding Priority - Fiscal Year 2025: Funding will support projects that establish regional CESITs that will conduct research on new and emerging stormwater control infrastructure technologies and alternative funding approaches; provide technical assistance to State, Tribal, and local governments; and collaborate with regional institutions, among other eligible activities. Funding will also support one CESIT project to create and maintain a national electronic clearinghouse that contains information relating to new and emerging stormwater control infrastructure technologies.",
+      "assistanceListingNumber": "66.490",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-490-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-490-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/9d81067b6f5f4049ad5fe9cbdd3e2f6d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.490",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-490-website",
+        "fed:channel/environmental-protection-agency/al-66-490-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-490-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-490-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Nonprofit Organization, Other."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-490-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-490-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Communities and entities responsible for stormwater management, including planning, financing, operations, and maintenance."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-490-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-490-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/npdes/stormwater-centers-excellence-grant",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-490-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-490-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-250-8793.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

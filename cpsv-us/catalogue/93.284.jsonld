@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-284",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-284",
+      "title": "Injury Prevention Program for American Indians and Alaskan Natives Cooperative Agreements",
+      "description": "To improve the quality of the health of American Indians and Alaskan Natives by developing the capacity of tribes to address their injury problems.",
+      "assistanceListingNumber": "93.284",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/indian-health-service/al-93-284-applicant-eligibility",
+        "fed:req/indian-health-service/al-93-284-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1b85403ae8194e1582af17c901e1dd44/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.284",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/indian-health-service/al-93-284-website",
+        "fed:channel/indian-health-service/al-93-284-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-284-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-284-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally-recognized tribes, tribal organizations, non-profit organizations serving primarily American Indians and Alaska Natives, and urban Indian organizations may apply."
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-284-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-284-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals who are members of an eligible applicant tribe, band, or group or village and who may be regarded as within the scope of the Indian health and medical service program and who are regarded as an Indian by the community in which he lives as evidenced by such factors as tribal membership, enrollment, residence on tax exempt land, ownership or restricted property, active participation in tribal affairs or other relevant factors in keeping with general Bureau of Indian Affairs practices in the jurisdiction."
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-284-website",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-284-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ihs.gov/DGM",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-284-phone",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-284-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-443-5204.",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    }
+  ]
+}

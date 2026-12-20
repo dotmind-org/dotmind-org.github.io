@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/asst-secretary-for-housing-federal-housing-commissioner/al-14-155",
+      "type": "PublicService",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-155",
+      "title": "Mortgage Insurance for the Purchase or Refinancing of Existing Multifamily Housing Projects",
+      "description": "To provide mortgage insurance to HUD-approved lenders for the purchase or refinancing of existing multifamily housing projects, whether conventionally financed or subject to federally insured mortgages at the time of application for mortgage insurance. The program allows for the long term mortgages that can be financed with Ginnie Mae Mortgage-Backed Securities.",
+      "assistanceListingNumber": "14.155",
+      "competentAuthority": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-155-applicant-eligibility",
+        "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-155-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e9f6c3037b1e48e8b2ea134a38ba5e3c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.155",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-155-website",
+        "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-155-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/asst-secretary-for-housing-federal-housing-commissioner",
+      "type": "PublicOrganisation",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner",
+      "prefLabel": "ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER",
+      "title": "ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-155-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-155-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Both for profit and non-profit borrowers are eligible to apply."
+    },
+    {
+      "id": "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-155-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-155-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All persons are eligible to occupy such projects subject to normal occupancy restrictions."
+    },
+    {
+      "id": "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-155-website",
+      "type": "Channel",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-155-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hud.gov/program_offices/housing/mfh",
+      "ownedBy": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ]
+    },
+    {
+      "id": "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-155-phone",
+      "type": "Channel",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-155-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024022579.",
+      "ownedBy": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ]
+    }
+  ]
+}

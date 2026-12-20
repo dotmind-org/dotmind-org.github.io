@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-134",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-134",
+      "title": "Grants to Increase Organ Donation",
+      "description": "Living Organ Donation Reimbursement Program: The goal of this program is to provide reimbursement for qualified expenses to eligible living organ donors effectively and efficiently, in accordance with established program eligibility guidelines. Public Education for Living Organ Donation Reimbursement Program: The goal of this program is to increase access to financial support for potential living organ donors, particularly individuals from medically underserved communities.",
+      "assistanceListingNumber": "93.134",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-134-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-134-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-274f"
+      ],
+      "source": [
+        "https://sam.gov/fal/43f74ac8ff89468cb92d331a420b2a9c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.134",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-134-website",
+        "fed:channel/health-resources-and-services-administration/al-93-134-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-134-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-134-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Living Organ Donation Reimbursement Program and the Public Education for Living Organ Donation Reimbursement Program: Individuals are not eligible to apply. These types of domestic organizations may apply: Institutions of higher education Public institutions of higher education Private institutions of higher education Non-profit entities Non-profits having a 501(c)(3) IRS status Non-profits with an IRS status other than 501(c)(3) Private for-profit entities For-profit organizations Small businesses Public entities State governments, including the District of Columbia, domestic territories, and Freely Associated States County governments City or township governments Special district governments Independent school districts Tribes and tribal organizations Native American tribal governments Native American tribal organizations"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-134-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-134-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Program eligibility guidelines for the Living Organ Donation Reimbursement Program can be found here: https://www.federalregister.gov/documents/2020/09/22/2020-20805/reimbursement-of-travel-and-subsistence-expenses-toward-living-organ-donation-program-eligibility"
+    },
+    {
+      "id": "fed:law/42-usc-274f",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 274f",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/274f"
+      ],
+      "description": "The Living Organ Donation Reimbursement Program: Section 377 of the Public Health Service (PHS) Act, as amended (42 U.S.C. § 274f). Public Education for Living Organ Donation Reimbursement Program: Section 377(a) of the Public Health Service (PHS) Act, as amended (42 U.S.C. § 274f)"
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-134-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-134-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.organdonor.gov_and_www.hrsa.gov",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-134-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-134-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3014437578.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

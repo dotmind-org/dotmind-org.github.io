@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/justice-department/al-16-041",
+      "type": "PublicService",
+      "identifier": "justice-department.al-16-041",
+      "title": "National Ashanti Alert Network Training and Technical Assistance Program",
+      "description": "This program is specifically directed toward the development, implementation, and maintenance of the National Ashanti Alert Network as set forth in the Ashanti Alert Act, December 2018. Objective: The Ashanti Alert Act specifically requires the Department of Justice to institute a national alert system for missing persons and report the progress to Congress on an annual basis. This reporting includes how the system has been implemented, statistics from all the participating states, and the effectiveness of the ability to share this information. Objective: Institute a national alert system for missing persons. Performance Measure 1: Number of states that have agreed to be part of the pilot program; Performance Measure 2: Number of resources developed for use by states with regard to missing and endangered persons; and, Performance Measure 3: Number of reported missing and endangered alerts submitted by the state programs.",
+      "assistanceListingNumber": "16.041",
+      "competentAuthority": [
+        "fed:org/justice-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/justice-department/al-16-041-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-260"
+      ],
+      "source": [
+        "https://sam.gov/fal/3096258b95044110a0aef6954d8081e1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.041",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/justice-department/al-16-041-website",
+        "fed:channel/justice-department/al-16-041-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/justice-department",
+      "type": "PublicOrganisation",
+      "identifier": "justice-department",
+      "prefLabel": "Department of Justice",
+      "title": "Department of Justice",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "justice-department"
+    },
+    {
+      "id": "fed:req/justice-department/al-16-041-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "justice-department.al-16-041-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "• Native American tribal organizations (other than Federally recognized tribal governments) • Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education • Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education • Private institutions of higher education • Public and State controlled institutions of higher education • For profit organizations other than small businesses • Other Other: Applicants must possess experience in providing training and technical assistance on a national level to state, local, and tribal law enforcement officials, intelligence analysts, prosecutors, judges, staff who work in fusion centers, and other criminal justice entities who work with missing person programs. In addition, applicants are required to have the capacity to deliver training and technical assistance nationally to include remote locations and underserved communities throughout the United States and its territories, as needed"
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:channel/justice-department/al-16-041-website",
+      "type": "Channel",
+      "identifier": "justice-department.al-16-041-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: See the current fiscal year’s solicitation available at the Office of Justice Programs web site at https://www.ojp.gov/funding/explore/current-funding-opportunities and https://www.ojp.gov/funding/financialguidedoj/ii-preaward-requirements for additional information.",
+      "endpointURL": "https://bja.ojp.gov/program/ashanti-alert/overview",
+      "ownedBy": [
+        "fed:org/justice-department"
+      ]
+    },
+    {
+      "id": "fed:channel/justice-department/al-16-041-phone",
+      "type": "Channel",
+      "identifier": "justice-department.al-16-041-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-616-6500.",
+      "ownedBy": [
+        "fed:org/justice-department"
+      ]
+    }
+  ]
+}

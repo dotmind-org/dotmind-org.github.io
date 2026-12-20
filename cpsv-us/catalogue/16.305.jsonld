@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-bureau-of-investigation/al-16-305",
+      "type": "PublicService",
+      "identifier": "federal-bureau-of-investigation.al-16-305",
+      "title": "Law Enforcement Assistance Uniform Crime Reports",
+      "description": "To furnish data which will assist heads of law enforcement agencies in administration and operation of their departments. Further, to make information/data available to judges, penologists, sociologists, legislators, media, students, and others interested in crime and its social aspects.",
+      "assistanceListingNumber": "16.305",
+      "competentAuthority": [
+        "fed:org/federal-bureau-of-investigation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/information"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/federal-bureau-of-investigation/al-16-305-applicant-eligibility",
+        "fed:req/federal-bureau-of-investigation/al-16-305-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3baa1235f9825f3bf97a39b8a0fa0d66/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.305",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-bureau-of-investigation/al-16-305-website",
+        "fed:channel/federal-bureau-of-investigation/al-16-305-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-bureau-of-investigation",
+      "type": "PublicOrganisation",
+      "identifier": "federal-bureau-of-investigation",
+      "prefLabel": "Federal Bureau of Investigation",
+      "title": "Federal Bureau of Investigation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-bureau-of-investigation"
+    },
+    {
+      "id": "fed:req/federal-bureau-of-investigation/al-16-305-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-bureau-of-investigation.al-16-305-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All participating law enforcement agencies including State and local governments are furnished copies of the annual publication and preliminary annual and semiannual reports. Limited annual copies of statistics on Hate Crime and Law Enforcement Officers Killed and Assaulted, along with preliminary annual and semiannual reports are available to any interested individual who sends a request to the: Communications Unit, Criminal Justice Information Services Division, Federal Bureau of Investigation, Module D-3, 1000 Custer Hollow Road, Clarksburg, WV 26306-0154. The annual publication is available to the general public for purchase from the Superintendent of Documents, U.S. Government Printing Office, 710 North Capitol Street NW., Washington, DC 20401."
+    },
+    {
+      "id": "fed:req/federal-bureau-of-investigation/al-16-305-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-bureau-of-investigation.al-16-305-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All participating State and local law enforcement agencies are furnished copies of the annual publication and preliminary annual and semiannual reports. Limited copies of preliminary annual and semiannual reports are available to any interested individual who sends a request to the: Communications Unit, Criminal Justice Information Services Division, Federal Bureau of Investigation, Module D-3, 1000 Custer Hollow Road, Clarksburg, WV 26306-0154. The annual publication is available for sale from the Superintendent of Documents, U.S. Government Printing Office, 710 North Capitol Street, NW., Washington DC 20401."
+    },
+    {
+      "id": "fed:channel/federal-bureau-of-investigation/al-16-305-website",
+      "type": "Channel",
+      "identifier": "federal-bureau-of-investigation.al-16-305-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Inquiries may be sent to the Communications Unit, Criminal Justice Information Services Division, Federal Bureau of Investigation, Module D-3, 1000 Custer Hollow Road, Clarksburg, WV 26306-0154.",
+      "endpointURL": "http://www.fbi.gov",
+      "ownedBy": [
+        "fed:org/federal-bureau-of-investigation"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-bureau-of-investigation/al-16-305-phone",
+      "type": "Channel",
+      "identifier": "federal-bureau-of-investigation.al-16-305-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023240495.",
+      "ownedBy": [
+        "fed:org/federal-bureau-of-investigation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-611",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-611",
+      "title": "Wildlife Restoration and Basic Hunter Education and Safety",
+      "description": "The Pittman-Robertson Wildlife Restoration Act provides grants to State, Commonwealth, and territorial fish and wildlife agencies for projects to restore, conserve, manage, and enhance wild birds and mammals and their habitat. Projects also include providing public use and access to wildlife resources; hunter education and safety; the development and management of shooting ranges, and the promotion of hunting and recreational shooting.",
+      "assistanceListingNumber": "15.611",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-611-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-611-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0a2afa7c4c3846498391c6cef0d7168f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.611",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-611-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-611-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-611-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-611-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State governments, U.S. Territories, and Commonwealths Participation is limited to State, Territory, or Commonwealth agencies (excluding the District of Columbia) with lead management responsibility for fish and wildlife resources in the United States of America. These entities must pass laws (assent legislation) for the conservation of fish and wildlife. The law(s) must require that revenue from hunting and fishing licenses be only used for the administration of the fish and wildlife agency."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-611-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-611-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State governments, U.S. Territories, and Commonwealths"
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-611-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-611-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fws.gov/program/wildlife-restoration",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-611-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-611-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 862-5761.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

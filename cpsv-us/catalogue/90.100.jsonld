@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/denali-commission/al-90-100",
+      "type": "PublicService",
+      "identifier": "denali-commission.al-90-100",
+      "title": "Denali Commission Program",
+      "description": "The Denali Commission is a Federal agency designed to provide funding and partner coordination for critical utilities and infrastructure projects throughout Alaska, particularly in distressed communities.",
+      "assistanceListingNumber": "90.100",
+      "competentAuthority": [
+        "fed:org/denali-commission"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/denali-commission/al-90-100-applicant-eligibility",
+        "fed:req/denali-commission/al-90-100-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-3121"
+      ],
+      "source": [
+        "https://sam.gov/fal/087cd26cc281427c8f0195fdf43f26f0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=90.100",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/denali-commission/al-90-100-website",
+        "fed:channel/denali-commission/al-90-100-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/denali-commission",
+      "type": "PublicOrganisation",
+      "identifier": "denali-commission",
+      "prefLabel": "Denali Commission",
+      "title": "Denali Commission",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "denali-commission"
+    },
+    {
+      "id": "fed:req/denali-commission/al-90-100-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "denali-commission.al-90-100-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Awards are available to State and local governments, private, public, profit, nonprofit organizations and institutions."
+    },
+    {
+      "id": "fed:req/denali-commission/al-90-100-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "denali-commission.al-90-100-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public, particularly distressed communities."
+    },
+    {
+      "id": "fed:law/42-usc-3121",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 3121",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/3121"
+      ]
+    },
+    {
+      "id": "fed:channel/denali-commission/al-90-100-website",
+      "type": "Channel",
+      "identifier": "denali-commission.al-90-100-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.denali.gov",
+      "ownedBy": [
+        "fed:org/denali-commission"
+      ]
+    },
+    {
+      "id": "fed:channel/denali-commission/al-90-100-phone",
+      "type": "Channel",
+      "identifier": "denali-commission.al-90-100-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 9072713036.",
+      "ownedBy": [
+        "fed:org/denali-commission"
+      ]
+    }
+  ]
+}

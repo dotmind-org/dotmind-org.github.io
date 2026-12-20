@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-052",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-052",
+      "title": "Native American Outreach",
+      "description": "To fund economic development projects that will provide small business opportunities and empower American Indians, Alaska Natives and Native Hawaiian entrepreneurs located in disadvantaged and under-served Native American communities nationwide.",
+      "assistanceListingNumber": "59.052",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-052-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-052-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-108-447"
+      ],
+      "source": [
+        "https://sam.gov/fal/12a039ae97594c3484e19ef85fd83517/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.052",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-052-website",
+        "fed:channel/small-business-administration/al-59-052-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-052-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-052-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Organizations must have experience in effectively training, counseling, developing and measuring small business development in Indian Country, Alaska and Hawaii."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-052-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-052-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Native American entrepreneurs who are starting their own business or expanding their existing business."
+    },
+    {
+      "id": "fed:law/pl-108-447",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 108-447",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/108/public/447"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-052-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-052-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.sba.gov/naa",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-052-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-052-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-205-6411.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-575",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-575",
+      "title": "Farm to School Grant Program",
+      "description": "The Farm to School program exists in order to assist eligible entities, through grants and technical assistance, in implementing farm to school programs that improve access to local foods in the USDA Food and Nutrition Service (FNS) Child Nutrition Programs. The program objectives for the implementation and State agency track grants include improve access to local foods in eligible Child Nutrition Program sites through comprehensive farm to school programming that includes local sourcing and agricultural education efforts. Objectives for the turnkey track grants include: development of an action plan to facilitate launching or scaling farm to school activities; plan, implement, and evaluate a food production operation (e.g., school garden) that produces food for Child Nutrition operator activities; plan, implement, and evaluate the integration of farm to school topics into Child Nutrition program sites' curriculum.",
+      "assistanceListingNumber": "10.575",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-575-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-113"
+      ],
+      "source": [
+        "https://sam.gov/fal/6a3fc2d1412844f99af707d4e31691fc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.575",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-575-website",
+        "fed:channel/food-and-nutrition-service/al-10-575-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-575-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-575-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State Agencies, local agencies, Indian Tribal Organizations, small- and medium-sized agricultural/groups of agricultural producers, schools/school districts, Institutions participating in the Child and Adult Care Food Program (CACFP) and/or Summer Food Service Program (SFSP), and non-profit entities (excluding institutions of higher education and hospitals) may apply for the Farm to School Grant."
+    },
+    {
+      "id": "fed:law/pl-111-113",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-113",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/113"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-575-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-575-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fns.usda.gov/f2s/farm-to-school",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-575-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-575-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7033050404.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

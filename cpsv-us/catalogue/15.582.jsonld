@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-582",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-582",
+      "title": "Dry-Redwater Rural Water Project Feasibility Study",
+      "description": "Dry-Redwater Rural Water Authority (DRWA) is working to identify a feasible rural water project within the bounds of the Dry-Redwater Service Area that provides clean, safe drinking water. DRWA is the point of contact for the technical components of the project, including design, hydraulic modeling, and cost estimating.",
+      "assistanceListingNumber": "15.582",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-582-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-582-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-260"
+      ],
+      "source": [
+        "https://sam.gov/fal/e5638805bf1e4080bc37e36ac038afab/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.582",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-582-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-582-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Dry-Redwater Rural Water Authority. In accordance with P.L. 116-260, Section 1110(e)(3) Cooperative Agreement, If the Secretary determines that the study under paragraph (2) does not comply with the reclamation feasibility standards, the Secretary may enter into a cooperative agreement with the Dry-Redwater Regional Water Authority to complete the additional work to ensure that the study complies with the reclamation feasibility standards."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-582-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-582-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: State, Local, Other public institution/organization, Public nonprofit institution/organization, Individual/Family, Anyone/general public."
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    }
+  ]
+}

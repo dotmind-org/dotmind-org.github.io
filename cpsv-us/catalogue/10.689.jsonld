@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-689",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-689",
+      "title": "Community Forest and Open Space Conservation Program (CFP)",
+      "description": "The Community Forest Program (CFP) is a competitive grant program that provides financial assistance to tribal entities, local governments, and qualified conservation non-profit organizations to acquire and establish community forests that provide community benefits. Community forest benefits are specified in the authorizing statute (16 U.S.C. 2103(d)) and Final Rule (36 CFR Part 230), including: economic benefits from sustainable forest management and tourism; environmental benefits from natural resource conservation such as storm water management, clean air and water, and wildlife habitat; forest-based educational programs, model forest stewardship activities; and recreational opportunities. Public access to the community forests is required and intended to enhance public health and well-being. In addition, the program authorizes allocation of a limited amount of appropriated funds to State Foresters and equivalent Indian tribe officials for technical assistance to implement community forest projects.",
+      "assistanceListingNumber": "10.689",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-689-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-2103d"
+      ],
+      "source": [
+        "https://sam.gov/fal/b6e803d54950439a960e2ec74df2d156/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.689",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-689-website",
+        "fed:channel/forest-service/al-10-689-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-689-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-689-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Project grants are awarded to Federally Recognized Indian Tribes (including Alaska Native Corporations), local governmental entities, or qualified nonprofit organizations (as defined in 16 U.S.C. 2103(d)) that are qualified to acquire and manage land. Individuals are not eligible to receive funds through this program."
+    },
+    {
+      "id": "fed:law/16-usc-2103d",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2103d",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2103d"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-689-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-689-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/managing-land/private-land/community-forest/program",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-689-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-689-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 612-258-0020.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

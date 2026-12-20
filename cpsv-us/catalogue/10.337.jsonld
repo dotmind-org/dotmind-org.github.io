@@ -1,0 +1,85 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-337",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-337",
+      "title": "DoD Virtual Lab School",
+      "description": "NIFA/USDA requests applications for the Virtual Lab School (aka Virtual Laboratory School) (VLS) program to provide all maintenance and support necessary to maintain the Virtual Lab School, a virtual learning platform which houses all statutorily mandated training for Department of Defense (DoD) child development program staff.",
+      "assistanceListingNumber": "10.337",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-337-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/31-usc-1535",
+        "fed:law/7-usc-3318"
+      ],
+      "source": [
+        "https://sam.gov/fal/bd4fc2d714ea4e4db42e99e71e0569ec/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.337",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-337-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-337-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-337-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State agricultural experiment stations, State cooperative extension services, all colleges and universities, other research and extension institutions and organizations, Federal agencies, private organizations or corporations, and individuals to facilitate or expand promising breakthroughs in areas of the food and agricultural sciences of importance to the United States. Applicants for the DoD Virtual Lab School grant must meet all the requirements discussed in the NOFO. Failure to meet the eligibility criteria by the application deadline may result in exclusion from consideration or, preclude NIFA from making an award."
+    },
+    {
+      "id": "fed:law/31-usc-1535",
+      "type": "LegalResource",
+      "uscCitation": "31 U.S.C. 1535",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/31/1535"
+      ]
+    },
+    {
+      "id": "fed:law/7-usc-3318",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3318",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3318"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-337-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-337-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 8164126165.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

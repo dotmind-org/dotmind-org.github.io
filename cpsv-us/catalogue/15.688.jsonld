@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-688",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-688",
+      "title": "Great Lakes Fish and Wildlife Restoration Act",
+      "description": "To provide assistance to States, Indian Tribes, and other interested entities to encourage cooperative conservation, restoration, research, and management of the fish and wildlife resources and their habitats in the Great Lakes Basin.",
+      "assistanceListingNumber": "15.688",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-688-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-688-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/cdf1ca5d6e334349bbd00302dadcbf1a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.688",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-688-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-688-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-688-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-688-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Anyone/general public with eligible research, restoration, and Regional Project proposals for the restoration of the Great Lakes Basin fish and wildlife resources, as described in the program’s Notices of Funding Opportunity on Grants.gov."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-688-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-688-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Unrestricted by Entity Type, Unrestricted by Individual Type."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-688-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-688-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fws.gov/service/great-lakes-fish-and-wildlife-restoration-act-grant-program",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-688-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-688-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 612-713-5168.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

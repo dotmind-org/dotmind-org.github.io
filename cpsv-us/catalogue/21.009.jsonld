@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/internal-revenue-service/al-21-009",
+      "type": "PublicService",
+      "identifier": "internal-revenue-service.al-21-009",
+      "title": "Volunteer Income Tax Assistance (VITA) Matching Grant Program",
+      "description": "The VITA grant is a matching grant offered to support free tax return preparation through the IRS Volunteer Income Tax Assistance (VITA) program. Eligible organizations must serve low to moderate income individuals (defined by the earned income tax credit (EITC) threshold), persons with disabilities, persons with limited English proficiency, Native Americans, individuals living in rural areas, members of the Armed Forces and their spouses, and the elderly. Eligible organizations must meet specific goals through their VITA program which include increasing their capacity to file returns electronically, heightening quality control, enhancing training of volunteers, and significantly improving the accuracy rate of returns prepared by VITA sites.",
+      "assistanceListingNumber": "21.009",
+      "competentAuthority": [
+        "fed:org/internal-revenue-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/internal-revenue-service/al-21-009-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-25"
+      ],
+      "source": [
+        "https://sam.gov/fal/395f04c4592b4b6db7c31d3661985280/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=21.009",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/internal-revenue-service/al-21-009-website",
+        "fed:channel/internal-revenue-service/al-21-009-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/internal-revenue-service",
+      "type": "PublicOrganisation",
+      "identifier": "internal-revenue-service",
+      "prefLabel": "INTERNAL REVENUE SERVICE",
+      "title": "INTERNAL REVENUE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "internal-revenue-service"
+    },
+    {
+      "id": "fed:req/internal-revenue-service/al-21-009-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "internal-revenue-service.al-21-009-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicant organizations must provide proof of tax-exempt status and must meet the matching funds requirement. Applicant organizations must be compliant with federal tax obligations. Applicants must be a current partner with the Internal Revenue Service operating a Volunteer Income Tax Assistance program with the Taxpayer Services SPEC organization. Individuals are not eligible to apply."
+    },
+    {
+      "id": "fed:law/pl-116-25",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-25",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/25"
+      ]
+    },
+    {
+      "id": "fed:channel/internal-revenue-service/al-21-009-website",
+      "type": "Channel",
+      "identifier": "internal-revenue-service.al-21-009-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.irs.gov/Individuals/IRS-VITA-Grant-Program",
+      "ownedBy": [
+        "fed:org/internal-revenue-service"
+      ]
+    },
+    {
+      "id": "fed:channel/internal-revenue-service/al-21-009-phone",
+      "type": "Channel",
+      "identifier": "internal-revenue-service.al-21-009-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 470-639-2935.",
+      "ownedBy": [
+        "fed:org/internal-revenue-service"
+      ]
+    }
+  ]
+}

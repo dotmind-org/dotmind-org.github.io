@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-630",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-630",
+      "title": "Developmental Disabilities Basic Support and Advocacy Grants",
+      "description": "Developmental Disabilities Basic Support and Advocacy Grants: To enable individuals with developmental disabilities to become independent, productive, integrated and included into their communities. Funding under these programs is to assist States in the development of a plan for a comprehensive and coordinated system of services and other activities to enhance the lives of individuals with developmental disabilities and their families to their maximum potential, and to support a system which protects the legal and human rights of individuals with developmental disabilities.",
+      "assistanceListingNumber": "93.630",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-630-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-15021-15045",
+        "fed:law/pl-106-402"
+      ],
+      "source": [
+        "https://sam.gov/fal/12985733285d4aba974a07d7d3c064e2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.630",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-630-website",
+        "fed:channel/administration-for-community-living-acl/al-93-630-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-630-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-630-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State grant agencies are the designated State agencies of the respective States, the District of Columbia, Puerto Rico, Virgin Islands, Guam, Northern Mariana Islands, American Samoa. Under the basic developmental disabilities program, the designated State agency must not provide or pay for services to individuals with developmental disabilities, unless it has held such designation on the date of the enactment of the Developmental Disabilities Assistance and Bill of Rights Act Amendments of 1994, and the Governor of the State (or the legislature, where appropriate and in accordance with State law) determines prior to June 30, 1994, not to change the designation of such agency. The State can only receive funding under the basic developmental disabilities program if it is also participating in the protection and advocacy program. The agency designated to implement the State system under the protection and advocacy program cannot provide or pay for services to individuals with developmental disabilities, and that agency must have authority to obtain access to records of individuals with developmental disabilities."
+    },
+    {
+      "id": "fed:law/42-usc-15021-15045",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 15021-15045",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/15021"
+      ]
+    },
+    {
+      "id": "fed:law/pl-106-402",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-402",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/402"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-630-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-630-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://acl.gov/Programs/AIDD/Index.aspx",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-630-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-630-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 795-7401.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

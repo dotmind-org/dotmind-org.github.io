@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-526",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-526",
+      "title": "San Gabriel Basin Restoration",
+      "description": "To design, construct, operate, and maintain water quality projects within the San Gabriel Basin, Los Angeles County, California.",
+      "assistanceListingNumber": "15.526",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-526-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-526-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1c3de28667574955b9f58c096b2d5661/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.526",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-526-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-526-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "San Gabriel Basin Water Quality Authority (or its successor agency) and/or the Central Basin Municipal Water District."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-526-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-526-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public, all users and indirect users of groundwater supplies in the San Gabriel Basin."
+    }
+  ]
+}

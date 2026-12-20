@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-555",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-555",
+      "title": "San Joaquin River Restoration",
+      "description": "The objective of the San Joaquin River Restoration Program (SJRRP) is to implement the Stipulation of Settlement in NRDC, et al., v. Rodgers, et al., consistent with and as supplement by, the San Joaquin River Restoration Settlement Act. The Settlement identifies the following two goals: (1) Restoration Goal - Restore and maintain fish populations in “good condition” in the main stem of the San Joaquin River below Friant Dam to the confluence of the Merced River, including naturally-reproducing and self-sustaining populations of salmon and other fish; and, (2) Water Management Goal - Reduce or avoid adverse water supply impacts to all of the Friant Division long-term contractors that may result from the Interim Flows and Restoration Flows provided for in this Settlement.",
+      "assistanceListingNumber": "15.555",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-555-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-555-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-11"
+      ],
+      "source": [
+        "https://sam.gov/fal/5f4d0441161743a189a5bde69328f035/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.555",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-555-website",
+        "fed:channel/bureau-of-reclamation/al-15-555-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-555-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-555-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State, tribal, and local governmental agencies, and with private parties, including agreements related to construction, improvement, and operation and maintenance of facilities, subject to any terms and conditions that the Secretary deems necessary to achieve the purposes of the Settlement."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-555-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-555-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State, tribal, and local governmental agencies, private parties, and the general public"
+    },
+    {
+      "id": "fed:law/pl-111-11",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-11",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/11"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-555-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-555-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Funding announcements for this program, along with registration procedures, application packages and instructions, points of contact, and procedures for submitting applications will be available on www.grants.gov.",
+      "endpointURL": "http://www.restoresjr.net",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-555-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-555-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 916-978-5464.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

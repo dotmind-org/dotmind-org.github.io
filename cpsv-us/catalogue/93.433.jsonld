@@ -1,0 +1,67 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-433",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-433",
+      "title": "ACL National Institute on Disability, Independent Living, and Rehabilitation Research",
+      "description": "To support and coordinate research and its utilization in order to improve the lives of people of all ages with physical and mental disabilities, especially persons with severe disabilities, through: (1) identifying and eliminating causes and consequences of disability; (2) maximizing the health, physical, and emotional status of persons with disabilities and their functional ability, self- sufficiency, self-development and personal autonomy; (3) preventing or minimizing personal and family, physical, mental, social, educational, vocational, and economic effects of disability; and (4) reducing and eliminating physical, social, educational, vocational, and environmental barriers to permit access to services and assistance and to use their abilities in daily life.",
+      "assistanceListingNumber": "93.433",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-433-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/9fed5da21f1d49d8894cc345e4d6f9cd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.433",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-433-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-433-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-433-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, public, private, or nonprofit agencies and organizations, institutions of higher education, and Indian tribes and tribal organizations are eligible for research projects and specialized research activities related to the rehabilitation of individuals with disabilities; fellowships may be awarded to individuals."
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-433-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-433-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202)795-7297.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

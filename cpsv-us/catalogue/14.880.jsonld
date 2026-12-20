@@ -1,0 +1,125 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-public-and-indian-housing/al-14-880",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-880",
+      "title": "Family Unification Program (FUP)",
+      "description": "To aid: (1) Families for whom the lack of adequate housing is a primary factor in: a. The imminent placement of the family’s child or children in out-of-home care, or b. The delay in the discharge of the child or children to the family from out-of-home care. (2) For a period not to exceed 36 months, otherwise eligible youths who have attained at least 18 years and not more than 24 years of age and who have left foster care, or will leave foster care within 90 days, in accordance with a transition plan described in section 475(5)(H) of the Social Security Act and is homeless or is at risk of becoming homeless at age 16 or older. FUP- eligible families and youths may use these Housing Choice Vouchers (HVCs) to obtain decent, safe, and affordable housing units in the private rental market. Where appropriations provide for FUP assistance to be targeted to FUP-eligible youth only, HUD uses the name Foster Youth to Independence to create a distinction between regular FUP allocations and allocations targeted to FUP-eligible youth only.",
+      "assistanceListingNumber": "14.880",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-880-applicant-eligibility",
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-880-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-8",
+        "fed:law/pl-116-94",
+        "fed:law/pl-117-103",
+        "fed:law/pl-117-328"
+      ],
+      "source": [
+        "https://sam.gov/fal/396e7f72ba48442da57ea34ef2044d70/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.880",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-880-website",
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-880-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-public-and-indian-housing",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-public-and-indian-housing",
+      "prefLabel": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "title": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-880-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-880-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants are limited to PHAs that have an existing Annual Contributions Contract (ACC) with HUD for HCVs."
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-880-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-880-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Families and youths that are income eligible under the HCV program regulations at 24 CFR 982.201 may receive a voucher awarded under the FUP. Families and youths must be referred to the PHA from the local Public Child Welfare Agency (PCWA). Where appropriations provide for FUP assistance to be targeted to FUP-eligible youth only, HUD uses the name Foster Youth to Independence to create a distinction between regular FUP allocations and allocations targeted to FUP-eligible youth only."
+    },
+    {
+      "id": "fed:law/pl-111-8",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-8",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/8"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/94"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-103",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-103",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/103"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-880-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-880-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Submission of Funding Application, Section 8 Tenant-Based Assistance (Form HUD-52515).",
+      "endpointURL": "https://www.hud.gov/program_offices/public_indian_housing",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-880-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-880-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 708-0477.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    }
+  ]
+}

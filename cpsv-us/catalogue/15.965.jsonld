@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-965",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-965",
+      "title": "Groundwork - Brownfield to Greenspace",
+      "description": "Groundwork furthers the mission of the National Park Service by extending the benefits of natural and cultural resource conservation and outdoor recreation to underserved urban areas. The Program provides financial and technical assistance to support private nonprofits and local government working in communities impacted by brownfields for the purposes of reusing brownfields and underutilized lands and waters as parks, trails, and green space.",
+      "assistanceListingNumber": "15.965",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-965-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a113cd12a4054d028dbfb26b26a57266/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.965",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-965-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-965-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private nonprofit organizations and local government agencies with interest in brownfield reuse as parks, trails, and greenspace."
+    }
+  ]
+}

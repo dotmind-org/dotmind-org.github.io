@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-240",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-240",
+      "title": "State Capacity Building",
+      "description": "To fulfill the mandated objectives of the Comprehensive Environmental Response, Compensation, and Liability Act of 1980 (CERCLA) and the Superfund Amendments and Reauthorization Act (SARA) of 1986, as amended, in coordination with Agency for Toxic Substances and Disease Registry (ATSDR), by assisting public health agencies to build capacity to conduct (1) Health consultations, (2) public health assessments, (3) exposure investigations, (4) community involvement, (5) health education, and (6) public health studies.",
+      "assistanceListingNumber": "93.240",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-240-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-6939-b-and-c"
+      ],
+      "source": [
+        "https://sam.gov/fal/79b3ea2df0ac42ed975d334555ffe097/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.240",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-240-website",
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-240-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-240-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-240-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are the official public health agencies of States or their bona fide agents or instrumentalities, to include the District of Columbia, American Samoa, the Commonwealth of Puerto Rico, the Virgin Islands, the Federated States of Micronesia, Guam, the Northern Marina Islands, the Republic of the Marshall Islands, and the Republic of Palau, and the Federally- recognized Indian tribal governments."
+    },
+    {
+      "id": "fed:law/42-usc-6939-b-and-c",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 6939 (b) and(c)",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/6939"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-240-website",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-240-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.atsdr.cdc.gov",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-240-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-240-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7704880563.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

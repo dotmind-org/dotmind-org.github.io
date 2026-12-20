@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-834",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-834",
+      "title": "Capacity Building Assistance (CBA) for High-Impact HIV Prevention",
+      "description": "To reduce morbidity and mortality by preventing cases and complications of HIV and other sexually transmitted diseases by building the capacity of healthcare organizations, community based organizations, and State and local health departments. Grants and cooperative agreements may be for (1) training, technical assistance, or information dissemination; (2) HIV testing and diagnosis; (3) interventions and strategies that support targeted HIV prevention and the HIV care continuum; and (4) use of data for program quality improvement. Project grants under Section 318c awarded to State and local health departments emphasize the development and implementation of nationally uniform prevention and control programs which focus on disease intervention activities designed to reduce the incidence of these diseases, with applied research, demonstration, and public and professional education activities supporting these basic program activities authorized under Section 318b of the Public Health Service Act.",
+      "assistanceListingNumber": "93.834",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-834-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b0f3ace04baa410dbc405fb1aefdb536/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.834",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-834-website",
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-834-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-834-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-834-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Dependent upon the individual NOFO, eligibility may range from open competition, limited competition, single-source, domestic and/or international in accordance with the authorizing legislation."
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-834-website",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-834-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.cdc.gov",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-834-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-834-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 4046398432.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

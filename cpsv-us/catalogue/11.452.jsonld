@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-452",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-452",
+      "title": "Bycatch Reduction Engineering Program",
+      "description": "Promotes improved fishing practices and innovative gear technologies to benefit U.S. fishermen by minimizing bycatch (non-target catch), reducing post-release mortality of non-target species, and minimizing habitat impacts to the extent practicable.",
+      "assistanceListingNumber": "11.452",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-452-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-661-666c"
+      ],
+      "source": [
+        "https://sam.gov/fal/ed4c74a8d8ff4e93987a46c6697ab643/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.452",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-452-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-452-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-452-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-452-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants for assistance include State and local governments, including their universities and colleges; U.S. territorial agencies; Federal and State-recognized Indian Tribal governments; private universities and colleges; private profit and nonprofit research and conservation organizations and/or individuals."
+    },
+    {
+      "id": "fed:law/16-usc-661-666c",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 661-666c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/661"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-452-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-452-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fisheries.noaa.gov/national/bycatch/bycatch-reduction-engineering-program",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-452-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-452-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-427-8771.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

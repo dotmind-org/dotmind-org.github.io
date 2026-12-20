@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/va-health-administration-center/al-64-014",
+      "type": "PublicService",
+      "identifier": "va-health-administration-center.al-64-014",
+      "title": "Veterans State Domiciliary Care",
+      "description": "To provide financial assistance to States furnishing domiciliary care to eligible veterans in State Veterans' Homes which meet the standards prescribed by the Secretary of Veterans Affairs.",
+      "assistanceListingNumber": "64.014",
+      "competentAuthority": [
+        "fed:org/va-health-administration-center"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/va-health-administration-center/al-64-014-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7bd0b39834d346cda6ab64f22abfe0cb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.014",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/va-health-administration-center/al-64-014-website",
+        "fed:channel/va-health-administration-center/al-64-014-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/va-health-administration-center",
+      "type": "PublicOrganisation",
+      "identifier": "va-health-administration-center",
+      "prefLabel": "VA Health Administration Center",
+      "title": "VA Health Administration Center",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/va-health-administration-center/al-64-014-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "va-health-administration-center.al-64-014-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicant is any State which operates a designated facility to furnish domiciliary care primarily for veterans. The definition \"State\" means each of the several States and each Indian tribe (as defined in section 4 of the Indian Self-Determination and Education Assistance Act (25 U.S.C. 5304))."
+    },
+    {
+      "id": "fed:channel/va-health-administration-center/al-64-014-website",
+      "type": "Channel",
+      "identifier": "va-health-administration-center.al-64-014-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.va.gov/geriatrics/pages/State_Veterans_Home_Program_Topics.asp",
+      "ownedBy": [
+        "fed:org/va-health-administration-center"
+      ]
+    },
+    {
+      "id": "fed:channel/va-health-administration-center/al-64-014-phone",
+      "type": "Channel",
+      "identifier": "va-health-administration-center.al-64-014-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 461-6750.",
+      "ownedBy": [
+        "fed:org/va-health-administration-center"
+      ]
+    }
+  ]
+}

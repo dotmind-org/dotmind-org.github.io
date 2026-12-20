@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-162",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-162",
+      "title": "Inspection Grading and Standardization",
+      "description": "To develop and apply standards of quality and condition for agricultural commodities; to participate and assist in the development of international agricultural standards; and to conduct quarterly inspections of egg handlers and hatcheries.",
+      "assistanceListingNumber": "10.162",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-162-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1622"
+      ],
+      "source": [
+        "https://sam.gov/fal/df3eb6ea62f94bfda030761551062ff4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.162",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-162-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-162-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:law/7-usc-1622",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1622",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1622"
+      ]
+    }
+  ]
+}

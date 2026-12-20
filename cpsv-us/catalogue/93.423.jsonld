@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-medicare-and-medicaid-services/al-93-423",
+      "type": "PublicService",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-423",
+      "title": "1332 State Innovation Waivers",
+      "description": "Under Section 1332 of the ACA, states can apply for State Innovation Waivers (also referred to as section 1332 waivers) and pursue innovative strategies to adapt many of the law's requirements to suit the state's specific needs. To receive approval, the state must demonstrate that a proposed section 1332 waiver meets the statutory guardrails to provide coverage that is at least as comprehensive as the coverage provided without the waiver; provides coverage and cost-sharing protections against excessive out-of-pocket spending that are at least as affordable as without the waiver; provides coverage to at least a comparable number of residents as without the waiver; and does not increase the federal deficit. Before submitting its section 1332 waiver application the state must also provide a public notice and comment period, including public hearings, sufficient to ensure a meaningful level of public input, and enact a law providing for implementation of the waiver. Under a section 1332 waiver, a state may receive pass-through funding associated with the resulting reductions in federal spending on Exchange financial assistance consistent with the statute.",
+      "assistanceListingNumber": "93.423",
+      "competentAuthority": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-medicare-and-medicaid-services/al-93-423-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/23c2bf1b1eaf4b7c92316ab2aee6a948/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.423",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-423-website",
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-423-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-medicare-and-medicaid-services",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-medicare-and-medicaid-services",
+      "prefLabel": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "title": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-medicare-medicaid-services"
+    },
+    {
+      "id": "fed:req/centers-for-medicare-and-medicaid-services/al-93-423-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-423-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This funding opportunity is only open to US States, Territories and Possessions."
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-423-website",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-423-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.cms.gov/CCIIO/Programs-and-Initiatives/State-Innovation-Waivers/Section_1332_State_Innovation_Waivers-.html",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-423-phone",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-423-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-260-6098.",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    }
+  ]
+}

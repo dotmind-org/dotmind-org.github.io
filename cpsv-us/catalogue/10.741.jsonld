@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-741",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-741",
+      "title": "FY26 Community Project Funds-Congressionally Directed Spending",
+      "description": "These are specific projects selected by Congress for funding via the Interior, Environment, and Related Agencies Appropriations Act, 2026.",
+      "assistanceListingNumber": "10.741",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-741-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-119-74"
+      ],
+      "source": [
+        "https://sam.gov/fal/ec8a900ecca046c99ef82be12e674ad7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.741",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-741-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-741-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-741-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. State Government (including the District of Columbia), Federally Recognized Indian/Native American/Alaska Native Tribal Government, Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized), Local, State, Nonprofit Organization, Not-for-Profit Organization."
+    },
+    {
+      "id": "fed:law/pl-119-74",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 119-74",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/119/public/74"
+      ],
+      "description": "Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026."
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-741-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-741-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023847192.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

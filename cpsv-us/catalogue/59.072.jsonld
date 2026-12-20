@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-072",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-072",
+      "title": "Economic Injury Disaster Loan Emergency Advance",
+      "description": "In response to the Coronavirus (COVID-19) pandemic, small business owners in all US states, Washington, DC and territories were eligible to apply for an Economic Injury Disaster Loan Advance of up to $10,000. This advance would provide economic relief to businesses that experienced a temporary loss of revenue.",
+      "assistanceListingNumber": "59.072",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-072-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-136",
+        "fed:law/pl-116-260"
+      ],
+      "source": [
+        "https://sam.gov/fal/336238bc5b53445ebfd341c9e848527c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.072",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-072-website",
+        "fed:channel/small-business-administration/al-59-072-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-072-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-072-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Small Businesses in all U.S. states, Washington D.C., and territories."
+    },
+    {
+      "id": "fed:law/pl-116-136",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-136",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/136"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-072-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-072-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov/Disaster",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-072-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-072-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-417-4098.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

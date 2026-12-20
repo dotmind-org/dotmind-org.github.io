@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/immediate-office-of-the-secretary-of-agriculture/al-10-047",
+      "type": "PublicService",
+      "identifier": "immediate-office-of-the-secretary-of-agriculture.al-10-047",
+      "title": "Tribal Food Sovereignty",
+      "description": "The USDA Indigenous Food Sovereignty Initiative promotes traditional food ways, Indian Country food and agriculture markets, and Indigenous health through foods tailored to American Indian/Alaska Native (AI/AN) dietary needs.",
+      "assistanceListingNumber": "10.047",
+      "competentAuthority": [
+        "fed:org/immediate-office-of-the-secretary-of-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/immediate-office-of-the-secretary-of-agriculture/al-10-047-applicant-eligibility",
+        "fed:req/immediate-office-of-the-secretary-of-agriculture/al-10-047-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-2279c"
+      ],
+      "source": [
+        "https://sam.gov/fal/4c86549efed54e6799caa918d9987404/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.047",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/immediate-office-of-the-secretary-of-agriculture/al-10-047-website",
+        "fed:channel/immediate-office-of-the-secretary-of-agriculture/al-10-047-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/immediate-office-of-the-secretary-of-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "immediate-office-of-the-secretary-of-agriculture",
+      "prefLabel": "IMMEDIATE OFFICE OF THE SECRETARY OF AGRICULTURE",
+      "title": "IMMEDIATE OFFICE OF THE SECRETARY OF AGRICULTURE",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/immediate-office-of-the-secretary-of-agriculture/al-10-047-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "immediate-office-of-the-secretary-of-agriculture.al-10-047-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible entities working to serve mutual interests in Tribal rural development activities."
+    },
+    {
+      "id": "fed:req/immediate-office-of-the-secretary-of-agriculture/al-10-047-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "immediate-office-of-the-secretary-of-agriculture.al-10-047-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally-recognized Tribes, Tribal communities, rural communities, small producers, general public"
+    },
+    {
+      "id": "fed:law/7-usc-2279c",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 2279c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/2279c"
+      ]
+    },
+    {
+      "id": "fed:channel/immediate-office-of-the-secretary-of-agriculture/al-10-047-website",
+      "type": "Channel",
+      "identifier": "immediate-office-of-the-secretary-of-agriculture.al-10-047-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.usda.gov/tribalrelations",
+      "ownedBy": [
+        "fed:org/immediate-office-of-the-secretary-of-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/immediate-office-of-the-secretary-of-agriculture/al-10-047-phone",
+      "type": "Channel",
+      "identifier": "immediate-office-of-the-secretary-of-agriculture.al-10-047-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 205-2249.",
+      "ownedBy": [
+        "fed:org/immediate-office-of-the-secretary-of-agriculture"
+      ]
+    }
+  ]
+}

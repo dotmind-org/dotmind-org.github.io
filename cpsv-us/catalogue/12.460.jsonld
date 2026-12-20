@@ -1,0 +1,53 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/defense-health-agency-dha/al-12-460",
+      "type": "PublicService",
+      "identifier": "defense-health-agency-dha.al-12-460",
+      "title": "Fisher House Foundation",
+      "description": "To implement Congressionally-directed assistance to the Fisher House Foundation, Inc. The Fisher House Foundation, Inc. builds homes at military and veterans medical centers to provide lodging to family members supporting a wounded, seriously ill, or critically injured military patient.",
+      "assistanceListingNumber": "12.460",
+      "competentAuthority": [
+        "fed:org/defense-health-agency-dha"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/defense-health-agency-dha/al-12-460-applicant-eligibility",
+        "fed:req/defense-health-agency-dha/al-12-460-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/971e155747bb4b13b3a2a4a6333ef036/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.460",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/defense-health-agency-dha",
+      "type": "PublicOrganisation",
+      "identifier": "defense-health-agency-dha",
+      "prefLabel": "DEFENSE HEALTH AGENCY (DHA)",
+      "title": "DEFENSE HEALTH AGENCY (DHA)",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/defense-health-agency-dha/al-12-460-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "defense-health-agency-dha.al-12-460-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The only eligible applicant is the Fisher House Foundation, Inc., as directed by Congress."
+    },
+    {
+      "id": "fed:req/defense-health-agency-dha/al-12-460-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "defense-health-agency-dha.al-12-460-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The eligible beneficiary is as directed by Congress."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-537",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-537",
+      "title": "Supplemental Nutrition Assistance Program (SNAP) Employment and Training (E&T) Data and Technical Assistance Grants",
+      "description": "These grants provide support to State agencies in developing the capacity to collect and analyze outcome reporting data as required by Section 16(h)(5)(B) of the Food and Nutrition Act. Grant funds may be used to support State and local agencies in collecting and reporting outcome data for SNAP E&T programs.",
+      "assistanceListingNumber": "10.537",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-537-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-537-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-2026-g",
+        "fed:law/pl-115-31",
+        "fed:law/pl-116-94",
+        "fed:law/pl-117-103",
+        "fed:law/pl-117-328"
+      ],
+      "source": [
+        "https://sam.gov/fal/6fd1f9bac70844009c62407bcadac160/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.537",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-537-website",
+        "fed:channel/food-and-nutrition-service/al-10-537-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-537-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-537-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This grant opportunity is open to the 53 State agencies that administer SNAP."
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-537-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-537-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "These matching funds provide grants to States to conduct employment and training (E&T) programs to assist SNAP participants to prepare for and find work. States use flexible SNAP E&T funding to serve lower-skilled, vulnerable adults who often have limited access to employment services or job training otherwise. SNAP E&T programs are designed to promote self-sufficiency. The E&T grants allow State agencies to choose the components that make up their unique E&T programs and meet the specific needs of their SNAP recipients, including job search and job search training; basic education or vocational training; job retention services, and other workforce opportunities."
+    },
+    {
+      "id": "fed:law/7-usc-2026-g",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 2026 (g)",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/2026"
+      ]
+    },
+    {
+      "id": "fed:law/pl-115-31",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-31",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/31"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/94"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-103",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-103",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/103"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-537-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-537-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fns.usda.gov/grant/snap-et-data-grants-2023",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-537-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-537-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-605-3213.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

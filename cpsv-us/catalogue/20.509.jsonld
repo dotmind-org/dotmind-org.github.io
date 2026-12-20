@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-transit-administration/al-20-509",
+      "type": "PublicService",
+      "identifier": "federal-transit-administration.al-20-509",
+      "title": "Formula Grants for Rural Areas and Tribal Transit Program",
+      "description": "The Formula Grants for Rural Areas Program provides capital, planning, and operating assistance to states to support public transportation in rural areas with populations less than 50,000. The Tribal Transit Formula and Competitive Programs provide funding to federally recognized tribes for capital, operating, planning, and administrative expenses in rural tribal communities.",
+      "assistanceListingNumber": "20.509",
+      "competentAuthority": [
+        "fed:org/federal-transit-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/federal-transit-administration/al-20-509-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-5311",
+        "fed:law/pl-114-94"
+      ],
+      "source": [
+        "https://sam.gov/fal/f2aaa60f1ee04796bf69a03292ed20ad/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.509",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-transit-administration/al-20-509-website",
+        "fed:channel/federal-transit-administration/al-20-509-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-transit-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-transit-administration",
+      "prefLabel": "FEDERAL TRANSIT ADMINISTRATION",
+      "title": "FEDERAL TRANSIT ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-transit-administration"
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-509-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-509-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Funds for the Rural Area and Tribal Transit Formula Programs are apportioned directly to the State Department of Transportation or Tribe. The Tribal Transit Competitive Program funds are distributed through a competitive process. State Departments of Transportation may allocate their Rural Area Formula funds to their chosen sub-recipients which may include other State agencies, local government organizations, nonprofit organizations, Indian tribes, and operators of public transportation services, including intercity bus service, in rural areas. Private for-profit operators of transit or paratransit services may participate in the program only through contracts with eligible recipients. Private intercity bus operators may participate as subrecipients or through contracts. Urbanized areas, as defined by the Bureau of the Census, are not eligible. For the Tribal Transit Formula Program the only eligible applicants include are recognized Indian tribes. For the Tribal Transit Competitive Program, eligible applicants include federally recognized Indian tribes or Alaska Native villages, groups, or communities as identified by the U.S. Department of the Interior Bureau of Indian Affairs. Additionally, applicants must be located and provide service in a rural area with a population of 50,000 or less."
+    },
+    {
+      "id": "fed:law/49-usc-5311",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 5311",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/5311"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/94"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-509-website",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-509-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.transit.dot.gov",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-509-phone",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-509-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 366-2053.",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    }
+  ]
+}

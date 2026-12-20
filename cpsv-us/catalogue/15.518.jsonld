@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-518",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-518",
+      "title": "Garrison Diversion Unit",
+      "description": "To meet the water needs within the State of North Dakota by providing funds on a non-reimbursable basis for the planning and construction of a multi-purpose water resource development project within the State of North Dakota for irrigation; municipal, rural, and industrial water; fish, wildlife, and other natural resource conservation and development; recreation; flood control; augmented stream flows; ground water recharge; and other project purposes.",
+      "assistanceListingNumber": "15.518",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-518-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-518-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/53cfeff714ab4dd98924fdca4886e0cb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.518",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-518-website",
+        "fed:channel/bureau-of-reclamation/al-15-518-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-518-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-518-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The State of North Dakota, the Garrison Conservancy District, the Standing Rock Sioux, the Three Affiliated Tribes, the Spirit Lake Nation, the Turtle Mountain Band of Chippewa and the Trenton Indian Service Area"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-518-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-518-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The citizens of the State of North Dakota and the Standing Rock Sioux, the Three Affiliated Tribes, the Spirit Lake Nation, the Turtle Mountain Band of Chippewa and the Trenton Indian Service Area."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-518-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-518-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applications shall include (1) Detailed written technical proposals including background data regarding the applicants, technical approaches proposed to accomplish the work, scopes of work that separate the work into major tasks, types of personnel implementing the proposals, experience in performing these types of work, timelines, the levels of cooperation with other parties involved in the proposals, and other information that may be useful for proposal evaluation; and (2) Detailed project cost proposals, including budgets with estimated project costs, including salaries and wages, fringe benefits, travel, equipment, supplies, contracts, and indirect costs, and the values of any in-kind contributions of goods and services. Applicants must submit all applicable SF-42 Application for Federal Assistance forms, along with their technical and budget proposals.",
+      "endpointURL": "http://www.usbr.gov/gp/",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-518-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-518-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (406) 247-7737.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

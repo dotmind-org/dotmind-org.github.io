@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-977",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-977",
+      "title": "Organic Dairy Marketing Assistance Program",
+      "description": "The Organic Dairy Marketing Assistance Program (ODMAP) was established to help mitigate market volatility, higher input and transportation costs, and unstable feed supply and prices that have created unique hardships in the organic dairy industry. Specifically, under the ODMAP, United States Department of Agriculture (USDA) Farm Service Agency (FSA) is making $104 million available to organic dairy operations to assist with projected marketing costs in 2023 calendar year, calculated using their marketing costs in 2022 calendar year.",
+      "assistanceListingNumber": "10.977",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-977-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/cfafe5d1bed343f7996fb5c9469f4cb3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.977",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-977-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-977-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-977-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Unrestricted by Entity Type, Unrestricted by Individual Type."
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-977-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-977-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (717)887-0963.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

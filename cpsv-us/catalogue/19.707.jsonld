@@ -1,0 +1,51 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-707",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-707",
+      "title": "Assessed Contributions for State Department",
+      "description": "To support the goals of the U.S. Department of State. This is for Assessed Contributions only.",
+      "assistanceListingNumber": "19.707",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/state-department/al-19-707-applicant-eligibility",
+        "fed:req/state-department/al-19-707-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ff37813618cb4ec2b15dadb45e706e3c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.707",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-707-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-707-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "There is no application. This is for Assessed Contributions only."
+    },
+    {
+      "id": "fed:req/state-department/al-19-707-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-707-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Assessed Contributions"
+    }
+  ]
+}

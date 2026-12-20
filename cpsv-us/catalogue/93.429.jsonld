@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/aspr-administration-for-strategic-preparedness-and-response/al-93-429",
+      "type": "PublicService",
+      "identifier": "aspr-administration-for-strategic-preparedness-and-response.al-93-429",
+      "title": "ASPR Science Preparedness and Response Grants",
+      "description": "To conduct preparedness and response research that will inform the ongoing response to, and recovery from disasters",
+      "assistanceListingNumber": "93.429",
+      "competentAuthority": [
+        "fed:org/aspr-administration-for-strategic-preparedness-and-response"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/aspr-administration-for-strategic-preparedness-and-response/al-93-429-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/823ea833c75f45ef88e86b43687bda07/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.429",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/aspr-administration-for-strategic-preparedness-and-response/al-93-429-website",
+        "fed:channel/aspr-administration-for-strategic-preparedness-and-response/al-93-429-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/aspr-administration-for-strategic-preparedness-and-response",
+      "type": "PublicOrganisation",
+      "identifier": "aspr-administration-for-strategic-preparedness-and-response",
+      "prefLabel": "ASPR ADMINISTRATION FOR STRATEGIC PREPAREDNESS AND RESPONSE",
+      "title": "ASPR ADMINISTRATION FOR STRATEGIC PREPAREDNESS AND RESPONSE",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/aspr-administration-for-strategic-preparedness-and-response/al-93-429-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "aspr-administration-for-strategic-preparedness-and-response.al-93-429-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Research on environmental exposure: such as health risk from mold, toxic exposure, flooding of hospitals. Research on resilience factors Surveys regarding decision making during response and recovery. How can social media be or is being used for response and recovery activities for preparedness and response activities?"
+    },
+    {
+      "id": "fed:channel/aspr-administration-for-strategic-preparedness-and-response/al-93-429-website",
+      "type": "Channel",
+      "identifier": "aspr-administration-for-strategic-preparedness-and-response.al-93-429-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Applicants should review the individual Assistant Secretary for Preparedness and Response (ASPR) funding opportunity announcement (FOA) issued under this CFDA program for any proof of certifications which must be submitted prior to or simultaneous with submission of an application package. OMB Circular A-122 applies to this program. OMB Circular No. A-87 applies to this program.",
+      "endpointURL": "http://www.phe.gov",
+      "ownedBy": [
+        "fed:org/aspr-administration-for-strategic-preparedness-and-response"
+      ]
+    },
+    {
+      "id": "fed:channel/aspr-administration-for-strategic-preparedness-and-response/al-93-429-phone",
+      "type": "Channel",
+      "identifier": "aspr-administration-for-strategic-preparedness-and-response.al-93-429-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-260-0400.",
+      "ownedBy": [
+        "fed:org/aspr-administration-for-strategic-preparedness-and-response"
+      ]
+    }
+  ]
+}

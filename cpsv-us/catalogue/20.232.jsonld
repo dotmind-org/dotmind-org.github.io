@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-motor-carrier-safety-administration/al-20-232",
+      "type": "PublicService",
+      "identifier": "federal-motor-carrier-safety-administration.al-20-232",
+      "title": "Commercial Driver's License Program Implementation Grant",
+      "description": "Assist States in complying with CDL requirements and dedicate funding to priority activities for research, development and testing, demonstration projects, public education, and other special activities and projects relating to commercial drivers licensing.",
+      "assistanceListingNumber": "20.232",
+      "competentAuthority": [
+        "fed:org/federal-motor-carrier-safety-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/federal-motor-carrier-safety-administration/al-20-232-applicant-eligibility",
+        "fed:req/federal-motor-carrier-safety-administration/al-20-232-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-114-94"
+      ],
+      "source": [
+        "https://sam.gov/fal/e6cda63a3489491dac5180dd56f24131/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.232",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-motor-carrier-safety-administration/al-20-232-website",
+        "fed:channel/federal-motor-carrier-safety-administration/al-20-232-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-motor-carrier-safety-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-motor-carrier-safety-administration",
+      "prefLabel": "FEDERAL MOTOR CARRIER SAFETY ADMINISTRATION",
+      "title": "FEDERAL MOTOR CARRIER SAFETY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-motor-carrier-safety-administration"
+    },
+    {
+      "id": "fed:req/federal-motor-carrier-safety-administration/al-20-232-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-motor-carrier-safety-administration.al-20-232-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States may receive grant funds to comply with the requirements of section 31311 of SAFETEA-LU or if making good faith efforts toward substantial compliance with the requirements of section 31311 and 31313 receive grant funds to improve implementation of the commercial driver's license program. States, local governments, and other persons for projects involving research, development, demonstration projects, public education, and other special activities and projects relating to commercial driver licensing and motor vehicle safety that are of benefit to all jurisdictions of the United States or are designed to address national safety concerns and circumstances. States, local governments, and other persons may use grant funds to address emerging issues relating to commercial driver's license improvements."
+    },
+    {
+      "id": "fed:req/federal-motor-carrier-safety-administration/al-20-232-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-motor-carrier-safety-administration.al-20-232-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "14 - State (includes District of Columbia, public institutions of higher education and hospitals) 15 – Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals) 20 – Public nonprofit institution/organization 38 – other private institutions/organizations 39 – anyone/general public"
+    },
+    {
+      "id": "fed:law/pl-114-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/94"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-motor-carrier-safety-administration/al-20-232-website",
+      "type": "Channel",
+      "identifier": "federal-motor-carrier-safety-administration.al-20-232-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fmcsa.dot.gov/mission/grants",
+      "ownedBy": [
+        "fed:org/federal-motor-carrier-safety-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-motor-carrier-safety-administration/al-20-232-phone",
+      "type": "Channel",
+      "identifier": "federal-motor-carrier-safety-administration.al-20-232-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 366-0621.",
+      "ownedBy": [
+        "fed:org/federal-motor-carrier-safety-administration"
+      ]
+    }
+  ]
+}

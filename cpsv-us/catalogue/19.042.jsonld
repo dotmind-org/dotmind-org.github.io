@@ -1,0 +1,64 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-population-refugees-and-migration/al-19-042",
+      "type": "PublicService",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-042",
+      "title": "Migration Management",
+      "description": "Curb illegal migration to the United States though support for returns from the United States or from third countries and support for foreign governments to manage migration while upholding national sovereignty and security.",
+      "assistanceListingNumber": "19.042",
+      "competentAuthority": [
+        "fed:org/bureau-of-population-refugees-and-migration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-042-applicant-eligibility",
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-042-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-2601"
+      ],
+      "source": [
+        "https://sam.gov/fal/bb55a2dadbed4630ac834ad0670e201f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.042",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-population-refugees-and-migration",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-population-refugees-and-migration",
+      "prefLabel": "Bureau of Population, Refugees, and Migration",
+      "title": "Bureau of Population, Refugees, and Migration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-042-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-042-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Foreign Government, International Organization, U.S. Federal Government, Foreign Non-Government Not-for-Profit Organization."
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-042-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-042-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: U.S. Federal Government, Foreign Government, Foreign Non-Government Nonprofit Organization, International Organization."
+    },
+    {
+      "id": "fed:law/22-usc-2601",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 2601",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/2601"
+      ]
+    }
+  ]
+}

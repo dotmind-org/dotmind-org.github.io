@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-455",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-455",
+      "title": "Marine Education and Training",
+      "description": "The purpose of these grants is to bridge scientific research (fisheries, ecosystems, capacity building) with public outreach as well as student and constituent training to build a knowledgeable citizenry and workforce for marine stewardship.",
+      "assistanceListingNumber": "11.455",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-455-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-661",
+        "fed:law/16-usc-753a"
+      ],
+      "source": [
+        "https://sam.gov/fal/20001b4d1772448dbdf1601f1fd1b410/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.455",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-455-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-455-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-455-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-455-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants for assistance are State, U.S. territorial, and private institutions of higher learning and education, especially universities and colleges, with which the National Marine Fisheries Service or the National Oceanic and Atmospheric Administration has entered into, or may enter into, an enduring partnership for purposes of research and education on the marine environment. Also included are private and public research organizations affiliated with institutions of higher learning, and national and international organizations and programs dedicated to marine and estuarine research, education, and outreach."
+    },
+    {
+      "id": "fed:law/16-usc-661",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 661",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/661"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-753a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 753a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/753a"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-455-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-455-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fisheries.noaa.gov/grant/marine-education-and-training-mini-grant-program",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-455-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-455-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-427-8771.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

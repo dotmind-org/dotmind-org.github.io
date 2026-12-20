@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-railroad-administration/al-20-324",
+      "type": "PublicService",
+      "identifier": "federal-railroad-administration.al-20-324",
+      "title": "Restoration and Enhancement",
+      "description": "This program provides operating assistance grants for initiating, restoring, or enhancing intercity rail passenger transportation. This may include establishing a new service, restoring previously operated service, or enhancements to current service, such as: additional frequencies, service extensions and offering new on-board services.",
+      "assistanceListingNumber": "20.324",
+      "competentAuthority": [
+        "fed:org/federal-railroad-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/federal-railroad-administration/al-20-324-applicant-eligibility",
+        "fed:req/federal-railroad-administration/al-20-324-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-22908"
+      ],
+      "source": [
+        "https://sam.gov/fal/3dec504473e149758f24ca3df70d8c76/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.324",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-railroad-administration/al-20-324-website",
+        "fed:channel/federal-railroad-administration/al-20-324-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-railroad-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-railroad-administration",
+      "prefLabel": "FEDERAL RAILROAD ADMINISTRATION",
+      "title": "FEDERAL RAILROAD ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-railroad-administration"
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-324-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-324-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Interstate, State (includes District of Columbia), Local, Profit organization, State (1) a State, including the District of Columbia; (2) a group of States; (3) an Interstate Compact; (4) a public agency or publicly chartered authority established by 1 or more States; (5) a political subdivision of a State; (6) Amtrak or another rail carrier that provides intercity rail passenger transportation; (7) Any rail carrier in partnership with at least 1 of the entities described in (1) through (5); and (8) any combination of the entities described in paragraphs (1) through (7)."
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-324-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-324-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Interstate, State (includes District of Columbia), Local, Profit organization, State (1) a State, including the District of Columbia; (2) a group of States; (3) an Interstate Compact; (4) a public agency or publicly chartered authority established by 1 or more States; (5) a political subdivision of a State; (6) Amtrak or another rail carrier that provides intercity rail passenger transportation; (7) Any rail carrier in partnership with at least 1 of the entities described in (1) through (5); and (8) any combination of the entities described in paragraphs (1) through (7)."
+    },
+    {
+      "id": "fed:law/49-usc-22908",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 22908",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/22908"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-324-website",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-324-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://railroads.dot.gov",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-324-phone",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-324-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023089789.",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    }
+  ]
+}

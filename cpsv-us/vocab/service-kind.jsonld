@@ -1,6 +1,6 @@
 [
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/service-kind/inspection",
+    "@id": "https://w3id.org/cpsv-us/vocab/service-kind/document-issuance",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
     ],
@@ -12,12 +12,12 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Inspection or certification"
+        "@value": "Document issuance"
       }
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/service-kind/information",
+    "@id": "https://w3id.org/cpsv-us/vocab/service-kind/records-request",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
     ],
@@ -29,7 +29,7 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Information or advice"
+        "@value": "Records request"
       }
     ]
   },
@@ -51,6 +51,23 @@
     ]
   },
   {
+    "@id": "https://w3id.org/cpsv-us/vocab/service-kind/identifier",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/service-kind"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Identifier or registration"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/cpsv-us/vocab/service-kind/license-permit",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
@@ -68,6 +85,40 @@
     ]
   },
   {
+    "@id": "https://w3id.org/cpsv-us/vocab/service-kind/information",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/service-kind"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Information or advice"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/service-kind/loan",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/service-kind"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Loan or loan guarantee"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/cpsv-us/vocab/service-kind/filing",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
@@ -81,6 +132,35 @@
       {
         "@language": "en",
         "@value": "Filing or reporting obligation"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/service-kind",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Service kinds"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/service-kind/inspection",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/service-kind"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Inspection or certification"
       }
     ]
   },
@@ -115,86 +195,6 @@
       {
         "@language": "en",
         "@value": "Benefit or entitlement payment"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/service-kind/records-request",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/service-kind"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Records request"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/service-kind/loan",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/service-kind"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Loan or loan guarantee"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/service-kind/document-issuance",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/service-kind"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Document issuance"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/service-kind/identifier",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/service-kind"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Identifier or registration"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/service-kind",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Service kinds"
       }
     ]
   }

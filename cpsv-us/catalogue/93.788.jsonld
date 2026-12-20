@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/substance-abuse-and-mental-health-services-administration/al-93-788",
+      "type": "PublicService",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-788",
+      "title": "Opioid STR",
+      "description": "Addressing the opioid crisis within such States, used for carrying out activities that supplement activities pertaining to opioids undertaken by the State agency responsible for administering the substance abuse prevention and treatment block grant under subpart II of part B of title XIX of the Public Health Service Act (42 U.S.C. 300x–21 et seq.); and Tribes and Tribal Organizations to address the opioid crisis within their communities.",
+      "assistanceListingNumber": "93.788",
+      "competentAuthority": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/substance-abuse-and-mental-health-services-administration/al-93-788-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-114-254",
+        "fed:law/pl-118-47"
+      ],
+      "source": [
+        "https://sam.gov/fal/3d98d7ad2df04b78a5f8cdf0a75fde86/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.788",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-788-website",
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-788-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/substance-abuse-and-mental-health-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "substance-abuse-and-mental-health-services-administration",
+      "prefLabel": "Substance Abuse and Mental Health Services Administration",
+      "title": "Substance Abuse and Mental Health Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "substance-abuse-and-mental-health-services-administration"
+    },
+    {
+      "id": "fed:req/substance-abuse-and-mental-health-services-administration/al-93-788-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-788-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For the State Opioid Response (SOR) program - eligibility is limited to Single State Agencies (SSAs) and territories. Note: Tribes will be eligible to apply under a separate announcement. For the Tribal Opioid Response (TOR) program applicants must be a federally recognized American Indian or Alaska Native tribe or tribal organization. Tribes and tribal organizations may apply individually, as a consortia, or in partnership with an urban Indian organization. Indian Tribe, as defined at 25 U.S.C. § 1603(14) is any Indian tribe, band, nation, or other organized group or community, including any Alaska Native village or group or regional or village corporation as defined in or established pursuant to the Alaska Native Claims Settlement Act (85 Stat. 688) [43 U.S.C.A. § 1601 et seq.], which is recognized as eligible for the special programs and services provided by the United States to Indians because of their status as Indians. Tribal Organization, as defined at 25 U.S.C. § 1603(26) is the recognized governing body of any Indian tribe; any legally established organization of Indians which is controlled, sanctioned, or chartered by such governing body or which is democratically elected by the adult members of the Indian community to be served by such organization and which includes the maximum participation of Indians in all phases of its activities. Provided that in any case where a contract is let or grant made to an organization to perform services benefiting more than one Indian tribe, the approval of each such Indian tribe shall be a prerequisite to the letting or making of such contract or grant."
+    },
+    {
+      "id": "fed:law/pl-114-254",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-254",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/254"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-47",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-47",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/47"
+      ],
+      "description": "Further Consolidated Appropriations Act, 2024, Division D, Title II, [Public Law 118-47] - This act provides appropriations for several federal departments and agencies. It also extends several expiring programs and authorities, including various public health programs."
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-788-website",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-788-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.samhsa.gov",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-788-phone",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-788-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2402760421.",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    }
+  ]
+}

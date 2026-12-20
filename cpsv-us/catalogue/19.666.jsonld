@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-666",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-666",
+      "title": "EUR/ACE National Endowment for Democracy Small Grants",
+      "description": "To advance democracy in Europe, Eurasia and Central Asia by providing support to indigenous civil society organizations.",
+      "assistanceListingNumber": "19.666",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-666-applicant-eligibility",
+        "fed:req/state-department/al-19-666-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-2151",
+        "fed:law/pl-111-117"
+      ],
+      "source": [
+        "https://sam.gov/fal/5a07eb71763e4de9850b8b99d0d2e89f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.666",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/state-department/al-19-666-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-666-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-666-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This program is awarded on a non-competitive basis."
+    },
+    {
+      "id": "fed:req/state-department/al-19-666-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-666-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "N/A"
+    },
+    {
+      "id": "fed:law/22-usc-2151",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 2151",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/2151"
+      ]
+    },
+    {
+      "id": "fed:law/pl-111-117",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-117",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/117"
+      ]
+    },
+    {
+      "id": "fed:channel/state-department/al-19-666-phone",
+      "type": "Channel",
+      "identifier": "state-department.al-19-666-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 647-7703..",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    }
+  ]
+}

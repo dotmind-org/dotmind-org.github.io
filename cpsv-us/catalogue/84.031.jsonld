@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-postsecondary-education/al-84-031",
+      "type": "PublicService",
+      "identifier": "office-of-postsecondary-education.al-84-031",
+      "title": "Higher Education Institutional Aid",
+      "description": "To help eligible colleges and universities to strengthen their management and fiscal operations and to assist such institutions to plan, develop, or implement activities including endowment building to strengthen the academic quality of their institutions.",
+      "assistanceListingNumber": "84.031",
+      "competentAuthority": [
+        "fed:org/office-of-postsecondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-postsecondary-education/al-84-031-applicant-eligibility",
+        "fed:req/office-of-postsecondary-education/al-84-031-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0ec82493cece4d1493d8f26088cc7016/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.031",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-postsecondary-education/al-84-031-website",
+        "fed:channel/office-of-postsecondary-education/al-84-031-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-postsecondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-postsecondary-education",
+      "prefLabel": "Office of Postsecondary Education",
+      "title": "Office of Postsecondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-031-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-031-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An institution of higher education (IHE) that qualifies as eligible using criteria as specified in the regulations. Under Part A, specific and basic requirements as stated in the program regulations must be met. Eligible applicants include institutions that have: (1) A low average per full-time equivalent (FTE) educational and general expenditures; (2) a substantial percentage of students having Pell Grants or other Federal need-based financial aid. However, a waiver of the low educational and general expenditure requirement and the needy student enrollment requirement may be granted to institutions meeting the criteria specified in the existing regulations. Under Part B HBCUs, historically Black institutions that were established prior to 1964, whose principal mission was, and is, the education of African Americans are eligible. A listing of those institutions is published in program regulations; these HBCUs are also eligible under the Endowment Challenge Grant Program. Institutions eligible for PBI program grants are defined in Title III Section 318(b) of the HEA. Institutions eligible for HBGI program grants are specified in Title III Section 326(e)(1) of the HEA. Under the Title V programs, an HSI is defined as an institution that has an enrollment of undergraduate full-time equivalent students that is at least 25 percent Hispanic as specified in Section 502 of the HEA."
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-031-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-031-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Applicant institutions of higher education, including those in the territories and possessions that meet statutory eligibility requirements will benefit."
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-031-website",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-031-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applications for funding are available from the Institutional Services office at the Department of Education. Application deadlines are published in the Federal Register.",
+      "endpointURL": "https://www.ed.gov/about/ed-offices/ope/institutional-service-home",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-031-phone",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-031-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-7348.",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    }
+  ]
+}

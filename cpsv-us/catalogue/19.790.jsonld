@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-790",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-790",
+      "title": "Contributions to International Organizations- CIO",
+      "description": "US membership in organizations to which fees are given to administer joint program.",
+      "assistanceListingNumber": "19.790",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-790-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b500eaedd7654b60a813b3dbead6e911/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.790",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/state-department/al-19-790-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-790-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-790-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "only memberships already established are paid, there is no application."
+    },
+    {
+      "id": "fed:channel/state-department/al-19-790-phone",
+      "type": "Channel",
+      "identifier": "state-department.al-19-790-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2026470483.",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    }
+  ]
+}

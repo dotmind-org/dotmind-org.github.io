@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-670",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-670",
+      "title": "Child Abuse and Neglect Discretionary Activities",
+      "description": "This program improves the national, state, and community activities for the prevention, assessment, identification, and treatment of child abuse and neglect through research, demonstration, service improvement, evaluation of best practices, dissemination of information, and technical assistance.",
+      "assistanceListingNumber": "93.670",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-670-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-670-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-5101-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/9b9e97f1492b411dae37c6655781e8c6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.670",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-670-website",
+        "fed:channel/administration-for-children-and-families/al-93-670-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-670-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-670-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, local governments, tribes, public agencies or private agencies or organizations (or combinations of such agencies or organizations) engaged in activities related to the prevention, identification, and treatment of child abuse and neglect."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-670-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-670-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Children that have been abused or neglected, or that are at-risk for abuse or neglect, and their families."
+    },
+    {
+      "id": "fed:law/42-usc-5101-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 5101 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/5101"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-670-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-670-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acf.hhs.gov/cb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-670-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-670-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 205-8172..",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

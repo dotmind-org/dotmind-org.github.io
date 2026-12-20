@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-prison-system-bureau-of-prisons/al-16-603",
+      "type": "PublicService",
+      "identifier": "federal-prison-system-bureau-of-prisons.al-16-603",
+      "title": "Corrections Technical Assistance/Clearinghouse",
+      "description": "To encourage and assist Federal, State, and local government programs and services, and programs and services of other public and private agencies, institutions, and organizations in their efforts to develop and implement improved corrections programs. To assist and serve in a consulting capacity to Federal, State, and local courts, departments, and agencies in the development, maintenance, and coordination of programs, facilities, services, training, treatment, and rehabilitation with respect to criminal and juvenile offenders.",
+      "assistanceListingNumber": "16.603",
+      "competentAuthority": [
+        "fed:org/federal-prison-system-bureau-of-prisons"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/federal-prison-system-bureau-of-prisons/al-16-603-applicant-eligibility",
+        "fed:req/federal-prison-system-bureau-of-prisons/al-16-603-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/028ca9bf99d9eb529fd10887c039a0a2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.603",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-prison-system-bureau-of-prisons/al-16-603-website",
+        "fed:channel/federal-prison-system-bureau-of-prisons/al-16-603-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-prison-system-bureau-of-prisons",
+      "type": "PublicOrganisation",
+      "identifier": "federal-prison-system-bureau-of-prisons",
+      "prefLabel": "FEDERAL PRISON SYSTEM / BUREAU OF PRISONS",
+      "title": "FEDERAL PRISON SYSTEM / BUREAU OF PRISONS",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/federal-prison-system-bureau-of-prisons/al-16-603-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-prison-system-bureau-of-prisons.al-16-603-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, general units of local government, public and private agencies, educational institutions, organizations, and individuals involved in the development, implementation or operation of correctional programs and services."
+    },
+    {
+      "id": "fed:req/federal-prison-system-bureau-of-prisons/al-16-603-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-prison-system-bureau-of-prisons.al-16-603-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States, general units of local government involved in the development, implementation or operation of correctional programs and services."
+    },
+    {
+      "id": "fed:channel/federal-prison-system-bureau-of-prisons/al-16-603-website",
+      "type": "Channel",
+      "identifier": "federal-prison-system-bureau-of-prisons.al-16-603-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: For project grants, applicant submits proposal on Standard Form 424 - Federal Assistance. Applications under this program are subject to State Level Review under E.O. 12372 \"Intergovernmental Review of Federal programs\" which provides for a 30 or 60 day review of proposed Federal action and transmittal of comments through a Single State Point of Contact. An applicant should consult the office or official designated as the single point of contact in his or her State for more information on the process the State requires to be followed in applying for assistance, if the State has selected the program for review. This program is subject to the provisions of OMB Circular Nos. A-102, A-110, A-133. Environmental assessment is required for federally funded projects that are a major Federal action significantly affecting the human environment as defined in the National Environmental Policy Act of 1969.",
+      "endpointURL": "http://www.usdoj.gov",
+      "ownedBy": [
+        "fed:org/federal-prison-system-bureau-of-prisons"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-prison-system-bureau-of-prisons/al-16-603-phone",
+      "type": "Channel",
+      "identifier": "federal-prison-system-bureau-of-prisons.al-16-603-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-307-6687.",
+      "ownedBy": [
+        "fed:org/federal-prison-system-bureau-of-prisons"
+      ]
+    }
+  ]
+}

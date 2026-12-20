@@ -1,0 +1,73 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-888",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-888",
+      "title": "Global Defense Reform Program",
+      "description": "Enhance security sector governance and build the institutional capacity of select U.S. partners’ security sectors at the service, ministerial, and national levels. Ensure security is provided in an effective, transparent, and accountable manner.",
+      "assistanceListingNumber": "19.888",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-888-applicant-eligibility",
+        "fed:req/state-department/al-19-888-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c398922179ed4a0aa4973d8e003b7d06/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.888",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/state-department/al-19-888-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-888-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-888-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Established implementers who are able to comply with relevant terms and conditions for U.S. Foreign Assistance and who demonstrate the relevant expertise in working with foreign partner governments (including but not limited to Ministries of Defense) to build capacity at the strategic and policy level funds are eligible to apply."
+    },
+    {
+      "id": "fed:req/state-department/al-19-888-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-888-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Foreign Government."
+    },
+    {
+      "id": "fed:channel/state-department/al-19-888-phone",
+      "type": "Channel",
+      "identifier": "state-department.al-19-888-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 771.205.3556.",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    }
+  ]
+}

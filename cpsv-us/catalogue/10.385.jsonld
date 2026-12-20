@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-385",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-385",
+      "title": "Timber Production Expansion Guaranteed Loans",
+      "description": "The TPEP will provide financial assistance through loan guarantees to lenders providing loans to entities seeking to establish, reopen, expand, or improve a sawmill or other wood processing facilities, and to forest workers, including loggers and other jobs that supply materials to these sawmills and facilities, that are using ecological restoration byproducts from an identified unit of USFS National Forest System lands. These units of USFS National Forest System lands must be classified as being a high or very high priority for ecological restoration involving vegetation removal, due to the risk of unnaturally severe wildfires, or insect or disease infestation. Under TPEP facilities will purchase and process the byproducts from ecosystem restoration projects, typically small- and mid-diameter timber.",
+      "assistanceListingNumber": "10.385",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-385-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5511ab4105c740b2bd4b9452facc6155/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.385",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-385-website",
+        "fed:channel/rural-business-cooperative-service/al-10-385-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-385-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-385-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible for a loan guarantee under TPEP, a lender must meet the eligibility requirements in 7 CFR 5001.130. The borrower must meet the requirements specified in 7 CFR 5001.126(a) and (d) at the time of each guaranteed loan’s approval and through issuance of the loan note guarantee. In addition, the borrower must be: (a) An entity engaged in or proposing to engage in establishing, reopening, retrofitting, expanding, or improving a sawmill or other wood-processing facility. For purposes of this opportunity, an eligible borrower entity may include a forest worker, logger, heavy equipment operator, material handler, or other professional entity responsible for purchasing and processing ecosystem restoration byproducts. (b) Eligible borrowers must use ecosystem restoration byproducts from federal or Tribal lands that USFS identified as high or very high priority for ecological restoration involving vegetation removal and must procure a significant amount of raw materials from federal or Tribal lands. High priority designated lands can be found using the TPEP Priority Areas dashboard at the following link: www.arcgis.com/apps/dashboards/5d6d9d9922a8486f83d51d40835f1870."
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-385-website",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-385-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rd.usda.gov/onerdguarantee",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-385-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-385-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-594-6454.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

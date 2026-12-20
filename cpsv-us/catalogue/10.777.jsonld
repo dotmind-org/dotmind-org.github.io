@@ -1,0 +1,74 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-777",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-777",
+      "title": "Norman E. Borlaug International Agricultural Science and Technology Fellowship",
+      "description": "Fellowships are intended to promote food security and economic growth in eligible countries by educating a new generation of agricultural scientists, increasing scientific knowledge and collaborative research to improve agricultural productivity, and extending that knowledge to users and intermediaries in the marketplace.",
+      "assistanceListingNumber": "10.777",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-777-applicant-eligibility",
+        "fed:req/foreign-agricultural-service/al-10-777-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-3319j",
+        "fed:law/pl-110-234"
+      ],
+      "source": [
+        "https://sam.gov/fal/547d45c883ed46ca8586f42df1a0e158/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.777",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-777-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-777-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State cooperative institutions or other colleges and universities in the United States, as defined by 7 USC 3103"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-777-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-777-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Fellows must hold a minimum of a Master’s-level degree, be in the early or middle stage of their career, and represent a university, government agency or research entity in a low or middle-income country."
+    },
+    {
+      "id": "fed:law/7-usc-3319j",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3319j",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3319j"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-234",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-234",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/234"
+      ]
+    }
+  ]
+}

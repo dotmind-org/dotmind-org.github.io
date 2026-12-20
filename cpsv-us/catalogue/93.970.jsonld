@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-970",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-970",
+      "title": "Health Professions Recruitment Program for Indians",
+      "description": "(1) To identify American Indians and Alaska Natives with a potential for education or training in the health professions, and to encourage and assist them to enroll in health or allied health professional schools; (2) to increase the number of nurses, nurse midwives, nurse practitioners and nurse anesthetists who deliver health care services to American Indians and Alaska Natives; (3) to place health professional residents for short-term assignments at Indian Health Service (IHS) facilities as a recruitment aid; and (4) to remove the multiple barriers to their entrance into IHS and private practice among Indians.",
+      "assistanceListingNumber": "93.970",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/indian-health-service/al-93-970-applicant-eligibility",
+        "fed:req/indian-health-service/al-93-970-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/53835e56cb6047ffa76ea45e1e0453bc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.970",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/indian-health-service/al-93-970-website",
+        "fed:channel/indian-health-service/al-93-970-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-970-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-970-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public or private nonprofit health or educational entities or Indian tribes or tribal organizations as specifically provided in legislative authority. For Indians into Psychology, public or private nonprofit colleges and universities that offer a Ph.D. in clinical programs accredited by the American Psychological Association will be eligible to apply for a grant under this program. However, only one grant will be awarded and funded to a college or university per funding cycle. For Indians into Nursing, schools of nursing providing nursing education and conferring degrees are eligible for this award: A. Accredited Public or Private schools of nursing, B. Accredited Tribally controlled community colleges and Tribally controlled postsecondary vocational institutions (as defined in section 390(2) of the Tribally Controlled Vocational Institutions Support Act of 1990 (20 U.S.C. 2397h(2)), or C. Nurse midwife programs and nurse practitioner programs that are provided by any public or private institution."
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-970-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-970-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Preference is given to applicants in the following order of priority: (1) Indian tribes; (2) tribal organizations; (3) urban Indian organizations and other Indian health organizations; or (4) other public or nonprofit health or educational entities."
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-970-website",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-970-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The application package may be found in Grants.gov. You may not e-mail an electronic copy of a grant application to us. This program is subject to the provisions of 45 CFR part 75. For Indians into Psychology, the grant applicant must submit official documentation indicating a Tribe’s cooperation with and support of the program within the schools on its reservation and its willingness to have a Tribal representative serving on the program advisory board. Documentation must be in the form prescribed by the Tribe’s governing body, i.e., letter of support or Tribal resolution. Documentation must be submitted from every Tribe involved in the grant program. If application budgets exceed the stated dollar amount that is outlined within this announcement it will not be considered for funding.",
+      "endpointURL": "http://www.ihs.gov/DGM/",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-970-phone",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-970-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-443-5204.",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-096",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-096",
+      "title": "Marketing Assistance for Specialty Crops",
+      "description": "MASC will provide eligible specialty crop producers with marketing assistance payments that will help them engage in activities that aid in expanding domestic specialty crop markets or in developing new markets for their specialty crops.",
+      "assistanceListingNumber": "10.096",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-096-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f248e9c6d1c2472dbf0266898e53a0a1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.096",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-096-website",
+        "fed:channel/farm-service-agency/al-10-096-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-096-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-096-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible for MASC, a producer must be in the business of farming at the time of application and be entitled to an ownership share and share in the risk of producing a specialty crop that will be sold in calendar year 2025. In addition, a producer must be one of the following: a citizen of the United States; a resident alien, which means “lawful alien” as defined in 7 CFR 1400.3; a partnership organized under State law; a corporation, limited liability company, or other organizational structure organized under State law; an Indian Tribe or Tribal organization, as defined in section 4(b) of the Indian Self-Determination and Education Assistance Act (25 U.S.C. 5304); or a foreign person or foreign entity who meets all requirements as described in 7 CFR part 1400. Federal, State, and local governments, including public schools, are not eligible for MASC payments."
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-096-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-096-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fsa.usda.gov/resources/programs/marketing-assistance-specialty-crops",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-096-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-096-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-245-1130.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

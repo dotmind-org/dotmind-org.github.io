@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-812",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-812",
+      "title": "Hazardous Waste Management Grant Program for Tribes",
+      "description": "The Hazardous Waste Management Grant Program for Tribes provides assistance for the development and implementation of hazardous waste management programs; for building capacity to improve and maintain regulatory compliance; and for developing solutions to address hazardous waste management issues in Indian country. Funding Priorities are to develop and implement hazardous waste management programs that improve the applicant's ability to properly identify, manage, or dispose of hazardous waste. Build capacity to improve and maintain regulatory compliance and develop solutions to address hazardous waste mismanagement impacting Tribal lands. Development and institutionalization of hazardous waste program capacity for Tribal governments and the communities they serve.",
+      "assistanceListingNumber": "66.812",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-812-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-105-276"
+      ],
+      "source": [
+        "https://sam.gov/fal/15a535cd8bbb4e9fa5daf35ef3378f7e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.812",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-812-website",
+        "fed:channel/environmental-protection-agency/al-66-812-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-812-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-812-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Federally Recognized Indian/Native American/Alaska Native Tribal Government, Other."
+    },
+    {
+      "id": "fed:law/pl-105-276",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 105-276",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/105/public/276"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-812-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-812-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/tribal-lands",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-812-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-812-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-566-0483.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

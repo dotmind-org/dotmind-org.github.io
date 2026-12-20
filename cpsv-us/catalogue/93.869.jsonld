@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-medicare-and-medicaid-services/al-93-869",
+      "type": "PublicService",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-869",
+      "title": "Transforming Maternal Health (TMaH) Model",
+      "description": "The Transforming Maternal Heath (TMaH) Model is a voluntary, 10-year service delivery and payment model designed to improve maternal health care outcomes for people enrolled in Medicaid and the Children's Health Insurance Program (CHIP). The TMaH Model will test whether targeted technical assistance, coupled with payment and delivery system reforms, can drive a whole-person care-delivery approach to pregnancy, childbirth, and postpartum care while reducing Medicaid and CHIP program expenditures.",
+      "assistanceListingNumber": "93.869",
+      "competentAuthority": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-medicare-and-medicaid-services/al-93-869-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d1cae16644e44184b7131637ac4dff8f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.869",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-869-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-medicare-and-medicaid-services",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-medicare-and-medicaid-services",
+      "prefLabel": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "title": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-medicare-medicaid-services"
+    },
+    {
+      "id": "fed:req/centers-for-medicare-and-medicaid-services/al-93-869-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-869-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State Requirements - An applicant to this NOFO must propose to implement the Model statewide or in a substate region specified by ZIP codes, in which the average number of annual births between 2015-2020 was no fewer than 1000."
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-869-phone",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-869-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 443 621 0783.",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    }
+  ]
+}

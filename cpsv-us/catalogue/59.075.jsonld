@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-075",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-075",
+      "title": "Shuttered Venue Operators Grant Program",
+      "description": "The SVOG Program provided funds to support the ongoing operations of eligible live venue operators or promoters, theatrical producers, live performing arts organization operators, relevant museum operators, motion picture theater operators, and talent representatives who have experienced significant revenue losses due to the effects of the COVID-19 pandemic.",
+      "assistanceListingNumber": "59.075",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-075-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-260",
+        "fed:law/pl-117-2"
+      ],
+      "source": [
+        "https://sam.gov/fal/b85d3cb0f95d41c789d6618cd6895639/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.075",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-075-website",
+        "fed:channel/small-business-administration/al-59-075-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-075-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-075-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Grantees had to be U.S based entities and cannot: (1) be publicly traded companies, or be majority owned and controlled by publicly traded companies; (2) have received more than 10% of their gross revenue from Federal funding (excluding Stafford Act funding) in 2019; (3) presented live performances of a prurient sexual nature or derive more than de minimis revenue from the sale or presentation of sexually prurient products, services, depictions, or displays; or (4) possessed, or be majority owned and controlled by any entity which possesses, more than 2 of the following characteristics (i) owned or operated venues, theaters, museums, or agencies in more than 1 country; (ii) owning or operating venues, theaters, museums, or agencies in more than 10 States; (iii) employing more than 500 employees."
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/2"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-075-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-075-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov/coronavirusrelief",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-075-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-075-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 205-6734.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

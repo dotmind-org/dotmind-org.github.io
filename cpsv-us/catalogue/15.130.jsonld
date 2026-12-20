@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-130",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-130",
+      "title": "Indian Education Assistance to Schools",
+      "description": "To fund programs that meet the unique and specialized needs of eligible Indian students.",
+      "assistanceListingNumber": "15.130",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-130-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-130-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/81312a676bc84ae79084cd0e9a2cabcf/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.130",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-130-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-130-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-130-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-130-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Tribal organizations, Indian Corporations, school districts or States which have eligible Indian children attending public school districts and have established Indian Education Committees to approve supplementary or operational support programs beneficial to Indian students. Current funding is calculated with the 1995 JOM student count."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-130-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-130-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Children who are enrolled members of, or at least one-fourth or more degree of Indian blood descendant of a member of a federally recognized Indian tribal government eligible for service by the Bureau, and are between age 3 through grade 12 with priority given to those residing on or near Indian reservations."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-130-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-130-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Application forms may be obtained from the BIE Education Line Officer. Completed applications which include an education plan based on needs assessments and an estimated budget are sent to the appropriate BIA Area or Agency Office.",
+      "endpointURL": "http://www.bie.edu",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-130-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-130-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 208-4397.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

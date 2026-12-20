@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-133",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-133",
+      "title": "Quality Loss Adjustment Program",
+      "description": "The Quality Loss Adjustment (QLA) Program provides assistance to producers who suffered crop quality losses due to hurricanes, excessive moisture, floods, drought, tornadoes, typhoons, volcanic activity, snowstorms, and wildfires occurring in calendar years 2018 and 2019.",
+      "assistanceListingNumber": "10.133",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-133-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-20",
+        "fed:law/pl-116-94"
+      ],
+      "source": [
+        "https://sam.gov/fal/764212f3c94048d09b471ca84ca7cc23/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.133",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-133-website",
+        "fed:channel/farm-service-agency/al-10-133-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-133-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-133-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Agriculture producers are eligible to apply."
+    },
+    {
+      "id": "fed:law/pl-116-20",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-20",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/20"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/94"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-133-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-133-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.farmers.gov/archived/protection-recovery/quality-loss",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-133-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-133-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-9882.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

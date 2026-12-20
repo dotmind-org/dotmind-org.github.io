@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-343",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-343",
+      "title": "Special Research Grants Program Aquaculture Research",
+      "description": "The purpose of the Aquaculture Research program is to support the development of an environmentally and economically sustainable aquaculture industry in the U.S. and generate new science-based information and innovation to address industry constraints. Over the long term, results of projects supported by this program may help improve the profitability of the U.S. aquaculture industry, reduce the U.S. trade deficit, increase domestic food security, provide markets for U.S.-produced grain products, increase domestic aquaculture business investment opportunities, and provide more jobs for rural and coastal America.",
+      "assistanceListingNumber": "10.343",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-343-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c135e9f1d2ad4b389b39c51a91df5934/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.343",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-343-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-343-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-343-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-343-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. Federal Government, U.S. State Government (including the District of Columbia), Department or Agency of a U.S. State Government, State, Nonprofit Organization, Not-for-Profit Organization, For-Profit Organization, Other."
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-343-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-343-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nifa.usda.gov/grants/funding-opportunities/special-research-grants-program-aquaculture-research",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-343-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-343-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 816-527-5434.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

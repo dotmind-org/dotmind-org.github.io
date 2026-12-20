@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-089",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-089",
+      "title": "Livestock Forage Disaster Program",
+      "description": "The objective of LFP is to provide financial assistance from the Agricultural Disaster Relief Trust Fund (Trust Fund). The Secretary of Agriculture (henceforth the Secretary) has the authority to use sums from the Trust Fund to provide compensation to livestock producers who suffered grazing losses due to drought or fire. For drought, the losses must have occurred because of a qualifying drought during the normal grazing period for the county on land that is native or improved pastureland with permanent vegetative cover or is planted to a crop planted specifically for grazing covered livestock. For fire, LFP provides payments to eligible livestock producers that have suffered grazing losses on range land managed by a Federal agency if the eligible livestock producer is prohibited by the Federal agency from grazing the normal permitted livestock on the managed range land because of a qualifying fire. Eligible grazing losses must have occurred on or after January 1, 2008, and before October 1, 2011. The eligible grazing losses must occur within the same calendar year for which benefits are being requested. ATRA provides extending benefits to livestock producers for grazing losses due to drought and wildfires on Federal lands through September 30, 2013, subject to appropriations.",
+      "assistanceListingNumber": "10.089",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-089-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-110-246"
+      ],
+      "source": [
+        "https://sam.gov/fal/75efb30223434073bbca9542d5cb2a58/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.089",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-089-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-089-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An eligible applicant or livestock producer may use assistance for grazing or fire losses for any specific purpose. Eligible covered livestock includes cattle (including dairy cattle); buffalo/beefalo/ alpacas, deer, elk, emu, equine, goats, llamas, poultry; reindeer, sheep; swine; and other livestock as determined by the Secretary."
+    },
+    {
+      "id": "fed:law/pl-110-246",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-246",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/246"
+      ]
+    }
+  ]
+}

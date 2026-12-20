@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-land-management/al-15-225",
+      "type": "PublicService",
+      "identifier": "bureau-of-land-management.al-15-225",
+      "title": "Recreation and Visitor Services",
+      "description": "Public lands managed by the Bureau of Land Management (BLM) provide some of the most diverse outdoor recreation opportunities on Federal lands in the western United States. The BLM’s Recreation and Visitor Services Program oversees a broad and complex set of recreation related programs, which provide a multitude of recreation opportunities and experiences. These recreation resources and visitor services support strong local economies and public land conservation. As BLM works to enhance recreational opportunities, we strive to remain a good neighbor and partner. The BLM manages recreation resources and visitor services to offer the greatest benefits possible to individuals and communities and to better enable communities to achieve their own desired social, economic, and environmental outcomes. BLM public lands are now recognized as America’s Great Outdoors, a “Backyard to Backcountry” treasure. They are uniquely accessible. More than 120 urban centers and thousands of rural towns are located within 25 miles of BLM lands. The Recreation and Visitor Services Program provides a wide variety of recreational opportunities that benefit the public and local communities.",
+      "assistanceListingNumber": "15.225",
+      "competentAuthority": [
+        "fed:org/bureau-of-land-management"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-land-management/al-15-225-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/6ea2a96f147f46499482556a1f03c5da/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.225",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-land-management/al-15-225-website",
+        "fed:channel/bureau-of-land-management/al-15-225-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-land-management",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-land-management",
+      "prefLabel": "Bureau of Land Management",
+      "title": "Bureau of Land Management",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "land-management-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-land-management/al-15-225-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-land-management.al-15-225-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: State (includes District of Columbia, public institutions of higher education and hospitals), Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals, Public nonprofit institution/organization (includes institutions of higher education and hospitals), Federally Recognized Indian Tribal Governments, Private nonprofit institution/organization (includes institutions of higher education and hospitals), Native American Organizations (includes Indian groups, cooperatives, corporations, partnerships, associations)."
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-225-website",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-225-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR, Part 200, Subpart C—Pre-Federal Award Requirements and Contents of Federal Awards. A Standard Form 424, Application for Federal Assistance, Standard Form 424A, Budget Information for Non-Construction Programs, Standard Form 424B, Assurances for Non-Construction Programs, and a written proposal, budget spreadsheet, a budget narrative/breakdown, and any other requirements specified in the Notice of Funding Opportunity Notice and submitted through www.grants.gov. State plan is not required for this application.",
+      "endpointURL": "https://www.blm.gov/programs/recreation",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-225-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-225-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 385-258-0496.",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    }
+  ]
+}

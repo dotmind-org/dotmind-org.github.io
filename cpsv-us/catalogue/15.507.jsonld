@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-507",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-507",
+      "title": "WaterSMART (Sustain and Manage America’s Resources for Tomorrow)",
+      "description": "To provide cost-shared funding for various types of water management improvement projects, including: 1) projects that save water; increase the use of renewable energy; and accomplish other sustainability benefits; 2) small-scale water efficiency projects that have been identified through previous planning efforts; 3) collaborative planning and design projects to support water management improvements; and 4) collaboratively developed restoration projects, nature based solutions, water conservation projects, and infrastructure improvement projects with significant ecological benefits.",
+      "assistanceListingNumber": "15.507",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-507-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-507-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-11"
+      ],
+      "source": [
+        "https://sam.gov/fal/ede2474ac5ed448eb73ebaf3047cbd8b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.507",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-507-website",
+        "fed:channel/bureau-of-reclamation/al-15-507-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-507-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-507-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be located in the Western United States or United States Territories specifically: Arizona, California, Colorado, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Texas, Utah, Washington, and Wyoming (the “17 Western States”), Alaska, Hawaii, American Samoa, Guam, the Northern Mariana Islands, the Virgin Islands, or Puerto Rico. Category C Applicants: Nonprofit conservation organizations submitting an application for a project to improve the condition of a natural feature without a category A partner must demonstrate that entities described in Category A in the applicable service area have been notified of the project and do not object. Category A and B applicants are eligible under all funding opportunities under WaterSMART Grants. Category C applicants are only eligible under the Environmental Water Resources Projects funding opportunity. Applicants must be located in the Western United States or United States Territories specifically: Arizona, California, Colorado, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Texas, Utah, Washington, and Wyoming (the “17 Western States”), Alaska, Hawaii, American Samoa, Guam, the Northern Mariana Islands, the Virgin Islands, or Puerto Rico."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-507-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-507-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public, entities with water or power delivery authority, state, county, and local governmental entities, and Tribes located in eligible states and territories previously described in applicant eligibility. The general public, agricultural, municipal and industrial water users; irrigation or water districts; and state governmental entities with water or power delivery authority, located in the states identified in the Act of June 17, 1902."
+    },
+    {
+      "id": "fed:law/pl-111-11",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-11",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/11"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-507-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-507-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The Notice of Funding Opportunity will contain all information regarding application procedures for submitting applications, instructions, and points of contact.",
+      "endpointURL": "http://www.usbr.gov/WaterSMART/grants.html",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-507-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-507-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (303) 445-2839.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-113",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-113",
+      "title": "Defense Nuclear Nonproliferation Research",
+      "description": "To conduct basic and applied research and development that enhances U.S. national security and reduces the global danger from the proliferation of weapons of mass destruction and special nuclear materials through needs- driven research and development. The emphasis is on developing the requisite technologies to detect and deter nuclear proliferation and to meet U.S. nuclear detonation detection goals. Research focuses on advanced detection systems and concepts to support current and future USG policies. Support also-address the pressing shortfalls in trained professionals capable of supporting crucial nuclear nonproliferation missions such as nuclear forensics and international safeguards.",
+      "assistanceListingNumber": "81.113",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-113-applicant-eligibility",
+        "fed:req/energy-department/al-81-113-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/15604cf2bb84472ba0a236caeb9eb380/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.113",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-113-website",
+        "fed:channel/energy-department/al-81-113-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-113-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-113-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Universities (public and private), institutions of higher education, whose activities benefit the general public through results which are available to the National Nuclear Security Administration (NNSA), other U.S. government agencies, and universities and institutions of higher learning may apply"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-113-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-113-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The NNSA, other U.S. government agencies, universities and institutions of higher learning will benefit."
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-113-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-113-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: OMB Circular No. A-102 applies to this program. This program is excluded from coverage under OMB Circular No. A-110. The NNSA Albuquerque Complex in Albuquerque, New Mexico issues Funding Opportunity Announcements (FOAs) under which formal applications may be submitted by a scientist or principal investigator who will conduct or lead the research team. The FOAs will be posted to Grants.gov which can be accessed at: http://www.grants.gov.",
+      "endpointURL": "https://www.energy.gov/nnsa/overview-nnsas-programs-students-and-principal-investigators",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-113-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-113-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-287-6575.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

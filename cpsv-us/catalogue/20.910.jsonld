@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-the-secretary/al-20-910",
+      "type": "PublicService",
+      "identifier": "office-of-the-secretary.al-20-910",
+      "title": "Assistance to Small and Disadvantaged Businesses",
+      "description": "The Small Business Transportation Resource Centers (SBTRCs) are administered under the Minority Resource Center (MRC) Program codified at 49 U.S.C. § 332(b) (4), (5) & (7). This statute directs the U.S. Department of Transportation (USDOT), through its Office of Small and Disadvantaged Business Utilization (OSDBU), to provide assistance, advocacy, and outreach to small businesses in the transportation industry. The MRC fulfills this mandate through business training, technical assistance, access to capital, and opportunities for participation in transportation-related projects and contracts. Funding to carry out the MRC Program and its related initiatives, including the SBTRCs, is provided through annual appropriations by Congress to the USDOT Office of the Secretary (OST) under the budget heading: “Office of Small and Disadvantaged Business Utilization (OSDBU), Minority Resource Center (MRC).",
+      "assistanceListingNumber": "20.910",
+      "competentAuthority": [
+        "fed:org/office-of-the-secretary"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-the-secretary/al-20-910-applicant-eligibility",
+        "fed:req/office-of-the-secretary/al-20-910-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/37c8fe34faa84cc9abed75b705dcd102/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.910",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-the-secretary/al-20-910-website",
+        "fed:channel/office-of-the-secretary/al-20-910-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-the-secretary",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-the-secretary",
+      "prefLabel": "OFFICE OF THE SECRETARY",
+      "title": "OFFICE OF THE SECRETARY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-the-secretary/al-20-910-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-the-secretary.al-20-910-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Established 501 C(6) tax-exempt Chambers of Commerce, Trade Associations and 501 C(3) nonprofit organization, community colleges, minority educational institutions, tribal colleges and universities that have the documented experience and capacity necessary to successfully operate and administer a coordinated, Small Business Transportation Resource Center (SBTRC) within their regions."
+    },
+    {
+      "id": "fed:req/office-of-the-secretary/al-20-910-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-the-secretary.al-20-910-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "For the purpose of small businesses—as defined by the U.S. Small Business Administration (SBA) and the Small Business Act—are independently owned and operated firms that meet SBA size standards based on industry classifications. These standards determine eligibility for federal programs and contracting opportunities designed to support and strengthen small business participation in the national economy."
+    },
+    {
+      "id": "fed:channel/office-of-the-secretary/al-20-910-website",
+      "type": "Channel",
+      "identifier": "office-of-the-secretary.al-20-910-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.transportation.gov/osdbu/SBTRCs",
+      "ownedBy": [
+        "fed:org/office-of-the-secretary"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-the-secretary/al-20-910-phone",
+      "type": "Channel",
+      "identifier": "office-of-the-secretary.al-20-910-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 366-5334.",
+      "ownedBy": [
+        "fed:org/office-of-the-secretary"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-961",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-961",
+      "title": "Scientific Cooperation and Research",
+      "description": "The projects address specific issues related to agricultural trade and market access, climate-smart agriculture, animal and plant health, biotechnology, food safety and security, and sustainable natural resource management. Topics are broadly consistent with the Global Food Security Act of 2016, i.e.: 1. Accelerate inclusive, agricultural-led economic growth that reduces global poverty, hunger, and malnutrition, particularly among women and children. 2. Increase the productivity, incomes, and livelihoods of small-scale producers, especially women, by working across agricultural value chains, enhancing local capacity to manage agricultural resources effectively, and expanding producer access to local and international markets. 3. Build resilience to food shocks among vulnerable populations and households while reducing reliance upon emergency food assistance. 4. Create an enabling environment for agricultural growth and investment, including through the promotion of secure and transparent property rights. 5. Improve the nutritional status of women and children, with a focus on reducing child stunting, including through the promotion of highly nutritious foods, diet diversification, and nutritional behaviors that improve maternal and child health. 6. Align with and leverage broader United States strategies and investments in trade, economic growth, science and technology, agricultural research and extension, maternal and child health, nutrition, and water, sanitation, and hygiene.",
+      "assistanceListingNumber": "10.961",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-961-applicant-eligibility",
+        "fed:req/foreign-agricultural-service/al-10-961-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-3291"
+      ],
+      "source": [
+        "https://sam.gov/fal/59ab1169609644eebb1208ec25b1dbff/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.961",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-961-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-961-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State cooperative institutions or other colleges and universities in the United States, as defined by 7 USC 3103"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-961-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-961-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "U.S. researchers and their foreign counterparts from selected emerging market economies who seek to create practical solutions to challenges faced by farmers and build regional or global trade capacities in target countries."
+    },
+    {
+      "id": "fed:law/7-usc-3291",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3291",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3291"
+      ]
+    }
+  ]
+}

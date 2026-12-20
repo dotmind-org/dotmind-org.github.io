@@ -1,0 +1,109 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-580",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-580",
+      "title": "Aquatic Ecosystem Restoration Program",
+      "description": "The objective of the Aquatic Ecosystem Restoration Program is to work cooperatively with states, Tribes, and other entities as they study, design and construct aquatic ecosystem restoration projects that are collaboratively developed, have widespread regional benefits, and result in the improvement of the health of fisheries, wildlife, and aquatic habitat through restoration and improved fish passage. As used here, “aquatic ecosystem” refers to freshwater and brackish water habitats such as lakes, ponds, rivers, streams, wetlands, swamps, and estuaries and the adjacent floodplains, riparian corridors, deltas, and shallow aquifers that interact with surface water.",
+      "assistanceListingNumber": "15.580",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-580-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-580-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-260",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/e9b74b506d974de0a2386c28238b5698/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.580",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-580-website",
+        "fed:channel/bureau-of-reclamation/al-15-580-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-580-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-580-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "In accordance with P.L. 116-260, Sec. 1109(a), eligible applicants include States, Tribes, irrigation districts, or water districts; State, regional, or local authorities, the members of which include one or more organizations with water or power delivery authority; agencies established under State law for the joint exercise of powers; and other entities or organizations that own a dam that is eligible for upgrade, modification, or removal. Nonprofit conservation organizations are also eligible to apply if they are acting in partnership with and with the agreement of an entity described above with respect to a project involving land or infrastructure owned by the entity. Applicants must also be located in in Arizona, California, Colorado, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Texas, Utah, Washington, Wyoming, American Samoa, Guam, the Northern Mariana Islands, and the Virgin Islands."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-580-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-580-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public, entities with water or power delivery authority, state, county, and local governmental entities, and Tribes located in eligible states and territories previously described in applicant eligibility. The Aquatic Ecosystem Restoration Program benefits a diverse array of stakeholders, which may include but is not limited to, private property owners, Federal, State, or local agencies, and Tribes located in eligible states and territories previously described in applicant eligibility."
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-580-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-580-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.usbr.gov/WaterSMART/aerp/index.html",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-580-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-580-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3034452586.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

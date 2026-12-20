@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-geological-survey/al-15-815",
+      "type": "PublicService",
+      "identifier": "us-geological-survey.al-15-815",
+      "title": "National Land Remote Sensing Education Outreach and Research",
+      "description": "To promote the uses of space-based land remote sensing data and technologies through education and outreach at the State and local level and through university based and collaborative research projects. Technologies of interest include multispectral and hyper-spectral electro-optical, thermal, and radar.",
+      "assistanceListingNumber": "15.815",
+      "competentAuthority": [
+        "fed:org/us-geological-survey"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/us-geological-survey/al-15-815-applicant-eligibility",
+        "fed:req/us-geological-survey/al-15-815-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/8e38b911f8e840dcba9b77e04fcb6785/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.815",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-geological-survey/al-15-815-website",
+        "fed:channel/us-geological-survey/al-15-815-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-geological-survey",
+      "type": "PublicOrganisation",
+      "identifier": "us-geological-survey",
+      "prefLabel": "U. S. Geological Survey",
+      "title": "U. S. Geological Survey",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "geological-survey"
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-815-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-815-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Nonprofit organizations, Public and Private colleges and universities, and State and local governments may make an application for support by a named principal investigator."
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-815-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-815-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States, research scientists, engineers, education (0-13+) and the general public will ultimately benefit from the program."
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-815-website",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-815-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards apply to this program. This program is subject to the provisions of 2 CFR Part 200 and Department of the Interior regulations 2 CFR Part 1402 and 43 CFR Part 12. Application form Standard Form (SF) 424 must be used. The application requirements as contained in the announcement package and the above regulations must be used for this program. Applications may be made only through the internet site http://www.grants.gov.",
+      "endpointURL": "https://www.usgs.gov/programs/national-land-imaging-program/science/national-land-imaging-program-external-engagement",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-815-phone",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-815-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-648-7905.",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    }
+  ]
+}

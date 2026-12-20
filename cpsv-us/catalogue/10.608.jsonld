@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-608",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-608",
+      "title": "Food for Education",
+      "description": "The key objective of the McGovern-Dole Program is to reduce hunger and improve literacy and primary education, especially for girls. By providing school meals, teacher training and related support, McGovern-Dole projects help boost school enrollment and academic performance. At the same time, the program also focuses on improving children’s health and learning capacity before they enter school by offering nutrition programs for pregnant and nursing women, infants and pre-schoolers. Sustainability is an important aspect of the McGovern-Dole Program. FAS and its partner organizations work to ensure that the communities served by the program can ultimately continue the sponsored activities on their own or with support from other sources such as the host government or local community.",
+      "assistanceListingNumber": "10.608",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-608-applicant-eligibility",
+        "fed:req/foreign-agricultural-service/al-10-608-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1736o-1",
+        "fed:law/pl-107-171"
+      ],
+      "source": [
+        "https://sam.gov/fal/3a36f33e0ae040788970f38a39910204/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.608",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/foreign-agricultural-service/al-10-608-website",
+        "fed:channel/foreign-agricultural-service/al-10-608-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-608-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-608-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private voluntary organizations, cooperatives, intergovernmental organizations, governments of developing countries and their agencies, and other organizations."
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-608-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-608-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The McGovern-Dole Program focuses on developing countries in which the national government of the recipient country is fully committed to achieving the goals of the World Declaration on Education for All and is taking steps to improve the quality and availability of education."
+    },
+    {
+      "id": "fed:law/7-usc-1736o-1",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1736o-1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1736o-1"
+      ]
+    },
+    {
+      "id": "fed:law/pl-107-171",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 107-171",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/107/public/171"
+      ]
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-608-website",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-608-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fas.usda.gov/programs/mcgovern-dole-food-education-program/",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-608-phone",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-608-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-1008.",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    }
+  ]
+}

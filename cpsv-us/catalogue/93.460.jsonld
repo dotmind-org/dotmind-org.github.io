@@ -1,0 +1,53 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/cms-center-for-medicare/al-93-460",
+      "type": "PublicService",
+      "identifier": "cms-center-for-medicare.al-93-460",
+      "title": "Make America Healthy Again: Enhancing Lifestyle and Evaluating Value-based Approaches Through Evidence (“MAHA ELEVATE”)",
+      "description": "The CMS Innovation Center is announcing a new NOFO for MAHA ELEVATE. This voluntary, three-year service delivery model is designed to test evidence-based, whole-person functional and lifestyle medicine (whole-person FLM) approaches to care.",
+      "assistanceListingNumber": "93.460",
+      "competentAuthority": [
+        "fed:org/cms-center-for-medicare"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/cms-center-for-medicare/al-93-460-applicant-eligibility",
+        "fed:req/cms-center-for-medicare/al-93-460-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d60308f18f4c414dac9f114b70f8865c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.460",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/cms-center-for-medicare",
+      "type": "PublicOrganisation",
+      "identifier": "cms-center-for-medicare",
+      "prefLabel": "CMS CENTER FOR MEDICARE",
+      "title": "CMS CENTER FOR MEDICARE",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/cms-center-for-medicare/al-93-460-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "cms-center-for-medicare.al-93-460-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/cms-center-for-medicare/al-93-460-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "cms-center-for-medicare.al-93-460-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Original Medicare beneficiaries. Applicants will identify the chronic condition they wish to address in the Original Medicare population (also known as Medicare and Medicare Fee-For-Service or FFS). Chronic conditions may range from those requiring ongoing treatment and evaluation to complications or conditions that place a person at low or medium complexity or level of need. This could be a specific diagnosis or a set of persistent, troubling symptoms that have not yet been diagnosed. They may choose to address a set of diagnoses, such as metabolic disorders. They may include people who are at risk of developing the chronic condition but haven’t yet, and they may determine other inclusion or exclusion criteria."
+    }
+  ]
+}

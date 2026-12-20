@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-citizenship-and-immigration-services/al-97-010",
+      "type": "PublicService",
+      "identifier": "us-citizenship-and-immigration-services.al-97-010",
+      "title": "Citizenship Education and Training",
+      "description": "The Office of Citizenship, Partnership and Engagement (OCPE), within US. Citizenship and Immigration Services (USCIS), Department of Homeland Security (DHS), is charged with promoting instruction and training on the rights and responsibilities of citizenship. USCIS recognizes that naturalization is a key milestone in the civic integration of immigrants.",
+      "assistanceListingNumber": "97.010",
+      "competentAuthority": [
+        "fed:org/us-citizenship-and-immigration-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/us-citizenship-and-immigration-services/al-97-010-applicant-eligibility",
+        "fed:req/us-citizenship-and-immigration-services/al-97-010-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/deef10c903c44a4b90d4779b3d3cda7b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.010",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-citizenship-and-immigration-services/al-97-010-website",
+        "fed:channel/us-citizenship-and-immigration-services/al-97-010-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-citizenship-and-immigration-services",
+      "type": "PublicOrganisation",
+      "identifier": "us-citizenship-and-immigration-services",
+      "prefLabel": "U.S. CITIZENSHIP AND IMMIGRATION SERVICES",
+      "title": "U.S. CITIZENSHIP AND IMMIGRATION SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "u-s-citizenship-and-immigration-services"
+    },
+    {
+      "id": "fed:req/us-citizenship-and-immigration-services/al-97-010-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-citizenship-and-immigration-services.al-97-010-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Public nonprofit institution/organization (includes institutions of higher education and hospitals), Private nonprofit institution/organization (includes institutions of higher education and hospitals), State, Federally Recognized Indian Tribal Governments."
+    },
+    {
+      "id": "fed:req/us-citizenship-and-immigration-services/al-97-010-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-citizenship-and-immigration-services.al-97-010-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Immigrant Service Providers; Refugee/Alien. Lawful permanent resident"
+    },
+    {
+      "id": "fed:channel/us-citizenship-and-immigration-services/al-97-010-website",
+      "type": "Channel",
+      "identifier": "us-citizenship-and-immigration-services.al-97-010-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Each Notice of Funding Opportunity reports the deadline for applications. 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Each Notice of Funding Opportunity reports the deadline for applications. 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards apply to this program. Application deadline and other information are contained in the Notice of Funding Opportunity announcements.",
+      "endpointURL": "http://www.uscis.gov/grants",
+      "ownedBy": [
+        "fed:org/us-citizenship-and-immigration-services"
+      ]
+    },
+    {
+      "id": "fed:channel/us-citizenship-and-immigration-services/al-97-010-phone",
+      "type": "Channel",
+      "identifier": "us-citizenship-and-immigration-services.al-97-010-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 612-418-1887.",
+      "ownedBy": [
+        "fed:org/us-citizenship-and-immigration-services"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-railroad-administration/al-20-333",
+      "type": "PublicService",
+      "identifier": "federal-railroad-administration.al-20-333",
+      "title": "Northeast Corridor Commission",
+      "description": "To provide financial assistance to support the activities of the Northeast Corridor Commission (“Commission” or “NECC”). Section 212 of Passenger Rail Investment and Improvement Act of 2008 (PRIIA) mandated the creation of the Commission “to promote mutual cooperation and planning pertaining to the rail operations and related activities of the Northeast Corridor [NEC or Corridor].” Title XI of the Fixing America’s Surface Transportation Act of 2015 (FAST Act) (Public Law 114-94, December 3, 2015) and Title II of the Infrastructure Investment and Jobs Act (IIJA) (Public Law 117-58, November 15, 2021) amended title 49 of the US Code to clarify the role and responsibilities of the Commission. The Commission’s Mission Statement is, “to bring the states, commuter agencies, Amtrak, and US DOT together to modernize and improve the Northeast Corridor rail system through increased collaboration, transparency, and accountability. Through this partnership, the Commission’s members can achieve more together than by working alone.”",
+      "assistanceListingNumber": "20.333",
+      "competentAuthority": [
+        "fed:org/federal-railroad-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-railroad-administration/al-20-333-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2dc995d29b964f338e70f83eef141620/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.333",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-railroad-administration/al-20-333-website",
+        "fed:channel/federal-railroad-administration/al-20-333-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-railroad-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-railroad-administration",
+      "prefLabel": "FEDERAL RAILROAD ADMINISTRATION",
+      "title": "FEDERAL RAILROAD ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-railroad-administration"
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-333-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-333-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State governments Regional and local governments For-profit organizations, such as railroads."
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-333-website",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-333-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fra.dot.gov/",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-333-phone",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-333-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023089789.",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    }
+  ]
+}

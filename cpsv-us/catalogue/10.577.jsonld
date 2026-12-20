@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-577",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-577",
+      "title": "SNAP Partnership Grant",
+      "description": "The purpose of the SNAP Partnership grants is to establish interstate data exchange projects for program information in the Supplemental Nutrition Assistance Program (SNAP).",
+      "assistanceListingNumber": "10.577",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-577-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-2026",
+        "fed:law/pl-111-117"
+      ],
+      "source": [
+        "https://sam.gov/fal/4cf7a634659f40b8b5ea5342bddddc32/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.577",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-577-website",
+        "fed:channel/food-and-nutrition-service/al-10-577-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-577-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-577-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State agencies interested in establishing longitudinal research databases with eligibility, benefit, and demographic information about SNAP households and individual members. To be eligible, the SNAP administering agencies must have the capacity to provide, on a periodic and ongoing basis, household and participant data derived from their eligibility system and other data sources of the State. No cost sharing or matching considerations exist for this project."
+    },
+    {
+      "id": "fed:law/7-usc-2026",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 2026",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/2026"
+      ]
+    },
+    {
+      "id": "fed:law/pl-111-117",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-117",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/117"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-577-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-577-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fns.usda.gov/snap/longitudinal-data-project-ldp",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-577-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-577-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7033052105.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

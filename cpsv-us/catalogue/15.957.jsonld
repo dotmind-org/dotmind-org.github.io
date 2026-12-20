@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-957",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-957",
+      "title": "Emergency Supplemental Historic Preservation Fund",
+      "description": "The objectives of this supplemental funding is to provide for necessary expenses related to the consequences of disasters, including costs to States, Tribes, and territories. Funds may be used for historic and cultural resource preservation work in the program areas defined by the National Historic Preservation Act (54 USC 3001 et seq.) and that meets the Secretary of the Interior’s Standards and Guidelines for Archeology and Historic Preservation. Capacity, technical assistance, and emergency repairs to historic and archeological resources impacted by disasters, consistent with legislative intent, may be funded. Funding should substantially mitigate disaster caused damage and mitigate future risk.",
+      "assistanceListingNumber": "15.957",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-957-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ca19d5a75f75455f94fc4cf5c3a56df6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.957",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-park-service/al-15-957-website",
+        "fed:channel/national-park-service/al-15-957-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-957-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-957-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are defined as applicants in either the National Historic Preservation Act (54 USC 3001 et seq.), appropriations law and/or congressionally approved spending plans. They may include: State Historic Preservation Offices in the 50 states, 5 territories, 3 Freely Associated States, and District of Columbia (SHPOs); States; Tribal governments with signed Memorandum of Agreements with the National Park Service to assume the duties of the State Historic Preservation Office on Tribal lands, as defined in 54 USC 3001 et seq. (THPOs); Federally-recognized Tribes, Alaska Native Villages/Corporations, and Native Hawaiian Organizations as defined by 54 USC § 300309, 54 USC 300313 and 54 USC 300314 (Tribes); local governments (including Certified Local Governments); and/or nonprofits. Some programs may not be open to all of these entities, dependent on Congressional intent. Eligible projects must be for sites listed in or eligible for the National Register of Historic Places, or similar Tribal register, and must be located within areas receiving FEMA major disaster declarations under the Stafford Act. If not listed, projects must prepare a nomination and secure listing by the NPS prior to the completion of the grant project."
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-957-website",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-957-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Notice of Funding Opportunities (NOFO) for this listing will be posted on Grants.gov. Standard Forms in the SF-424 series are required along with other forms approved by the Office of Management and Budget, as necessary. Funding announcements for all grants under this Assistance Listing number, along with application procedures, packages, and instructions, points of contact, and procedures for submitting applications will be made available on Grants.gov when applications are being accepted. This Assistance Listing covers multiple appropriations. Programs under each appropriation will have their own schedule during which applications are opened, accepted, reviewed, and awarded. Generally, applications will be accepted on grants.gov for 60-90 days.",
+      "endpointURL": "http://go.nps.gov/disaster",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-957-phone",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-957-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-354-2020.",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    }
+  ]
+}

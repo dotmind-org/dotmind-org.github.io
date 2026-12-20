@@ -1,0 +1,108 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-922",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-922",
+      "title": "Healthy Forests Reserve Program (HFRP)",
+      "description": "The purpose of the Healthy Forests Reserve Program (HFRP) is to assist landowners, on a voluntary basis, in restoring, enhancing and protecting forestland resources on private lands through easements, 30-year contracts and 10-year cost-share agreements. The objectives of HFRP are: 1. Promote the recovery of endangered and threatened species; under the Endangered Species Act of 1973 (ESA) 2. Improve plant and animal biodiversity 3. Enhance carbon sequestration.",
+      "assistanceListingNumber": "10.922",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-922-applicant-eligibility",
+        "fed:req/natural-resources-conservation-service/al-10-922-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-6571-6578",
+        "fed:law/pl-108-148"
+      ],
+      "source": [
+        "https://sam.gov/fal/6198d22a4a4e42b2b8155ef810c98b23/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.922",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-922-website",
+        "fed:channel/natural-resources-conservation-service/al-10-922-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-922-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-922-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "NRCS, in coordination with the United States Fish and Wildlife Service (USFWS) or National Marine Fisheries Service (NMFS), will determine whether land is eligible for enrollment and whether once found eligible, the lands may be included in the program based on the likelihood of successful restoration, enhancement and protection of forest ecosystem functions and values when considering the cost of acquiring the easement, 30-year contract, or 10-year cost share agreement and the restoration, protection, enhancement, maintenance, and management costs. Land will be considered eligible for enrollment in the HFRP only if NRCS determines that:(i) Such private land will contribute to the restoration or enhancement of the habitat or otherwise measurably increase the likelihood of recovery for a selected species listed under section 4 of the ESA; and(ii) Such private land will contribute to the restoration or enhancement of the habitat or otherwise measurably improve the well-being of a selected species not listed under Section 4 of the ESA but is a candidate for such listing, or the selected species is a State-listed species, or is a species identified by the Chief for special consideration for funding. NRCS may also enroll land adjacent to eligible land if the enrollment of such adjacent land would contribute significantly to the practical administration of the easement area, but not more than it determines is necessary for such contribution. To be enrolled in the program, eligible land must be configured in a size and with boundaries that allow for the efficient management of the area for easement purposes and otherwise promote and enhance program objectives."
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-922-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-922-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "To be eligible to enroll an easement in the HFRP, an individual or entity must (1) Be the landowner of eligible land for which enrollment is sought; (2) Agree to provide such information to NRCS, as the agency deems necessary or desirable, to assist in its determination of eligibility for program benefits and for other program implementation purposes. In the case of acreage owned by an Indian tribe, NRCS may enroll acreage into the HFRP which is privately owned by either the tribe or an individual."
+    },
+    {
+      "id": "fed:law/16-usc-6571-6578",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 6571-6578",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/6571"
+      ]
+    },
+    {
+      "id": "fed:law/pl-108-148",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 108-148",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/108/public/148"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-922-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-922-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nrcs.usda.gov/programs-initiatives/easements",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-922-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-922-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-6168.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

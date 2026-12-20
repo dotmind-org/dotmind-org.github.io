@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-241",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-241",
+      "title": "Institute of Rural Partnerships (GP 778)",
+      "description": "The Institute for Rural Partnerships aims to address rural challenges through research, outreach, and educational engagement.",
+      "assistanceListingNumber": "10.241",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-241-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-103"
+      ],
+      "source": [
+        "https://sam.gov/fal/93ebf97488694c0c87ae49e363adb58f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.241",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-241-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-241-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:law/pl-117-103",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-103",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/103"
+      ]
+    }
+  ]
+}

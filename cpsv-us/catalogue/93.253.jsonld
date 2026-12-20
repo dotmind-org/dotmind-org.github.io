@@ -1,0 +1,109 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-253",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-253",
+      "title": "Poison Center Support and Enhancement Grant",
+      "description": "The objectives are (1) to support Poison Control Centers efforts to prevent, and provide treatment recommendations, for poisonings and toxic exposures; (2) to comply with operational requirements to sustain accreditation; and/or achieve accreditation; (3) improve and enhance communications and response capability and capacity.",
+      "assistanceListingNumber": "93.253",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-253-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-253-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-300d-73",
+        "fed:law/pl-113-77"
+      ],
+      "source": [
+        "https://sam.gov/fal/7838a73e71594212b550d57efa767b29/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.253",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-253-website",
+        "fed:channel/health-resources-and-services-administration/al-93-253-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-253-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-253-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "U.S. accredited Poison Control Centers. Unaccredited centers are eligible for a grant waiver if such centers can reasonably demonstrate that they will obtain such accreditation within a reasonable period of time."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-253-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-253-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Residents of the 50 United States, Puerto Rico, the District of Columbia, the U.S. Virgin Islands, Guam, American Samoa, and the Federated States of Micronesia."
+    },
+    {
+      "id": "fed:law/42-usc-300d-73",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 300d-73",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/300d-73"
+      ]
+    },
+    {
+      "id": "fed:law/pl-113-77",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 113-77",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/113/public/77"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-253-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-253-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hrsa.gov",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-253-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-253-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 443-2170.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/maritime-administration/al-20-824",
+      "type": "PublicService",
+      "identifier": "maritime-administration.al-20-824",
+      "title": "Cable Security Fleet Program",
+      "description": "The CSF helps sustain a fleet of cable vessels active, commercially viable, privately-owned cable vessels operating under U.S. registry to meet national security requirements. Participating operators are required to make their ships and commercial submarine cable services available during times of national emergency.",
+      "assistanceListingNumber": "20.824",
+      "competentAuthority": [
+        "fed:org/maritime-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/maritime-administration/al-20-824-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/46-usc-53202"
+      ],
+      "source": [
+        "https://sam.gov/fal/ca774f54b4424ef6ae82de4f2efb6dd2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.824",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/maritime-administration",
+      "type": "PublicOrganisation",
+      "identifier": "maritime-administration",
+      "prefLabel": "MARITIME ADMINISTRATION",
+      "title": "MARITIME ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "maritime-administration"
+    },
+    {
+      "id": "fed:req/maritime-administration/al-20-824-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "maritime-administration.al-20-824-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicant must be vessel’s registered owner one of the following: 1. Vessel owned and operated by United States citizens, known as 50501 Citizens, within the meaning of Section 50501 of Title 46, United States Code; 2.Vessel owned by a U.S. citizen, known as a 50501 Citizen, under 46 U.S.C. 50501 or United States Citizen Trust under 46 U.S.C. 53201(11) and chartered to a United States citizen eligible to document vessels, under Chapter 121 of Title 46, subject to: a. Verifications of the U.S.-citizenship of the board and principal officers of the charterer; and b. Certifications by the charterer that no treaty, statute, or person would influence the vessel's operations in a Start Printed Page 356 manner contrary to the interests of the United States; 3. Vessel owned and operated by an entity that contracts with the Department of Defense to operate vessels for, or charters vessels to, the United States; or 4.Vessel owned by a Documentation Citizen and chartered to a 50501 Citizen."
+    },
+    {
+      "id": "fed:law/46-usc-53202",
+      "type": "LegalResource",
+      "uscCitation": "46 U.S.C. 53202",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/46/53202"
+      ]
+    }
+  ]
+}

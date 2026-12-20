@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/women-s-bureau/al-17-700",
+      "type": "PublicService",
+      "identifier": "women-s-bureau.al-17-700",
+      "title": "Women's Bureau",
+      "description": "The Women’s Bureau was created by law in 1920 to formulate standards and policies to promote the welfare of wage-earning women, improve their working conditions, increase their efficiency, and advance their opportunities for profitable employment. The Women’s Bureau establishes and maintains linkage with national, community and faith-based organizations, business and industry, trade unions, research foundations, academic, and Federal, State, and local government agencies in an effort to develop cooperative projects that address the employment and supportive service needs of women.",
+      "assistanceListingNumber": "17.700",
+      "competentAuthority": [
+        "fed:org/women-s-bureau"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/women-s-bureau/al-17-700-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1b2ef509289d47d9a6c73aa6f51e5995/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.700",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/women-s-bureau/al-17-700-website",
+        "fed:channel/women-s-bureau/al-17-700-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/women-s-bureau",
+      "type": "PublicOrganisation",
+      "identifier": "women-s-bureau",
+      "prefLabel": "WOMEN'S BUREAU",
+      "title": "WOMEN'S BUREAU",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/women-s-bureau/al-17-700-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "women-s-bureau.al-17-700-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private nonprofit institutions/organizations, including institutions of higher education and hospitals Community-based organizations"
+    },
+    {
+      "id": "fed:channel/women-s-bureau/al-17-700-website",
+      "type": "Channel",
+      "identifier": "women-s-bureau.al-17-700-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.dol.gov/wb/",
+      "ownedBy": [
+        "fed:org/women-s-bureau"
+      ]
+    },
+    {
+      "id": "fed:channel/women-s-bureau/al-17-700-phone",
+      "type": "Channel",
+      "identifier": "women-s-bureau.al-17-700-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 693-6745.",
+      "ownedBy": [
+        "fed:org/women-s-bureau"
+      ]
+    }
+  ]
+}

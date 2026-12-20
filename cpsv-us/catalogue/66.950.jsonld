@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-950",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-950",
+      "title": "National Environmental Education Training Program",
+      "description": "The purpose of the National Environmental Education and Training Program is to deliver environmental education (EE) training and long-term support to formal and non-formal education professionals across the U.S. in the development and delivery of environmental education and training programs and studies, bolstering their ability to effectively teach about environmental issues. . As required by Public Law 101-619, funds are provided to universities, nonprofit organizations, or a consortia of such institutions to deliver environmental education training and support for education professionals.",
+      "assistanceListingNumber": "66.950",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-950-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-950-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-4332"
+      ],
+      "source": [
+        "https://sam.gov/fal/b7197e3ca472473eadba585983f8f8fb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.950",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-950-website",
+        "fed:channel/environmental-protection-agency/al-66-950-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-950-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-950-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Assistance under this program is available to universities, non-profit organizations, or a consortium of such institutions to deliver environmental education training and support for education professionals. For certain competitive funding opportunities under this assistance listing, the Agency may limit eligibility to compete to a number or subset of eligible applicants consistent with the Agency's Policy on the Competition of Assistance Agreements."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-950-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-950-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Education (0-8), education (9-12), education (13+), public nonprofit institutions and private nonprofit institutions."
+    },
+    {
+      "id": "fed:law/42-usc-4332",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 4332",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/4332"
+      ],
+      "description": "42 U.S.C. 4332 National Environmental Policy Act, Section 102(2)(I)"
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-950-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-950-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/education/national-environmental-education-training-program",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-950-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-950-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-564-3155.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

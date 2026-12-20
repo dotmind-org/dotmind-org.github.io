@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-revenue-00024/al-15-437",
+      "type": "PublicService",
+      "identifier": "natural-resources-revenue-00024.al-15-437",
+      "title": "Minerals Leasing Act",
+      "description": "As directed by the Minerals Leasing Act, the Office of Natural Resources Revenue (ONRR) shares 50 percent (90 percent for Alaska) of mineral leasing revenue with States. Since 2008 payments were subjected to a two percent reduction, as required by Public Law 111-322.",
+      "assistanceListingNumber": "15.437",
+      "competentAuthority": [
+        "fed:org/natural-resources-revenue-00024"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-revenue-00024/al-15-437-applicant-eligibility",
+        "fed:req/natural-resources-revenue-00024/al-15-437-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/8c75fc91c2b14ff1bd11d84f3d7527ff/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.437",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-revenue-00024/al-15-437-website",
+        "fed:channel/natural-resources-revenue-00024/al-15-437-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-revenue-00024",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-revenue-00024",
+      "prefLabel": "NATURAL RESOURCES REVENUE (00024)",
+      "title": "NATURAL RESOURCES REVENUE (00024)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-revenue-office"
+    },
+    {
+      "id": "fed:req/natural-resources-revenue-00024/al-15-437-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-revenue-00024.al-15-437-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Revenue from public land leasing will trigger automatic payment distribution computed in accordance with the Law."
+    },
+    {
+      "id": "fed:req/natural-resources-revenue-00024/al-15-437-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-revenue-00024.al-15-437-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State governments in which Federal leased lands and minerals are located."
+    },
+    {
+      "id": "fed:channel/natural-resources-revenue-00024/al-15-437-website",
+      "type": "Channel",
+      "identifier": "natural-resources-revenue-00024.al-15-437-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: No application is necessary.",
+      "endpointURL": "http://www.ONRR.gov",
+      "ownedBy": [
+        "fed:org/natural-resources-revenue-00024"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-revenue-00024/al-15-437-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-revenue-00024.al-15-437-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 513-0600.",
+      "ownedBy": [
+        "fed:org/natural-resources-revenue-00024"
+      ]
+    }
+  ]
+}

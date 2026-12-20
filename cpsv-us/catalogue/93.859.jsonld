@@ -1,0 +1,82 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-859",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-859",
+      "title": "Biomedical Research and Research Training",
+      "description": "The National Institute of General Medical Sciences (NIGMS) supports basic research that increases our understanding of biological processes and lays the foundation for advances in disease diagnosis, treatment, and prevention. NIGMS also supports research in specific clinical areas that affect multiple organ systems: anesthesiology and peri-operative pain; clinical pharmacology common to multiple drugs and treatments; and injury, critical illness, sepsis, and wound healing. NIGMS-funded scientists investigate how living systems work at a range of levels—from molecules and cells to tissues and organs—in research organisms, humans, and populations. Additionally, to ensure the vitality and continued productivity of the research enterprise, NIGMS provides leadership in supporting the training of future scientists and developing research capacity throughout the country.",
+      "assistanceListingNumber": "93.859",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-859-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ba424857493443e2b223364f8d635da7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.859",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-859-website",
+        "fed:channel/national-institutes-of-health/al-93-859-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-859-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-859-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "NIGMS trainees must be U.S. citizens, non-citizen nationals, or permanent residents."
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-859-website",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-859-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://grants.nih.gov/funding/find-a-fit-for-your-research/nih-institutes-centers-offices/NIGMS",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-859-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-859-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 496-7301.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-854",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-854",
+      "title": "Rural Economic Development Loans and Grants",
+      "description": "The Rural Economic Development Loan and Grant Programs provide funding for rural projects through local utility organizations. USDA provides zero-interest loans to local utilities which they, in turn, pass through to local businesses (ultimate recipients) for projects that will create and retain employment in rural areas. The ultimate recipients repay the lending utility directly. The utility then is responsible for repayment to USDA. USDA provides grants to local utility organizations which use the funding to establish Revolving Loan Funds (RLF). Loans are made from the revolving loan funds to projects that will create or retain rural jobs. When the revolving loan fund is terminated, the grant is repaid to USDA.",
+      "assistanceListingNumber": "10.854",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan",
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-854-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ee09db5ff8c742a69be9ac0a8c58c381/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.854",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-854-website",
+        "fed:channel/rural-business-cooperative-service/al-10-854-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-854-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-854-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To receive funding (which will be forwarded to selected eligible projects), an entity must be: A former Rural Utilities Service borrower who borrowed, repaid or pre-paid an insured, direct or guaranteed loan. Nonprofit utilities that are eligible to receive assistance from the Rural Development Electric or Telecommunication Programs. Current Rural Development Electric or Telecommunication Programs borrowers. Electric and telephone utilities that have current loans with the Rural Utilities Service (RUS), Rural Telephone Bank loans, or guarantees outstanding and are not delinquent on any Federal debt or in bankruptcy proceedings."
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-854-website",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-854-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/rural-economic-development-loan-grant-program",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-854-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-854-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-1400.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

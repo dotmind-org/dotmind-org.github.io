@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-community-planning-and-development/al-14-246",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-246",
+      "title": "Community Development Block Grants/Brownfields Economic Development Initiative",
+      "description": "To return Brownfields to productive economic use by assisting units of general local government in carrying out economic development projects on contaminated land or buildings. BEDI grants are designed to enhance the security of loans guaranteed under the Section 108 program or improve the viability of projects financed with Section 108 funds.",
+      "assistanceListingNumber": "14.246",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-community-planning-and-development/al-14-246-applicant-eligibility",
+        "fed:req/assistant-secretary-for-community-planning-and-development/al-14-246-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7821ceffa37b48f6838736f4e603cf4f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.246",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-246-website",
+        "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-246-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-community-planning-and-development",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-community-planning-and-development",
+      "prefLabel": "ASSISTANT SECRETARY FOR COMMUNITY PLANNING AND DEVELOPMENT",
+      "title": "ASSISTANT SECRETARY FOR COMMUNITY PLANNING AND DEVELOPMENT",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-community-planning-and-development/al-14-246-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-246-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Units of general local government eligible to receive Community Development Block Grant funds."
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-community-planning-and-development/al-14-246-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-246-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The principal beneficiaries are low and moderate income persons."
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-246-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-246-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hud.gov/offices/cpd/bedi",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-246-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-246-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 402-4681..",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ]
+    }
+  ]
+}

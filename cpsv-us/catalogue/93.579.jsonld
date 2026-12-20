@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-579",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-579",
+      "title": "U.S. Repatriation",
+      "description": "The goal of this listing is to provide information about funding available through the U.S. Repatriation Program.",
+      "assistanceListingNumber": "93.579",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-579-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-579-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/24-usc-321-329",
+        "fed:law/42-usc-1313"
+      ],
+      "source": [
+        "https://sam.gov/fal/438b3e5606784611ba372484023b2e3c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.579",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-579-website",
+        "fed:channel/administration-for-children-and-families/al-93-579-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-579-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-579-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For discretionary awards (cooperative agreements): Applications from individuals (including sole proprietorships) and foreign entities are not eligible and will be disqualified from the merit review and funding under this funding opportunity. Faith-based and community organizations that meet the eligibility requirements are eligible to receive awards under this funding opportunity. For non-discretionary awards (cooperative agreements): states and territories are the only entities eligible to apply. Under 42 U.S.C. 1313 (a)(3), the Secretary \"may provide assistance directly or through utilization of the services and facilities of appropriate public or private agencies and organizations.\" Additionally, per Public Law 86-571 (24 U.S.C. 322), the Secretary is \"authorized to enter into suitable arrangements with appropriate State or other public or nonprofit agencies.\""
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-579-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-579-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Citizens of the United States and their dependents are the beneficiaries, if they are returned by the Department of State from a foreign country to the United States because of 1. destitution, illness, war, threat of war, invasion, or similar crisis, and are without available resources or 2. mental illness. ACF Repatriation Program authorized staff determine if citizens and their dependents meet eligibility requirements for temporary assistance."
+    },
+    {
+      "id": "fed:law/24-usc-321-329",
+      "type": "LegalResource",
+      "uscCitation": "24 U.S.C. 321-329",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/24/321"
+      ]
+    },
+    {
+      "id": "fed:law/42-usc-1313",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1313",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1313"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-579-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-579-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.gov/ohsepr/repatriation",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-579-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-579-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-401-9200.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

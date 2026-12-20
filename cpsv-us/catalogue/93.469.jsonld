@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-469",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-469",
+      "title": "Assistive Technology Alternative Financing Program",
+      "description": "The purpose of the Assistive Technology (AT) Alternative Financing Program (AFP) is to support programs that provide for the purchase of AT devices and services, such as low-interest loan fund, an interest buy-down program, a revolving loan fund, and a loan guarantee program.",
+      "assistanceListingNumber": "93.469",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-469-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-114-254"
+      ],
+      "source": [
+        "https://sam.gov/fal/2cb9095b2f344d65aa1d9ae6cd2c2eb9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.469",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-469-website",
+        "fed:channel/administration-for-community-living-acl/al-93-469-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-469-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-469-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State agencies and community-based disability organizations that are directed by and operated for individuals with disabilities shall be eligible to compete."
+    },
+    {
+      "id": "fed:law/pl-114-254",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-254",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/254"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-469-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-469-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acl.gov/programs/assistive-technology/assivtive-technology",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-469-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-469-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-795-7356.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

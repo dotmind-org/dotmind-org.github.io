@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-036",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-036",
+      "title": "Indian Rights Protection",
+      "description": "To protect Indian rights guaranteed through treaty or statute by obtaining the services or information needed to litigate challenges to these rights.",
+      "assistanceListingNumber": "15.036",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-036-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-036-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/77ee32d16da6482797a788a1e0fa6b46/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.036",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-036-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-036-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-036-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-036-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and Native American Organizations authorized by Indian tribal governments."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-036-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-036-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and their members."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-036-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-036-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Initial applications must contain the information specified in 25 CFR, Part 900, Subpart C, \"Contract Proposal Contents.\" Completed applications should be submitted to the local Bureau of Indian Affairs agency office listed in Appendix IV of the Catalog.",
+      "endpointURL": "https://www.bia.gov/service/competitive-fisheries-wildlife-recreation-programs",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-036-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-036-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202 513-0355.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/va-health-administration-center/al-64-026",
+      "type": "PublicService",
+      "identifier": "va-health-administration-center.al-64-026",
+      "title": "Veterans State Adult Day Health Care",
+      "description": "To provide a community-based program designed to meet the needs of adults with impairments through individual plans of care. This type of structured, comprehensive, nonresidential program provides a variety of health, social, and related support services in a protective setting. By supporting families and caregivers, an adult day services program enables the person to live in the community. An adult day services program assesses the needs of the persons served and offers services to meet those needs. The persons served attend on a planned basis. Nothing in this generic description of adult day services may be construed to modify the specific services or eligibility requirements referenced in the definition of adult day care and adult day health.",
+      "assistanceListingNumber": "64.026",
+      "competentAuthority": [
+        "fed:org/va-health-administration-center"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/va-health-administration-center/al-64-026-applicant-eligibility",
+        "fed:req/va-health-administration-center/al-64-026-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-106-117",
+        "fed:law/pl-115-159"
+      ],
+      "source": [
+        "https://sam.gov/fal/da745772d2b04143a5f6b1b71c8a1528/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.026",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/va-health-administration-center/al-64-026-website",
+        "fed:channel/va-health-administration-center/al-64-026-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/va-health-administration-center",
+      "type": "PublicOrganisation",
+      "identifier": "va-health-administration-center",
+      "prefLabel": "VA Health Administration Center",
+      "title": "VA Health Administration Center",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/va-health-administration-center/al-64-026-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "va-health-administration-center.al-64-026-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "51.52 A veteran is an eligible veteran for payment of per diem to a State for adult day health care if VA determines that the veteran: (a) Is not barred from receiving VA pension, compensation or dependency and indemnity compensation based on the character of a discharge from military service (see 38 CFR 3.12); (b) Is enrolled in the VA health care system; (c) Would otherwise require nursing home care; and (d) Needs adult day health care because the veteran meets any one of the following conditions: (1) The veteran has three or more Activities of Daily Living (ADL) dependencies. (2) The veteran has significant cognitive impairment. (3) The veteran has two ADL dependencies and two or more of the following conditions: (i) Seventy-five years old or older; (ii) High use of medical services, i.e., three or more hospitalizations per calendar year, or 12 or more visits to an outpatient clinic or to an emergency evaluation unit per calendar year; (iii) Diagnosis of clinical depression; or (iv) Living alone in the community. (4) The veteran does not meet the criteria in paragraph (d)(1), (2), or (3) of this section, but nevertheless a licensed VA medical practitioner determines the veteran needs adult day health care services."
+    },
+    {
+      "id": "fed:req/va-health-administration-center/al-64-026-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "va-health-administration-center.al-64-026-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "A veteran eligible for care in a VA facility needing adult day health care and meeting one of the following conditions: (a) has a service-connected disability for which such care is being provided; (b) has a non-service connected disability and sates under oath his inability to defray the expenses of necessary adult day health care; (c) was discharged or related from active military, naval and air services for a disability incurred or aggravated in the line of duty; or (d) is in receipt of, or but for the receipt of retirement pay would be entitled to receive disability compensation. A veteran must also meet State admission criteria."
+    },
+    {
+      "id": "fed:law/pl-106-117",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-117",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/117"
+      ]
+    },
+    {
+      "id": "fed:law/pl-115-159",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-159",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/159"
+      ]
+    },
+    {
+      "id": "fed:channel/va-health-administration-center/al-64-026-website",
+      "type": "Channel",
+      "identifier": "va-health-administration-center.al-64-026-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.va.gov/geriatrics/pages/State_Veterans_Home_Program_Topics.asp",
+      "ownedBy": [
+        "fed:org/va-health-administration-center"
+      ]
+    },
+    {
+      "id": "fed:channel/va-health-administration-center/al-64-026-phone",
+      "type": "Channel",
+      "identifier": "va-health-administration-center.al-64-026-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 461-6750.",
+      "ownedBy": [
+        "fed:org/va-health-administration-center"
+      ]
+    }
+  ]
+}

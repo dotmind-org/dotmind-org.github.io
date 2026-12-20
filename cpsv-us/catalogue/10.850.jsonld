@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-850",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-850",
+      "title": "Rural Electrification Loans and Loan Guarantees",
+      "description": "This program is to provide lower cost financing for rural utilities to assure that people in eligible rural areas have access to electric services comparable in reliability and quality to the rest of the Nation and to assist electric utilities in implementation of demand-side management, energy efficiency and conservation programs and on-grid and off-grid renewable energy systems.",
+      "assistanceListingNumber": "10.850",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-850-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-901"
+      ],
+      "source": [
+        "https://sam.gov/fal/30d27270c4b0472d82df61af0d0cc98b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.850",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-850-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-850-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Rural electric cooperatives, public utility districts, municipalities, corporations, and other qualified power suppliers including those located in the U.S. Territories, the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau."
+    },
+    {
+      "id": "fed:law/7-usc-901",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 901",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/901"
+      ]
+    }
+  ]
+}

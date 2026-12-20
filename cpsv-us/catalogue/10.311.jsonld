@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-311",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-311",
+      "title": "Beginning Farmer and Rancher Development Program",
+      "description": "The primary goal of BFRDP is to help beginning farmers and ranchers in the United States and its territories enter and/or improve their successes in farming, ranching, and management of nonindustrial private forest lands, through support for projects that provide training, education, outreach and technical assistance to give beginning farmers and ranchers the knowledge, skills, and tools needed to make informed decisions for their operations and enhance their sustainability. The term “farmer” is used in the broadest sense and may be interpreted to include agricultural farmers, ranchers, and nonindustrial private forest owners and managers.",
+      "assistanceListingNumber": "10.311",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business",
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-311-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-2279"
+      ],
+      "source": [
+        "https://sam.gov/fal/8e684416371643d58648a1980a986577/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.311",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-311-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-311-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-311-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-311-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The recipient must be a collaborative, State, tribal, local, or regionally-based network or partnership of public or private entities, which may include: state cooperative extension service; community-based and nongovernmental organization; college or university (including institutions awarding associate degrees); or any other appropriate partner. Others may be eligible to apply. Please refer to Part III of the current BFRDP Request for Applications for complete eligibility requirements."
+    },
+    {
+      "id": "fed:law/7-usc-2279",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 2279",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/2279"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-311-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-311-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nifa.usda.gov/grants/programs/beginning-farmer-rancher-development-program-bfrdp",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-311-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-311-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 8175423305.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

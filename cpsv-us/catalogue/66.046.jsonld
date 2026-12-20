@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-046",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-046",
+      "title": "Climate Pollution Reduction Grants",
+      "description": "These grants are provided under Section 60114 of the Inflation Reduction Act, Climate Pollution Reduction Grants, 42 U.S. Code § 7437 (or Public Law 117–169, title VI, Aug. 16, 2022, 136 Stat. 2076), which amended the Clean Air Act (CAA) by creating Section 137 for Greenhouse Gas Air Pollution Plans and Implementation Grants. Section 137 of CAA authorizes the EPA to fund planning grants to reduce carbon dioxide, hydrofluorocarbons, methane, nitrous oxide, perfluorocarbons, and sulfur hexafluoride; and grants to states, air pollution control agencies, municipalities, Tribes, or a group of two or more of these entities to implement activities from those plans. Specifically, the CPRG grant program provided funding of $250 million for planning grants to eligible entities and approximately $4.6 billion to implement projects from those plans. Once completed, these plans will establish reduction targets and lay out a roadmap for expeditious implementation of investment-ready policies, programs, and projects to reduce emissions.",
+      "assistanceListingNumber": "66.046",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-046-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-7437",
+        "fed:law/pl-117-169"
+      ],
+      "source": [
+        "https://sam.gov/fal/5f4875f6145f4957b0555a7a7aef1aaa/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.046",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-046-website",
+        "fed:channel/environmental-protection-agency/al-66-046-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-046-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-046-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Section 137(d)(1) of the Clean Air Act defines eligible entities under the Climate Pollution Reduction Grants (CPRG) program as states, air pollution control agencies, municipalities, Tribes, and groups of any of these entities. Section 302 of the Clean Air Act defines “states” as including the 50 states, District of Columbia, Puerto Rico, U.S. Virgin Islands, Guam, American Samoa, and the Commonwealth of the Northern Mariana Islands. Consistent with this definition, the funding allocation approach described in this document also includes funding for the District of Columbia (DC), Puerto Rico, and four U.S. territories. Section 302 of the Clean Air Act defines \"municipality\" as a city, town, borough, county, parish, district, or other public body created by or pursuant to State law. Consistent with Section 137(d)(1) of the Clean Air Act, a group of municipalities, such as a council of governments, may also be considered an eligible entity under this program. Section 302 of the Clean Air Act defines “air pollution control agency” as: (1) A single State agency designated by the Governor of that State as the official State air pollution control agency for purposes of the Clean Air Act. (2) An agency established by two or more States and having substantial powers or duties pertaining to the prevention and control of air pollution. (3) A city, county, or other local government health authority, or, in the case of any city, county, or other local government in which there is an agency other than the health authority charged with responsibility for enforcing ordinances or laws relating to the prevention and control of air pollution, such other agency. (4) An agency of two or more municipalities located in the same State or in different States and having substantial powers or duties pertaining to the prevention and control of air pollution. (5) An agency of an Indian Tribe. Section 302 of the Clean Air Act defines “Indian Tribe” as any Indian Tribe, band, nation, or other organized group or community, including any Alaska Native village, which is Federally recognized as eligible for the special programs and services provided by the United States to Indians because of their status as Indians. For certain competitive funding opportunities under this assistance listing, the Agency may limit eligibility to compete to a number or subset of eligible applicants consistent with the Agency’s Assistance Agreement Competition Policy."
+    },
+    {
+      "id": "fed:law/42-usc-7437",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 7437",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/7437"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-169",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-169",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/169"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-046-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-046-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/inflation-reduction-act/climate-pollution-reduction-grants",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-046-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-046-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 919-998-9719.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

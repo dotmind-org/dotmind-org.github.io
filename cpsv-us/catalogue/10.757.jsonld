@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-757",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-757",
+      "title": "Powering Affordable Clean Energy (PACE) Program",
+      "description": "The Powering Affordable Clean Energy (PACE) Program is intended to provide loans to qualified applicants to finance power generation projects for Renewable Energy Resource systems or Energy Storage Systems that support Renewable Energy Resource projects. The goal of the PACE Program is to support clean, affordable energy growth across America. The PACE Program provides loans to eligible entities, with varying levels of loan forgiveness, for projects that generate and/or store electricity from renewable energy resources.",
+      "assistanceListingNumber": "10.757",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-757-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-169"
+      ],
+      "source": [
+        "https://sam.gov/fal/9683023f314e439581533e62c17a00ce/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.757",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-757-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-757-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Rural electric cooperatives, federally recognized Tribes, public utility districts, municipalities, corporations, and other qualified entities which generate and/or store electricity generated from renewable energy resources."
+    },
+    {
+      "id": "fed:law/pl-117-169",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-169",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/169"
+      ]
+    }
+  ]
+}

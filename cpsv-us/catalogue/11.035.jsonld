@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-telecommunications-and-information-administration/al-11-035",
+      "type": "PublicService",
+      "identifier": "national-telecommunications-and-information-administration.al-11-035",
+      "title": "Broadband Equity, Access, and Deployment Program",
+      "description": "Congress directed the National Telecommunications and Information Administration to deploy the BEAD program through the Infrastructure Investment and Jobs Act, 2022 because of the need to connect the remaining 4.8 million unserved and underserved locations in America lacking access to high-speed broadband. At the direction of the Secretary, NTIA intends to meet that need. The BEAD program will focus on deploying broadband service to unserved areas, those without any broadband service at all or with slow speeds. The BEAD Program next will focus on provision of broadband to underserved areas—those that have access to broadband service of at least 25 Mbps downstream/3 Mbps upstream but less than 100 Mbps downstream/20 Mbps upstream.",
+      "assistanceListingNumber": "11.035",
+      "competentAuthority": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-telecommunications-and-information-administration/al-11-035-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/704bc165cee44c0db29747e0b955f818/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.035",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-telecommunications-and-information-administration/al-11-035-website",
+        "fed:channel/national-telecommunications-and-information-administration/al-11-035-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-telecommunications-and-information-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-telecommunications-and-information-administration",
+      "prefLabel": "National Telecommunications and Information Administration",
+      "title": "National Telecommunications and Information Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-telecommunications-and-information-administration"
+    },
+    {
+      "id": "fed:req/national-telecommunications-and-information-administration/al-11-035-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-telecommunications-and-information-administration.al-11-035-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any State of the United States, the District of Columbia, Puerto Rico, American Samoa, Guam, the U.S. Virgin Islands, and the Northern Mariana Islands."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/national-telecommunications-and-information-administration/al-11-035-website",
+      "type": "Channel",
+      "identifier": "national-telecommunications-and-information-administration.al-11-035-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ntia.gov",
+      "ownedBy": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-telecommunications-and-information-administration/al-11-035-phone",
+      "type": "Channel",
+      "identifier": "national-telecommunications-and-information-administration.al-11-035-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024822048.",
+      "ownedBy": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-454",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-454",
+      "title": "Water Quality Management Planning",
+      "description": "This program assists States (including territories and the District of Columbia), Regional Public Comprehensive Planning Organizations (RPCPOs), and Interstate Organizations (IOs) in carrying out water quality management (WQM) planning. Funds are allotted by state in accordance with Section 604(b) of the Clean Water Act and are used to determine the nature and extent of point and non-point sources of water pollution and to develop water quality management plans.",
+      "assistanceListingNumber": "66.454",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-454-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-454-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2a606bfb3d9946d597904924b6f44628/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.454",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-454-website",
+        "fed:channel/environmental-protection-agency/al-66-454-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-454-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-454-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State (includes District of Columbia) and U.S. Territories and Possessions."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-454-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-454-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and U.S. Territory Water Quality Management Agencies; Regional Public Comprehensive Planning Organizations and Appropriate Interstate Organizations."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-454-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-454-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Issuing office will provide location of application procedure details as appropriate.",
+      "endpointURL": "https://www.epa.gov/nps/water-quality-management-planning-grants",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-454-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-454-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-566-2995.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

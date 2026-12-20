@@ -1,0 +1,103 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-865",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-865",
+      "title": "Child Health and Human Development Extramural Research",
+      "description": "The Eunice Kennedy Shriver National Institute of Child Health and Human Development’s mission is to lead research and training to understand human development, improve reproductive health, enhance the lives of children and adolescents, and optimize abilities for all.",
+      "assistanceListingNumber": "93.865",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-865-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-118-47",
+        "fed:law/pl-119-75"
+      ],
+      "source": [
+        "https://sam.gov/fal/f608035ee9a74dd4b2298ada36a79857/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.865",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-865-website",
+        "fed:channel/national-institutes-of-health/al-93-865-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-865-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-865-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Universities, colleges, medical, dental and nursing schools, schools of public health, laboratories, hospitals, State and local health departments, other public or private institutions, both nonprofit and for-profit, and individuals. National Research Service Award: Support is provided for academic and research training only, in health and health-related areas that are periodically specified by the National Institutes of Health. Individuals with a professional or scientific degree are eligible (M.D., Ph.D., D.D.S., D.O., D.V.M., Sc.D., D.Eng., or equivalent domestic or foreign degree). Predoctoral research training grants to institutions are also supported. Proposed study must result in biomedical or behavioral research training in a specified shortage area and which may offer opportunity to research health scientists, research clinicians, etc., to broaden their scientific background or to extend their potential for research in health-related areas. Applicants must be citizens of the United States or be admitted to the United States for permanent residency; they also must be nominated and sponsored by a public or private institution having staff and facilities suitable to the proposed research training. Domestic nonprofit organizations may apply for the institutional NRS grant. SBIR: SBIR grants can be awarded only to domestic small businesses (entities that are independently owned and operated for profit, are not dominant in the field in which research is proposed, and have no more than 500 employees). Primary employment (more than one- half time) of the principal investigator must be with the small business at the time of award and during the conduct of the proposed project. In both Phase I and Phase II, the research must be performed in the U.S. or its possessions. To be eligible for funding, a grant application must be approved for scientific merit and program relevance by a scientific review group and a national advisory council. STTR grants can be awarded only to domestic small business concerns (entities that are independently owned and operated for profit, are not dominant in the field in which research is proposed and have no more than 500 employees) which \"partner\" with a research institution in cooperative research and development. At least 40 percent of the project is to be performed by the small business concern and at least 30 percent by the research institution. In both Phase I and Phase II, the research must be performed in the U.S. and its possessions. To be eligible for funding, a grant application must be approved for scientific merit and program relevance by a scientific review group and a national advisory council."
+    },
+    {
+      "id": "fed:law/pl-118-47",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-47",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/47"
+      ]
+    },
+    {
+      "id": "fed:law/pl-119-75",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 119-75",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/119/public/75"
+      ],
+      "description": "This is the NICHD legacy entry which is accurate through the end of the second quarter for fiscal year 2026. Please use: 93.HDC Child Health and Human Development Research Centers 93.HDR Child Health and Human Development Extramural Research Projects 93.HDT Child Health and Human Development Other Research 93.HDN Child Health and Human Development Research Training – Institutional Awards 93.HDD Child Health and Human Development Research Training – Individual Awards 93.HDS Child Health and Human Development Small Business Innovation Research & Small Business Technology Transfer Research 93.HDM Child Health and Human Development Implementing a Maternal health and PRegnancy Outcomes Vision for Everyone (IMPROVE) Initiative"
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-865-website",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-865-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nichd.nih.gov/grants-contracts/process-strategies",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-865-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-865-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-827-2599.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

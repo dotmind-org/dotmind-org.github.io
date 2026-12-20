@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-codex-office/al-10-997",
+      "type": "PublicService",
+      "identifier": "us-codex-office.al-10-997",
+      "title": "U.S. Codex Office Support for International Activities",
+      "description": "The goal of this listing is to support agreements with organizations, institutions, or individuals throughout the world to conduct activities related to the sanitary and phytosanitary standard-setting activities of the Codex Alimentarius Commission (CAC), including international outreach and education, in order to promote and support the development of a viable and sustainable global agricultural system; antihunger and improved international nutrition efforts; and increased quantity, quality, and availability of food.",
+      "assistanceListingNumber": "10.997",
+      "competentAuthority": [
+        "fed:org/us-codex-office"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/us-codex-office/al-10-997-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-3291",
+        "fed:law/7-usc-3319a"
+      ],
+      "source": [
+        "https://sam.gov/fal/6c52710056674553a8b9b8fcf43f1e50/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.997",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-codex-office/al-10-997-website",
+        "fed:channel/us-codex-office/al-10-997-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-codex-office",
+      "type": "PublicOrganisation",
+      "identifier": "us-codex-office",
+      "prefLabel": "U.S. CODEX OFFICE",
+      "title": "U.S. CODEX OFFICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "us-codex-office"
+    },
+    {
+      "id": "fed:req/us-codex-office/al-10-997-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-codex-office.al-10-997-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Regional and Sub-Regional Organizations that support Codex activities; Academic and Research Institutions providing technical expertise or capacity building support; Non-Governmental Organizations involved in food safety, trade, standards development, or capacity building aligned with Codex objectives; Experts and Consultants, subject matter experts participating in Codex Committees or providing technical advice; International Organizations collaborating with Codex for capacity building or technical projects."
+    },
+    {
+      "id": "fed:law/7-usc-3291",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3291",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3291"
+      ]
+    },
+    {
+      "id": "fed:law/7-usc-3319a",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3319a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3319a"
+      ]
+    },
+    {
+      "id": "fed:channel/us-codex-office/al-10-997-website",
+      "type": "Channel",
+      "identifier": "us-codex-office.al-10-997-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Contact the U.S. Codex Office",
+      "endpointURL": "https://www.usda.gov/codex",
+      "ownedBy": [
+        "fed:org/us-codex-office"
+      ]
+    },
+    {
+      "id": "fed:channel/us-codex-office/al-10-997-phone",
+      "type": "Channel",
+      "identifier": "us-codex-office.al-10-997-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-1812.",
+      "ownedBy": [
+        "fed:org/us-codex-office"
+      ]
+    }
+  ]
+}

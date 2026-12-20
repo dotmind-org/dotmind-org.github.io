@@ -1,0 +1,155 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-923",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-923",
+      "title": "Emergency Watershed Protection Program",
+      "description": "The objective of the EWP Program is to assist sponsors, landowners, and operators in implementing emergency recovery measures for runoff retardation and erosion prevention to relieve imminent hazards to life and property created by a natural disaster that causes a sudden impairment of a watershed.",
+      "assistanceListingNumber": "10.923",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/individual",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-923-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-2203",
+        "fed:law/33-usc-701b",
+        "fed:law/33-usc-701b-1",
+        "fed:law/pl-104-127",
+        "fed:law/pl-111-5",
+        "fed:law/pl-115-123",
+        "fed:law/pl-116-20",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/f1c8362bac9c485cbd4a9f931ffd74bf/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.923",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-923-website",
+        "fed:channel/natural-resources-conservation-service/al-10-923-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-923-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-923-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public and private landowners are eligible for assistance but must be represented by a project sponsor. Project sponsor means a State government or a State agency or a legal subdivision thereof, local unit of government, or any Native American tribe or tribal organization as defined in section 4 of the Indian Self-Determination and Education Assistance Act (25 U.S.C. 450b), with a legal interest in or responsibility for the values threatened by a watershed emergency; is capable of obtaining necessary land rights, and permits; and is capable of carrying out any operation and maintenance responsibilities that may be required. Sponsors are also responsible for furnishing the local cost share and for accomplishing the installation of work. Work can be done either through Federal or local contracts. Emergency watershed protection is authorized in the 50 States, the District of Columbia, the Commonwealth of Puerto Rico, the U.S. Virgin Islands, Guam, the Commonwealth of the Northern Mariana Islands, and American Samoa."
+    },
+    {
+      "id": "fed:law/16-usc-2203",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2203",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2203"
+      ]
+    },
+    {
+      "id": "fed:law/33-usc-701b",
+      "type": "LegalResource",
+      "uscCitation": "33 U.S.C. 701b",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/33/701b"
+      ]
+    },
+    {
+      "id": "fed:law/33-usc-701b-1",
+      "type": "LegalResource",
+      "uscCitation": "33 U.S.C. 701B-1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/33/701B-1"
+      ]
+    },
+    {
+      "id": "fed:law/pl-104-127",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 104-127",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/104/public/127"
+      ]
+    },
+    {
+      "id": "fed:law/pl-111-5",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-5",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/5"
+      ]
+    },
+    {
+      "id": "fed:law/pl-115-123",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-123",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/123"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-20",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-20",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/20"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-923-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-923-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nrcs.usda.gov/wps/portal/nrcs/main/national/programs/landscape/ewpp/",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-923-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-923-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-819-6587.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

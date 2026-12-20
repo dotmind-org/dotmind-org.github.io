@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-051",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-051",
+      "title": "Clean Ports Program",
+      "description": "Section 60102 of the Inflation Reduction Act of 2022 (or IRA) amended the Clean Air Act by inserting section 133 (42 U.S.C. 7433) to authorize the EPA’s Clean Ports Program (or Grants to Reduce Air Pollution at Ports) to award grants to purchase or install zero-emission port equipment and supporting infrastructure, serving one or more ports, and for emission reduction planning activities. Congress appropriated $3 billion for the program, $750 million of which must be spent on projects taking places at ports located in air quality areas designated pursuant to section 107 as nonattainment for an air pollutant. The EPA’s objectives for the Clean Ports Program are to: (1) reduce air pollution in near-port communities; (2) build a foundation for the port sector to make progress in reducing air pollution from operations; and (3) help ensure that meaningful stakeholder engagement and emissions reduction planning become a part of port industry standard practices.",
+      "assistanceListingNumber": "66.051",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-051-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/862c5d361e8a4ef084d8f27fbf8fb767/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.051",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-051-website",
+        "fed:channel/environmental-protection-agency/al-66-051-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-051-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-051-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Per the statute, the following entities are eligible to apply directly to the Clean Ports Program: port authorities; state, regional, local, or Tribal agencies that have jurisdiction over a port authority or a port; and air pollution control agencies. Private entities that own, operate, or use the facilities, cargo-handling equipment, transportation equipment, or related technology of a port may apply if they partner with one or more of the eligible entities. For certain competitive funding opportunities under this assistance listing, the Agency may limit eligibility to compete to a number or subset of eligible applicants consistent with the Agency’s Assistance Agreement Competition Policy."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-051-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-051-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/ports-initiative/cleanports",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-051-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-051-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-343-9652.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

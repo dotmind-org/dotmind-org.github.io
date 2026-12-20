@@ -1,0 +1,119 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-167",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-167",
+      "title": "Transportation Services",
+      "description": "The Transportation Economics Division develops and promotes efficient agriculture transportation systems to help improve farm income, expand exports. and meet the needs of rural America. The division provides technical and administrative direction, coordination, and leadership in the development and execution of agricultural transportation policies. The Transportation Economics Division provides a basis for Federal-State decision-makers in regulatory, policy, and legislative matters in order to assure the transportation needs of agricultural producers and exporters.",
+      "assistanceListingNumber": "10.167",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-167-applicant-eligibility",
+        "fed:req/agricultural-marketing-service/al-10-167-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1291",
+        "fed:law/7-usc-1621",
+        "fed:law/7-usc-4403"
+      ],
+      "source": [
+        "https://sam.gov/fal/38df0055610144e4b24ad0012f54bdda/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.167",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/agricultural-marketing-service/al-10-167-website",
+        "fed:channel/agricultural-marketing-service/al-10-167-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-167-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-167-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "• State (includes District of Columbia, public institutions of higher education and hospitals) • Public nonprofit institution/organization (includes institutions of higher education and hospitals) • Private nonprofit institution/organization (includes institutions of higher education and hospitals) • Anyone/general public"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-167-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-167-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Producers, processors, and general public."
+    },
+    {
+      "id": "fed:law/7-usc-1291",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1291",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1291"
+      ],
+      "description": "Agricultural Adjustment Act of 1938"
+    },
+    {
+      "id": "fed:law/7-usc-1621",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1621",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1621"
+      ]
+    },
+    {
+      "id": "fed:law/7-usc-4403",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 4403",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/4403"
+      ],
+      "description": "International Carriage of Perishable Foodstuff Act of 1982"
+    },
+    {
+      "id": "fed:channel/agricultural-marketing-service/al-10-167-website",
+      "type": "Channel",
+      "identifier": "agricultural-marketing-service.al-10-167-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ams.usda.gov",
+      "ownedBy": [
+        "fed:org/agricultural-marketing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/agricultural-marketing-service/al-10-167-phone",
+      "type": "Channel",
+      "identifier": "agricultural-marketing-service.al-10-167-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 572-5440.",
+      "ownedBy": [
+        "fed:org/agricultural-marketing-service"
+      ]
+    }
+  ]
+}

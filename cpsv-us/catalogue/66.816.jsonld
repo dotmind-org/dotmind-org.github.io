@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-816",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-816",
+      "title": "Headquarters and Regional Underground Storage Tanks Program",
+      "description": "This grant program funds activities in both the LUST prevention and cleanup programs. On the Prevention program, grants are used for activities that promote the prevention, compliance, and identification of underground storage tanks. For the cleanup program, grants are used to support activities that promote corrective action, enforcement and management of releases from underground storage tank systems. Funding Priority - Fiscal Year 2026: High priority tasks include: (1) Working with states and tribes within available resources to reduce the number of sites that have not reached cleanup completion; (2) Provide targeted training to states and tribes, such as remediation process optimization and rapid site assessment techniques; (3) Monitor the soundness of financial mechanisms, in particular, insurance and state cleanup funds that serve as financial assurance for LUST releases; (4) Provide support in Indian Country for site assessment, investigations, and remediation of high priority sites; and (5) Provide resources and support to states and tribes to quickly address emergency responses from releases to the environment.",
+      "assistanceListingNumber": "66.816",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-816-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-816-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/64fc314b81a94fea8aacaef6e71b6b5d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.816",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-816-website",
+        "fed:channel/environmental-protection-agency/al-66-816-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-816-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-816-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "These assistance agreements are only available to public authorities (state, interstate, intrastate, agencies designated by states or territorial Governors to receive UST notifications, Federally-recognized tribes and intertribal consortia, and local), public agencies and institutions; private non-profit organizations and agencies that meet the requirements of Section 8001(a) and (b) of the Solid Waste Disposal Act. Profit-making organizations and the general public are not eligible. For certain competitive funding opportunities under this assistance listing, the Agency may limit eligibility to compete to a number or subset of eligible applicants consistent with the Agency's Assistance Agreement Competition Policy."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-816-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-816-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and local governments, territories and possessions, interstate agencies, tribes, intertribal consortia, members of the regulated community and residents in areas impacted by federally-regulated USTs."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-816-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-816-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/ust",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-816-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-816-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-564-0394.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

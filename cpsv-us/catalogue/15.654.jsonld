@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-654",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-654",
+      "title": "National Wildlife Refuge System Enhancements",
+      "description": "To provide technical and financial assistance to identify, conserve, manage, and enhance the natural, historical, and cultural resources and physical infrastructure of the National Wildlife Refuge System (NWRS); deliver public access and high-quality outdoor recreational opportunities; build a volunteer cadre, and inspire the next generation of hunters, anglers and wildlife enthusiasts through work on and off NWRS managed lands and waters. This program also encourages coordination and integration of efforts between U.S. Fish and Wildlife Service (USFWS) programs and interested parties to accomplish successful prevention or management of invasive species. Projects must conserve, protect, and enhance fish, wildlife and plants on and off NWRS managed lands for the continuing benefit of the American people.",
+      "assistanceListingNumber": "15.654",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-654-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/18a226f680a2490fa30679c4434898b0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.654",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-654-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-654-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-654-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-654-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State Government, County Government, City or Township Government, Special District Government, Regional Organization, U.S. Territory or Possession, Public/State Controlled Institution of Higher Education, Indian/Native American Tribal Government (Federally Recognized), Indian/Native American Tribal Government (Other than Federally Recognized), Indian/Native American Tribally Designated Organization, Nonprofit with 501C3 IRS Status (Other than institution of Higher Education), Nonprofit without 501C3 IRS Status ( Other than Institution of Higher Education), For-Profit Organization (Other than Small Business), Small Business, Private Institution of Higher Education, Hispanic Serving Institution, Historically Black Colleges and Universities (HBCUs), Tribally Controlled Colleges and Universities (TCCUs), Alaska Native and Native Hawaiian Serving Institutions."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-654-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-654-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applications must be submitted through an applicable GrantSolutions Directed Announcement or competitive Notice of Funding Opportunity (NOFO) posted to Grants.gov.",
+      "endpointURL": "https://www.fws.gov/program/national-wildlife-refuge-system",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-654-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-654-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (571) 423-6698.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

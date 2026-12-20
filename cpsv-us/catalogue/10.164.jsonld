@@ -1,0 +1,62 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-164",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-164",
+      "title": "Wholesale Farmers and Alternative Market Development",
+      "description": "Wholesale Farmers and Alternative Market Development works to improve market access for producers and develop new markets. This work ensures that opportunities for U.S. food producers are readily available and communities are equipped to successfully grow and sell regionally produced foods, while also supporting increased access to locally produced foods.",
+      "assistanceListingNumber": "10.164",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-164-applicant-eligibility",
+        "fed:req/agricultural-marketing-service/al-10-164-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1621"
+      ],
+      "source": [
+        "https://sam.gov/fal/7a0364ed47c843879e0e742c7bc927e4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.164",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-164-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-164-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-164-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-164-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Producers, processors, marketing agencies, and general public."
+    },
+    {
+      "id": "fed:law/7-usc-1621",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1621",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1621"
+      ]
+    }
+  ]
+}

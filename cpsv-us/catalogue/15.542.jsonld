@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-542",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-542",
+      "title": "Arizona Water Settlement Act of 2004",
+      "description": "Pursuant to the Arizona Water Settlements Act of 2004, the Secretary of the Interior was directed to construct or fund construction of various facilities that are contractable pursuant to the Indian Self-Determination and Education Assistance Act, as amended.",
+      "assistanceListingNumber": "15.542",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-542-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-542-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/a254586f09934b3199619188a7bd9a9c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.542",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-542-website",
+        "fed:channel/bureau-of-reclamation/al-15-542-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-542-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-542-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility is limited to financial actions identified in Public Law 108-451, the Arizona Water Settlements Act of 2004"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-542-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-542-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Authorized beneficiaries are identified in the statute and include the state of Arizona, state of New Mexico, various irrigation and water districts, local entities and municipalities and Tribal Governments."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-542-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-542-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: For Public Law 93-638 Contracts, Grants, and Agreements Only – Initial proposals must contain the information specified in 25 CFR Part 900. Proposals shall be submitted to the applicable Reclamation office with the responsibility for the specific project for which a federally recognized Tribe or Tribal Organization with responsibility.",
+      "endpointURL": "http://www.usbr.gov/lc/phoenix/",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-542-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-542-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 6237736278.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

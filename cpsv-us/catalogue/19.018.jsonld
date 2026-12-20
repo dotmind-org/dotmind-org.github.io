@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-population-refugees-and-migration/al-19-018",
+      "type": "PublicService",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-018",
+      "title": "Resettlement Support Centers (RSCs) for U.S. Refugee Resettlement",
+      "description": "Assists the Bureau in preparing necessary casework for persons eligible for interview by United States Citizenship and Immigration Services (USCIS) of the Department of Homeland Security (DHS) under the U.S. Refugee Admissions Program. Provides assistance to approved applicants for refugee admission.",
+      "assistanceListingNumber": "19.018",
+      "competentAuthority": [
+        "fed:org/bureau-of-population-refugees-and-migration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-018-applicant-eligibility",
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-018-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-2601-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/e959b5d3cb2b44f4b7aaa0da7cce0700/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.018",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-population-refugees-and-migration/al-19-018-website",
+        "fed:channel/bureau-of-population-refugees-and-migration/al-19-018-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-population-refugees-and-migration",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-population-refugees-and-migration",
+      "prefLabel": "Bureau of Population, Refugees, and Migration",
+      "title": "Bureau of Population, Refugees, and Migration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-018-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-018-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "International and non-governmental organizations."
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-018-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-018-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Refugees approved under the U.S. Refugee Admissions Program will benefit."
+    },
+    {
+      "id": "fed:law/22-usc-2601-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 2601 et seq",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/2601"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-population-refugees-and-migration/al-19-018-website",
+      "type": "Channel",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-018-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.state.gov/bureaus-offices/under-secretary-for-civilian-security-democracy-and-human-rights/bureau-of-population-refugees-and-migration/",
+      "ownedBy": [
+        "fed:org/bureau-of-population-refugees-and-migration"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-population-refugees-and-migration/al-19-018-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-018-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 771-204-4835.",
+      "ownedBy": [
+        "fed:org/bureau-of-population-refugees-and-migration"
+      ]
+    }
+  ]
+}

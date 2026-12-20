@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-025",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-025",
+      "title": "Services to Indian Children, Elderly and Families",
+      "description": "To provide funds to Federally Recognized Indian Tribal Governments to administer welfare assistance programs for both American Indian adults and children; to support caseworkers and counselors; and to support tribal programs to reduce the incidence of substance abuse and alcohol abuse in Indian country.",
+      "assistanceListingNumber": "15.025",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-025-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-025-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/87d5098e9f2040c0829c547288f649b6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.025",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-025-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-025-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-025-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-025-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-025-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-025-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Indian Tribal Governments, adult American Indians in need of financial assistance or social services counseling, American Indian children who require foster care services, and American Indian youth requiring temporary, emergency shelter."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-025-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-025-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Initial applications must contain the information specified in 25 CFR Part 900, Subpart C, \"Contract Proposal Contents.\" Completed applications should be submitted to the local Bureau of Indian Affairs agency or regional office listed in Appendix IV of the Catalog.",
+      "endpointURL": "https://www.bia.gov/bia/ois/dhs",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-025-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-025-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-513-7621.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

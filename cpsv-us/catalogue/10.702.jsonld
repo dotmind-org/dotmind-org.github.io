@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-702",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-702",
+      "title": "Alaska National Interest Lands Conservation Act (ANILCA) Agreements",
+      "description": "Through a multidisciplinary collaborative program, identify and provide information needed to sustain subsistence fisheries and wildlife management on public lands for rural Alaskans. The program includes maintaining sound management principles and conservation of healthy populations of fish and wildlife and other renewable resources. The continuation of subsistence use occurring on public land is essential to Alaska’s Native and non-Native rural residents’ physical, economic, traditional, cultural, and/or social existence. No practical alternative means are available to replace the food and other resources fish and wildlife provide to rural Alaskans. Subsistence uses is defined in Alaska National Interest Lands Conservation Act (PL 96-487), Section 803, to be customary and traditional uses by rural Alaska residents of wild, renewable resources for direct personal or family consumption as food, shelter, fuel, clothing, tools or transportation; for the making and selling of handicraft articles out of nonedible by-products of fish and wildlife resources taken for personal or family consumption; for barter, or sharing for personal or family consumption; and for customary trade.",
+      "assistanceListingNumber": "10.702",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-702-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-3101-3233"
+      ],
+      "source": [
+        "https://sam.gov/fal/eb4d7d58308e4181b9dab966967ddc50/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.702",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-702-website",
+        "fed:channel/forest-service/al-10-702-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-702-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-702-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Government - General, Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals, Public nonprofit institution/organization (includes institutions of higher education and hospitals), Other public institution/organization, Federally Recognized Indian Tribal Governments, Non-Government - General, Private nonprofit institution/organization (includes institutions of higher education and hospitals), Quasi-public nonprofit institution/organization, State, Native American Organizations (includes Indian groups, cooperatives, corporations, partnerships, associations), Federal, Individual/Family"
+    },
+    {
+      "id": "fed:law/16-usc-3101-3233",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 3101-3233",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/3101"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-702-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-702-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fs.usda.gov/r10/",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-702-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-702-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 907-302-7354.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

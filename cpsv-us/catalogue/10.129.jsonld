@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-129",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-129",
+      "title": "Wildfires and Hurricanes Indemnity Program Plus",
+      "description": "The WHIP Plus is directly reimbursing producers for crop, tree, bush, and vine losses due to qualifying disaster events in 2018 and 2019. FSA is also providing assistance for these losses to participating state agencies and cooperative agreements with sugar beet cooperative processors.",
+      "assistanceListingNumber": "10.129",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-129-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-20",
+        "fed:law/pl-116-94"
+      ],
+      "source": [
+        "https://sam.gov/fal/7cd9acec26dd42bd95525d7f08bf7de5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.129",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-129-website",
+        "fed:channel/farm-service-agency/al-10-129-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-129-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-129-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Agriculture producers are eligible to apply."
+    },
+    {
+      "id": "fed:law/pl-116-20",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-20",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/20"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/94"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-129-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-129-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.farmers.gov/archived/protection-recovery/whip-plus",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-129-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-129-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-9882.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

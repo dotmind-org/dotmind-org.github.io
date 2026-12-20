@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-863",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-863",
+      "title": "Community Connect Grant Program",
+      "description": "To encourage community-oriented connectivity by providing grants to eligible applicants who will deploy broadband transmission service in rural communities where such service does not currently exist; who will connect all critical community facilities such as local schools, education centers, libraries, hospitals, health care providers, law enforcement agencies, public safety organizations, fire, and rescue services, as well as residents and businesses; and who will operate a community center which provides free and open access to area residents.",
+      "assistanceListingNumber": "10.863",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-863-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-108-447"
+      ],
+      "source": [
+        "https://sam.gov/fal/69abcf35125a4e5d84a0b889a0a81cb1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.863",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-utilities-service/al-10-863-website",
+        "fed:channel/rural-utilities-service/al-10-863-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-863-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-863-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible for a grant, the applicant must: (a) be legally organized as an incorporated organization, an Indian tribe or tribal organization, a state or local unit of government, or other legal entity, including cooperatives or private corporations or limited liability companies organized on a for profit or not-for profit basis, and (b) have the legal capacity and authority to own and operate the broadband facilities as proposed in its application, to enter into contracts and to otherwise comply with applicable federal statutes and regulations."
+    },
+    {
+      "id": "fed:law/pl-108-447",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 108-447",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/108/public/447"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-863-website",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-863-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/community-connect-grants",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-863-phone",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-863-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-9554..",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    }
+  ]
+}

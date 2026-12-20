@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-postsecondary-education/al-84-022",
+      "type": "PublicService",
+      "identifier": "office-of-postsecondary-education.al-84-022",
+      "title": "Overseas Programs - Doctoral Dissertation Research Abroad",
+      "description": "To provide opportunities for graduate students to engage in full-time dissertation research abroad in modern foreign language and area studies with the exception of Western Europe. This program is designed to contribute to the development and improvement of the study of modern foreign languages and area studies in the United States.",
+      "assistanceListingNumber": "84.022",
+      "competentAuthority": [
+        "fed:org/office-of-postsecondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-postsecondary-education/al-84-022-applicant-eligibility",
+        "fed:req/office-of-postsecondary-education/al-84-022-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/23c1a8465ee44750827ff362db1e3e22/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.022",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-postsecondary-education/al-84-022-website",
+        "fed:channel/office-of-postsecondary-education/al-84-022-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-postsecondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-postsecondary-education",
+      "prefLabel": "Office of Postsecondary Education",
+      "title": "Office of Postsecondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-022-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-022-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Institutions of higher education may apply."
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-022-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-022-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "A candidate for Doctoral Dissertation Research Abroad Fellowship must: (1) be a (a) citizen or national of the United States; or (b) permanent resident of the United States; (2) be a graduate student in good standing at an institution of higher education who, when the fellowship period begins, has been admitted to candidacy in a doctoral degree program in modern foreign languages and area studies at that institution; (3) plan a teaching career in the United States upon graduation; (4) possess adequate skills in the foreign language(s) necessary to carry out the dissertation research project."
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-022-website",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-022-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Institutions should request application materials from the Advanced Training and Research Team. Students should address requests for application forms to the institutional project director at the graduate schools at which they are enrolled in a Ph.D. program.",
+      "endpointURL": "https://www.ed.gov/grants-and-programs/grants-higher-education/ifle/fulbright-hays-doctoral-dissertation-research-abroad",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-022-phone",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-022-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-6891.",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    }
+  ]
+}

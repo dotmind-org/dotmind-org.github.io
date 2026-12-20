@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-022",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-022",
+      "title": "Flood Insurance",
+      "description": "To enable personal and business property owners and renters to purchase flood insurance coverage for buildings and/or contents in low-to-moderate flood risk areas, as well as in high-risk flood zones to reduce taxpayer provided federal disaster assistance and to promote wise floodplain management practices in the Nation's high-risk flood zones.",
+      "assistanceListingNumber": "97.022",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/insurance"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-022-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-022-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/08491900d55d443bb1a9964807cc31ba/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.022",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-022-website",
+        "fed:channel/federal-emergency-management-agency/al-97-022-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-022-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-022-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federal flood insurance can be made available in any community (a State or political subdivision thereof with authority to adopt and enforce floodplain management measures for the areas within its jurisdiction) that adopts and enforces floodplain management measures consistent with the National Flood Insurance Program regulations."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-022-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-022-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Residential and business property owners, renters and state owned property."
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-022-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-022-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Community officials must submit an NFIP eligibility application form, which is available from the FEMA, together with: copies of adopted floodplain management measures meeting the minimum standards of 44 CFR Section 60.3(a), 60.3(b), 60.3(c), 60.3(d), and/or 60.3(e), as appropriate for the type of flood hazards identified; a list of any incorporated communities within the applicant's boundaries; and estimates of population and, by kind, of buildings situated in the known flood-prone areas of the community. Such Applications should be submitted to the Mitigation Directorate, FEMA, Washington, DC 20024.",
+      "endpointURL": "http://www.fema.gov/business/nfip",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-022-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-022-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (800) 621-FEMA (3363).",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

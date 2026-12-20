@@ -1,0 +1,53 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-165",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-165",
+      "title": "Magnet Schools Assistance",
+      "description": "To provide grants to eligible local educational agencies (LEAs) to establish and operate magnet schools that are operated under court-ordered, agency-ordered, or federally approved voluntary desegregation plans. Magnet programs aim to eliminate, reduce, or prevent minority-group isolation in elementary and secondary schools while strengthening students' academic achievement.",
+      "assistanceListingNumber": "84.165",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-165-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-165-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1f09421af8ba4b63b24c9fd2b9d40c17/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.165",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-165-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-165-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "LEAs that are implementing court-ordered, agency-ordered or federally approved voluntary desegregation plans that include magnet schools are eligible to apply."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-165-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-165-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "LEAs and participating students will benefit."
+    }
+  ]
+}

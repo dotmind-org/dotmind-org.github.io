@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-855",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-855",
+      "title": "Distance Learning and Telemedicine Grants",
+      "description": "To encourage and improve the use of telemedicine, telecommunications, computer networks, and related advanced technologies to provide educational and medical benefits through distance learning and telemedicine projects to people living in rural areas and to improve rural opportunities.",
+      "assistanceListingNumber": "10.855",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-855-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-950"
+      ],
+      "source": [
+        "https://sam.gov/fal/cca7f947cf304fdfb38c9c6de73f329a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.855",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-utilities-service/al-10-855-website",
+        "fed:channel/rural-utilities-service/al-10-855-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-855-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-855-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible to receive a grant, loan and grant combination, or loan, the applicant must be legally organized as an incorporated organization or partnership, an Indian tribe or tribal organization, a state or local unit of government, a consortium, or other legal entity. The applicant must have legal capacity to contract with RUS. The applicant also must propose to utilize the financing to: (i) operate a rural community facility; or (ii) deliver distance learning or telemedicine services to entities that operate a rural community facility or to residents of rural areas at rates calculated to ensure that the benefit of the financial assistance is passed through to such entities or to residents of rural areas. The applicant must not be delinquent on any Federal debt. RUS electric and telecommunications borrowers are not eligible for grants. Generally, applicants are organizations such as schools, libraries, hospitals, medical centers, or other eligible organizations that will be users of a telecommunications, computer network, or related advanced technology system to provide educational and/or medical benefits to rural residents."
+    },
+    {
+      "id": "fed:law/7-usc-950",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 950",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/950"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-855-website",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-855-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/distance-learning-telemedicine-grants",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-855-phone",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-855-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-9554..",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    }
+  ]
+}

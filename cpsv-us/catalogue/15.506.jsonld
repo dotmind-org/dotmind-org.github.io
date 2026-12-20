@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-506",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-506",
+      "title": "Water Desalination Research and Development",
+      "description": "There are three goals for the program: (1) augment the supply of usable water in the United States; (2) understand the environmental impacts of desalination and develop approaches to minimize these impacts relative to other water supply alternatives; (3) develop approaches to lower the financial costs of desalination so that it is an attractive option relative to other alternatives in locations where traditional sources of water are inadequate. The three principal parts of the program are: (1) perform research on desalination technologies and related issues to advance the state of the art forward (research and studies), (2) conduct development and demonstration activities to test technological advancements, confirm economics, and gain public acceptance (development projects), and (3) support operation and maintenance at the Brackish Groundwater National Desalination Research Facility (BGNDRF)",
+      "assistanceListingNumber": "15.506",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-506-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-506-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-11"
+      ],
+      "source": [
+        "https://sam.gov/fal/66badef77f374ce99c01f5501e9e3211/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.506",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-506-website",
+        "fed:channel/bureau-of-reclamation/al-15-506-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-506-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-506-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any responsible source, to include individuals, State and local entities, public nonprofit institutions/organizations, other public institutions/organizations, Federally recognized Indian Tribal Governments, small businesses, profit organizations, private nonprofit institutions/organizations, quasi-public nonprofit institutions/organizations, and other private institutions/organizations may submit a proposal which will be considered by Reclamation. Foreign entities are not eligible for funding. Federal agencies are not eligible to apply."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-506-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-506-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals, State and local entities, public nonprofit institutions/organizations, other public institutions/organizations, Federally recognized Indian Tribal Governments, small businesses, profit organizations, private nonprofit institutions/organizations, quasi-public nonprofit institutions/organizations and other private institutions/organizations."
+    },
+    {
+      "id": "fed:law/pl-111-11",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-11",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/11"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-506-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-506-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: A full proposal solicitation package is issued at minimum annually by Reclamation. The package may solicit laboratory and/or pilot-scale research projects. Submission of a complete application, including all applicable forms in accordance with the instructions stated in the announcement document is mandatory.",
+      "endpointURL": "https://www.usbr.gov/research/dwpr/index.html",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-506-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-506-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (303)445-2393.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

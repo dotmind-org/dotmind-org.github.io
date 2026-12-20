@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/treas-departmental-offices/al-21-031",
+      "type": "PublicService",
+      "identifier": "treas-departmental-offices.al-21-031",
+      "title": "State Small Business Credit Initiative Technical Assistance Grant Program",
+      "description": "Section 3301 of the American Rescue Plan Act of 2021 (ARPA), Public Law No. 117-2 (March 11, 2021), reauthorized and amended the Small Business Jobs Act of 2010SSBCI statute, codified at 12 U.S.C. § 5701 et seq., to provide funding for (1) the SSBCI Capital Program and (2) technical assistance (TA) to support eligible small businesses applying for the SSBCI Capital Program and other federal or other jurisdiction programs that support small businesses. The SSBCI Formula TA Grant Program provides $200 million (due to Congressionally directed rescission in PL 188-47, the available funding is $196.3 million) in formula grants for technical assistance funding for states, territories, the District of Columbia, and Tribal governments (collectively, “jurisdictions”) that submitted complete and timely applications for the SSBCI Capital Program. These jurisdictions are the eligible recipients under the SSBCI Formula TA Grant Program. The SSBCI Formula TA Grant Program is intended to provide funds to eligible recipients to provide legal, accounting, and financial advisory services either directly or through legal, accounting, or financial advisory firms to very small businesses (VSB) and business enterprises owned and controlled by socially and economically disadvantaged individuals (SEDI-owned businesses), as those terms are defined in SSBCI guidance. The primary goal of the SSBCI Formula TA Grant Program is to help VSBs and SEDI-owned businesses meaningfully apply and participate in the SSBCI Capital program or other Federal or other jurisdiction programs that support small businesses. Eligible recipients may apply to Treasury for a portion of the SSBCI Formula TA Grant program funding. The deadline for eligible states, the District of Columbia, territories, and Tribal governments to submit a Formula TA application has passed. Treasury issued SSBCI Formula TA Grant Program Guidelines dated April 28, 2022. The SSBCI Formula TA Grant Program is related to and supports the SSBCI Capital Program and the SSBCI Competitive TA Grant Program. Under the SSBCI Capital Program, Treasury allocates funds to jurisdictions for small business financing programs, which includes loan participation, loan guarantee, collateral support, venture equity, and capital access programs. Under Section 3003(c)(5) of the SSBCI statute as codified at 31 U.S.C. 5702(c)(5), SSBCI Capital Program funding is not considered financial assistance for purposes of subtitle V of title 31, United States Code.",
+      "assistanceListingNumber": "21.031",
+      "competentAuthority": [
+        "fed:org/treas-departmental-offices"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/treas-departmental-offices/al-21-031-applicant-eligibility",
+        "fed:req/treas-departmental-offices/al-21-031-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/12-usc-5701-et-seq",
+        "fed:law/pl-117-2"
+      ],
+      "source": [
+        "https://sam.gov/fal/90d699e1fe7c4949ab6c34ae29700d24/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=21.031",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/treas-departmental-offices/al-21-031-website",
+        "fed:channel/treas-departmental-offices/al-21-031-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/treas-departmental-offices",
+      "type": "PublicOrganisation",
+      "identifier": "treas-departmental-offices",
+      "prefLabel": "DEPARTMENTAL OFFICES",
+      "title": "DEPARTMENTAL OFFICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/treas-departmental-offices/al-21-031-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "treas-departmental-offices.al-21-031-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "SSBCI Formula TA Grant Program funding is available for states, the District of Columbia, territories, and Tribal governments that submitted complete and timely applications for the SSBCI Capital Program. These jurisdictions are the eligible jurisdictions of the SSBCI Formula TA Grant Program."
+    },
+    {
+      "id": "fed:req/treas-departmental-offices/al-21-031-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "treas-departmental-offices.al-21-031-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Very small businesses and business enterprises owned and controlled by socially and economically disadvantaged individuals (SEDI-owned businesses). Profit organization, Other private institution/organization, Small business, Private nonprofit institution/organization"
+    },
+    {
+      "id": "fed:law/12-usc-5701-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "12 U.S.C. 5701 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/12/5701"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/2"
+      ]
+    },
+    {
+      "id": "fed:channel/treas-departmental-offices/al-21-031-website",
+      "type": "Channel",
+      "identifier": "treas-departmental-offices.al-21-031-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://home.treasury.gov/policy-issues/small-business-programs/state-small-business-credit-initiative-ssbci",
+      "ownedBy": [
+        "fed:org/treas-departmental-offices"
+      ]
+    },
+    {
+      "id": "fed:channel/treas-departmental-offices/al-21-031-phone",
+      "type": "Channel",
+      "identifier": "treas-departmental-offices.al-21-031-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202)622-2000.",
+      "ownedBy": [
+        "fed:org/treas-departmental-offices"
+      ]
+    }
+  ]
+}

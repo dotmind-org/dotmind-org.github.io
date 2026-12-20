@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-revenue-00024/al-15-435",
+      "type": "PublicService",
+      "identifier": "natural-resources-revenue-00024.al-15-435",
+      "title": "GoMESA",
+      "description": "ONRR shares 37.5 percent of selected revenue with Gulf producing states and political subdivisions; payable annually during the year after receipt in accordance with 30 CFR Section 519.418.",
+      "assistanceListingNumber": "15.435",
+      "competentAuthority": [
+        "fed:org/natural-resources-revenue-00024"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-revenue-00024/al-15-435-applicant-eligibility",
+        "fed:req/natural-resources-revenue-00024/al-15-435-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2144aba52ecc40659665267ac9fd88f6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.435",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-revenue-00024/al-15-435-website",
+        "fed:channel/natural-resources-revenue-00024/al-15-435-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-revenue-00024",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-revenue-00024",
+      "prefLabel": "NATURAL RESOURCES REVENUE (00024)",
+      "title": "NATURAL RESOURCES REVENUE (00024)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-revenue-office"
+    },
+    {
+      "id": "fed:req/natural-resources-revenue-00024/al-15-435-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-revenue-00024.al-15-435-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Revenue from selected leases will automatically trigger distribution to states and political subdivisions."
+    },
+    {
+      "id": "fed:req/natural-resources-revenue-00024/al-15-435-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-revenue-00024.al-15-435-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible states and political subdivisions with Louisiana, Texas, Alabama, and Mississippi."
+    },
+    {
+      "id": "fed:channel/natural-resources-revenue-00024/al-15-435-website",
+      "type": "Channel",
+      "identifier": "natural-resources-revenue-00024.al-15-435-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: No application is necessary.",
+      "endpointURL": "http://www.ONRR.gov",
+      "ownedBy": [
+        "fed:org/natural-resources-revenue-00024"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-revenue-00024/al-15-435-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-revenue-00024.al-15-435-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 513-0600.",
+      "ownedBy": [
+        "fed:org/natural-resources-revenue-00024"
+      ]
+    }
+  ]
+}

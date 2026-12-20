@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-964",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-964",
+      "title": "Geographic Programs - Chesapeake Bay Program Implementation, Regulatory/Accountability and Monitoring Grants",
+      "description": "The Chesapeake Bay is a national treasure and unique as North America's largest and most biologically diverse estuary. The EPA's Chesapeake Bay Program (CBP) awards annual grants to signatory jurisdictions of the Chesapeake Bay Watershed Agreement to support activities to restore and protect the Chesapeake Bay. Current signatories of the Watershed Agreement include the District of Columbia, Delaware, Maryland, New York, Pennsylvania, Virginia, and West Virginia. These grants are generally awarded non-competitively to signatories through allocation formulas provided in program guidance. Under this program, EPA awards two types of grants: 1) jurisdiction implementation grants, which support a signatory jurisdiction’s efforts to advance progress toward meeting commitments under the Watershed Agreement and subsequent amendments; and 2) monitoring grants, which support assessment of changes to water quality and living resources over time. More information regarding the Chesapeake Bay Program and the Watershed Agreement can be found at https://www.chesapeakebay.net/.",
+      "assistanceListingNumber": "66.964",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-964-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/33-usc-1267",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/e53aa0c756a74d3ca0a5fe329d928c78/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.964",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-964-website",
+        "fed:channel/environmental-protection-agency/al-66-964-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-964-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-964-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: State, Local, Other Local Government Consortium, Regional Organization (Intrastate), or Other Local Government Combination, Federally Recognized Indian/Native American/Alaska Native Tribal Government, Other."
+    },
+    {
+      "id": "fed:law/33-usc-1267",
+      "type": "LegalResource",
+      "uscCitation": "33 U.S.C. 1267",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/33/1267"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-964-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-964-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Instructions for application submission is provided in the annual program guidance located at: https://www.epa.gov/grants/chesapeake-bay-program-grant-guidance.",
+      "endpointURL": "https://www.epa.gov/grants/grants-your-region-information-specific-epa-region-3#current",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-964-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-964-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 410-267-5765.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

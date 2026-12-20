@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/executive-office-of-the-president/al-95-010",
+      "type": "PublicService",
+      "identifier": "executive-office-of-the-president.al-95-010",
+      "title": "Congressional Directives",
+      "description": "To implement special Congressionally directed projects or programs identified in the FY2023 Consolidated Appropriations Act Public Law 117-328, and FY2024 Consolidated Appropriations Act Public Law 118-47, Administrative Provisions—Executive Office of the President and Funds Appropriated to the President” in the explanatory statement described in section 4 (in the matter preceding division A of this consolidated Act), and other statutes mandating that ONDCP provide financial assistance awards to designated recipients for a particular program, project, or activity. Funding priorities are to issue these financial assistance awards to the designated recipients within statutory and regulatory requirements as quickly as possible.",
+      "assistanceListingNumber": "95.010",
+      "competentAuthority": [
+        "fed:org/executive-office-of-the-president"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/executive-office-of-the-president/al-95-010-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-328",
+        "fed:law/pl-118-47"
+      ],
+      "source": [
+        "https://sam.gov/fal/09cc7dad231341518c2723a1f640cc2b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=95.010",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/executive-office-of-the-president",
+      "type": "PublicOrganisation",
+      "identifier": "executive-office-of-the-president",
+      "prefLabel": "Executive Office of the President",
+      "title": "Executive Office of the President",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "executive-office-of-the-president"
+    },
+    {
+      "id": "fed:req/executive-office-of-the-president/al-95-010-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "executive-office-of-the-president.al-95-010-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are specified in the authorizing statute. Applicants must also ensure compliance with all federal laws, regulations, Executive Orders, and public policies governing financial assistance awards."
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-47",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-47",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/47"
+      ]
+    }
+  ]
+}

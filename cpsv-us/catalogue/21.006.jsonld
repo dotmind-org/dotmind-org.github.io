@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/internal-revenue-service/al-21-006",
+      "type": "PublicService",
+      "identifier": "internal-revenue-service.al-21-006",
+      "title": "Tax Counseling for the Elderly",
+      "description": "The TCE program offers FREE tax help to individuals who are age 60 or older. Cooperative grant agreements are entered into between IRS and eligible organizations to provide tax assistance to elderly taxpayers. The funds provided by the IRS are used by organizations to reimburse volunteers for their out-of-pocket expenses; including transportation, meals and other expenses incurred by them in providing tax counseling assistance at locations convenient to the taxpayers. Tax return preparation assistance is provided to elderly taxpayers during the normal period for filing Federal income tax returns, which is from January 1 to April 15 each year. However, the program activities required to make sure elderly taxpayers receive efficient and quality tax assistance can be conducted year-round.",
+      "assistanceListingNumber": "21.006",
+      "competentAuthority": [
+        "fed:org/internal-revenue-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/internal-revenue-service/al-21-006-applicant-eligibility",
+        "fed:req/internal-revenue-service/al-21-006-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/26-usc-601"
+      ],
+      "source": [
+        "https://sam.gov/fal/5d1e70b457aa460fb1e55764696dd18e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=21.006",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/internal-revenue-service/al-21-006-website",
+        "fed:channel/internal-revenue-service/al-21-006-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/internal-revenue-service",
+      "type": "PublicOrganisation",
+      "identifier": "internal-revenue-service",
+      "prefLabel": "INTERNAL REVENUE SERVICE",
+      "title": "INTERNAL REVENUE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "internal-revenue-service"
+    },
+    {
+      "id": "fed:req/internal-revenue-service/al-21-006-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "internal-revenue-service.al-21-006-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Tax Counseling for the Elderly applicants must be private or public nonprofit organizations with experience in coordinating volunteer programs. Federal, State, and local government agencies are not eligible to participate in this program. Applicants must be tax compliant and not be debarred or suspended."
+    },
+    {
+      "id": "fed:req/internal-revenue-service/al-21-006-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "internal-revenue-service.al-21-006-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Elderly taxpayers, age 60 or older."
+    },
+    {
+      "id": "fed:law/26-usc-601",
+      "type": "LegalResource",
+      "uscCitation": "26 U.S.C. 601",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/26/601"
+      ]
+    },
+    {
+      "id": "fed:channel/internal-revenue-service/al-21-006-website",
+      "type": "Channel",
+      "identifier": "internal-revenue-service.al-21-006-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.irs.gov/Individuals/Tax-Counseling-for-the-Elderly",
+      "ownedBy": [
+        "fed:org/internal-revenue-service"
+      ]
+    },
+    {
+      "id": "fed:channel/internal-revenue-service/al-21-006-phone",
+      "type": "Channel",
+      "identifier": "internal-revenue-service.al-21-006-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 470-639-2935.",
+      "ownedBy": [
+        "fed:org/internal-revenue-service"
+      ]
+    }
+  ]
+}

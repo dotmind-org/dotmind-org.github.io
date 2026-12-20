@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/education-department/al-84-421",
+      "type": "PublicService",
+      "identifier": "education-department.al-84-421",
+      "title": "Disability Innovation Fund (DIF)",
+      "description": "To support innovative activities aimed at improving the outcomes of individuals with disabilities as defined by section 7(20)(B) of the Rehabilitation Act.",
+      "assistanceListingNumber": "84.421",
+      "competentAuthority": [
+        "fed:org/education-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/education-department/al-84-421-applicant-eligibility",
+        "fed:req/education-department/al-84-421-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3ecb8bb6fdc14bb69b35edc074379d17/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.421",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/education-department/al-84-421-website",
+        "fed:channel/education-department/al-84-421-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/education-department",
+      "type": "PublicOrganisation",
+      "identifier": "education-department",
+      "prefLabel": "Department of Education",
+      "title": "Department of Education",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "education-department"
+    },
+    {
+      "id": "fed:req/education-department/al-84-421-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-421-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States and public, private and nonprofit agencies and organizations, including Indian tribes and institutions of higher education may apply."
+    },
+    {
+      "id": "fed:req/education-department/al-84-421-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-421-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals with disabilities as defined in 7(20)(B) of the Rehabilitation Act will benefit."
+    },
+    {
+      "id": "fed:channel/education-department/al-84-421-website",
+      "type": "Channel",
+      "identifier": "education-department.al-84-421-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The standard application forms as furnished by the Office of Special Education and Rehabilitative Services must be used for this program. Information about submitting applications may be found in the Notice Inviting Applications. Contact the program office for additional information.",
+      "endpointURL": "https://rsa.ed.gov/about/programs",
+      "ownedBy": [
+        "fed:org/education-department"
+      ]
+    },
+    {
+      "id": "fed:channel/education-department/al-84-421-phone",
+      "type": "Channel",
+      "identifier": "education-department.al-84-421-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-219-2181.",
+      "ownedBy": [
+        "fed:org/education-department"
+      ]
+    }
+  ]
+}

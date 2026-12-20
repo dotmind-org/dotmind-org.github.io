@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-037",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-037",
+      "title": "Small Business Development Centers",
+      "description": "To provide management counseling, training, and technical assistance to the small business community through a network of Small Business Development Centers (SBDCs).",
+      "assistanceListingNumber": "59.037",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-037-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-037-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e736230c233046fe940d45a0a9d1a23c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.037",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-037-website",
+        "fed:channel/small-business-administration/al-59-037-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-037-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-037-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Administration is authorized to make grants (including contracts and cooperative agreements) to any State government or any agency thereof, any regional entity, any State-chartered development, credit or finance corporation, any women’s business center operating pursuant to section 29, any public or private institution of higher education, including but not limited to any land-grant college or university, any college or school of business, engineering, commerce, or agriculture, community college or junior college, or to any entity formed by two or more of the above entities (herein referred to as “applicants”) ."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-037-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-037-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Current and potential Small business persons."
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-037-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-037-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov/sbdc",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-037-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-037-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 205-7554.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

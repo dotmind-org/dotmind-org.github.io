@@ -1,0 +1,110 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/substance-abuse-and-mental-health-services-administration/al-93-490",
+      "type": "PublicService",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-490",
+      "title": "Center for Substance Abuse Treatment Projects of Regional and National Significance",
+      "description": "The Center for Substance Use Treatment (CSAT) projects for regional and national significance support states, tribes and communities through grants and cooperative agreements. CSAT programs support those with substance use disorders to receive effective treatment and achieve long-term recovery by improving access, quality, equity, and system capacity nationwide. This is achieved by 1) expanding access to substance use disorder treatment; 2) improving the quality of treatment services; 3) supporting recovery-oriented systems of care; 4) addressing the opioid and overdose crisis; and 5) strengthening the treatment workforce.",
+      "assistanceListingNumber": "93.490",
+      "competentAuthority": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/substance-abuse-and-mental-health-services-administration/al-93-490-applicant-eligibility",
+        "fed:req/substance-abuse-and-mental-health-services-administration/al-93-490-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-115-271",
+        "fed:law/pl-119-60"
+      ],
+      "source": [
+        "https://sam.gov/fal/80415f531d7e4534b40b3dbcdc5e87c9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.490",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-490-website",
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-490-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/substance-abuse-and-mental-health-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "substance-abuse-and-mental-health-services-administration",
+      "prefLabel": "Substance Abuse and Mental Health Services Administration",
+      "title": "Substance Abuse and Mental Health Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "substance-abuse-and-mental-health-services-administration"
+    },
+    {
+      "id": "fed:req/substance-abuse-and-mental-health-services-administration/al-93-490-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-490-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are Single State Agencies (SSAs) for Substance Use. The District of Columbia, Guam, the Commonwealth of Puerto Rico, the Northern Mariana Islands, the Virgin Islands, American Samoa, the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau are also eligible to apply."
+    },
+    {
+      "id": "fed:req/substance-abuse-and-mental-health-services-administration/al-93-490-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-490-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and US Territories, Local government, Tribal government (federally recognized tribes, tribal organizations), State Administrative Agencies, service providers, community and nonprofit organizations, universities and colleges, research institutions, training and technical assistance providers, Grant recipients and individuals served by the grant projects."
+    },
+    {
+      "id": "fed:law/pl-115-271",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-271",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/271"
+      ],
+      "description": "as amended by the Consolidated Appropriations Act, 2023 [Public Law 117–328] and the SUPPORT for Patients and Communities Reauthorization Act of 2025 [Public Law 119-44]), section 7102 (42 U.S.C. 290bb– 7a(c)), sections 7134 (42 U.S.C. 280h-7); 7183 (42 U.S.C. 290ee–8); 7091 (42 U.S.C. 294i note)."
+    },
+    {
+      "id": "fed:law/pl-119-60",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 119-60",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/119/public/60"
+      ]
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-490-website",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-490-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.samhsa.gov/",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-490-phone",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-490-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2402761418.",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    }
+  ]
+}

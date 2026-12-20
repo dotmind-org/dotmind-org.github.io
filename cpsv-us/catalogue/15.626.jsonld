@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-626",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-626",
+      "title": "Enhanced Hunter Education and Safety",
+      "description": "This program provides funds for the enhancement of hunter and archery education programs and the enhancement or construction of firearm shooting ranges and archery ranges as well as acquiring land for, expanding, or constructing public target ranges, including ranges on Federal land.",
+      "assistanceListingNumber": "15.626",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-626-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-626-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d0380ca0e01745aa88f74142b860461d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.626",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-626-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-626-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-626-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-626-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Participation is limited to State, Territory, or Commonwealth agencies (excluding the District of Columbia) with lead management responsibility for fish and wildlife resources in the United States of America. These entities must pass laws (assent legislation) for the conservation of fish and wildlife. The law(s) must require that revenue from hunting and fishing licenses be only used for the administration of the fish and wildlife agency."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-626-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-626-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General Public. While direct participation is limited to fish and wildlife agencies, the general public and hunters will ultimately benefit from these enhanced hunter education measures."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-626-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-626-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fws.gov/program/hunter-education",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-626-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-626-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 862-5761.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-110",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-110",
+      "title": "Emergency Assistance for Livestock, Honeybees and Farm-Raised Fish Program",
+      "description": "ELAP provides financial assistance to eligible producers of livestock, honeybees and farm-raised fish for losses due to disease, certain adverse weather events or loss conditions, including blizzards and wildfires, as determined by the Secretary. ELAP assistance is provided for losses not covered by other disaster assistance programs authorized by the 2014 Farm Bill, such as losses not covered by the Livestock Forage Disaster Program (LFP) and the Livestock Indemnity Program (LIP).",
+      "assistanceListingNumber": "10.110",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-110-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-9081"
+      ],
+      "source": [
+        "https://sam.gov/fal/ca5d6eb0c7de4216b489fe94e8bf10c5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.110",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-110-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-110-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible for benefits, an individual or legal entity must be a citizen of the United States (U.S.); Resident alien; Partnership of citizens of the U.S.; or Corporation, limited liability corporation, other farm organizational structure organized under State law, or Indian tribe or tribal organization. The eligible applicant must have legal ownership of the livestock, honeybees, or farm-raised fish on the day the loss occurs and must be a producer or contract grower of livestock, honeybee, or farm-raised fish that assumes the production and market risks associated with the agricultural production of crops or livestock on a farm and that meets the requirements to receive ELAP payments. An eligible producer who certifies they are socially disadvantaged, limited resource, or beginning or veteran farmer or rancher, will have their payments for losses under ELAP based on a national payment factor of 90 percent."
+    },
+    {
+      "id": "fed:law/7-usc-9081",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 9081",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/9081"
+      ]
+    }
+  ]
+}

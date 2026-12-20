@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-810",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-810",
+      "title": "Paul Coverdell National Acute Stroke Program National Center for Chronic Disease Prevention and Health Promotion",
+      "description": "In 2001, Congress provided funding to CDC to establish the Paul Coverdell National Acute Stroke Registry, named after the late US Senator Paul Coverdell of Georgia, who suffered a fatal stroke in 2000 while serving in Congress. To improve the quality of acute stroke care and health outcomes for acute stroke patients. Program activities will address the continuum of care from onset of stroke through rehabilitation and recovery, focusing on health systems change and community and clinical linkages.",
+      "assistanceListingNumber": "93.810",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-810-applicant-eligibility",
+        "fed:req/centers-for-disease-control-and-prevention/al-93-810-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1b88dc7758dc468ea9c94eb85ac0f879/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.810",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-810-website",
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-810-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-810-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-810-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State governments (this includes the District of Columbia) are eligible to apply"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-810-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-810-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligibility is limited to state health departments (to include the District of Columbia) with heart disease and stroke prevention programs for this cooperative agreement. State health departments are the only agencies who are uniquely positioned to develop strong state level task forces to develop these stroke systems of care that can be used to focus on an comprehensive approach to improving quality of care at all points along the continuum of care that will have the largest reach and impact on decreasing morbidity and mortality from stroke, reducing disparities in the delivery of care, and improving outcomes"
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-810-website",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-810-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.cdc.gov",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-810-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-810-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7704882766.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

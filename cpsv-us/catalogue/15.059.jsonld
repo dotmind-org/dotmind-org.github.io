@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-059",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-059",
+      "title": "Indian Graduate Student Scholarships",
+      "description": "To provide financial aid to eligible Indian students to enable them to obtain advanced degrees.",
+      "assistanceListingNumber": "15.059",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-059-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-059-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/210a66f535804ea7a7ec34b88fd3334d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.059",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-059-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-059-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Individual applicants must be Indian students who are members of Federally Recognized Indian Tribes, who have been admitted to a graduate program and have unmet financial need."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-059-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-059-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Members of Federally Recognized Indian Tribes who are a member of or are at least one-fourth degree Indian blood descendant of a member of an Indian tribe which is eligible for the special programs and services provided by the United States through the Bureau of Indian Affairs to Indians because of their status as Indians."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-housing-service/al-10-415",
+      "type": "PublicService",
+      "identifier": "rural-housing-service.al-10-415",
+      "title": "Rural Rental Housing Loans",
+      "description": "To provide economically designed and constructed rental and cooperative housing and related facilities suited for rural residents.",
+      "assistanceListingNumber": "10.415",
+      "competentAuthority": [
+        "fed:org/rural-housing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/rural-housing-service/al-10-415-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1480"
+      ],
+      "source": [
+        "https://sam.gov/fal/a08cbd8a904643cfa71ce1ac7b67caf6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.415",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-housing-service/al-10-415-website",
+        "fed:channel/rural-housing-service/al-10-415-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-housing-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-housing-service",
+      "prefLabel": "RURAL HOUSING SERVICE",
+      "title": "RURAL HOUSING SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-housing-service"
+    },
+    {
+      "id": "fed:req/rural-housing-service/al-10-415-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-housing-service.al-10-415-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants may be individuals, cooperatives, nonprofit organizations, State or local public agencies, profit corporations, trusts, partnerships, limited partnerships, and be unable to finance the housing either with their own resources or with credit obtained from private sources. However, applicants must be able to assume the obligations of the loan, furnish adequate security, and have sufficient income for repayment. They must also have the ability and intention of maintaining and operating the housing for purposes for which the loan is made. Loans may be made in communities up to 10,000 people in MSA areas and some communities up to 20,000 population in non- MSA areas. Applicants in towns of 10,000 to 20,000 should check with their local Rural Development; office to determine if the agency can serve them. Assistance is available to eligible applicants in States, Puerto Rico, the Virgin Islands, Guam, American Samoa, the Northern Marianas, and the Trust Territory of the Pacific Islands."
+    },
+    {
+      "id": "fed:law/42-usc-1480",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1480",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1480"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-415-website",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-415-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rd.usda.gov/programs-services/multi-family-housing-direct-loans",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-415-phone",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-415-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 400-0127.",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    }
+  ]
+}

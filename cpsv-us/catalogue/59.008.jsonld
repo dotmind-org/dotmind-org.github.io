@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-008",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-008",
+      "title": "Disaster Assistance Loans",
+      "description": "To provide loans to the survivors of declared disasters for uninsured or otherwise uncompensated physical damage and economic injury.",
+      "assistanceListingNumber": "59.008",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-008-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2ed23c1c295b4a2e9bf3e0dfe09df810/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.008",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-008-website",
+        "fed:channel/small-business-administration/al-59-008-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-008-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-008-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants must have suffered physical property loss or economic injury as a result of a disaster which occurred in an area declared by the President or SBA. They must also demonstrate an ability and willingness to repay the loan. Business concerns, charitable and private nonprofit organizations and individuals are eligible to apply for assistance."
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-008-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-008-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov/Disaster",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-008-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-008-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-205-6734.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

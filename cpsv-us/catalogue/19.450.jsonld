@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-educational-and-cultural/al-19-450",
+      "type": "PublicService",
+      "identifier": "bureau-of-educational-and-cultural.al-19-450",
+      "title": "ECA Individual Grants",
+      "description": "To provide individual assistance awards by the Bureau of Educational and Cultural Affairs (ECA) to experts and other influential or distinguished persons in the United States, including U.S. academics and professionals, athletes and coaches and creative and performing artists, with funds appropriated to and authorized by the Bureau of Educational and Cultural Affairs. These individual grants support interchanges between the United States and other countries that address issues of mutual interest consistent with the Fulbright-Hays Act. As authorized by the Fulbright-Hays Act, ECA seeks to “increase mutual understanding between the people of the United States and the people of other countries by means of educational and cultural exchange; to strengthen the ties which unite us with other nations by demonstrating the educational and cultural interests, developments, and achievements of the people of the United States and other nations, and the contributions being made toward a peaceful and more fruitful life for people throughout the world; to promote international cooperation for educational and cultural advancement; and thus to assist in the development of friendly, sympathetic, and peaceful relations between the United States and other countries of the world.”",
+      "assistanceListingNumber": "19.450",
+      "competentAuthority": [
+        "fed:org/bureau-of-educational-and-cultural"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-educational-and-cultural/al-19-450-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-2451"
+      ],
+      "source": [
+        "https://sam.gov/fal/51ff05d49fe44e5aacfbf50e784a6a32/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.450",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-educational-and-cultural/al-19-450-website",
+        "fed:channel/bureau-of-educational-and-cultural/al-19-450-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-educational-and-cultural",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-educational-and-cultural",
+      "prefLabel": "BUREAU OF EDUCATIONAL AND CULTURAL",
+      "title": "BUREAU OF EDUCATIONAL AND CULTURAL",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-educational-and-cultural/al-19-450-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-educational-and-cultural.al-19-450-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Individuals in fields of specialized knowledge or skill, and other influential or distinguished persons."
+    },
+    {
+      "id": "fed:law/22-usc-2451",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 2451",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/2451"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-educational-and-cultural/al-19-450-website",
+      "type": "Channel",
+      "identifier": "bureau-of-educational-and-cultural.al-19-450-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://eca.state.gov",
+      "ownedBy": [
+        "fed:org/bureau-of-educational-and-cultural"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-educational-and-cultural/al-19-450-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-educational-and-cultural.al-19-450-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 394-3745.",
+      "ownedBy": [
+        "fed:org/bureau-of-educational-and-cultural"
+      ]
+    }
+  ]
+}

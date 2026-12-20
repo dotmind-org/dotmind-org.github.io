@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-043",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-043",
+      "title": "State Fire Training Systems Grants",
+      "description": "In accordance with the Federal Fire Prevention and Control Act of 1974, the National Fire Academy (NFA) delivers training in cooperation with State fire service training agencies. This cooperation includes the State Fire Training System Grant (SFTSG) program providing grants to pay for: The direct delivery of government-funded course in the states, the distribution and sharing of the student manuals, instructor guides, and other course materials and funding to the states to help supplement and tailor their training delivery needs using FNA courses and programs. State Fire Training Programs support Goal 5 of the DHS Strategic Plan for Fiscal Years 20-24, Strengthen Preparedness and Resilience, and Goal 3 of the 2022-2026 FEMA Strategic Plan, Promote and Sustain a Ready FEMA and Prepared Nation. This program is measured by: • The number of courses that are consistent with NFA approved curriculum. • The number of subjects (below) that are taught within the course(s) as outlined by the program office: o Leadership o Incident Management o Community Risk Reduction o Wildland Urban Interface (WUI) o Basic Training o Advanced training • The percent of volunteer personnel that passed the course (pass/success rate). • The percent of career personnel that passed the course (pass/success rate).",
+      "assistanceListingNumber": "97.043",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-043-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-043-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e508b3cc9857428ea8fe67ee82e008ab/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.043",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-043-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-043-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Credentials: Applicants must provide a work plan that includes a narrative project description along with the proposed costs for the project. The work plan will be used as a guide by the program office to approve / disapprove payment requests, therefore, the plan must be specific and must align with the amount of funding requested / received for the project description. Documentation: All beneficiaries / students must submit the standard FEMA Form 75-5 (long form) to the State or sponsoring host organization prior to the start of the class. This program is excluded from coverage under 2 CFR 200, Subpart E - Cost Principles."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-043-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-043-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Specialized Group; fire and emergency response personnel."
+    }
+  ]
+}

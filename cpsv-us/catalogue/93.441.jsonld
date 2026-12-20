@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-441",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-441",
+      "title": "Indian Self-Determination",
+      "description": "To enable Indian tribes to assume the management and operation of programs, functions, services, and activities (PFSA) for the delivery of health care to Indian people. To enter into a self- determination contract or contracts with Indian tribes or tribal organizations (T/TO) interested in transferring the responsibility for the administration and provision of health services from the government to tribal leadership.",
+      "assistanceListingNumber": "93.441",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/indian-health-service/al-93-441-applicant-eligibility",
+        "fed:req/indian-health-service/al-93-441-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/43c2d4f64d93480a9cf9f3724ab4e2e2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.441",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/indian-health-service/al-93-441-website",
+        "fed:channel/indian-health-service/al-93-441-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-441-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-441-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any federally-recognized tribe that formally requests, through a governing body action, a resolution, to enter into a self-determination contract or contracts for the purpose of planning, conducting, and administering programs, or portions thereof, including construction programs, provided that the T/TO submits a contract proposal that conforms to the requirements contained in 25 CFR 900.8 may apply."
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-441-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-441-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Indian tribes will benefit."
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-441-website",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-441-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: A tribe or tribal organization may submit a proposal for a self-determination contract or a proposal to amend or renew an existing contract. Unless there is a declination issue the Secretary shall within 90 days after receiving the proposal, approve the proposal and award a contract to the tribe. Declination issues are: (A) The service to be rendered to the Indian beneficiaries of the particular program or function to be contracted will not be satisfactory; (B) adequate protection of trust resources is not assured; (C) the proposed project or function to be contracted for cannot be properly completed or maintained by the proposed contract; (D) the amount of funds proposed under the contract is in excess of the applicable funding level for the contract as determined under Section 106(a); or (E) the program, function, service, or activity (or portion thereof) that is the subject of the proposal is beyond the scope of programs, functions, services, or activities covered under paragraph (1) because the proposal includes activities that cannot lawfully be carried out by the contractor.",
+      "endpointURL": "http://www.ihs.gov/DGM/",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-441-phone",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-441-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 443-5204..",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    }
+  ]
+}

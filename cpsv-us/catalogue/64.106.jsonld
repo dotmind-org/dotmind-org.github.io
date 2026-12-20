@@ -1,0 +1,106 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-benefits-administration/al-64-106",
+      "type": "PublicService",
+      "identifier": "veterans-benefits-administration.al-64-106",
+      "title": "Specially Adapted Housing for Disabled Veterans",
+      "description": "To help certain severely disabled veterans acquire a home which is suitably adapted to meet the special needs of their disabilities.",
+      "assistanceListingNumber": "64.106",
+      "competentAuthority": [
+        "fed:org/veterans-benefits-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/veterans-benefits-administration/al-64-106-applicant-eligibility",
+        "fed:req/veterans-benefits-administration/al-64-106-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/38-usc-2101-2106",
+        "fed:law/pl-109-233"
+      ],
+      "source": [
+        "https://sam.gov/fal/4fbdc848c9f6485493c10db767de2d1b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.106",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/veterans-benefits-administration/al-64-106-website",
+        "fed:channel/veterans-benefits-administration/al-64-106-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/veterans-benefits-administration",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-benefits-administration",
+      "prefLabel": "Veterans Benefits Administration",
+      "title": "Veterans Benefits Administration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/veterans-benefits-administration/al-64-106-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-benefits-administration.al-64-106-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For a SAH grant, veterans are eligible if they are entitled to disability compensation for a permanent, total, and service-connected disability due to: (1) The loss or loss of use of more than one limb; (2) The loss or loss of use of a lower leg along with the residuals (lasting effects) of an organic (natural) disease or injury; (3) Blindness in both eyes (with 20/200 visual acuity or less); (4) Certain severe burns; (5) The loss, or loss of use, of one lower extremity (foot or leg) after September 11, 2001, which makes it so you can’t balance or walk without the help of braces, crutches, canes, or a wheelchair. For an SHA grant, veterans are eligible if they are entitled to disability compensation for a permanent and total service-connected disability that includes: (1) The loss or loss of use of both hands; (2) Certain severe burns; (3) Certain respiratory or breathing injuries."
+    },
+    {
+      "id": "fed:req/veterans-benefits-administration/al-64-106-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-benefits-administration.al-64-106-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Permanently and totally disabled veterans."
+    },
+    {
+      "id": "fed:law/38-usc-2101-2106",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 2101-2106",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/2101"
+      ]
+    },
+    {
+      "id": "fed:law/pl-109-233",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-233",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/233"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-106-website",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-106-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.benefits.va.gov/homeloans/adaptedhousing.asp",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-106-phone",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-106-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 632-8862.",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/asst-secretary-for-housing-federal-housing-commissioner/al-14-183",
+      "type": "PublicService",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-183",
+      "title": "Home Equity Conversion Mortgages",
+      "description": "To enable elderly homeowners to convert equity in their homes to monthly streams of income or lines of credit.",
+      "assistanceListingNumber": "14.183",
+      "competentAuthority": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-183-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/09c6806619e44451825260973601b513/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.183",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-183-website",
+        "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-183-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/asst-secretary-for-housing-federal-housing-commissioner",
+      "type": "PublicOrganisation",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner",
+      "prefLabel": "ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER",
+      "title": "ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-183-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-183-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible borrowers are persons 62 years of age or older and eligible non-borrowing spouses who are identified at the time of closing. Eligible borrowers and eligible non-borrowing spouses must complete HECM counseling from a HUD-approved agency prior to obtaining the loan. Eligible properties include single family one-to-four unit owner-occupied dwelling units, units within condominium projects and Planned Unit Developments,and manufactured homes, if they meet FHA standards."
+    },
+    {
+      "id": "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-183-website",
+      "type": "Channel",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-183-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hud.gov/program_offices/housing/sfh/hecm/hecmhome",
+      "ownedBy": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ]
+    },
+    {
+      "id": "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-183-phone",
+      "type": "Channel",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-183-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (800) 225-5342.",
+      "ownedBy": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-158",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-158",
+      "title": "Fiscal Year 2025 Detention Support Grant Program",
+      "description": "The Program goal is to support detention activities carried out by non-federal entities and increase the detention capacity of States and local governments.",
+      "assistanceListingNumber": "97.158",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-158-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-119-4"
+      ],
+      "source": [
+        "https://sam.gov/fal/2f3089577848400da9bdf70b619122d4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.158",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-158-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-158-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Non-federal entities as defined in 2 C.F.R. § 200.1 are eligible. The State of Florida Division of Emergency Management is the sole eligible applicant."
+    },
+    {
+      "id": "fed:law/pl-119-4",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 119-4",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/119/public/4"
+      ]
+    }
+  ]
+}

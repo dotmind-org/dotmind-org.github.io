@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-postsecondary-education/al-84-018",
+      "type": "PublicService",
+      "identifier": "office-of-postsecondary-education.al-84-018",
+      "title": "Overseas Programs Special Bilateral Projects",
+      "description": "To increase mutual understanding and knowledge between the people of the United States and those in other countries by offering qualified U.S. educators opportunities to participate in short-term study seminars abroad on topics in the social sciences and the humanities.",
+      "assistanceListingNumber": "84.018",
+      "competentAuthority": [
+        "fed:org/office-of-postsecondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/office-of-postsecondary-education/al-84-018-applicant-eligibility",
+        "fed:req/office-of-postsecondary-education/al-84-018-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0bf3ab3c926f49c1826c353572a9655d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.018",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-postsecondary-education/al-84-018-website",
+        "fed:channel/office-of-postsecondary-education/al-84-018-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-postsecondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-postsecondary-education",
+      "prefLabel": "Office of Postsecondary Education",
+      "title": "Office of Postsecondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-018-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-018-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must (1) be U.S. citizens or have permanent resident status; (2) hold at least a bachelor's degree from an accredited college or university; (3) have at least 3 years full-time in teaching, administering or supervising in the arts, humanities, or social sciences; (4) be currently employed full-time in teaching, administering or supervising in the aforementioned areas; (5) meet any language requirements if applicable (see the application booklet for details). If selected, awardees must furnish evidence of good health and emotional maturity."
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-018-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-018-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "(1) Undergraduate faculty members of 4 year colleges/universities and 2-year community colleges in the fields of the arts, humanities and social sciences; (2) supervisors and secondary (grades 9 through 12) and elementary and junior high school (grades K through 8) teachers of the arts, humanities, and social sciences; and (3) curriculum development specialists, administrators of local and State education agencies who have direct responsibility for developing curriculum in the subject areas encompassed by the arts, humanities, social sciences."
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-018-website",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-018-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Eligible applicants may submit applications for a position in one of the seminars when the announcement of a new competition is made though journals, newsletters, educational associations, individuals, etc.",
+      "endpointURL": "https://www.ed.gov/grants-and-programs/grants-higher-education/ifle/fulbright-hays-seminars-abroad-bilateral-projects",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-018-phone",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-018-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-6950.",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    }
+  ]
+}

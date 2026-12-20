@@ -1,0 +1,77 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/library-of-congress/al-42-011",
+      "type": "PublicService",
+      "identifier": "library-of-congress.al-42-011",
+      "title": "Library of Congress Grants",
+      "description": "To provide grants to individuals and organizations.",
+      "assistanceListingNumber": "42.011",
+      "competentAuthority": [
+        "fed:org/library-of-congress"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/library-of-congress/al-42-011-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/2-usc-136"
+      ],
+      "source": [
+        "https://sam.gov/fal/f16a40ceb34340fe87973d41aa859f10/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=42.011",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/library-of-congress/al-42-011-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/library-of-congress",
+      "type": "PublicOrganisation",
+      "identifier": "library-of-congress",
+      "prefLabel": "LIBRARY OF CONGRESS",
+      "title": "LIBRARY OF CONGRESS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "library-of-congress"
+    },
+    {
+      "id": "fed:req/library-of-congress/al-42-011-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "library-of-congress.al-42-011-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility varies by grant program. Review the Notice of Funding Opportunity for details."
+    },
+    {
+      "id": "fed:law/2-usc-136",
+      "type": "LegalResource",
+      "uscCitation": "2 U.S.C. 136",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/2/136"
+      ],
+      "description": "Authority of the Library"
+    },
+    {
+      "id": "fed:channel/library-of-congress/al-42-011-phone",
+      "type": "Channel",
+      "identifier": "library-of-congress.al-42-011-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027075000.",
+      "ownedBy": [
+        "fed:org/library-of-congress"
+      ]
+    }
+  ]
+}

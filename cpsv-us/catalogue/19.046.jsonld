@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-global-health-security-and-diplomacy/al-19-046",
+      "type": "PublicService",
+      "identifier": "bureau-of-global-health-security-and-diplomacy.al-19-046",
+      "title": "Global Health Security and Transition of Life-saving Services",
+      "description": "The America First Global Health Strategy aims to make America safer, stronger, and more prosperous by preventing infectious disease outbreaks, strengthening bilateral relationships with foreign governments, saving millions of lives and moving countries along the path to decreased dependency on foreign assistance, while promoting American health innovation around the world.",
+      "assistanceListingNumber": "19.046",
+      "competentAuthority": [
+        "fed:org/bureau-of-global-health-security-and-diplomacy"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-global-health-security-and-diplomacy/al-19-046-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d14ffec354df409fb2d85085ec5a3584/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.046",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-global-health-security-and-diplomacy/al-19-046-website",
+        "fed:channel/bureau-of-global-health-security-and-diplomacy/al-19-046-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-global-health-security-and-diplomacy",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-global-health-security-and-diplomacy",
+      "prefLabel": "BUREAU OF GLOBAL HEALTH SECURITY AND DIPLOMACY",
+      "title": "BUREAU OF GLOBAL HEALTH SECURITY AND DIPLOMACY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-global-health-security-and-diplomacy/al-19-046-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-global-health-security-and-diplomacy.al-19-046-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Please refer specifically to NOFO listings with this Assistance Listing number for specific eligibility requirements."
+    },
+    {
+      "id": "fed:channel/bureau-of-global-health-security-and-diplomacy/al-19-046-website",
+      "type": "Channel",
+      "identifier": "bureau-of-global-health-security-and-diplomacy.al-19-046-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.state.gov/bureaus-offices/under-secretary-for-foreign-assistance-humanitarian-affairs-and-religious-freedom/bureau-of-global-health-security-and-diplomacy/",
+      "ownedBy": [
+        "fed:org/bureau-of-global-health-security-and-diplomacy"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-global-health-security-and-diplomacy/al-19-046-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-global-health-security-and-diplomacy.al-19-046-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 647-4000..",
+      "ownedBy": [
+        "fed:org/bureau-of-global-health-security-and-diplomacy"
+      ]
+    }
+  ]
+}

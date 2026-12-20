@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/executive-office-of-the-president/al-95-005",
+      "type": "PublicService",
+      "identifier": "executive-office-of-the-president.al-95-005",
+      "title": "Drug Court Training and Technical Assistance",
+      "description": "The Administration supports a comprehensive approach to reducing drug use and its consequences. Drug courts work to divert individuals with substance use disorders from the criminal justice system by offering services for evidence-based treatment and rehabilitation, and incentives to encourage participation, such as dismissal of charges or reduction in jail time for successful completion. The Office of National Drug Control Policy (ONDCP) will award one or more cooperative agreements to establish and implement training, technical assistance, and other evidence-based resources for drug court professionals to improve the effectiveness of post-arrest criminal justice interventions and the provision of evidence-based treatment to individuals with substance use disorders who are arrested or under some form of criminal justice supervision, including medication assisted treatment.",
+      "assistanceListingNumber": "95.005",
+      "competentAuthority": [
+        "fed:org/executive-office-of-the-president"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/executive-office-of-the-president/al-95-005-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/57ad578d99c846f6b247929e12fedf3a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=95.005",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/executive-office-of-the-president/al-95-005-website",
+        "fed:channel/executive-office-of-the-president/al-95-005-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/executive-office-of-the-president",
+      "type": "PublicOrganisation",
+      "identifier": "executive-office-of-the-president",
+      "prefLabel": "Executive Office of the President",
+      "title": "Executive Office of the President",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "executive-office-of-the-president"
+    },
+    {
+      "id": "fed:req/executive-office-of-the-president/al-95-005-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "executive-office-of-the-president.al-95-005-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Organizations with expert knowledge of drug courts, including training, technical assistance, and other evidence-based resources for drug court professionals, are eligible. The trainings and technical assistance will require organizations with significant subject matter expertise and extensive knowledge of evidence-based resources for a variety of drug court professionals (e.g. judges, prosecutors, public defenders, defense counsel, probation and parole officers, law enforcement officers, law enforcement executives, court administrators, and treatment providers). Applicants can partner with other entities to achieve required expertise. Applicants must also ensure compliance with all federal laws, regulations, Executive Orders, and public policies governing financial assistance awards."
+    },
+    {
+      "id": "fed:channel/executive-office-of-the-president/al-95-005-website",
+      "type": "Channel",
+      "identifier": "executive-office-of-the-president.al-95-005-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.whitehouse.gov/ONDCP",
+      "ownedBy": [
+        "fed:org/executive-office-of-the-president"
+      ]
+    },
+    {
+      "id": "fed:channel/executive-office-of-the-president/al-95-005-phone",
+      "type": "Channel",
+      "identifier": "executive-office-of-the-president.al-95-005-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-395-6639.",
+      "ownedBy": [
+        "fed:org/executive-office-of-the-president"
+      ]
+    }
+  ]
+}

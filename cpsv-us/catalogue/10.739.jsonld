@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-739",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-739",
+      "title": "Agriculture Conservation Experienced Services",
+      "description": "The Agriculture Conservation Experienced Services (ACES) Program is a cost effective and efficient program that allows the Forest Service to acquire skilled personnel (age 55 and older) with “ready to apply knowledge.” The agency has Master Agreements with two non-profit organizations. By creating Supplemental Project Agreements, all agency units can gain access to the partner’s ACES enrollees. Each unit has a designated ACES Regional Coordinator, which provides updated program guidance to establish consistency within their Region.",
+      "assistanceListingNumber": "10.739",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-739-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-3851a"
+      ],
+      "source": [
+        "https://sam.gov/fal/d7c76def95b44619b371270bed49a06c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.739",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-739-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-739-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Enrollees are enrolled in a program administered by non-profit organizations through Participating Agreements. Enrollees cannot perform inherently governmental functions and cannot displace federal positions or existing contracts for services. A non-displacement compliance certification document must be signed by a line officer (or equivalent) for all positions and attached to each SPA or modification that extends or adds positions. SPAs cannot exceed the Master Agreement end date. All positions are competitive."
+    },
+    {
+      "id": "fed:law/16-usc-3851a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 3851a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/3851a"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-066",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-066",
+      "title": "Transition Assistance – Entrepreneurship Track (Boots to Business)",
+      "description": "Boots to Business (B2B) grant/cooperative agreement funding enables eligible organizations to provide follow-on online entrepreneurship training, information and resources, and domestic and global delivery of the B2B two-day “Introduction to Entrepreneurship” classroom course to transitioning service members, spouses and family members, and veterans.",
+      "assistanceListingNumber": "59.066",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/information",
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-066-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-066-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-657b-h-4-c-ii"
+      ],
+      "source": [
+        "https://sam.gov/fal/4d391f4d510440b1859f1eb0551fe8e7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.066",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-066-website",
+        "fed:channel/small-business-administration/al-59-066-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-066-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-066-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants may be a non-profit organization, a state, local, or tribal government agency, an institution of higher learning, a for-profit organization, or collaboration between such entities."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-066-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-066-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "First beneficiaries are eligible transitioning service members, spouses and family members, and veterans, as defined by DOD policy"
+    },
+    {
+      "id": "fed:law/15-usc-657b-h-4-c-ii",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 657b (h)(4)(C)(ii)",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/657b"
+      ],
+      "description": "(Grant authority In carrying out clause (i), the Administrator may make grants, subject to the availability of appropriations in advance, to Veteran Business Outreach Centers, other resource partners, or other entities to carry out components of the Boots to Business Program). Also, 15 U.S.C 657b (h)(5) and 15 U.S.C 657b (h)(6)."
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-066-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-066-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.sba.gov/sba-learning-platform/boots-business",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-066-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-066-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-996-5377.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

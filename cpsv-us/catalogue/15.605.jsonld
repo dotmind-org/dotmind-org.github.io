@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-605",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-605",
+      "title": "Sport Fish Restoration",
+      "description": "Sport Fish Restoration funds support activities designed to restore, conserve, manage, or enhance sport fish populations; the public use and benefits from these resources; and activities that provide boat access to public waters. Sport fisheries research and management activities; boating access development and maintenance; aquatic resource education activities; lake construction and maintenance; land acquisition; technical assistance; planning; habitat enhancement; administration; coordination; and hatchery construction are eligible under the Act.",
+      "assistanceListingNumber": "15.605",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-605-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-605-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/667f30130231433d882bf000159b196e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.605",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-605-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-605-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-605-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-605-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State governments, U.S. Territories, and Commonwealths and the four interstate Marine Commissions"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-605-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-605-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State governments, U.S. Territories, and Commonwealths and the four interstate Marine Commissions"
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-605-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-605-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fws.gov/program/sport-fish-restoration",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-605-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-605-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 862-5761.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

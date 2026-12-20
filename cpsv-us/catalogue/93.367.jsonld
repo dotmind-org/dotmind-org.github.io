@@ -1,0 +1,74 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-drug-administration/al-93-367",
+      "type": "PublicService",
+      "identifier": "food-and-drug-administration.al-93-367",
+      "title": "Flexible Funding Model - Infrastructure Development and Maintenance for State Manufactured Food Regulatory Programs",
+      "description": "Advance efforts for a nationally integrated food safety system (IFSS) by supporting Manufactured Food Regulatory Program Standards (MFRPS), Rapid Response Teams (RRT) and Food Protection Task Force (FPTF) programs, as well as special projects.",
+      "assistanceListingNumber": "93.367",
+      "competentAuthority": [
+        "fed:org/food-and-drug-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/food-and-drug-administration/al-93-367-applicant-eligibility",
+        "fed:req/food-and-drug-administration/al-93-367-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/bda53e2e981445119887a96f4ecc6435/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.367",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-drug-administration/al-93-367-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-drug-administration",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-drug-administration",
+      "prefLabel": "Food and Drug Administration",
+      "title": "Food and Drug Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-drug-administration"
+    },
+    {
+      "id": "fed:req/food-and-drug-administration/al-93-367-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-drug-administration.al-93-367-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "N/A"
+    },
+    {
+      "id": "fed:req/food-and-drug-administration/al-93-367-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-drug-administration.al-93-367-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "N/A"
+    },
+    {
+      "id": "fed:channel/food-and-drug-administration/al-93-367-phone",
+      "type": "Channel",
+      "identifier": "food-and-drug-administration.al-93-367-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-348-1747.",
+      "ownedBy": [
+        "fed:org/food-and-drug-administration"
+      ]
+    }
+  ]
+}

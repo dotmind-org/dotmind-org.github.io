@@ -1,0 +1,116 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-public-and-indian-housing/al-14-870",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-870",
+      "title": "Resident Opportunity and Supportive Services - Service Coordinators",
+      "description": "To address the economic and housing self-sufficiency needs of public and Indian housing residents by providing grant-funded service coordinators who link residents to the supportive services they need in order to achieve economic and housing self-sufficiency; and for elderly/disabled residents to continue to age/reside in place and avoid costlier forms of care.",
+      "assistanceListingNumber": "14.870",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-870-applicant-eligibility",
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-870-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-103",
+        "fed:law/pl-117-328",
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/dddd9decc05d4856bc44820f1075b005/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.870",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-870-website",
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-870-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-public-and-indian-housing",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-public-and-indian-housing",
+      "prefLabel": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "title": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-870-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-870-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public Housing Authorities (PHAs), Tribes and Tribally Designated Housing Entities (TDHEs), resident councils, and 501(c)(3) nonprofit entities supported by residents, PHAs, or tribes. Applicants must demonstrate a 25% match or in-kind donations from applicant or partner organizations."
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-870-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-870-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals, families, children, youth, adults, as well as elderly/persons with disabilities who are residents of conventional public or Indian housing are eligible to receive benefits from the ROSS program."
+    },
+    {
+      "id": "fed:law/pl-117-103",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-103",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/103"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-870-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-870-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: HUD provides the application and standard forms for this program in the application package on grants.gov. Applicants can search by CFDA number 14.870 for the application each year.",
+      "endpointURL": "https://www.hud.gov/program_offices/public_indian_housing/programs/ph/ross/about",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-870-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-870-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024020000.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    }
+  ]
+}

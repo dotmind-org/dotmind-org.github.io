@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-165",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-165",
+      "title": "Tribal Electrification Program",
+      "description": "Tribal Electrification Program through the Inflation Reduction Act to provide zero emission household electrification to tribes and on tribal lands.",
+      "assistanceListingNumber": "15.165",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-165-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/238bb2f68a4c4a72afcba9556afc92f2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.165",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-165-website"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-165-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-165-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Indian/Native American Tribally Designated Organization, Federally Recognized Indian Tribal Governments, Native American Organizations (includes Indian groups, cooperatives, corporations, partnerships, associations)."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-165-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-165-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Please see guidance on how to apply on the BIA website, www.bia.gov/electrification.",
+      "endpointURL": "https://www.bia.gov/electrirication",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

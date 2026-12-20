@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-130",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-130",
+      "title": "Cooperative Agreements to States/Territories for the Coordination and Development of Primary Care Offices",
+      "description": "The State Primary Care Offices (PCO) cooperative agreement aims to improve access to primary, dental, and mental health services for uninsured, isolated, and medically vulnerable populations by coordinating statewide primary care initiatives and health workforce strategies. Through statewide needs assessment, shortage designation coordination, and targeted technical assistance, the PCO identifies unmet health needs, monitors provider availability, and supports the development and expansion of community-based primary care delivery systems. The program further advances recruitment and retention efforts—including support for National Health Service Corps initiatives—and works collaboratively with state agencies, health centers, and community partners to strengthen the primary care safety net. Collectively, these activities position the PCO to lead long-term, data-driven strategies that address health workforce shortages and expand access to care across the state.",
+      "assistanceListingNumber": "93.130",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-130-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-130-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/803fa78a344946d69c617d0190215b9e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.130",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-130-website",
+        "fed:channel/health-resources-and-services-administration/al-93-130-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-130-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-130-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States or territories, political subdivisions of States, agencies of States, or other public entities that operate solely within one State or represent multiple territories where appropriate. These entities must provide statewide coverage for primary health care issues and represent or have relationships with the broad range of primary health care delivery systems and programs in the State."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-130-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-130-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Health Professional Shortage Areas and Medically Underserved Areas/Populations within States and Territories will benefit from this program. Primary Care Offices (PCO) submit applications for designation status, which are reviewed and processed by the Division of Policy and Shortage Designation."
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-130-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-130-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hrsa.gov",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-130-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-130-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 945-9653.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

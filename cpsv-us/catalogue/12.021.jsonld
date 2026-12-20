@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-021",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-021",
+      "title": "Army National Guard Army Compatible Use Buffer Program",
+      "description": "The Army Compatible Use Buffer (ACUB) program provides assistance awards to eligible entity that is either a State or political subdivision of a State or a private entity that has as its stated principal organizational purpose or goal the conservation, restoration, or preservation of land and natural resources in order to address the use or development of real property in the vicinity of, or ecologically related to, an Army National Guard installation, or military airspace for purposes of— (1) limiting any development or use of the property that would be incompatible with the mission of the installation; (2) preserving habitat on the property in a manner that— (A) is compatible with environmental requirements; and (B) may eliminate or relieve current or anticipated environmental restrictions that would or might otherwise restrict, impede, or otherwise interfere, whether directly or indirectly, with current or anticipated military training, testing, or operations on the installation; (3) maintaining or improving military installation resilience; or (4) protecting Clear Zone Areas from use or encroachment that is incompatible with the mission of the installation.",
+      "assistanceListingNumber": "12.021",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-021-applicant-eligibility",
+        "fed:req/dept-of-the-army/al-12-021-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-2684a",
+        "fed:law/10-usc-670c-1"
+      ],
+      "source": [
+        "https://sam.gov/fal/0e77f42364244930a540a374125d94c5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.021",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-army/al-12-021-website",
+        "fed:channel/dept-of-the-army/al-12-021-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-021-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-021-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible entities are States or political subdivision of a State or a private entity that has as its stated principal organizational purpose or goal the conservation, restoration, or preservation of land and natural resources in order to address the use or development of real property in the vicinity of Army National Guard installations."
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-021-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-021-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Military and local communities as it protects installations from encroachment of non-compatible use in their vicinity. It can create public lands for recreational use for the public and protect wetlands and other habitats."
+    },
+    {
+      "id": "fed:law/10-usc-2684a",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 2684a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/2684a"
+      ]
+    },
+    {
+      "id": "fed:law/10-usc-670c-1",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 670c-1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/670c-1"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-021-website",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-021-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.repi.mil",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-021-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-021-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-607-9620.",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    }
+  ]
+}

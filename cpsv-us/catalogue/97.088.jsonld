@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-088",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-088",
+      "title": "Disaster Assistance Projects",
+      "description": "This category is not for unsolicited proposals. Provides funding that has been designated by Congressionally appropriated authorization, generally for a specified project, or to provide unique or limited scope funding for certain disaster assistance Projects identified by Congress or a DHS program office. Program funds support the National Preparedness Goal of enhancing core capabilities in the areas of disaster response and recovery. One such disaster project is the Disaster Case Management (DCM) Program, which is a disaster-related federal award. DCM supports the Recovery core capability and mission area as defined in the National Preparedness Goal. The objective of DCM is to assist individuals and households through the recovery process by connecting survivors with local resources to meet their disaster-caused unmet needs. A disaster-caused unmet need is any un-resourced item, support, or assistance that has been assessed and verified as necessary for a survivor to recover from disaster. This may include but is not limited to: food, clothing, shelter, first aid, emotional and spiritual care, household items, temporary housing, home repair, or rebuilding.",
+      "assistanceListingNumber": "97.088",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/individual",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-088-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-088-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e5c54ed2395b4d0295401eb012fc3af1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.088",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-088-website",
+        "fed:channel/federal-emergency-management-agency/al-97-088-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-088-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-088-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State (includes the fifty states, the District of Columbia, and the U.S. territories), local government (includes state-designated Indian tribes), public or private non-profit institution/organization (includes institutions of higher education and hospitals), public or private profit institution/organization, and federally-recognized Indian tribal governments. Funds are restricted to non-federal entities, e.g., state, local government, private, public, profit or nonprofit organization, Indian tribal government."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-088-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-088-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Funding is restricted to nonfederal entities providing case management services to individuals and families impacted by a major disaster declared under the Stafford Act with Individual Assistance authorized. See IAPPG 1.1., at p. 188. The need for DCM must exceed the capacity of the SLTT government."
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-088-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-088-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: An application (SF-424, budget, program or project narrative and assurances) or plan must be submitted that outlines the implementation of the project and expenditure of funds pursuant to section 426 of the Stafford Act, 42 U.S.C. 5189d and the Individual Assistance Program and Policy Guide 1.1 .",
+      "endpointURL": "http://www.fema.gov",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-088-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-088-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-646-2500.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

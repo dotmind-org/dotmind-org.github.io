@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-special-education-and-rehabilitative-services/al-84-328",
+      "type": "PublicService",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-328",
+      "title": "Special Education Parent Information Centers",
+      "description": "The purpose of the program is to ensure that parents of children with disabilities receive training and information to help improve results for their children.",
+      "assistanceListingNumber": "84.328",
+      "competentAuthority": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-special-education-and-rehabilitative-services/al-84-328-applicant-eligibility",
+        "fed:req/office-of-special-education-and-rehabilitative-services/al-84-328-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/20-usc-1471-1473"
+      ],
+      "source": [
+        "https://sam.gov/fal/5e28853f26264c0aa6a90c73cae185c2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.328",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-328-website",
+        "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-328-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-special-education-and-rehabilitative-services",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-special-education-and-rehabilitative-services",
+      "prefLabel": "Office of Special Education and Rehabilitative Services",
+      "title": "Office of Special Education and Rehabilitative Services",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-special-education-and-rehabilitative-services/al-84-328-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-328-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Parent organizations, as defined in Section 671(a)(2) of the Individuals with Disabilities Education Act are eligible for parent center awards under IDEA sections 671 and 672. For section 672 funding, these parent centers must meet additional conditions set forth in section 672. For IDEA section 673, State educational agencies (SEAs), local educational agencies (LEAs), public charter schools that are LEAs under State law, institutions of higher education (IHEs), other public agencies, private nonprofit organizations, outlying areas, freely associated States, Indian tribes or tribal organizations, and, if the Secretary approves, for-profit organizations, are eligible for technical assistance for parent training and information center awards."
+    },
+    {
+      "id": "fed:req/office-of-special-education-and-rehabilitative-services/al-84-328-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-328-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Infants, toddlers, children and youth with disabilities, and their families, benefit from this program."
+    },
+    {
+      "id": "fed:law/20-usc-1471-1473",
+      "type": "LegalResource",
+      "uscCitation": "20 U.S.C. 1471-1473",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/20/1471"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-328-website",
+      "type": "Channel",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-328-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.ed.gov/grants-and-programs/grants-special-populations/grants-individuals-disabilities/parent-training-and",
+      "ownedBy": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-328-phone",
+      "type": "Channel",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-328-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202)245-6595.",
+      "ownedBy": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-endowment-for-the-humanities/al-45-037",
+      "type": "PublicService",
+      "identifier": "national-endowment-for-the-humanities.al-45-037",
+      "title": "National Endowment for the Humanities: Collections Stewardship",
+      "description": "To preserve and provide access to humanities collections and resources for research, teaching, and public engagement.",
+      "assistanceListingNumber": "45.037",
+      "competentAuthority": [
+        "fed:org/national-endowment-for-the-humanities"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-endowment-for-the-humanities/al-45-037-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b0cf8d0e1a984bccae9ec27173767713/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=45.037",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-endowment-for-the-humanities/al-45-037-website",
+        "fed:channel/national-endowment-for-the-humanities/al-45-037-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-endowment-for-the-humanities",
+      "type": "PublicOrganisation",
+      "identifier": "national-endowment-for-the-humanities",
+      "prefLabel": "National Endowment for the Humanities",
+      "title": "National Endowment for the Humanities",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-endowment-for-the-humanities"
+    },
+    {
+      "id": "fed:req/national-endowment-for-the-humanities/al-45-037-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-endowment-for-the-humanities.al-45-037-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include U.S. nonprofit organizations with 501(c)(3) tax-exempt status, public and 501(c)(3) accredited institutions of higher education, state and local governmental agencies, and federally recognized Native American Tribal governments."
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-humanities/al-45-037-website",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-humanities.al-45-037-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.neh.gov/divisions/collections",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-humanities"
+      ]
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-humanities/al-45-037-phone",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-humanities.al-45-037-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-606-8570.",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-humanities"
+      ]
+    }
+  ]
+}

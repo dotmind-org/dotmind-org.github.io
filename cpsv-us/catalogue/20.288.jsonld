@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-highway-administration/al-20-288",
+      "type": "PublicService",
+      "identifier": "federal-highway-administration.al-20-288",
+      "title": "Transportation Access Pilot Program",
+      "description": "The Infrastructure Investment and Jobs Act of 2021 requires FHWA to establish the Transportation Access Pilot Program (Pub. L. 117-58 sec. 13010). The program's intent is to improve transportation planning by measuring the level of access by surface transportation modes to important destinations, disaggregating the level of access by surface transportation mode by a variety of categories ( e.g., population or freight commodities), and assessing the change in accessibility that would result from transportation investments. This Assistance Listing 20.288 created in August 2025 was included in the previous ALN 20.205, please refer to former ALN 20.205 for FY24 and FY25 financial obligations. The new Assistance Listing 20.288 will be utilized by DOT at the start of FY 2026.",
+      "assistanceListingNumber": "20.288",
+      "competentAuthority": [
+        "fed:org/federal-highway-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/federal-highway-administration/al-20-288-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/dc8df0e1a458462b90c9e7a7fb0f880d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.288",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-highway-administration/al-20-288-website",
+        "fed:channel/federal-highway-administration/al-20-288-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-highway-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-highway-administration",
+      "prefLabel": "FEDERAL HIGHWAY ADMINISTRATION",
+      "title": "FEDERAL HIGHWAY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-highway-administration"
+    },
+    {
+      "id": "fed:req/federal-highway-administration/al-20-288-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-highway-administration.al-20-288-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. State Government (including the District of Columbia), Federally Recognized Indian/Native American/Alaska Native Tribal Government, Local."
+    },
+    {
+      "id": "fed:channel/federal-highway-administration/al-20-288-website",
+      "type": "Channel",
+      "identifier": "federal-highway-administration.al-20-288-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fhwa.dot.gov/infrastructure-investment-and-jobs-act/grant_programs.cfm",
+      "ownedBy": [
+        "fed:org/federal-highway-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-highway-administration/al-20-288-phone",
+      "type": "Channel",
+      "identifier": "federal-highway-administration.al-20-288-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-366-6654.",
+      "ownedBy": [
+        "fed:org/federal-highway-administration"
+      ]
+    }
+  ]
+}

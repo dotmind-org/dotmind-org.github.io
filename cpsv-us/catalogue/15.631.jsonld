@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-631",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-631",
+      "title": "Partners for Fish and Wildlife",
+      "description": "Deliver Department of the Interior priorities and US Fish and Wildlife Service (USFWS) mission by providing financial and technical assistance to private landowners and Native American Tribes interested in voluntarily working with USFWS to conserve, protect, and enhance fish, wildlife, plants, and their habitats for the continuing benefit of the American people. Provide technical assistance to State and Federal conservation agencies.",
+      "assistanceListingNumber": "15.631",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-631-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-631-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/40de3831447e4c5590f73fdadcf52ffd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.631",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-631-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-631-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-631-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-631-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private landowners, tribal governments, local and state governments, educational, for-profit, and non-profit institutions and organizations are eligible for financial and technical assistance from Partners for Fish and Wildlife Program. Projects must be located on private lands. Private land is defined by the Partners for Fish and Wildlife Act of 2006, 16 U.S.C. 3771-3774, as any land that is not owned by the Federal Government or a State. Private land includes tribal land and Hawaiian homeland."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-631-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-631-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Private landowners, tribal governments, local and state governments, educational, for-profit, and non-profit institutions and organizations are eligible for financial and technical assistance from Partners for Fish and Wildlife Program. Projects must be located on private lands. Private land is defined by the Partners for Fish and Wildlife Act of 2006, 16 U.S.C. 3771-3774, as any land that is not owned by the Federal Government or a State. Private land includes tribal land and Hawaiian homeland."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-631-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-631-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The local Partners for Fish and Wildlife Program Coordinator works with the applicant and makes a site visit to design a project that will benefit Federal trust resources and is acceptable for the landowner's needs. Contact the appropriate Partners for Fish and Wildlife Program Office for application procedures. Applicant must complete the Standard Form (SF) 424, and the appropriate Budget and Assurances forms (SF424A and SF 424B - Non-construction; or SF 424C and SF 424D - Construction) Information is also available at http://www.grants.gov.",
+      "endpointURL": "https://www.fws.gov/program/partners-fish-and-wildlife",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-631-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-631-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (970) 657-7132.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

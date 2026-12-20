@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-959",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-959",
+      "title": "Greenhouse Gas Reduction Fund: Solar for All",
+      "description": "The Inflation Reduction Act amends the Clean Air Act to include Section 134 (42 USC § 7434), which authorizes the EPA to make competitive grants for Zero-Emissions Technologies. EPA awarded $7 billion in competitive grants to implement Clean Air Act Section 134 (a)(1) through the Solar for All program, which will prioritize residential and community solar projects, as well as storage technologies and upgrades related to these projects. In FY 2025 sixty (60) grant recipients will create new or expand existing low-income solar programs which will enable over 900,000 households in low-income and disadvantaged communities to benefit from distributed solar energy. This program will deliver on the Greenhouse Gas Reduction Fund’s objectives by reducing greenhouse gas emissions and other air pollution, delivering cost savings on electric bills for overburdened households, and unlocking new markets for distributed solar in states and territories that have never had a statewide low-income solar program before.",
+      "assistanceListingNumber": "66.959",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-959-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-959-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-7434"
+      ],
+      "source": [
+        "https://sam.gov/fal/d00f9ab326004e4cafc01027907cfe8e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.959",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-959-website",
+        "fed:channel/environmental-protection-agency/al-66-959-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-959-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-959-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, Tribal governments, municipalities, and eligible recipients, as those terms are defined in the Clean Air Act, are eligible for grants from this competition. The term “state” is defined in Section 302(d) of the Clean Air Act to include the District of Columbia, Puerto Rico, the Virgin Islands, Guam, American Samoa, and the Northern Marianna Islands. “Tribal governments” include Federally recognized Tribes, consistent with Section 302(r) of the Clean Air Act. “Municipality” is defined in Section 302(f) of the Clean Air Act to include a city, town, borough, county, parish, district, or other public body created by or pursuant to State law. Definitions of states, municipalities, and Tribal governments include agencies or instrumentalities of states, municipalities, or tribes. Section 134(c)(1) defines “eligible recipient” as a nonprofit organization that (A) is designed to provide capital, leverage private capital and provide other forms of financial assistance for the rapid deployment of low- and zero-emission products, technologies, and services; (B) does not take deposits other than deposits from repayments and other revenue received from financial assistance using the grant funds; (C) is funded by public or charitable contributions; and (D) invests in or finances projects alone or in conjunction with other investors. As described under the \"Assistance Listing Description\" above, these funds must benefit low-income and disadvantaged communities, which will be defined in the NOFO. In the NOFO, EPA may limit which eligible recipients may apply for the competitive funding opportunity under this assistance listing, consistent with EPA’s Policy on the Competition of Assistance Agreements."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-959-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-959-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "This program will have widespread benefits to residents of the United States in low-income and disadvantaged communities across the country through the deployment of zero-emissions technologies, including residential and community solar, associated storage technologies, and related upgrades."
+    },
+    {
+      "id": "fed:law/42-usc-7434",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 7434",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/7434"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-959-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-959-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/inflation-reduction-act/greenhouse-gas-reduction-fund",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-959-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-959-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-564-7897.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

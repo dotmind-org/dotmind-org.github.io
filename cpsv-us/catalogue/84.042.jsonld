@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-postsecondary-education/al-84-042",
+      "type": "PublicService",
+      "identifier": "office-of-postsecondary-education.al-84-042",
+      "title": "TRIO Student Support Services",
+      "description": "To provide supportive services to disadvantaged college students to enhance their potential for successfully completing the postsecondary education programs in which they are enrolled and increase their transfer rates from 2-year to 4-year institutions. To foster an institutional climate supportive of the success of disadvantaged college students.",
+      "assistanceListingNumber": "84.042",
+      "competentAuthority": [
+        "fed:org/office-of-postsecondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-postsecondary-education/al-84-042-applicant-eligibility",
+        "fed:req/office-of-postsecondary-education/al-84-042-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/bd223511b0044b56af11a925af1dca8a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.042",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-postsecondary-education/al-84-042-website",
+        "fed:channel/office-of-postsecondary-education/al-84-042-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-postsecondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-postsecondary-education",
+      "prefLabel": "Office of Postsecondary Education",
+      "title": "Office of Postsecondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-042-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-042-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Institutions of higher education and combinations of institutions of higher education may apply."
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-042-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-042-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Low-income, first generation college students or disabled students who are enrolled or accepted for enrollment at the institution that is the recipient of the grant and who are in need of academic support in order to successfully pursue a program of postsecondary education. At least two-thirds of the project participants must be disabled or must be low-income individuals who are first generation college students. The remaining participants must be disabled, low-income individuals, or first generation college students. One-third of the disabled participants must be low-income. Required low-income criteria for participants are stated in application materials."
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-042-website",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-042-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Develop a proposal in accordance with regulations, applications, and timetables issued by the Secretary of Education; no State Plan is required. Requests for program applications should be made to the Student Service division at the Office of Postsecondary Education. This program is subject to the provisions of EDGAR.",
+      "endpointURL": "https://www.ed.gov/grants-and-programs/grants-higher-education/trio/student-support-services-program",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-042-phone",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-042-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 987-1300.",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    }
+  ]
+}

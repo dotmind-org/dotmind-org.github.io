@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/pipeline-and-hazardous-materials-safety-administration/al-20-725",
+      "type": "PublicService",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-725",
+      "title": "PHMSA Pipeline Safety Underground Natural Gas Storage Grant",
+      "description": "Participating state entities, through annual Certification/Agreements with PHMSA, will inspect and enforce the federal underground storage regulations for intrastate underground natural gas storage facilities located within the state.",
+      "assistanceListingNumber": "20.725",
+      "competentAuthority": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/pipeline-and-hazardous-materials-safety-administration/al-20-725-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-60101",
+        "fed:law/pl-114-183"
+      ],
+      "source": [
+        "https://sam.gov/fal/7896396f2fb2449db326c93587401bfa/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.725",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-725-website",
+        "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-725-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/pipeline-and-hazardous-materials-safety-administration",
+      "type": "PublicOrganisation",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration",
+      "prefLabel": "Pipeline and Hazardous Materials Safety Administration",
+      "title": "Pipeline and Hazardous Materials Safety Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "pipeline-and-hazardous-materials-safety-administration"
+    },
+    {
+      "id": "fed:req/pipeline-and-hazardous-materials-safety-administration/al-20-725-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-725-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State must have a 60105 Certification or 60106 Agreement with PHMSA. The Department provides Federal funds, up to 80 percent of the State's total program costs to any State agency with a certificate under Section 60105 of Title 49, United States Code, an agreement under Section 60106 of Title 49, United States Code, or to any State acting as a DOT agent on interstate pipelines. State (Includes District of Columbia and Puerto Rico) Also, State agency with a Certification or Agreement under 60105 or 60106 of Title 49 USC."
+    },
+    {
+      "id": "fed:law/49-usc-60101",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 60101",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/60101"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-183",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-183",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/183"
+      ]
+    },
+    {
+      "id": "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-725-website",
+      "type": "Channel",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-725-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.phmsa.dot.gov/grants/pipeline/pipeline-safety-underground-natural-gas-storage-grants",
+      "ownedBy": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-725-phone",
+      "type": "Channel",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-725-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (405) 834-8344.",
+      "ownedBy": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ]
+    }
+  ]
+}

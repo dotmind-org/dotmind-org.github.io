@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-659",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-659",
+      "title": "Adoption Assistance",
+      "description": "The Title IV-E Adoption Assistance Program supports states, Indian tribes, tribal organizations and tribal consortia (tribes) in securing permanent adoptive homes for children with special needs who cannot safely return to their families. The goal is to prevent inappropriately long stays in foster care and to promote the healthy development of children through increased safety, permanency and well-being.",
+      "assistanceListingNumber": "93.659",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-659-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-659-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/677ba327c2a740308b280b2d677f1788/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.659",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-659-website",
+        "fed:channel/administration-for-children-and-families/al-93-659-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-659-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-659-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Funds are available to states (including the District of Columbia, Puerto Rico, the U.S. Virgin Islands, Guam and American Samoa) and to tribes with approved Title IV-E plans."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-659-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-659-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiaries include certain children who are legally freed for adoption where an adoption assistance agreement has been entered into prior to the finalization of an adoption. These children must: (1) have been determined by the state or tribe to be special needs, e.g., a special factor or condition which makes it reasonable to conclude that they cannot be adopted without adoption assistance; a state or tribe determination that the child cannot or should not be returned home; and a reasonable effort has been made to place the child without providing financial or medical assistance and (2) meet one of the relevant statutory categorical eligibility criteria. These criteria differ during the phase-in period (federal fiscal years (FFYs) 2010 through June 30, 2024) based on the FFY in which the adoption assistance agreement was entered into and the child's circumstances at that time. See section 473 of the Act for additional details on program eligibility requirements. FFP is available from the time of placement for adoption in accordance with state, local or tribal law or final adoption decree to age 18 (21 if the state/tribe finds that a disability means aid should continue or where provided through an adoption assistance agreement that was entered for a child that had attained at least 16 years of age before the agreement became effective) as long as the parent supports the child. No child adopted prior to the approval of the state or tribal Title IV-E plan is eligible for FFP. No means test applies to adopting parents, but the amount of subsidy is agreed to by agency and parents and may be readjusted by joint agreement."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-659-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-659-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acf.hhs.gov/cb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-659-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-659-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (617) 565-1104.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

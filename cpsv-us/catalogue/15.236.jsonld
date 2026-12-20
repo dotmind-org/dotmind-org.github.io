@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-land-management/al-15-236",
+      "type": "PublicService",
+      "identifier": "bureau-of-land-management.al-15-236",
+      "title": "Environmental Quality and Protection",
+      "description": "The Bureau of Land Management (BLM) and its cooperative government and nongovernmental conservation partners, mitigate hazards to protect public health and safety, restore watersheds for resources, recreation, fish, wildlife and domestic animals, and return lands to productive uses including, but not limited to, recreation, fish and wildlife habitat, and preservation of historical/cultural resources. Extractive industry and disposal activities of the past, including both underground and surface mining, have left degraded watersheds on public lands throughout the western United States. Un-reclaimed sites pose an environmental threat to groundwater, surface water and soil as well as create a risk to the health and safety of public land users. Mitigation measures are implemented through core programs such as: 1). Abandoned Mine Lands (AML) program, which addresses physical safety hazards and water quality through restoration of abandoned hard rock mines. and 2). Educational outreach about the potential dangers posed to the public and recreationists from AML sites. The AML Program will contribute to the conservation and restoration of approximately 30% of our lands and waters by the year 2030. Additionally, this will help ensure that public land users are not at risk from the dangers of legacy mining activities.",
+      "assistanceListingNumber": "15.236",
+      "competentAuthority": [
+        "fed:org/bureau-of-land-management"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-land-management/al-15-236-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/cabf29c3608f4fcd9269fdadf4df72a6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.236",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-land-management/al-15-236-website",
+        "fed:channel/bureau-of-land-management/al-15-236-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-land-management",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-land-management",
+      "prefLabel": "Bureau of Land Management",
+      "title": "Bureau of Land Management",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "land-management-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-land-management/al-15-236-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-land-management.al-15-236-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: State, Public nonprofit institution/organization (includes institutions of higher education and hospitals), Federally Recognized Indian Tribal Governments, County Government, City or Township Government, Special District Government, Indian/Native American Tribally Designated Organization, Nonprofit with 501C3 IRS Status (Other than Institution of Higher Education)."
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-236-website",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-236-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: A Standard Form 424, Application for Federal Assistance, Standard Form 424A, Budget Information for Non-Construction Programs, Standard Form 424B, Assurances for Non-Construction Programs, and a written proposal, budget spreadsheet, a budget narrative/breakdown, and any other requirements specified in the Notice of Funding Opportunity Notice and must be submitted through www.grants.gov. State plan is not required for this application.",
+      "endpointURL": "http://www.blm.gov/",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-236-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-236-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2028231019.",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    }
+  ]
+}

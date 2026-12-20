@@ -1,0 +1,62 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-620",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-620",
+      "title": "Scientific Exchanges Program",
+      "description": "The Scientific Exchange Program promotes trade, trade policy, trade capacity building, and food security. The program aims to educate a new generation of agricultural scientists in emerging market countries, increase scientific knowledge and collaborative research, and extend knowledge to users and intermediaries in the international agricultural marketplace. The intention is to improve the scientific capacity in targeted emerging market countries in specific fields, such as fertilizer use, women in agriculture, or other topics in the agricultural sciences.",
+      "assistanceListingNumber": "10.620",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-620-applicant-eligibility",
+        "fed:req/foreign-agricultural-service/al-10-620-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-3291"
+      ],
+      "source": [
+        "https://sam.gov/fal/290a275b3add47a29309be91c7357eb2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.620",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-620-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-620-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-620-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-620-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Fellows must hold a minimum of a Master’s-level degree, be in the early or middle stage of their career, and represent a university, government agency or research entity in a low or middle-income country."
+    },
+    {
+      "id": "fed:law/7-usc-3291",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3291",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3291"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-472",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-472",
+      "title": "Cooperative Research Program",
+      "description": "This program facilitates and provides funding for the partnering of the fishing industry, fishermen, and other stakeholders with federal and university scientists to collect fundamental fisheries information. The information collected through well-designed and scientifically valid cooperative research programs helps improve the information base for single species, as well as multispecies and ecosystem assessment models.",
+      "assistanceListingNumber": "11.472",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-472-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-661",
+        "fed:law/16-usc-753a"
+      ],
+      "source": [
+        "https://sam.gov/fal/19f6c3bddaad40639ca5ab0340351874/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.472",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-472-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-472-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-472-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-472-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants for assistance include: State and local governments, including their universities and colleges; U.S. territorial agencies; federally and State-recognized Indian Tribal governments; private universities and colleges; private profit and nonprofit research and conservation organizations and/or individuals."
+    },
+    {
+      "id": "fed:law/16-usc-661",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 661",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/661"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-753a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 753a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/753a"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-472-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-472-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fisheries.noaa.gov/sustainable-fisheries/national-cooperative-research-program",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-472-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-472-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-427-8771.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

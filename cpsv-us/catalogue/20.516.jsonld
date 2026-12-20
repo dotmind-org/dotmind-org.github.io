@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-transit-administration/al-20-516",
+      "type": "PublicService",
+      "identifier": "federal-transit-administration.al-20-516",
+      "title": "Job Access and Reverse Commute Program",
+      "description": "This program continues to be repealed. On October 1, 2013, the Job Access and Reverse Commute (JARC) Program was repealed by Congress under the Moving Ahead for Progress in the 21st Century Act (MAP-21). The JARC Program provided grants to local governments, nonprofit organizations, and designated recipients of Federal transit funding to develop transportation services to connect welfare recipients and low- income persons to employment and support services. Job Access grants finance planning, capital and operating cost of projects. The Reverse Commute grants assist in funding the costs associated with adding reverse commute bus, train, carpool or service from urban areas, urban, rural and other suburban locations to suburban work places. Projects meeting these objectives are now eligible for funding under the Section 5307 (assistance listing 20.507) and Section 5311 (assistance listing 20.509) Programs.",
+      "assistanceListingNumber": "20.516",
+      "competentAuthority": [
+        "fed:org/federal-transit-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/federal-transit-administration/al-20-516-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-5317-5307-5311",
+        "fed:law/pl-109-59"
+      ],
+      "source": [
+        "https://sam.gov/fal/bec7d3cd8a144277b5aefbcdbea5dda9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.516",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-transit-administration/al-20-516-website",
+        "fed:channel/federal-transit-administration/al-20-516-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-transit-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-transit-administration",
+      "prefLabel": "FEDERAL TRANSIT ADMINISTRATION",
+      "title": "FEDERAL TRANSIT ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-transit-administration"
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-516-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-516-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The JARC program was repealed by MAP-21. When active, State and local government agencies, nonprofit agencies, and transit providers were eligible applicants for this funding assistance."
+    },
+    {
+      "id": "fed:law/49-usc-5317-5307-5311",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 5317,5307, 5311",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/5317"
+      ]
+    },
+    {
+      "id": "fed:law/pl-109-59",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-59",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/59"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-516-website",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-516-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.transit.dot.gov/funding/grants/grant-programs/job-access-and-reverse-commute-program-5316",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-516-phone",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-516-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-366-2053.",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    }
+  ]
+}

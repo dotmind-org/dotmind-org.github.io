@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-700",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-700",
+      "title": "Consolidated Pesticide Enforcement Cooperative Agreements",
+      "description": "State, territorial, and tribal agencies participating in this cooperative agreement program receive funds to support and strengthen their pesticide compliance programs, including pesticide compliance monitoring, inspection and enforcement activities. To: (a) assist states, territories and possessions of the U.S., including the District of Columbia and Indian tribes, in developing and maintaining comprehensive pesticide programs that address all aspects of pesticide enforcement, and special pesticide initiatives; (b) sponsor cooperative monitoring and analytical procedures; and (c) encourage regulatory activities within the states, territories, and tribes. In Fiscal Year 2026 Grantees must conduct activities related to: (1) Basic Pesticide Program; (2) Pesticide Worker Safety: Worker Protection Standard; (3) Worker Safety: Pesticide Applicator Certification; (4) Pesticides in Water; (5) Product Integrity; (6) Border Compliance. Grantees also must choose two additional programmatic areas, one from OPP and one from OECA, from the following: (1) Fumigation and Fumigants; (2) Endangered Species Protection; (3) Bed Bugs; Pollinator Protection; (4) Integrated Pest Management; (5) Spray Drift; (6) State and Tribal Coordination and Communication; (7) Emerging Public Health Pesticide Issues. These activities include inspections at pesticide application sites to ensure user compliance with label directions and acceptable use practices; inspections of pesticide products at producing facilities and in the retail marketplace to ensure industry compliance with registration, classification and labeling requirements; and initiation of appropriate enforcement action when violations are detected including civil and criminal prosecution, stop sale orders, seizures, recalls and warning notices.",
+      "assistanceListingNumber": "66.700",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-700-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4b9c0cb04f444049b65fce9fc30570e1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.700",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-700-website",
+        "fed:channel/environmental-protection-agency/al-66-700-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-700-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-700-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State agencies having pesticide compliance program responsibilities in each state, territory and possession of the United States, including the District of Columbia and Indian Tribes."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-700-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-700-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/compliance/federal-insecticide-fungicide-and-rodenticide-act-state-and-tribal-assistance-grant",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-700-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-700-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-564-4153.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

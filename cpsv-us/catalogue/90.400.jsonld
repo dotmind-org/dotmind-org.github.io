@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/election-assistance-commission/al-90-400",
+      "type": "PublicService",
+      "identifier": "election-assistance-commission.al-90-400",
+      "title": "Help America Vote College Program",
+      "description": "The purpose of this program is: (1) to encourage students enrolled at institutions of higher education (including community colleges), to assist state and local governments in the administration of elections by serving as nonpartisan poll workers or assistants; (2) to encourage college students to become cognizant of the elections process and civic educations, and to assist in the smooth administration of elections in their community; and (3) to encourage state and local governments to use the services of the students participating in the Help America Vote College Program.",
+      "assistanceListingNumber": "90.400",
+      "competentAuthority": [
+        "fed:org/election-assistance-commission"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/election-assistance-commission/al-90-400-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-15521-1523",
+        "fed:law/pl-111-117"
+      ],
+      "source": [
+        "https://sam.gov/fal/f9e205dd3afb483a9ec5b81a8a0fd6ba/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=90.400",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/election-assistance-commission/al-90-400-website",
+        "fed:channel/election-assistance-commission/al-90-400-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/election-assistance-commission",
+      "type": "PublicOrganisation",
+      "identifier": "election-assistance-commission",
+      "prefLabel": "ELECTION ASSISTANCE COMMISSION",
+      "title": "ELECTION ASSISTANCE COMMISSION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "election-assistance-commission"
+    },
+    {
+      "id": "fed:req/election-assistance-commission/al-90-400-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "election-assistance-commission.al-90-400-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The following are eligible to apply for the Help America Vote College Program: (1) State controlled institutions of higher education; (2) private institutions of higher education; (3) community colleges; (4) non-partisan student organizations; and (5) non-profit organizations, other than institutions of higher education (including faith-based, community-based, and tribal organizations). EAC encourages applicants to forge robust partnerships to implement the grant and to sustain activities beyond the grant period of performance. The recommended partners for the HAVCP are institutions of higher education as defined in Section 101(a) of the Higher Education Act of 1965 (20 U.S.C. 1001); community and technical colleges and systems, Historically Black Colleges and Universities (HBCUs), Hispanic-Serving Institutions (HSIs), Tribal Colleges and Universities (TCUs), and other Minority Serving Institutions Program (MSIs) as designated by the Higher Education Act’s Title III and V funding by the Higher Education Act’s Title III and V funding."
+    },
+    {
+      "id": "fed:law/42-usc-15521-1523",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 15521-1523",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/15521-1523"
+      ]
+    },
+    {
+      "id": "fed:law/pl-111-117",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-117",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/117"
+      ]
+    },
+    {
+      "id": "fed:channel/election-assistance-commission/al-90-400-website",
+      "type": "Channel",
+      "identifier": "election-assistance-commission.al-90-400-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.eac.gov/grants/help-america-vote-college-program",
+      "ownedBy": [
+        "fed:org/election-assistance-commission"
+      ]
+    },
+    {
+      "id": "fed:channel/election-assistance-commission/al-90-400-phone",
+      "type": "Channel",
+      "identifier": "election-assistance-commission.al-90-400-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 866-747-1471.",
+      "ownedBy": [
+        "fed:org/election-assistance-commission"
+      ]
+    }
+  ]
+}

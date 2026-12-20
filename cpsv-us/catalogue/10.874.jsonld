@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-874",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-874",
+      "title": "Delta Health Care Services Grant Program",
+      "description": "To provide financial assistance to address the continued unmet health needs in the Delta Region through cooperation among health care professionals, institutions of higher education, research institutions, and other individuals and organizations in the Delta Region.",
+      "assistanceListingNumber": "10.874",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-874-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1921"
+      ],
+      "source": [
+        "https://sam.gov/fal/5a54033c2daa438eaedd3b2a27a90b42/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.874",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-874-website",
+        "fed:channel/rural-business-cooperative-service/al-10-874-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-874-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-874-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are consortiums of the following: regional institutions of higher education, academic health and research institutes, and/or economic development entities located within the Delta Region. Applicants are not eligible if they have been debarred or suspended or otherwise excluded from participation in Federal assistance programs under Executive Order 12549, “Debarment and Suspension.” Applicants are not eligible if they have an outstanding judgement obtained by the U.S. in a Federal Court (other than U.S. Tax Court), are delinquent on the payment of Federal income taxes, or are delinquent on a Federal debt. Any corporation that has been convicted of a felony criminal violation under any Federal law within the past 24 months or that has any unpaid Federal tax liability that has been assessed, for which all judicial and administrative remedies have been exhausted or have lapsed, and that is not being paid in a timely manner pursuant to an agreement with the authority responsible for collecting the tax liability, is not eligible for funding."
+    },
+    {
+      "id": "fed:law/7-usc-1921",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1921",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1921"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-874-website",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-874-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/delta-health-care-services-grants",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-874-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-874-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-1400.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-020",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-020",
+      "title": "Aid To Tribal Governments",
+      "description": "To provide funds to Indian tribal governments to support general tribal government operations, to maintain up-to-date tribal enrollment, to conduct tribal elections, and to develop appropriate tribal policies, legislation, and regulations.",
+      "assistanceListingNumber": "15.020",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-020-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-020-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4670d1a6d9ba4572ac361472f45ec8e9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.020",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-020-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-020-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-020-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-020-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-020-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-020-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and members of American Indian Tribes."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-020-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-020-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Initial applications must contain the information specified in 25 CFR Part 900, Subpart C, \"Contract Proposal Contents.\" Completed applications should be submitted to the local Bureau of Indian Affairs agency or regional office listed in Appendix IV of the Catalog.",
+      "endpointURL": "http://www.bia.gov",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-020-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-020-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2022086123.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

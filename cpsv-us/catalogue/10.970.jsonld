@@ -1,0 +1,76 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-970",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-970",
+      "title": "Farm Loan Borrower Relief Program",
+      "description": "The Farm Service Agency (FSA) offers direct and guaranteed loans to farmers and ranchers to promote, build, and sustain family farms for a thriving agricultural economy. The goal of FSA’s farm loan program is to provide supervised credit and management assistance to eligible farmers to become owners or operators, or both, of family farms or to continue such operations when credit is not available elsewhere. The Farm Loan Borrower Relief Program (FLBRP) is to provide assistance to economically distressed direct and guaranteed farm loan borrowers whose operations are at financial risk.",
+      "assistanceListingNumber": "10.970",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-970-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-169"
+      ],
+      "source": [
+        "https://sam.gov/fal/41f2948167394d5f84c3647a41d8db5e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.970",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-970-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-970-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-970-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Unrestricted by Entity Type, Unrestricted by Individual Type."
+    },
+    {
+      "id": "fed:law/pl-117-169",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-169",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/169"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-970-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-970-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-5847.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

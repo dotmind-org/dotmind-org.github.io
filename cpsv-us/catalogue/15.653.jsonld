@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-653",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-653",
+      "title": "National Outreach and Communication",
+      "description": "To improve communications with anglers, boaters, and the general public regarding angling and boating opportunities, to reduce barriers to participation in these activities, to advance adoption of sound fishing and boating practices, to promote conservation and the responsible use of the nation's aquatic resources, and to further safety in fishing and boating.",
+      "assistanceListingNumber": "15.653",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-653-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-653-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/151ea904b1a540d0a781a49b6b23c23b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.653",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-653-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-653-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To apply for grant funds, the applicant must provide documentation of marketing expertise in sport fishing and boating. 2 CFR 200, Subpart E - Cost Principles applies to this program."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-653-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-653-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Anyone/general public."
+    }
+  ]
+}

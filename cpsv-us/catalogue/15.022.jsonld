@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-022",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-022",
+      "title": "Tribal Self-Governance",
+      "description": "To further the goals of Tribal Self-Governance compacting for Tribes to administer a wide rage of programs with broad administrative and programmatic flexibility. The Indian Self-Determination and Education Assistance Act (ISDEAA) authorizes Tribes and Tribal organizations to be funded by the Federal government to provide services that the Federal government would otherwise be obligated to provide due to the trust responsibilities and treaty obligations of the United States. ISDEAA establishes Self-Determination contracting (Title 1) and Self-Governance compacting (Title IV) as two unique options that Tribal governments can elect to use to assume control and decision-making authority over select federal programs and resources benefiting their citizens and communities.",
+      "assistanceListingNumber": "15.022",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-022-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-022-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/67faf96669e34654866a112b6a15d4c9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.022",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-022-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-022-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-022-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-022-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and Consortia of Indian Tribes. There are two types of entities who may participate in Tribal self-governance: (a) Indian Tribes; and (b) Consortia of Indian Tribes"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-022-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-022-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and their Members. Indian Tribe or Tribe means any Indian Tribe, band, nation or other organized group or community, including pueblos, rancherias, colonies and any Alaska Native village, or regional or village corporations as defined in or established pursuant to the Alaska Native Claims Settlement Act, that is recognized as eligible for special programs and services provided by the United States to Indians because of their status as Indians."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-022-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-022-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The Tribe/Consortium may submit a request to the Director at any time, but no later than 180 days before the proposed effective date of the funding agreement (e.g., October 1, January 1, or such other date as the parties agree) The request must contain the documentation required 25 CFS Part 1000. The application and selection process is governed by regulations contained in 25 CFR Part 1000. To be eligible to initially participate in self-governance, an Indian Tribe shall (1) successfully complete the planning phase (2) request participation in self-governance by resolution or other official action by the Tribal governing body; and (3) demonstrate, for the 3 fiscal years preceding the date on which the Indian Tribe requests participation, financial stability and financial management capability as evidenced by the Indian Tribe having no uncorrected significant and material audit exceptions in the required annual audit of its self-determination or self-governance agreements with any Federal agency. Application information is available from the office(s) listed below under \"Information Contacts.\"",
+      "endpointURL": "https://www.bia.gov/as-ia/osg",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-022-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-022-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (918)931-0745.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

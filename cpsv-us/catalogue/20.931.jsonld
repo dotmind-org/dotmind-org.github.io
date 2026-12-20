@@ -1,0 +1,53 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-the-secretary/al-20-931",
+      "type": "PublicService",
+      "identifier": "office-of-the-secretary.al-20-931",
+      "title": "Transportation Planning, Research and Education",
+      "description": "To provide funds to conduct research and development on innovative transportation systems and related applied technologies.",
+      "assistanceListingNumber": "20.931",
+      "competentAuthority": [
+        "fed:org/office-of-the-secretary"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/office-of-the-secretary/al-20-931-applicant-eligibility",
+        "fed:req/office-of-the-secretary/al-20-931-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d17db37872a54a2899dfaf8da7afbf93/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.931",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/office-of-the-secretary",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-the-secretary",
+      "prefLabel": "OFFICE OF THE SECRETARY",
+      "title": "OFFICE OF THE SECRETARY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-the-secretary/al-20-931-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-the-secretary.al-20-931-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "These grants are mandated by Congress in US DOT's Annual Appropriation Legislation. Therefore, only those organizations specifically identified in the appropriation legislation can apply."
+    },
+    {
+      "id": "fed:req/office-of-the-secretary/al-20-931-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-the-secretary.al-20-931-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Public Non-Profit Institutions/Organizations; Sponsored Organizations; State; Local; Other Public Institutions; Federal Recognized Indian Tribal Government; US Territory or Possession; Private Non-Profit Institutions/Organizations; Quasi-Public Non-Profit Institutions/Organizations; Native American Organizations."
+    }
+  ]
+}

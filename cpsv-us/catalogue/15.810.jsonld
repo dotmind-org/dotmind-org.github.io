@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-geological-survey/al-15-810",
+      "type": "PublicService",
+      "identifier": "us-geological-survey.al-15-810",
+      "title": "National Cooperative Geologic Mapping",
+      "description": "To produce geologic maps of areas in which knowledge of geology is important to the economic, social, or scientific welfare of individual States. StateMap supports: (1) projects which produce new geologic maps with attendant explanatory information including correlation of map units, description of map units and symbols, stratigraphic columns, geologic sections, and other pertinent information; and (2) projects which compile existing geologic data in a digital form for inclusion in the National Digital Geologic Map Database. EdMap: Provide funding for undergraduate and graduate students in academic research programs, through cooperative agreements, that involve geologic mapping and scientific data analysis as major components; expand research and educational capacity of graduate programs that teach earth science students the techniques of geologic mapping and field data analysis; and facilitate the publication and distribution of geologic maps generated in field-based graduate academic research programs.",
+      "assistanceListingNumber": "15.810",
+      "competentAuthority": [
+        "fed:org/us-geological-survey"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-geological-survey/al-15-810-applicant-eligibility",
+        "fed:req/us-geological-survey/al-15-810-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-9"
+      ],
+      "source": [
+        "https://sam.gov/fal/ba74c1e986834e08979fdb595ee2262f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.810",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-geological-survey/al-15-810-website",
+        "fed:channel/us-geological-survey/al-15-810-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-geological-survey",
+      "type": "PublicOrganisation",
+      "identifier": "us-geological-survey",
+      "prefLabel": "U. S. Geological Survey",
+      "title": "U. S. Geological Survey",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "geological-survey"
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-810-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-810-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "StateMap program is restricted by statue to State geological surveys. Where State surveys are organized under a State university system, an application may be submitted by a State college or university on behalf of the State geological survey. EdMap program is restricted to universities with geoscience or related departments or programs."
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-810-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-810-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State geological surveys participating in this program and the general public will ultimately benefit from this program."
+    },
+    {
+      "id": "fed:law/pl-116-9",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-9",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/9"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-810-website",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-810-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: This program is subject to the provisions of 2 CFR Part 200 and Department of the Interior regulations 2 CFR Part 1402. Application form Standard Form (SF) 424 must be used. The application requirements as contained in the announcement package and the above regulations must be used for this program. Applications may be made only through the internet site http://www.grants.gov.",
+      "endpointURL": "https://www.usgs.gov/programs/national-cooperative-geologic-mapping-program",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-810-phone",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-810-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-648-6976.",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    }
+  ]
+}

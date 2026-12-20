@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-046",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-046",
+      "title": "Administrative Cost Grants for Indian Schools",
+      "description": "To provide grants to tribes and tribal organizations operating schools for the purpose of paying administrative and indirect costs.",
+      "assistanceListingNumber": "15.046",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-046-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-046-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/29db2911600141648eebe45946022ab6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.046",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-046-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-046-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-046-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-046-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments or Tribal Organizations operating a Bureau of Indian Education funded school."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-046-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-046-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Indian Tribal Governments or tribal organizations operating a Bureau funded elementary or secondary school under a Public Law 100.297 grant or Public Law 93-638 Self-determination Contract with the Bureau of Indian Education."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-046-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-046-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: No separate application is required. The additional allocation will be calculated by the Bureau of Indian Education and added to the underlying award.",
+      "endpointURL": "https://www.bie.edu/",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-046-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-046-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202)208-7658.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

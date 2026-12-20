@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-903",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-903",
+      "title": "Soil Survey",
+      "description": "To produce and maintain up to date soil survey information (maps, data sets, soil interpretations, and reports) of the United States for widespread use by interested agencies, organizations, and individuals and to assist in the use of this information.",
+      "assistanceListingNumber": "10.903",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-903-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-590"
+      ],
+      "source": [
+        "https://sam.gov/fal/f6d59e2763b74fd18029a1d109cb6fe8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.903",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-903-website",
+        "fed:channel/natural-resources-conservation-service/al-10-903-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-903-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-903-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are typically limited to institutions of higher education within the Cooperative Ecosystem Studies Unit network. Proposed projects are expected to have durations of 2-4 years, with funding amounts ranging from $25,000 to $1,000,000 per award."
+    },
+    {
+      "id": "fed:law/16-usc-590",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 590",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/590"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-903-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-903-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.nrcs.usda.gov/wps/portal/nrcs/site/national/home/",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-903-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-903-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (402) 437-4013.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

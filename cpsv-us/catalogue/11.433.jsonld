@@ -1,0 +1,109 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-433",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-433",
+      "title": "Marine Fisheries Initiative",
+      "description": "To provide financial assistance for research and development projects that will provide information for the full and wise use and enhancement of fishery resources in the Southeast U. S. Gulf of America and the South Atlantic beginning with the State of North Carolina south to Florida. In addition, beginning in Fiscal Year 1998 similar assistance is provided for the coastal New England states.",
+      "assistanceListingNumber": "11.433",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-433-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1854e",
+        "fed:law/16-usc-713-c-3d",
+        "fed:law/16-usc-753a"
+      ],
+      "source": [
+        "https://sam.gov/fal/2ea66ec5a33f4a4ca980e1e5d03e5488/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.433",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-433-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-433-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-433-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-433-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States or local governments, universities, private enterprise, individuals or any other entity, nonprofit or otherwise, if such entity is a citizen of the United States within the meaning of Section 2 of the Shipping Act, 1916, as amended, 46 U.S.C. 802."
+    },
+    {
+      "id": "fed:law/16-usc-1854e",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1854e",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1854e"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-713-c-3d",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 713 c-3d",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/713"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-753a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 753a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/753a"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-433-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-433-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fisheries.noaa.gov/grant/marine-fisheries-initiative",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-433-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-433-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-427-8771.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

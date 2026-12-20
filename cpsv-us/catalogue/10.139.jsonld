@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-139",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-139",
+      "title": "Organic and Transitional Education and Certification Program",
+      "description": "OTECP provides direct financial assistance to certified organic and transitional operations that incurred costs related to USDA organic certification or renewal, soil testing, or educational event registration in fiscal years 2020, 2021, and 2022.",
+      "assistanceListingNumber": "10.139",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-139-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-136"
+      ],
+      "source": [
+        "https://sam.gov/fal/b18f6e8076294888a29ea3aad16b6779/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.139",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-139-website",
+        "fed:channel/farm-service-agency/al-10-139-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-139-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-139-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be certified USDA organic operations or operations that are transitioning to organic production. Applicants must be located in the United States, the Commonwealth of Puerto Rico, Guam, American Samoa, the U.S. Virgin Islands, or the Commonwealth of the Northern Mariana Islands."
+    },
+    {
+      "id": "fed:law/pl-116-136",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-136",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/136"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-139-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-139-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.farmers.gov/",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-139-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-139-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 923-1585.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

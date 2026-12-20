@@ -1,0 +1,85 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-highway-administration/al-20-266",
+      "type": "PublicService",
+      "identifier": "federal-highway-administration.al-20-266",
+      "title": "Commuter Authority Rail Safety Improvement (CARSI) Grant Program",
+      "description": "The Commuter Authority Rail Safety Improvement (CARSI) program provides funding for the construction of projects which will eliminate hazards and improve safety at public railway-highway crossings.",
+      "assistanceListingNumber": "20.266",
+      "competentAuthority": [
+        "fed:org/federal-highway-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-highway-administration/al-20-266-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-260",
+        "fed:law/pl-116-94"
+      ],
+      "source": [
+        "https://sam.gov/fal/6a15fb96f42a4edc8b360246301ec4ec/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.266",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-highway-administration/al-20-266-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-highway-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-highway-administration",
+      "prefLabel": "FEDERAL HIGHWAY ADMINISTRATION",
+      "title": "FEDERAL HIGHWAY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-highway-administration"
+    },
+    {
+      "id": "fed:req/federal-highway-administration/al-20-266-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-highway-administration.al-20-266-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An applicant must be a “commuter authority” as defined in 49 U.S.C. 24102, which is a State, local, or regional entity established to provide, or make a contract for, commuter rail passenger transportation. An eligible commuter authority must have experienced at least one accident investigated by the National Transportation Safety Board (NTSB) between January 1, 2008, and December 31, 2018, and for which the NTSB issued an accident report.The applicant must be either: (1) a commuter authority that meets the eligibility requirements listed above; OR (2) a public or non-profit entity partnering with an eligible commuter authority. NOTE: Applicants are encouraged to partner with their State DOT and are encouraged to have their State DOT apply as the prime applicant for receipt of DOT Federal funding. As appropriate, awards may be made to State DOTs as pass-through grantees for administration of the funds to a commuter authority as a subawardee. Per 2 CFR 200.1, a pass-through entity is a non-Federal entity that provides a subaward to a subrecipient to carry out part of a Federal program. NOTE: If eligible commuter authority applicants operate on a rail corridor owned by an entity other than the commuter authority, a letter from the rail owners is required supporting the proposed project."
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/94"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-highway-administration/al-20-266-phone",
+      "type": "Channel",
+      "identifier": "federal-highway-administration.al-20-266-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023665880.",
+      "ownedBy": [
+        "fed:org/federal-highway-administration"
+      ]
+    }
+  ]
+}

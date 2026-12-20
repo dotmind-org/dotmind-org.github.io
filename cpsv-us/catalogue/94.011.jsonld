@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/corporation-for-national-and-community-service/al-94-011",
+      "type": "PublicService",
+      "identifier": "corporation-for-national-and-community-service.al-94-011",
+      "title": "AmeriCorps Seniors Foster Grandparent Program (FGP) 94.011",
+      "description": "The Foster Grandparent Program (FGP) provides grants to qualified agencies and organizations for the dual purpose of engaging persons 55 years of age or older, with limited incomes, in volunteer service to meet critical community needs; and to provide a high-quality volunteer experience that will enrich the lives of the volunteers. Program funds are used to support Foster Grandparents in providing supportive, person to person service to children with exceptional or special needs or are academically or socially disadvantaged.",
+      "assistanceListingNumber": "94.011",
+      "competentAuthority": [
+        "fed:org/corporation-for-national-and-community-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/corporation-for-national-and-community-service/al-94-011-applicant-eligibility",
+        "fed:req/corporation-for-national-and-community-service/al-94-011-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-5011"
+      ],
+      "source": [
+        "https://sam.gov/fal/f4cb3fa23d1949a58d9a6da475b3db8e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=94.011",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/corporation-for-national-and-community-service/al-94-011-website",
+        "fed:channel/corporation-for-national-and-community-service/al-94-011-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/corporation-for-national-and-community-service",
+      "type": "PublicOrganisation",
+      "identifier": "corporation-for-national-and-community-service",
+      "prefLabel": "Corporation for National and Community Service",
+      "title": "Corporation for National and Community Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "corporation-for-national-and-community-service"
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-011-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-011-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "See the program's Notice of Funding Availability/Opportunity."
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-011-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-011-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Foster Grandparents must be: 55 years of age or older, with an income of up to 200 percent of poverty, based on the Department of Health and Human Services Poverty Guidelines, and interested in serving infants, children, and youth with special or exceptional needs. (However, individuals who are not income eligible may serve as non-stipended volunteers under certain conditions.) Foster Grandparents must be physically, mentally, and emotionally capable and willing to serve selected infants, children or youth on a person-to-person basis. See the program's Notice of Funding Availability/Opportunity for additional information."
+    },
+    {
+      "id": "fed:law/42-usc-5011",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 5011",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/5011"
+      ]
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-011-website",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-011-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://americorps.gov",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-011-phone",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-011-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-606-6727.",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    }
+  ]
+}

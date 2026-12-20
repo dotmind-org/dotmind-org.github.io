@@ -1,0 +1,43 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-707",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-707",
+      "title": "Research Joint Venture Agreement",
+      "description": "To increase participation by partners in Agricultural forestry research activities, agricultural formal teaching activities, and agricultural extension services.",
+      "assistanceListingNumber": "10.707",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/forest-service/al-10-707-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e0a3064545254bacae86d8de69c310f0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.707",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-707-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-707-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Joint Venture Agreements: State cooperative institution, State department of agriculture, college, university, other research or educational institution or organization, Federal or private agency or organization, individual, or any other party. Cost Reimbursable Agreements: State cooperative institutions or other colleges and universities that provides an educational program for which a bachelor's degree or any other higher degree is awarded."
+    }
+  ]
+}

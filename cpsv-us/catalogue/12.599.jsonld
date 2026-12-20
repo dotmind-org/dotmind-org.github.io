@@ -1,0 +1,45 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/washington-headquarters-services-whs/al-12-599",
+      "type": "PublicService",
+      "identifier": "washington-headquarters-services-whs.al-12-599",
+      "title": "Congressionally Directed Assistance",
+      "description": "To implement Congressionally directed assistance for the purposes identified in the Department of Defense (“DoD”) annual appropriations act. The resulting assistance instruments support a variety of Congressional priorities. DoD awards the appropriate assistance instruments for the Congressionally identified purposes consistent with its authority, including applicable requirements for merit-based or competitive processes.",
+      "assistanceListingNumber": "12.599",
+      "competentAuthority": [
+        "fed:org/washington-headquarters-services-whs"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/washington-headquarters-services-whs/al-12-599-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0b266688b76d454891d51bda540238dc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.599",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/washington-headquarters-services-whs",
+      "type": "PublicOrganisation",
+      "identifier": "washington-headquarters-services-whs",
+      "prefLabel": "WASHINGTON HEADQUARTERS SERVICES (WHS)",
+      "title": "WASHINGTON HEADQUARTERS SERVICES (WHS)",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/washington-headquarters-services-whs/al-12-599-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "washington-headquarters-services-whs.al-12-599-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Types of organizations that may apply vary with the statutory requirements and appropriate sources of supporting information. Examples of organizations that have received assistance include nonprofit organizations, educational institutions, memorial organizations, local governments and cultural organizations. Merit-based or competitive processes are followed when applicable."
+    }
+  ]
+}

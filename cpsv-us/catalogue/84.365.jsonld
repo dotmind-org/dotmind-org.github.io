@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-365",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-365",
+      "title": "English Language Acquisition State Grants",
+      "description": "To help ensure that English learners (ELs), including immigrant children and youth, attain English proficiency and meet the same challenging State academic standards that all children are expected to meet.",
+      "assistanceListingNumber": "84.365",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-365-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-365-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/da5f5e810b764766aa80b32a6802077d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.365",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-365-website",
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-365-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-365-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-365-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States with approved State plans and outlying areas are eligible to receive funds."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-365-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-365-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "English learners and immigrant children and youth benefit."
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-365-website",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-365-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: SEAs apply for grants by submitting a plan to the Department that describes, among other things, the process they will use in establishing standards and objectives for raising the level of English proficiency for ELs, making sub-grants to eligible entities, and holding sub-grantees accountable for meeting the objectives described in their funded applications. Outlying area applicants may apply under the Consolidated Application Process for outlying areas through which they may combine various program funds. An application submitted under the Consolidated Application Process for outlying areas must address the purpose of the grant, priorities, goals and objectives, activities, evaluation, needs, and include a budget indicating how the funds will be used.",
+      "endpointURL": "http://www2.ed.gov/programs/sfgp/index.html",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-365-phone",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-365-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 987-0448.",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    }
+  ]
+}

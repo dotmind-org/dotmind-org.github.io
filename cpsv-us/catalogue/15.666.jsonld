@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-666",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-666",
+      "title": "Endangered Species Conservation-Wolf Livestock Loss Compensation and Prevention",
+      "description": "To provide federal financial assistance to livestock producers undertaking proactive, non-lethal activities to reduce the risk of livestock loss due to predation by wolves and to compensate livestock producers for livestock losses due to such predation.",
+      "assistanceListingNumber": "15.666",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-666-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-666-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0c1d2caab1114a3e94066e672296c012/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.666",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-666-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-666-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-666-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-666-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State governments/agencies Indian tribes as defined in Public Law111-11"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-666-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-666-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individual/ Family Small Business Profit Organization Private Organization Anyone/ General Public Farmer/ Rancher/ Agricultural Producer Small Business Person Land/ Property Owner"
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-666-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-666-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Eligible State and Tribal applicants must submit a project narrative identifying that they will adhere to P.L. 111-11. Applicants must also provide an Application for Federal Assistance (SF 424) and supporting information. This form must be signed by the official with the authority and responsibility to commit the State or Tribal body to participate in the program. An eligible State or Indian tribe may apply for either or both sources of funding.",
+      "endpointURL": "https://fws.gov/library/collections/wolf-livestock-loss-demonstration-project-grants",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-666-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-666-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 358-2492.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

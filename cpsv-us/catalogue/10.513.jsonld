@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-513",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-513",
+      "title": "Facility Improvements at 1890 Facilities (Sec. 1447)",
+      "description": "1890 Facilities Grants Program provides funding for the acquisition and improvement of food, agricultural, natural resource, and human (FANH) science facilities and equipment, including libraries, so that the 1890 Land-grant Universities may participate fully in the research, Extension/outreach, and education enterprises of the higher education system.",
+      "assistanceListingNumber": "10.513",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-513-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-3222b"
+      ],
+      "source": [
+        "https://sam.gov/fal/338882a6a73845179f9bbd5f2d0e24a8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.513",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-513-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-513-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-513-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-513-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants under this Program are the 1890 land-grant institutions, including Central State University, Tuskegee University, and West Virginia State University. The detailed listing of eligible applicants follows: Alabama A&M University, Tuskegee University, University of Arkansas-Pine Bluff, Delaware State University, Florida A&M University, Fort Valley State University, Kentucky State University, Southern University, University of Maryland-Eastern Shore, Lincoln University, Alcorn State University, North Carolina A&T State University, Langston University, South Carolina State University, Tennessee State University, Prairie View A&M University, Virginia State University, West Virginia State University, and Central State University. SPECIAL NOTE: Please refer to the Competitive Notice of Funding Opportunity (NOFO) for further specific and pertinent details. The most current NOFO is available via: https://nifa.usda.gov/funding-opportunity/1890-facilities-grants-program-renewals NOFOs for new and/or renewal applications are generally released annually. The NOFOs provide the most current and accurate information available. Any specific instructions in the Competitive NOFOs supersede the general information provided in the CFDA database."
+    },
+    {
+      "id": "fed:law/7-usc-3222b",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3222b",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3222b"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-513-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-513-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://nifa.usda.gov/program/1890-land-grant-institutions-programs",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-513-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-513-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 690-4565.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

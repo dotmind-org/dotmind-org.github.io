@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-medicare-and-medicaid-services/al-93-694",
+      "type": "PublicService",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-694",
+      "title": "Section 206 Consolidated Appropriations Act, 2024: State Planning Grants to Promote Continuity of Care for Medicaid & CHIP Beneficiaries",
+      "description": "The Centers for Medicare & Medicaid Services (CMS) is making available planning grants to state Medicaid and CHIP agencies to develop operational capabilities to promote continuity of care for individuals who are inmates of a public institution and are eligible for medical assistance under the state Medicaid program or are eligible for child health assistance or pregnancy-related assistance under the state Children’s Health Insurance Program (CHIP).",
+      "assistanceListingNumber": "93.694",
+      "competentAuthority": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-medicare-and-medicaid-services/al-93-694-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/3d4b027a9d944a998b8e0d7ef2534306/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.694",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-694-website",
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-694-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-medicare-and-medicaid-services",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-medicare-and-medicaid-services",
+      "prefLabel": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "title": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-medicare-medicaid-services"
+    },
+    {
+      "id": "fed:req/centers-for-medicare-and-medicaid-services/al-93-694-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-694-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Only one application may be submitted for a given state or territory. The term “state Medicaid agency” means the single state agency for medical assistance provided under Title XIX and Title XXI of the Act while the term “state CHIP agency” means the state agency responsible for administering the state CHIP plan under Title XXI of the Act. Further, if a state administers their Medicaid and separate CHIP programs through separate agencies, both agencies must agree to work together and submit one application per state. A Tribal organization, if interested, must come under the auspices of and work with the state Medicaid or CHIP agency in the implementation of this initiative."
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-694-website",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-694-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.medicaid.gov",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-694-phone",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-694-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 410-786-8833.",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    }
+  ]
+}

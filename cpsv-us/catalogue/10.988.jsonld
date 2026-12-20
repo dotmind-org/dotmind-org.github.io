@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-988",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-988",
+      "title": "Supplemental Disaster Relief Program",
+      "description": "SDRP provides financial assistance to eligible producers for losses to crops, trees, bushes, and vines due to wildfires, hurricanes, floods, derechos, excessive heat, winter storms, freeze (including a polar vortex), smoke exposure, excessive moisture, tornadoes, qualifying drought, and related conditions that occurred in calendar years 2023 and 2024.",
+      "assistanceListingNumber": "10.988",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-988-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-118-158"
+      ],
+      "source": [
+        "https://sam.gov/fal/85134a2512dd4fed966cddb11f63ecf1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.988",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-988-website",
+        "fed:channel/farm-service-agency/al-10-988-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-988-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-988-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Producers who suffered crop, tree, bush, and vine losses due to qualifying disaster events that occurred in the 2023 and 2024 calendar years."
+    },
+    {
+      "id": "fed:law/pl-118-158",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-158",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/158"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-988-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-988-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/resources/programs/supplemental-disaster-relief-program",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-988-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-988-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2022539843.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

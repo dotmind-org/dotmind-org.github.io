@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-065",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-065",
+      "title": "Safety of Dams on Indian Lands",
+      "description": "To improve the structural integrity of dams on Indian lands, including operations and maintenance of these dams.",
+      "assistanceListingNumber": "15.065",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-065-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-065-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5050cbe16aa1455fa65c74e8094f8745/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.065",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-065-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-065-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and Native American Organizations authorized by Indian tribal governments to be benefited by the award."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-065-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-065-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and their members and Native American Organizations."
+    }
+  ]
+}

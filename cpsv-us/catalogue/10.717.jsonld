@@ -1,0 +1,137 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-717",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-717",
+      "title": "Infrastructure Investment and Jobs Act Restoration/Revegetation",
+      "description": "The restoration and revegetation program of the Forest Service aims to restore healthy, diverse, and resilient ecological systems to minimize severe fires, especially on critical watersheds. This program focuses on re-establishing structure and function, protecting and restoring critical habitat, riparian areas, and watersheds. It also involves restoring healthy, diverse, and resilient ecological systems to minimize uncharacteristically severe fires, especially on critical watersheds. The program integrates unique park service mandates and policies into project delivery, providing technical advisors to parks and project managers during ground-disturbing activities. The benefits of successfully integrating revegetation into NPS projects include the restoration and protection of natural resources and landscapes, the protection of capital investments from erosion by stabilizing slopes and soils, providing food and shelter for wildlife, and enhancing visitor enjoyment.",
+      "assistanceListingNumber": "10.717",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-717-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1701",
+        "fed:law/16-usc-2113a",
+        "fed:law/16-usc-565a1-a3",
+        "fed:law/16-usc-6591c",
+        "fed:law/25-usc-3115b",
+        "fed:law/43-usc-1474a"
+      ],
+      "source": [
+        "https://sam.gov/fal/f3a59958881c45728353a2c4ff396a8d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.717",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-717-website",
+        "fed:channel/forest-service/al-10-717-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-717-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-717-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. Federal Government, U.S. State Government (including the District of Columbia), U.S. Territory (or Possession) Government (including freely-associated states), Federally Recognized Indian/Native American/Alaska Native Tribal Government, Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized), Municipality or Township government (inclusive of cities, towns, boroughs (except in Alaska), and villages), County Government (inclusive of boroughs in Alaska, parishes and other governmental entities with geographic regional control and authority), Other Local Government Consortium, Regional Organization (Intrastate), or Other Local Government Combination, Local, State, Tribal, Nonprofit Organization."
+    },
+    {
+      "id": "fed:law/16-usc-1701",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1701",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1701"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-2113a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2113a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2113a"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-565a1-a3",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 565a1-a3",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/565a1-a3"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-6591c",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 6591c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/6591c"
+      ]
+    },
+    {
+      "id": "fed:law/25-usc-3115b",
+      "type": "LegalResource",
+      "uscCitation": "25 U.S.C. 3115b",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/25/3115b"
+      ]
+    },
+    {
+      "id": "fed:law/43-usc-1474a",
+      "type": "LegalResource",
+      "uscCitation": "43 U.S.C. 1474a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/43/1474a"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-717-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-717-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-717-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-717-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 720-750-3546.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

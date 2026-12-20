@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-833",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-833",
+      "title": "Supporting and Maintaining a Surveillance System for Chronic Kidney Disease (CKD) in the United States",
+      "description": "This program will build upon previous work to continue developing, supporting and enhancing the Chronic Kidney Disease (CKD) Surveillance System in the United States, to monitor the burden and trends of CKD and its risk factors over time, and monitor and evaluate trends in achieving Healthy People 2030 objectives.",
+      "assistanceListingNumber": "93.833",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-833-applicant-eligibility",
+        "fed:req/centers-for-disease-control-and-prevention/al-93-833-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4aed87962649461595f01093259bdcb6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.833",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-833-website",
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-833-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-833-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-833-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "• Public nonprofit organizations • Private nonprofit organizations • For profit organizations • Small, minority, and women-owned businesses • Universities • Colleges • Research institutions • Hospitals • Community-based organizations • Faith-based organizations • Indian/Native American Tribal Governments (Federally Recognized) • Indian/Native American Tribal Governments (other than Federally recognized) • Indian/Native American Tribally Designated Organizations State and local governments or their Bona Fide Agents (this includes the District of Columbia, the Commonwealth of Puerto Rico, the Virgin Islands, the Commonwealth of the Northern Marianna Islands, American Samoa, Guam, the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau). Note: A Bona Fide Agent is an agency/organization identified by the state as eligible to submit an application under the state eligibility in lieu of a state application."
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-833-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-833-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The general public will benefit from the objectives of this program. Kidney diseases are the ninth leading cause of death in the United States and more than 1 of 10 US adults may have Chronic Kidney Disease (CKD). The CKD Surveillance System is intended to raise awareness about CKD and its risk factors, promote early diagnosis, and improve outcomes for those living with CKD."
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-833-website",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-833-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.cdc.gov",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-833-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-833-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 770-488-2766.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

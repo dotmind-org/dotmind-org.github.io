@@ -1,0 +1,167 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Apply for Social Security retirement benefits</title><link rel="alternate" type="application/ld+json" href="/cpsv-us/examples/ssa-retirement.jsonld"><link rel="stylesheet" href="/cpsv-us/style.css"></head><body><header class="site"><div class="bar"><a class="brand" href="/cpsv-us/">CPSV-US 0.3.0</a><nav><a href="/cpsv-us/">Specification</a><a href="/cpsv-us/ontology.html">Extension terms</a><a href="/cpsv-us/vocab/">Vocabularies</a><a href="/cpsv-us/examples/" class=on>Examples</a><a href="/cpsv-us/catalogue/">Catalogue</a><a href="/cpsv-us/#downloads">Downloads</a></nav></div></header><div class="wrap"><main><p class="meta"><a href="/cpsv-us/examples/">Examples</a></p><h1>Apply for Social Security retirement benefits</h1><p class="meta">Social Security Administration · Assistance Listing 96.002 · <span class="status-full">Verified against agency sources</span> · last verified 2026-12-19</p><section class="node" id="service-ssa-retirement-insurance"><h3>Apply for Social Security retirement benefits</h3><p class="meta"><a href="/cpsv-us/#entity-PublicService">PublicService</a> · <code>fed:service/ssa/retirement-insurance</code></p><table><tr><td><code>identifier</code></td><td>ssa.retirement-insurance</td></tr><tr><td><code>title</code></td><td>Apply for Social Security retirement benefits</td></tr><tr><td><code>description</code></td><td>A monthly payment that replaces part of a worker&#x27;s earnings after they reduce their hours or stop working. Workers who have earned enough Social Security credits can start benefits from age 62; starting before full retirement age permanently reduces the benefit.</td></tr><tr><td><code>keyword</code></td><td>social security<br>retirement<br>OASDI<br>benefits</td></tr><tr><td><code>assistanceListingNumber</code></td><td>96.002</td></tr><tr><td><code>competentAuthority</code></td><td><a href="#org-ssa">Social Security Administration</a> <code class="meta">fed:org/ssa</code></td></tr><tr><td><code>serviceKind</code></td><td><a href="/cpsv-us/vocab/service-kind.html#benefit"><code>usv:service-kind/benefit</code> Benefit or entitlement payment</a><br><a href="/cpsv-us/vocab/service-kind.html#insurance"><code>usv:service-kind/insurance</code> Insurance</a></td></tr><tr><td><code>deliveryModel</code></td><td><a href="/cpsv-us/vocab/delivery-model.html#federal-direct"><code>usv:delivery-model/federal-direct</code> Delivered directly by a federal agency</a></td></tr><tr><td><code>providedByHISP</code></td><td>yes</td></tr><tr><td><code>audience</code></td><td><a href="/cpsv-us/vocab/audience.html#individual"><code>usv:audience/individual</code> Individuals and households</a></td></tr><tr><td><code>spatial</code></td><td><a href="http://publications.europa.eu/resource/authority/country/USA"><code>country:USA</code></a></td></tr><tr><td><code>language</code></td><td><a href="http://publications.europa.eu/resource/authority/language/ENG"><code>lang:ENG</code></a><br><a href="http://publications.europa.eu/resource/authority/language/SPA"><code>lang:SPA</code></a></td></tr><tr><td><code>events</code></td><td><a href="#event-approaching-retirement">Approaching retirement</a> <code class="meta">fed:event/approaching-retirement</code></td></tr><tr><td><code>requirements</code></td><td><a href="#req-ssa-age-62">Age 62 or older</a> <code class="meta">fed:req/ssa/age-62</code><br><a href="#req-ssa-insured-status">Fully insured: enough Social Security credits earned through covered work</a> <code class="meta">fed:req/ssa/insured-status</code></td></tr><tr><td><code>rules</code></td><td><a href="#rule-ssa-old-age-insurance-entitlement">Entitlement to old-age insurance benefits</a> <code class="meta">fed:rule/ssa/old-age-insurance-entitlement</code></td></tr><tr><td><code>outputs</code></td><td><a href="#output-ssa-monthly-retirement-benefit">Monthly retirement benefit and award notice</a> <code class="meta">fed:output/ssa/monthly-retirement-benefit</code></td></tr><tr><td><code>costs</code></td><td><a href="#cost-ssa-no-fee">fed:cost/ssa/no-fee</a> <code class="meta">fed:cost/ssa/no-fee</code></td></tr><tr><td><code>channels</code></td><td><a href="#channel-ssa-retirement-online">fed:channel/ssa/retirement-online</a> <code class="meta">fed:channel/ssa/retirement-online</code><br><a href="#channel-ssa-retirement-phone">fed:channel/ssa/retirement-phone</a> <code class="meta">fed:channel/ssa/retirement-phone</code><br><a href="#channel-ssa-retirement-in-person">fed:channel/ssa/retirement-in-person</a> <code class="meta">fed:channel/ssa/retirement-in-person</code></td></tr><tr><td><code>representation</code></td><td><a href="#representation-ssa-appointed-representative">fed:representation/ssa/appointed-representative</a> <code class="meta">fed:representation/ssa/appointed-representative</code><br><a href="#representation-ssa-representative-payee">fed:representation/ssa/representative-payee</a> <code class="meta">fed:representation/ssa/representative-payee</code></td></tr><tr><td><code>legalResources</code></td><td><a href="#law-42-usc-402">fed:law/42-usc-402</a> <code class="meta">fed:law/42-usc-402</code><br><a href="#law-20-cfr-404-d">fed:law/20-cfr-404-d</a> <code class="meta">fed:law/20-cfr-404-d</code></td></tr><tr><td><code>source</code></td><td><a href="https://www.ssa.gov/retirement">https://www.ssa.gov/retirement</a><br><a href="https://www.ssa.gov/pubs/EN-05-10523.pdf">https://www.ssa.gov/pubs/EN-05-10523.pdf</a><br><a href="https://www.ssa.gov/myaccount/">https://www.ssa.gov/myaccount/</a></td></tr><tr><td><code>lastVerified</code></td><td>2026-12-19</td></tr></table></section><section class="node" id="org-ssa"><h3>Social Security Administration</h3><p class="meta"><a href="/cpsv-us/#entity-PublicOrganisation">PublicOrganisation</a> · <code>fed:org/ssa</code></p><table><tr><td><code>identifier</code></td><td>ssa</td></tr><tr><td><code>prefLabel</code></td><td>Social Security Administration</td></tr><tr><td><code>title</code></td><td>Social Security Administration</td></tr><tr><td><code>spatial</code></td><td><a href="http://publications.europa.eu/resource/authority/country/USA"><code>country:USA</code></a></td></tr><tr><td><code>federalRegisterAgency</code></td><td>social-security-administration</td></tr><tr><td><code>page</code></td><td><a href="https://www.ssa.gov/">https://www.ssa.gov/</a></td></tr></table></section><section class="node" id="event-approaching-retirement"><h3>Approaching retirement</h3><p class="meta"><a href="/cpsv-us/#entity-LifeEvent">LifeEvent</a> · <code>fed:event/approaching-retirement</code></p><table><tr><td><code>identifier</code></td><td>approaching-retirement</td></tr><tr><td><code>title</code></td><td>Approaching retirement</td></tr><tr><td><code>category</code></td><td><a href="/cpsv-us/vocab/life-event.html#approaching-retirement"><code>usv:life-event/approaching-retirement</code> Approaching retirement</a></td></tr></table></section><section class="node" id="req-ssa-age-62"><h3>Age 62 or older</h3><p class="meta"><a href="/cpsv-us/#entity-Constraint">Constraint</a> · <code>fed:req/ssa/age-62</code></p><table><tr><td><code>identifier</code></td><td>ssa.age-62</td></tr><tr><td><code>title</code></td><td>Age 62 or older</td></tr><tr><td><code>constrains</code></td><td><a href="#concept-ssa-age">Claimant&#x27;s age</a> <code class="meta">fed:concept/ssa/age</code></td></tr><tr><td><code>operator</code></td><td><a href="/cpsv-us/vocab/comparison-operator.html#ge"><code>usv:comparison-operator/ge</code> greater than or equal to</a></td></tr><tr><td><code>threshold</code></td><td>62</td></tr><tr><td><code>fulfils</code></td><td><a href="#rule-ssa-old-age-insurance-entitlement">Entitlement to old-age insurance benefits</a> <code class="meta">fed:rule/ssa/old-age-insurance-entitlement</code></td></tr></table></section><section class="node" id="concept-ssa-age"><h3>Claimant&#x27;s age</h3><p class="meta"><a href="/cpsv-us/#entity-InformationConcept">InformationConcept</a> · <code>fed:concept/ssa/age</code></p><table><tr><td><code>identifier</code></td><td>ssa.age</td></tr><tr><td><code>prefLabel</code></td><td>Claimant&#x27;s age</td></tr><tr><td><code>category</code></td><td><a href="/cpsv-us/vocab/eligibility-variable.html#age"><code>usv:eligibility-variable/age</code> Age</a></td></tr><tr><td><code>expectedValue</code></td><td>age &gt;= 62</td></tr></table></section><section class="node" id="req-ssa-insured-status"><h3>Fully insured: enough Social Security credits earned through covered work</h3><p class="meta"><a href="/cpsv-us/#entity-Requirement">Requirement</a> · <code>fed:req/ssa/insured-status</code></p><table><tr><td><code>identifier</code></td><td>ssa.insured-status</td></tr><tr><td><code>title</code></td><td>Fully insured: enough Social Security credits earned through covered work</td></tr><tr><td><code>fulfils</code></td><td><a href="#rule-ssa-old-age-insurance-entitlement">Entitlement to old-age insurance benefits</a> <code class="meta">fed:rule/ssa/old-age-insurance-entitlement</code></td></tr></table></section><section class="node" id="rule-ssa-old-age-insurance-entitlement"><h3>Entitlement to old-age insurance benefits</h3><p class="meta"><a href="/cpsv-us/#entity-Rule">Rule</a> · <code>fed:rule/ssa/old-age-insurance-entitlement</code></p><table><tr><td><code>identifier</code></td><td>ssa.old-age-insurance-entitlement</td></tr><tr><td><code>title</code></td><td>Entitlement to old-age insurance benefits</td></tr><tr><td><code>description</code></td><td>A person is entitled to old-age insurance benefits if they are fully insured, have reached age 62 and have applied. Benefits started before full retirement age are permanently reduced. An application can be filed up to four months before the month benefits should begin.</td></tr><tr><td><code>implements</code></td><td><a href="#law-42-usc-402">fed:law/42-usc-402</a> <code class="meta">fed:law/42-usc-402</code><br><a href="#law-20-cfr-404-d">fed:law/20-cfr-404-d</a> <code class="meta">fed:law/20-cfr-404-d</code></td></tr></table></section><section class="node" id="output-ssa-monthly-retirement-benefit"><h3>Monthly retirement benefit and award notice</h3><p class="meta"><a href="/cpsv-us/#entity-Output">Output</a> · <code>fed:output/ssa/monthly-retirement-benefit</code></p><table><tr><td><code>identifier</code></td><td>ssa.monthly-retirement-benefit</td></tr><tr><td><code>title</code></td><td>Monthly retirement benefit and award notice</td></tr></table></section><section class="node" id="cost-ssa-no-fee"><h3>fed:cost/ssa/no-fee</h3><p class="meta"><a href="/cpsv-us/#entity-Cost">Cost</a> · <code>fed:cost/ssa/no-fee</code></p><table><tr><td><code>identifier</code></td><td>ssa.no-fee</td></tr><tr><td><code>description</code></td><td>There is no fee to apply.</td></tr><tr><td><code>value</code></td><td>0</td></tr><tr><td><code>currency</code></td><td><a href="http://publications.europa.eu/resource/authority/currency/USD"><code>cur:USD</code></a></td></tr><tr><td><code>definedBy</code></td><td><a href="#org-ssa">Social Security Administration</a> <code class="meta">fed:org/ssa</code></td></tr></table></section><section class="node" id="channel-ssa-retirement-online"><h3>fed:channel/ssa/retirement-online</h3><p class="meta"><a href="/cpsv-us/#entity-Channel">Channel</a> · <code>fed:channel/ssa/retirement-online</code></p><table><tr><td><code>identifier</code></td><td>ssa.retirement-online</td></tr><tr><td><code>category</code></td><td><a href="/cpsv-us/vocab/channel-type.html#online"><code>usv:channel-type/online</code> Online (website)</a></td></tr><tr><td><code>description</code></td><td>Online retirement application. Requires a personal my Social Security account, created with Login.gov or ID.me.</td></tr><tr><td><code>endpointURL</code></td><td><a href="https://www.ssa.gov/retirement">https://www.ssa.gov/retirement</a></td></tr><tr><td><code>identityProvider</code></td><td><a href="/cpsv-us/vocab/identity-provider.html#login-gov"><code>usv:identity-provider/login-gov</code> Login.gov</a><br><a href="/cpsv-us/vocab/identity-provider.html#id-me"><code>usv:identity-provider/id-me</code> ID.me</a></td></tr><tr><td><code>ownedBy</code></td><td><a href="#org-ssa">Social Security Administration</a> <code class="meta">fed:org/ssa</code></td></tr></table></section><section class="node" id="channel-ssa-retirement-phone"><h3>fed:channel/ssa/retirement-phone</h3><p class="meta"><a href="/cpsv-us/#entity-Channel">Channel</a> · <code>fed:channel/ssa/retirement-phone</code></p><table><tr><td><code>identifier</code></td><td>ssa.retirement-phone</td></tr><tr><td><code>category</code></td><td><a href="/cpsv-us/vocab/channel-type.html#phone"><code>usv:channel-type/phone</code> Phone</a></td></tr><tr><td><code>description</code></td><td>National toll-free number, 1-800-772-1213.</td></tr><tr><td><code>ownedBy</code></td><td><a href="#org-ssa">Social Security Administration</a> <code class="meta">fed:org/ssa</code></td></tr></table></section><section class="node" id="channel-ssa-retirement-in-person"><h3>fed:channel/ssa/retirement-in-person</h3><p class="meta"><a href="/cpsv-us/#entity-Channel">Channel</a> · <code>fed:channel/ssa/retirement-in-person</code></p><table><tr><td><code>identifier</code></td><td>ssa.retirement-in-person</td></tr><tr><td><code>category</code></td><td><a href="/cpsv-us/vocab/channel-type.html#in-person"><code>usv:channel-type/in-person</code> In person</a></td></tr><tr><td><code>description</code></td><td>Apply at a local Social Security office.</td></tr><tr><td><code>ownedBy</code></td><td><a href="#org-ssa">Social Security Administration</a> <code class="meta">fed:org/ssa</code></td></tr></table></section><section class="node" id="representation-ssa-appointed-representative"><h3>fed:representation/ssa/appointed-representative</h3><p class="meta"><a href="/cpsv-us/#entity-Representation">Representation</a> · <code>fed:representation/ssa/appointed-representative</code></p><table><tr><td><code>representativeType</code></td><td><a href="/cpsv-us/vocab/representative-type.html#appointed-representative"><code>usv:representative-type/appointed-representative</code> Appointed representative (attorney or non-attorney)</a></td></tr><tr><td><code>description</code></td><td>A claimant can appoint an attorney or a qualified non-attorney to represent them in dealings with SSA.</td></tr><tr><td><code>authorizationForm</code></td><td><a href="#evidence-ssa-ssa-1696">Form SSA-1696, Claimant&#x27;s Appointment of a Representative</a> <code class="meta">fed:evidence/ssa/ssa-1696</code></td></tr></table></section><section class="node" id="representation-ssa-representative-payee"><h3>fed:representation/ssa/representative-payee</h3><p class="meta"><a href="/cpsv-us/#entity-Representation">Representation</a> · <code>fed:representation/ssa/representative-payee</code></p><table><tr><td><code>representativeType</code></td><td><a href="/cpsv-us/vocab/representative-type.html#representative-payee"><code>usv:representative-type/representative-payee</code> Representative payee</a></td></tr><tr><td><code>description</code></td><td>SSA can appoint a representative payee to receive and manage benefits for a beneficiary who cannot manage them.</td></tr></table></section><section class="node" id="evidence-ssa-ssa-1696"><h3>Form SSA-1696, Claimant&#x27;s Appointment of a Representative</h3><p class="meta"><a href="/cpsv-us/#entity-Evidence">Evidence</a> · <code>fed:evidence/ssa/ssa-1696</code></p><table><tr><td><code>identifier</code></td><td>ssa.ssa-1696</td></tr><tr><td><code>title</code></td><td>Form SSA-1696, Claimant&#x27;s Appointment of a Representative</td></tr><tr><td><code>formNumber</code></td><td>SSA-1696</td></tr></table></section><section class="node" id="law-42-usc-402"><h3>fed:law/42-usc-402</h3><p class="meta"><a href="/cpsv-us/#entity-LegalResource">LegalResource</a> · <code>fed:law/42-usc-402</code></p><table><tr><td><code>uscCitation</code></td><td>42 U.S.C. 402</td></tr><tr><td><code>page</code></td><td><a href="https://www.govinfo.gov/link/uscode/42/402">https://www.govinfo.gov/link/uscode/42/402</a></td></tr></table></section><section class="node" id="law-20-cfr-404-d"><h3>fed:law/20-cfr-404-d</h3><p class="meta"><a href="/cpsv-us/#entity-LegalResource">LegalResource</a> · <code>fed:law/20-cfr-404-d</code></p><table><tr><td><code>cfrCitation</code></td><td>20 CFR Part 404, Subpart D</td></tr><tr><td><code>page</code></td><td><a href="https://www.ecfr.gov/current/title-20/part-404/subpart-D">https://www.ecfr.gov/current/title-20/part-404/subpart-D</a></td></tr></table></section><details><summary>JSON-LD source</summary><pre><code>{
+  &quot;@context&quot;: &quot;https://w3id.org/cpsv-us/context.jsonld&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;id&quot;: &quot;fed:service/ssa/retirement-insurance&quot;,
+      &quot;type&quot;: &quot;PublicService&quot;,
+      &quot;identifier&quot;: &quot;ssa.retirement-insurance&quot;,
+      &quot;title&quot;: &quot;Apply for Social Security retirement benefits&quot;,
+      &quot;description&quot;: &quot;A monthly payment that replaces part of a worker&#x27;s earnings after they reduce their hours or stop working. Workers who have earned enough Social Security credits can start benefits from age 62; starting before full retirement age permanently reduces the benefit.&quot;,
+      &quot;keyword&quot;: [&quot;social security&quot;, &quot;retirement&quot;, &quot;OASDI&quot;, &quot;benefits&quot;],
+      &quot;assistanceListingNumber&quot;: &quot;96.002&quot;,
+      &quot;competentAuthority&quot;: [&quot;fed:org/ssa&quot;],
+      &quot;serviceKind&quot;: [&quot;usv:service-kind/benefit&quot;, &quot;usv:service-kind/insurance&quot;],
+      &quot;deliveryModel&quot;: &quot;usv:delivery-model/federal-direct&quot;,
+      &quot;providedByHISP&quot;: true,
+      &quot;audience&quot;: [&quot;usv:audience/individual&quot;],
+      &quot;spatial&quot;: [&quot;country:USA&quot;],
+      &quot;language&quot;: [&quot;lang:ENG&quot;, &quot;lang:SPA&quot;],
+      &quot;events&quot;: [&quot;fed:event/approaching-retirement&quot;],
+      &quot;requirements&quot;: [&quot;fed:req/ssa/age-62&quot;, &quot;fed:req/ssa/insured-status&quot;],
+      &quot;rules&quot;: [&quot;fed:rule/ssa/old-age-insurance-entitlement&quot;],
+      &quot;outputs&quot;: [&quot;fed:output/ssa/monthly-retirement-benefit&quot;],
+      &quot;costs&quot;: [&quot;fed:cost/ssa/no-fee&quot;],
+      &quot;channels&quot;: [&quot;fed:channel/ssa/retirement-online&quot;, &quot;fed:channel/ssa/retirement-phone&quot;, &quot;fed:channel/ssa/retirement-in-person&quot;],
+      &quot;representation&quot;: [&quot;fed:representation/ssa/appointed-representative&quot;, &quot;fed:representation/ssa/representative-payee&quot;],
+      &quot;legalResources&quot;: [&quot;fed:law/42-usc-402&quot;, &quot;fed:law/20-cfr-404-d&quot;],
+      &quot;source&quot;: [
+        &quot;https://www.ssa.gov/retirement&quot;,
+        &quot;https://www.ssa.gov/pubs/EN-05-10523.pdf&quot;,
+        &quot;https://www.ssa.gov/myaccount/&quot;
+      ],
+      &quot;lastVerified&quot;: &quot;2026-12-19&quot;
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:org/ssa&quot;,
+      &quot;type&quot;: &quot;PublicOrganisation&quot;,
+      &quot;identifier&quot;: &quot;ssa&quot;,
+      &quot;prefLabel&quot;: &quot;Social Security Administration&quot;,
+      &quot;title&quot;: &quot;Social Security Administration&quot;,
+      &quot;spatial&quot;: [&quot;country:USA&quot;],
+      &quot;federalRegisterAgency&quot;: &quot;social-security-administration&quot;,
+      &quot;page&quot;: [&quot;https://www.ssa.gov/&quot;]
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:event/approaching-retirement&quot;,
+      &quot;type&quot;: &quot;LifeEvent&quot;,
+      &quot;identifier&quot;: &quot;approaching-retirement&quot;,
+      &quot;title&quot;: &quot;Approaching retirement&quot;,
+      &quot;category&quot;: [&quot;usv:life-event/approaching-retirement&quot;]
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:req/ssa/age-62&quot;,
+      &quot;type&quot;: &quot;Constraint&quot;,
+      &quot;identifier&quot;: &quot;ssa.age-62&quot;,
+      &quot;title&quot;: &quot;Age 62 or older&quot;,
+      &quot;constrains&quot;: [&quot;fed:concept/ssa/age&quot;],
+      &quot;operator&quot;: &quot;usv:comparison-operator/ge&quot;,
+      &quot;threshold&quot;: 62,
+      &quot;fulfils&quot;: [&quot;fed:rule/ssa/old-age-insurance-entitlement&quot;]
+    },
+    {
+      &quot;id&quot;: &quot;fed:concept/ssa/age&quot;,
+      &quot;type&quot;: &quot;InformationConcept&quot;,
+      &quot;identifier&quot;: &quot;ssa.age&quot;,
+      &quot;prefLabel&quot;: &quot;Claimant&#x27;s age&quot;,
+      &quot;category&quot;: [&quot;usv:eligibility-variable/age&quot;],
+      &quot;expectedValue&quot;: &quot;age &gt;= 62&quot;
+    },
+    {
+      &quot;id&quot;: &quot;fed:req/ssa/insured-status&quot;,
+      &quot;type&quot;: &quot;Requirement&quot;,
+      &quot;identifier&quot;: &quot;ssa.insured-status&quot;,
+      &quot;title&quot;: &quot;Fully insured: enough Social Security credits earned through covered work&quot;,
+      &quot;fulfils&quot;: [&quot;fed:rule/ssa/old-age-insurance-entitlement&quot;]
+    },
+    {
+      &quot;id&quot;: &quot;fed:rule/ssa/old-age-insurance-entitlement&quot;,
+      &quot;type&quot;: &quot;Rule&quot;,
+      &quot;identifier&quot;: &quot;ssa.old-age-insurance-entitlement&quot;,
+      &quot;title&quot;: &quot;Entitlement to old-age insurance benefits&quot;,
+      &quot;description&quot;: &quot;A person is entitled to old-age insurance benefits if they are fully insured, have reached age 62 and have applied. Benefits started before full retirement age are permanently reduced. An application can be filed up to four months before the month benefits should begin.&quot;,
+      &quot;implements&quot;: [&quot;fed:law/42-usc-402&quot;, &quot;fed:law/20-cfr-404-d&quot;]
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:output/ssa/monthly-retirement-benefit&quot;,
+      &quot;type&quot;: &quot;Output&quot;,
+      &quot;identifier&quot;: &quot;ssa.monthly-retirement-benefit&quot;,
+      &quot;title&quot;: &quot;Monthly retirement benefit and award notice&quot;
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:cost/ssa/no-fee&quot;,
+      &quot;type&quot;: &quot;Cost&quot;,
+      &quot;identifier&quot;: &quot;ssa.no-fee&quot;,
+      &quot;description&quot;: &quot;There is no fee to apply.&quot;,
+      &quot;value&quot;: 0,
+      &quot;currency&quot;: &quot;cur:USD&quot;,
+      &quot;definedBy&quot;: &quot;fed:org/ssa&quot;
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:channel/ssa/retirement-online&quot;,
+      &quot;type&quot;: &quot;Channel&quot;,
+      &quot;identifier&quot;: &quot;ssa.retirement-online&quot;,
+      &quot;category&quot;: [&quot;usv:channel-type/online&quot;],
+      &quot;description&quot;: &quot;Online retirement application. Requires a personal my Social Security account, created with Login.gov or ID.me.&quot;,
+      &quot;endpointURL&quot;: &quot;https://www.ssa.gov/retirement&quot;,
+      &quot;identityProvider&quot;: [&quot;usv:identity-provider/login-gov&quot;, &quot;usv:identity-provider/id-me&quot;],
+      &quot;ownedBy&quot;: [&quot;fed:org/ssa&quot;]
+    },
+    {
+      &quot;id&quot;: &quot;fed:channel/ssa/retirement-phone&quot;,
+      &quot;type&quot;: &quot;Channel&quot;,
+      &quot;identifier&quot;: &quot;ssa.retirement-phone&quot;,
+      &quot;category&quot;: [&quot;usv:channel-type/phone&quot;],
+      &quot;description&quot;: &quot;National toll-free number, 1-800-772-1213.&quot;,
+      &quot;ownedBy&quot;: [&quot;fed:org/ssa&quot;]
+    },
+    {
+      &quot;id&quot;: &quot;fed:channel/ssa/retirement-in-person&quot;,
+      &quot;type&quot;: &quot;Channel&quot;,
+      &quot;identifier&quot;: &quot;ssa.retirement-in-person&quot;,
+      &quot;category&quot;: [&quot;usv:channel-type/in-person&quot;],
+      &quot;description&quot;: &quot;Apply at a local Social Security office.&quot;,
+      &quot;ownedBy&quot;: [&quot;fed:org/ssa&quot;]
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:representation/ssa/appointed-representative&quot;,
+      &quot;type&quot;: &quot;Representation&quot;,
+      &quot;representativeType&quot;: &quot;usv:representative-type/appointed-representative&quot;,
+      &quot;description&quot;: &quot;A claimant can appoint an attorney or a qualified non-attorney to represent them in dealings with SSA.&quot;,
+      &quot;authorizationForm&quot;: [&quot;fed:evidence/ssa/ssa-1696&quot;]
+    },
+    {
+      &quot;id&quot;: &quot;fed:representation/ssa/representative-payee&quot;,
+      &quot;type&quot;: &quot;Representation&quot;,
+      &quot;representativeType&quot;: &quot;usv:representative-type/representative-payee&quot;,
+      &quot;description&quot;: &quot;SSA can appoint a representative payee to receive and manage benefits for a beneficiary who cannot manage them.&quot;
+    },
+    {
+      &quot;id&quot;: &quot;fed:evidence/ssa/ssa-1696&quot;,
+      &quot;type&quot;: &quot;Evidence&quot;,
+      &quot;identifier&quot;: &quot;ssa.ssa-1696&quot;,
+      &quot;title&quot;: &quot;Form SSA-1696, Claimant&#x27;s Appointment of a Representative&quot;,
+      &quot;formNumber&quot;: &quot;SSA-1696&quot;
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:law/42-usc-402&quot;,
+      &quot;type&quot;: &quot;LegalResource&quot;,
+      &quot;uscCitation&quot;: &quot;42 U.S.C. 402&quot;,
+      &quot;page&quot;: [&quot;https://www.govinfo.gov/link/uscode/42/402&quot;]
+    },
+    {
+      &quot;id&quot;: &quot;fed:law/20-cfr-404-d&quot;,
+      &quot;type&quot;: &quot;LegalResource&quot;,
+      &quot;cfrCitation&quot;: &quot;20 CFR Part 404, Subpart D&quot;,
+      &quot;page&quot;: [&quot;https://www.ecfr.gov/current/title-20/part-404/subpart-D&quot;]
+    }
+  ]
+}
+</code></pre></details></main></div><footer class="site"><div class="wrap">Also available as: <a href="/cpsv-us/examples/ssa-retirement.jsonld">ssa-retirement.jsonld</a> · CPSV-US is a profile of <a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/">CPSV-AP 3.2.0</a> (© European Union, CC BY 4.0). Generated from the CPSV-US source files.</div></footer></body></html>

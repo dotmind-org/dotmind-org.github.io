@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-904",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-904",
+      "title": "Historic Preservation Fund Grants-In-Aid",
+      "description": "To provide congressionally mandated grants to States, Tribes, Territories, the Freely Associated States, the District of Columbia, Certified Local Governments, and other applicants as defined by Congress, to assist in the identification, evaluation, and protection of historic properties by such means as education, survey, planning, technical assistance, preservation, documentation, and financial incentives like grants and tax credits available for historic properties. Congressionally mandated grants may be in the form of formula grants or congressionally directed spending in the form of community-project funding.",
+      "assistanceListingNumber": "15.904",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-904-applicant-eligibility",
+        "fed:req/national-park-service/al-15-904-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3cc1cfefd3e8448e8743ab7f4c49372c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.904",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-park-service/al-15-904-website",
+        "fed:channel/national-park-service/al-15-904-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-904-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-904-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "FORMULA grants: States, Territories and Tribes as defined in the 54 USC 300101 et seq (commonly known as the National Historic Preservation Act), operate programs administered by a State Historic Preservation Officer or Tribal Historic Preservation Officer appointed by the Governor, Tribal government or according to State or Tribal law, and which are otherwise in compliance with the requirements of the Act. PROJECT grants: Eligible tribal applicants include Federally recognized Indian Tribes, Alaska Native Corporations, and Native Hawaiian organizations. Other project grants follow eligibility as defined by Congress and stated in statue or committee language."
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-904-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-904-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "FORMULA grants: State, Tribal and local governments, public and private nonprofit organizations, and individuals. According to their own priorities and plans, States and Tribes select their own projects and may sub-grant to public and private parties, including local governments, nonprofit and for-profit organizations, and/or individuals to accomplish program objectives. At least ten percent of each State’s annual appropriation must be sub-granted to local governments certified as eligible to carry out preservation functions according to 36 CFR 61. PROJECT grants: State, Tribal, Local governments, public and private nonprofits, and federal agencies as defined by Congress."
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-904-website",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-904-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: FORMULA grants: Application is made by the States and Tribes, and other eligible entities in the form of planned activities scope of works, and budgets through Grants.gov. States submit additional information through an online data collection system under OMB control number 1024-0038, Expiration Date: January 21, 2021. FORMULA AND PROJECT grants: Standard 424 series is required and other approved OMB grant forms as necessary. Funding announcements for all grants under this program, along with application procedures, packages and instructions, points of contact and procedures for submitting applications are made available on www.grants.gov.",
+      "endpointURL": "http://www.nps.gov/stlpg",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-904-phone",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-904-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 354-2020.",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    }
+  ]
+}

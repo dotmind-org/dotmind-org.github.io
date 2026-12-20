@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/maritime-administration/al-20-812",
+      "type": "PublicService",
+      "identifier": "maritime-administration.al-20-812",
+      "title": "Construction Reserve Fund",
+      "description": "To promote the construction, reconstruction, reconditioning, or acquisition of merchant vessels built and documented under the laws of the United States for purposes of national defense and the development of U.S. commerce.",
+      "assistanceListingNumber": "20.812",
+      "competentAuthority": [
+        "fed:org/maritime-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/maritime-administration/al-20-812-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/46-usc-1161"
+      ],
+      "source": [
+        "https://sam.gov/fal/fccd84890e2141c7a01b2481b0c9985b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.812",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/maritime-administration",
+      "type": "PublicOrganisation",
+      "identifier": "maritime-administration",
+      "prefLabel": "MARITIME ADMINISTRATION",
+      "title": "MARITIME ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "maritime-administration"
+    },
+    {
+      "id": "fed:req/maritime-administration/al-20-812-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "maritime-administration.al-20-812-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "A Construction Reserve Fund (CRF) may be established by any citizen of the United States who owns, in whole or in part, a vessel or vessels operating in the foreign or domestic commerce of the U.S., or in the fisheries. Additionally, any citizen who is operating such vessel or vessels owned by another individual may establish a CRF."
+    },
+    {
+      "id": "fed:law/46-usc-1161",
+      "type": "LegalResource",
+      "uscCitation": "46 U.S.C. 1161",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/46/1161"
+      ]
+    }
+  ]
+}

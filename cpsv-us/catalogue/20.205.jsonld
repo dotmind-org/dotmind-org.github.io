@@ -1,0 +1,109 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-highway-administration/al-20-205",
+      "type": "PublicService",
+      "identifier": "federal-highway-administration.al-20-205",
+      "title": "Highway Planning and Construction",
+      "description": "This Assistance Listing encompasses several transportation programs: 1) Federal-aid Highway Program: The purpose of the Federal-aid Highway Program is to assist the States in providing for construction, preservation, and improvement of highways and bridges on eligible Federal-Aid routes, (including the National Highway System (NHS) - an integrated, interconnected transportation system important to interstate commerce and travel), and for other special purpose programs and projects. This program also provides for the construction and improvement of highways in the District of Columbia, Puerto Rico, American Samoa, Guam, the Commonwealth of the Northern Mariana Islands, and the U.S. Virgin Islands. 2) The Federal Lands Highway Program: The Federal Lands Transportation Program (FLTP) aids the Federal Land Management Agencies (FLMAs) for Federally owned roads and trails. It provides transportation engineering services and funding for planning, design, construction, and rehabilitation of the highways and bridges that are on or provide access to federally owned lands. The Tribal Transportation Program (TTP) provides safe and adequate transportation and public road access to and within tribal communities. The Federal Lands Highway organization also provides training, technology deployment, and engineering services to other customers. 3) The Infrastructure Investment and Jobs (IIJA) Act is a once-in-a-generation investment in our infrastructure that will help grow the economy, enhance U.S. competitiveness, create good jobs, and build our safe and resilient transportation future. IIJA provides the basis for FHWA programs and activities through September 30, 2026. It makes an investment of $350 billion in highway programs. This includes the largest dedicated bridge investment since the construction of the Interstate Highway System. New programs under the IIJA focus on key infrastructure priorities including rehabilitating bridges in critical need of repair, increasing system resilience, removing barriers to connecting communities, and improving mobility and access to economic opportunity. Many of the new programs include eligibility for local governments, Metropolitan Planning Organizations (MPOs), Tribes, and other public authorities, allowing them to compete directly for funding. IIJA also continues to focus the program on safety and performance-based investment and on accelerating project delivery through expedited environmental review and elimination of duplicate processes. 4) The Highway Infrastructure Programs in the Department of Transportation Appropriations Act, 2018, included two new competitive programs: Competitive Bridge Program and Nationally Significant Federal Lands and Tribal Projects Program. The Competitive Bridge Program was appropriated $225 million to be used for highway bridge rehabilitation or replacement projects for States that have a population density of less than 100 individuals per square mile and that demonstrate cost savings by bundling multiple highway bridge projects.",
+      "assistanceListingNumber": "20.205",
+      "competentAuthority": [
+        "fed:org/federal-highway-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/federal-highway-administration/al-20-205-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/23-usc-104",
+        "fed:law/pl-114-94",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/a9e2bda06c8e46cc8117852ef403dbc0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.205",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-highway-administration/al-20-205-website",
+        "fed:channel/federal-highway-administration/al-20-205-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-highway-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-highway-administration",
+      "prefLabel": "FEDERAL HIGHWAY ADMINISTRATION",
+      "title": "FEDERAL HIGHWAY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-highway-administration"
+    },
+    {
+      "id": "fed:req/federal-highway-administration/al-20-205-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-highway-administration.al-20-205-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "By law, the Federal-aid highway program is a federally assisted State administered program that requires each State to have a suitably equipped and organized transportation department. Therefore, most projects are administered by or through State transportation departments (State DOTs). Projects to be funded under the Federal-aid highway program are generally selected by State DOTs or MPOs, in cooperation with appropriate local officials, as specified in 23 U.S.C. and implementing regulations. Territorial highway projects are funded in the similar manner as other Federal aid highway projects, with the territorial transportation agency functioning in a manner similar to a State transportation department. Most FLTP projects are administered by the FHWA Office of Federal Lands Highway and its Divisions or by the various FLMAs."
+    },
+    {
+      "id": "fed:law/23-usc-104",
+      "type": "LegalResource",
+      "uscCitation": "23 U.S.C. 104",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/23/104"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/94"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-highway-administration/al-20-205-website",
+      "type": "Channel",
+      "identifier": "federal-highway-administration.al-20-205-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://highways.dot.gov/",
+      "ownedBy": [
+        "fed:org/federal-highway-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-highway-administration/al-20-205-phone",
+      "type": "Channel",
+      "identifier": "federal-highway-administration.al-20-205-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 366-0027.",
+      "ownedBy": [
+        "fed:org/federal-highway-administration"
+      ]
+    }
+  ]
+}

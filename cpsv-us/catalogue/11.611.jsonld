@@ -1,0 +1,118 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-standards-and-technology/al-11-611",
+      "type": "PublicService",
+      "identifier": "national-institute-of-standards-and-technology.al-11-611",
+      "title": "Manufacturing Extension Partnership",
+      "description": "Enhance competitiveness, productivity, and technological performance in United States manufacturing. Establish, maintain, and support Manufacturing Extension Centers and services, the functions of which are to improve the competitiveness of firms by accelerating the usage of appropriate manufacturing technology by smaller U.S. based manufacturing firms, and partner with the States in developing such technical assistance programs and services for their manufacturing base.",
+      "assistanceListingNumber": "11.611",
+      "competentAuthority": [
+        "fed:org/national-institute-of-standards-and-technology"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-standards-and-technology/al-11-611-applicant-eligibility",
+        "fed:req/national-institute-of-standards-and-technology/al-11-611-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-278k",
+        "fed:law/15-usc-278k-1",
+        "fed:law/15-usc-278l"
+      ],
+      "source": [
+        "https://sam.gov/fal/7f35e497c11544ad8900a967a1284d89/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.611",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-standards-and-technology/al-11-611-website",
+        "fed:channel/national-institute-of-standards-and-technology/al-11-611-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-standards-and-technology",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-standards-and-technology",
+      "prefLabel": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY",
+      "title": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-standards-and-technology"
+    },
+    {
+      "id": "fed:req/national-institute-of-standards-and-technology/al-11-611-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-standards-and-technology.al-11-611-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For MEP Center projects under 15 U.S.C. § 278k, eligible applicants shall be U.S.­-based nonprofit institutions or organizations or a consortium thereof; institutions of higher education; or a State, U.S. territory, local or tribal government. Applicants generally must contribute at least 50 percent of the proposed service's capital, annual operating and maintenance costs. For competitive awards under 15 U.S.C. § 278k-1, eligible applicants are existing MEP Centers. For extension service planning and pilot services agreements under 15 U.S.C. § 278l, eligible applicants shall be State governments or State- affiliated nonprofit organizations. For multi­state regional planning and pilot services agreements, eligible applicants shall be State and local governments, representing either themselves or a consortium of States, or appropriate private or public nonprofit organizations, operating on behalf of a consortium of States or as a representative of States."
+    },
+    {
+      "id": "fed:req/national-institute-of-standards-and-technology/al-11-611-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-standards-and-technology.al-11-611-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiary shall be U.S.-based manufacturing firms, especially smaller companies."
+    },
+    {
+      "id": "fed:law/15-usc-278k",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 278k",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/278k"
+      ]
+    },
+    {
+      "id": "fed:law/15-usc-278k-1",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 278k-1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/278k-1"
+      ]
+    },
+    {
+      "id": "fed:law/15-usc-278l",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 278l",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/278l"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-standards-and-technology/al-11-611-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-standards-and-technology.al-11-611-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.mep.nist.gov",
+      "ownedBy": [
+        "fed:org/national-institute-of-standards-and-technology"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-standards-and-technology/al-11-611-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-standards-and-technology.al-11-611-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-975-5200.",
+      "ownedBy": [
+        "fed:org/national-institute-of-standards-and-technology"
+      ]
+    }
+  ]
+}

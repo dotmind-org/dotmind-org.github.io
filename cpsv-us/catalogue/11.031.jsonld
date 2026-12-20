@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-telecommunications-and-information-administration/al-11-031",
+      "type": "PublicService",
+      "identifier": "national-telecommunications-and-information-administration.al-11-031",
+      "title": "Broadband Infrastructure Program",
+      "description": "The Broadband Infrastructure Program provides federal grants for the deployment of broadband infrastructure.",
+      "assistanceListingNumber": "11.031",
+      "competentAuthority": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-telecommunications-and-information-administration/al-11-031-applicant-eligibility",
+        "fed:req/national-telecommunications-and-information-administration/al-11-031-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ce7da4f854464a94ac6200793793f7e8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.031",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-telecommunications-and-information-administration/al-11-031-website",
+        "fed:channel/national-telecommunications-and-information-administration/al-11-031-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-telecommunications-and-information-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-telecommunications-and-information-administration",
+      "prefLabel": "National Telecommunications and Information Administration",
+      "title": "National Telecommunications and Information Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-telecommunications-and-information-administration"
+    },
+    {
+      "id": "fed:req/national-telecommunications-and-information-administration/al-11-031-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-telecommunications-and-information-administration.al-11-031-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An applicant must be a \"covered partnership,\" which means partnership between— (A) a State or U.S. Territory, or one or more political subdivisions of a State or U.S. Territory; and (B) a provider of fixed broadband service. The partnership does not need to be documented in a formal legal agreement at the time of application submission but can be expressed in the application as a general intent to cooperate in implementing the covered broadband project proposed for an award."
+    },
+    {
+      "id": "fed:req/national-telecommunications-and-information-administration/al-11-031-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-telecommunications-and-information-administration.al-11-031-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public and businesses will benefit from this assistance which supports broadband infrastructure deployment to areas lacking adequate broadband service, especially rural areas."
+    },
+    {
+      "id": "fed:channel/national-telecommunications-and-information-administration/al-11-031-website",
+      "type": "Channel",
+      "identifier": "national-telecommunications-and-information-administration.al-11-031-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ntia.gov",
+      "ownedBy": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-telecommunications-and-information-administration/al-11-031-phone",
+      "type": "Channel",
+      "identifier": "national-telecommunications-and-information-administration.al-11-031-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024822048.",
+      "ownedBy": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ]
+    }
+  ]
+}

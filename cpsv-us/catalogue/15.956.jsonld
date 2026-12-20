@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-956",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-956",
+      "title": "Cooperative Management of Ebey's Landing National Historical Reserve.",
+      "description": "The objectives of this program focus on the cooperative management, administration, and protection of Ebey's Landing National Historical Reserve. They include overseeing land and facilities, administering conservation programs, and ensuring compliance with preservation measures. The work also involves coordinating with local governments, entering into partnerships and contracts, and securing funding to support the reserve’s long-term stewardship and public engagement.",
+      "assistanceListingNumber": "15.956",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-956-applicant-eligibility",
+        "fed:req/national-park-service/al-15-956-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a6be9b34e78b4310800e31fb2b7f9607/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.956",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-park-service/al-15-956-website",
+        "fed:channel/national-park-service/al-15-956-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-956-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-956-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The authorizing legislation for Ebey’s Landing National Historical Reserve states that the Secretary of Interior is authorized to transfer management and administration of the Reserve to an appropriate unit of local government. A joint administrative board called the Ebey’s Landing National Historical Reserve Trust Board (Trust Board), was created in accordance with the provision of RCW 39.34.030. The Trust Board consists of nine members: Three representatives of Island County, residing in the Reserve, three representatives from the Town of Coupeville, one [Washington] State Park representative, and one National Park Service representative. The Trust Board complies with the Open Public Meeting Act Chapter 42.30 RCW."
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-956-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-956-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Other Public Institution/organization"
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-956-website",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-956-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Projects will be documented in agreements to be issued under the terms and conditions of a master cooperative agreement. Each project will include the appropriate documentation for a financial assistance award in accordance with National Park Service and DOI policy and regulation.",
+      "endpointURL": "https://www.nps.gov/ebla",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-956-phone",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-956-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 360-678-5787.",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    }
+  ]
+}

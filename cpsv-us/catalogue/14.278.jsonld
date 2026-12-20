@@ -1,0 +1,106 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-community-planning-and-development/al-14-278",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-278",
+      "title": "Veterans Housing Rehabilitation and Modification Program",
+      "description": "The purpose of the Veterans Housing Rehabilitation and Modification Program is to award grants to nonprofit veterans service organizations to rehabilitate and modify the primary residence of disabled and low-income veterans. Funds may be used to support eligible activities that serve the following objectives: 1) Modify and rehabilitate the primary residence of disabled and low-income veterans; 2) Rehabilitate such residence that is in a state of interior or exterior disrepair; and 3) Install energy efficient features or equipment.",
+      "assistanceListingNumber": "14.278",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-community-planning-and-development/al-14-278-applicant-eligibility",
+        "fed:req/assistant-secretary-for-community-planning-and-development/al-14-278-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/38-usc-2101",
+        "fed:law/pl-113-291"
+      ],
+      "source": [
+        "https://sam.gov/fal/1f3c4de9ccd9420088fe2796d14e5a91/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.278",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-278-website",
+        "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-278-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-community-planning-and-development",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-community-planning-and-development",
+      "prefLabel": "ASSISTANT SECRETARY FOR COMMUNITY PLANNING AND DEVELOPMENT",
+      "title": "ASSISTANT SECRETARY FOR COMMUNITY PLANNING AND DEVELOPMENT",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-community-planning-and-development/al-14-278-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-278-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Nonprofits organizations that provide nationwide or statewide programs that primarily serve veterans or low-income individuals. Applicants that are nonprofits organizations as described in section 501(c) (3) or 501 (a) (19) of the Internal Revenue Code of 1986 and exempt from tax under section 501 (a) of such Code."
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-community-planning-and-development/al-14-278-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-278-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible recipients for use of the Veterans Housing Rehabilitation and Modification Program include disabled and low-income veterans."
+    },
+    {
+      "id": "fed:law/38-usc-2101",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 2101",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/2101"
+      ]
+    },
+    {
+      "id": "fed:law/pl-113-291",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 113-291",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/113/public/291"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-278-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-278-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hud.gov/ruralgateway",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-278-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-278-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024026324.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ]
+    }
+  ]
+}

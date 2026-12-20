@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/institute-of-museum-and-library-services/al-45-310",
+      "type": "PublicService",
+      "identifier": "institute-of-museum-and-library-services.al-45-310",
+      "title": "Grants to States",
+      "description": "The Grants to States program supports efforts across the nation to provide access to information and educational resources in a variety of formats, in all types of libraries, for individuals of all ages. Supported initiatives and services address individuals’ needs for education, lifelong learning, workforce development, economic and business development, health information, critical thinking skills, and digital, financial, and other types of literacies.",
+      "assistanceListingNumber": "45.310",
+      "competentAuthority": [
+        "fed:org/institute-of-museum-and-library-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/institute-of-museum-and-library-services/al-45-310-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-115-410"
+      ],
+      "source": [
+        "https://sam.gov/fal/805033d131aa47738ee69564407489ca/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=45.310",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/institute-of-museum-and-library-services/al-45-310-website",
+        "fed:channel/institute-of-museum-and-library-services/al-45-310-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/institute-of-museum-and-library-services",
+      "type": "PublicOrganisation",
+      "identifier": "institute-of-museum-and-library-services",
+      "prefLabel": "THE INSTITUTE OF MUSEUM AND LIBRARY SERVICES",
+      "title": "THE INSTITUTE OF MUSEUM AND LIBRARY SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "institute-of-museum-and-library-services"
+    },
+    {
+      "id": "fed:req/institute-of-museum-and-library-services/al-45-310-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "institute-of-museum-and-library-services.al-45-310-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The 59 established State Library Administrative Agencies may apply for Grants to States funds. A State Library Administrative Agency is the official agency of a State charged by law with the extension and development of public library services throughout the State."
+    },
+    {
+      "id": "fed:law/pl-115-410",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-410",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/410"
+      ]
+    },
+    {
+      "id": "fed:channel/institute-of-museum-and-library-services/al-45-310-website",
+      "type": "Channel",
+      "identifier": "institute-of-museum-and-library-services.al-45-310-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.imls.gov/find-funding/funding-opportunities/grants-to-states-overview",
+      "ownedBy": [
+        "fed:org/institute-of-museum-and-library-services"
+      ]
+    },
+    {
+      "id": "fed:channel/institute-of-museum-and-library-services/al-45-310-phone",
+      "type": "Channel",
+      "identifier": "institute-of-museum-and-library-services.al-45-310-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-653-4634.",
+      "ownedBy": [
+        "fed:org/institute-of-museum-and-library-services"
+      ]
+    }
+  ]
+}

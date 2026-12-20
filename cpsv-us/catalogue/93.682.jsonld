@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-682",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-682",
+      "title": "Native Public Health Resilience Planning",
+      "description": "This program will fund awards under Native Public Health Resilience to allow Tribes, Tribal organizations, and Urban Indian Organizations to enhance their capacity in implementing core Public Health functions, services, and activities, and to further develop and improve their Public Health Management capabilities. This program will assist recipients in establishing goals and performance measures, assessing their current management capacity, and determining if developing a Public Health program is practicable; NPHR will fund recipients’ efforts in implementing such plans.",
+      "assistanceListingNumber": "93.682",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/indian-health-service/al-93-682-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-2"
+      ],
+      "source": [
+        "https://sam.gov/fal/064384bdcadb42e1a46a8bbe5e1baafc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.682",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/indian-health-service/al-93-682-website",
+        "fed:channel/indian-health-service/al-93-682-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-682-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-682-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally-recognized Indian Tribes will benefit from the Tribal Epidemiology Centers. Federally-recognized Indian Tribe means any Indian Tribe, band, nation, or other organized group or community, including any Alaska Native village or group or regional or village corporation as defined in or established pursuant to the Alaska Native Claims Settlement Act (85 Stat. 688) [43 U.S.C. § 1601, et seq.], which is recognized as eligible for the special programs and services provided by the United States to Indians because of their status as Indians. 25 U.S.C. §1603 (d). Tribal organization means the elected governing body of any Indian Tribe or any legally established organization of Indians which is controlled by one or more such bodies or by a board of directors elected or selected by one or more such bodies or elected by the Indian population to be served by such organization and which includes the maximum participation of Indians in all phases of its activities. 25 U.S.C. §1603(e). Urban Indian organization means a non-profit corporate body situated in an urban center governed by an urban Indian controlled board of directors, and providing for the maximum participation of all interested Indian groups and individuals, which body is capable of legally cooperating with other public and private entities for the purpose of performing the activities. 25 U.S.C. §1603(h)."
+    },
+    {
+      "id": "fed:law/pl-117-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/2"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-682-website",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-682-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ihs.gov/dgm",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-682-phone",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-682-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3014435204.",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-090",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-090",
+      "title": "Guardianship Assistance",
+      "description": "The Guardianship Assistance Program (GAP) supports states, Indian tribes, tribal organizations and tribal consortia (tribes) who opt to provide guardianship assistance payments to relatives who have assumed legal guardianship of eligible children that they previously cared for as foster parents. The goal is to prevent inappropriately long stays in foster care and to promote the healthy development of children through increased safety, permanency, and well-being. A list of Title IV-E agencies approved for GAP is available at https://acf.gov/cb/grant-funding/title-iv-e-guardianship-assistance.",
+      "assistanceListingNumber": "93.090",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-090-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-090-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/9d4c3ca08b2a4aee94324f5af6c3337b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.090",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-090-website",
+        "fed:channel/administration-for-children-and-families/al-93-090-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-090-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-090-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Funds are available to states (including the District of Columbia, Puerto Rico, the U.S. Virgin Islands, Guam and American Samoa) and to tribes with approved title IV-E plans."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-090-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-090-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries are children who meet the following requirements: (1) the child has been eligible for Title IV-E foster care maintenance payments while residing for at least six consecutive months in the home of the prospective relative guardian; (2) the state or tribe has determined that the permanency options of being returned home or adoption are not appropriate for the child; (3) the child demonstrates a strong attachment to the prospective relative guardian and the prospective guardian is committed to caring permanently for the child; and (4) for children who have attained the age of 14, the child has been consulted regarding the kinship guardianship arrangement. Beneficiaries may also be siblings of eligible children placed in the same kinship guardianship arrangement. FFP is available to states and tribes for payments made to a relative guardian in accordance with a kinship guardianship agreement that is in writing, negotiated, and binding. The program was amended (through Public Law 113-183) effective September 29, 2014 to allow continuation of Title IV-E kinship guardianship assistance payments if the relative guardian dies or is incapacitated and a successor legal guardian is named in the agreement (or in any amendments to the agreement.)"
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-090-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-090-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acf.hhs.gov/cb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-090-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-090-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 205-8086.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

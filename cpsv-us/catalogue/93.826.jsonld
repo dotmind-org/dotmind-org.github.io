@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/immed-office-of-the-secretary-of-health-and-human-services/al-93-826",
+      "type": "PublicService",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-826",
+      "title": "Closing the Gap Between Standards Development and Implementation",
+      "description": "To establish a mechanism for ongoing long-term collaborative engagement with Health Level 7 International (HL7) in order to support advancements in the technical standards necessary to achieve interoperability among health IT systems, and to reach the milestones identified in the Nationwide Interoperability Roadmap.",
+      "assistanceListingNumber": "93.826",
+      "competentAuthority": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-826-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/feac2fceec3040f688ae1461f283bc67/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.826",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-826-website",
+        "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-826-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/immed-office-of-the-secretary-of-health-and-human-services",
+      "type": "PublicOrganisation",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services",
+      "prefLabel": "IMMED OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+      "title": "IMMED OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-826-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-826-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Sole source award to Health Level 7 International"
+    },
+    {
+      "id": "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-826-website",
+      "type": "Channel",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-826-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.healthit.gov",
+      "ownedBy": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ]
+    },
+    {
+      "id": "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-826-phone",
+      "type": "Channel",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-826-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-691-2132.",
+      "ownedBy": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ]
+    }
+  ]
+}

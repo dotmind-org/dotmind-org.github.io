@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-667",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-667",
+      "title": "Social Services Block Grant",
+      "description": "The objective is to enable each state and territory to furnish social services best suited to the needs of the individuals residing in the state or territory. Federal funds may be used by recipients to provide services directed toward one of the following five goals specified in the law: (1) To prevent, reduce, or eliminate dependency; (2) To achieve or maintain self-sufficiency; (3) To prevent neglect, abuse, or exploitation of children and adults; (4) To prevent or reduce inappropriate institutional care; and (5) To secure admission or referral for institutional care when other forms of care are not appropriate.",
+      "assistanceListingNumber": "93.667",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-667-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-667-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1397-et-seq",
+        "fed:law/48-usc-1469-a"
+      ],
+      "source": [
+        "https://sam.gov/fal/e5ef4b9f268946c5a8f2f49d98bc8b56/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.667",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-667-website",
+        "fed:channel/administration-for-children-and-families/al-93-667-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-667-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-667-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The 50 states, the District of Columbia, Commonwealth of Puerto Rico, American Samoa, the Commonwealth of the Northern Mariana Islands, Guam, the U.S. Virgin Islands, and the Massachusetts Commission for the Blind are eligible entities for SSBG, and the insular areas for SSBG-Consolidated Block Grant."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-667-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-667-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Under Title XX of the Social Security Act, each eligible jurisdiction determines the services that will be provided and the individuals that will be eligible to receive services. Typically, children and adults, including seniors, as well as individuals with disabilities of any age, with incomes below the Federal Poverty Level (FPL) are beneficiaries of services or activities funded by SSBG or SSBG-CBG. However, states and territories set income thresholds for individuals served by the programs in their states with one caveat. States and territories transferring funds from the Temporary Assistance to Needy Families (TANF) program may not serve individuals above 200% of the FPL. Citizens of Compacts of Free Association (COFA) countries (the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau) residing in the United States are included in the definition of qualified non-citizens* and are eligible as of March 9, 2024, for SSBG. *The statutory term is “qualified alien.” The meaning of qualified alien and qualified non-citizen is intended to be synonymous."
+    },
+    {
+      "id": "fed:law/42-usc-1397-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1397 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1397"
+      ]
+    },
+    {
+      "id": "fed:law/48-usc-1469-a",
+      "type": "LegalResource",
+      "uscCitation": "48 U.S.C. 1469 a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/48/1469"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-667-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-667-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.gov/ocs/programs/ssbg",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-667-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-667-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 401-5020.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

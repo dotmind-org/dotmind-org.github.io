@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-144",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-144",
+      "title": "Migrant Education Coordination Program",
+      "description": "To provide financial incentives to State Educational Agencies (SEAs) to participate in consortia that provide high-quality project designs and services to improve the interstate or intrastate coordination of migrant education programs by addressing key needs of migratory children who have their education interrupted.",
+      "assistanceListingNumber": "84.144",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-144-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-144-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/20-usc-6398"
+      ],
+      "source": [
+        "https://sam.gov/fal/01115baeec534f0cb96a3d52ca5557c2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.144",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-144-website",
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-144-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-144-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-144-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "SEAs receiving MEP State Formula grants, in a consortium with another State or other appropriate entities."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-144-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-144-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Migratory children of migratory agricultural workers or migratory fishers, or individuals under 21 years old who are migratory agricultural workers or migratory fishers, or spouses of such workers or fishers whose education is interrupted benefit."
+    },
+    {
+      "id": "fed:law/20-usc-6398",
+      "type": "LegalResource",
+      "uscCitation": "20 U.S.C. 6398",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/20/6398"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-144-website",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-144-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applications must be prepared and submitted in accordance with the regulations, instructions, and forms included in the grant application package. The applications are reviewed and evaluated by a panel of peer reviewers. Awards are made on a competitive basis.",
+      "endpointURL": "http://www.ed.gov/about/offices/list/oese/ome/index.html",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-144-phone",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-144-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202)219-1699.",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    }
+  ]
+}

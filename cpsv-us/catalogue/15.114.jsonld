@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-114",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-114",
+      "title": "Indian Education Higher Education Grant",
+      "description": "To provide financial aid to eligible Indian students to enable them to attend accredited institutions of higher education.",
+      "assistanceListingNumber": "15.114",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-114-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-114-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/9aff23c019ea436b998f1b443af59859/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.114",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-114-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-114-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-114-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-114-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and tribal organizations authorized by Indian Tribal Governments may apply to administer the program. Individuals who are members of Federally Recognized Indian Tribes may submit applications for benefits directly to the Bureau of Indian Affairs if the Bureau agency serving their reservation provides direct services for this program. Individuals must be enrolled in an accredited college and have financial need as determined by the institution's financial aid office."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-114-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-114-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Members of a Federally Recognized Indian Tribe who are enrolled or accepted for enrollment in an accredited college and have financial need as determined by the institution's financial aid office."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-114-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-114-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Initial applications by Indian tribes and tribal organizations to administer the program must contain the information specified in 25 CFR Part 900, Subpart C, \"Contract Proposal Contents.\" Individual students must be accepted by a college or university and should complete application forms in accordance with instructions available upon request from the BIE Education Line Office, or tribal contractor administering the program. Completed forms are submitted to the student's higher education program office at the appropriate office.",
+      "endpointURL": "https://www.bie.edu/",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-114-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-114-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202)208-7658.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

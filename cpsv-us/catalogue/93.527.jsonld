@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-527",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-527",
+      "title": "Grants for New and Expanded Services under the Health Center Program",
+      "description": "To expand access to comprehensive, high-quality primary health care at new or existing health center sites. This includes evidence-based models for health care and services related to emerging public health issues.",
+      "assistanceListingNumber": "93.527",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-527-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-527-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-254b"
+      ],
+      "source": [
+        "https://sam.gov/fal/5c7afcfe08304be891291a9dd8716d35/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.527",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-527-website",
+        "fed:channel/health-resources-and-services-administration/al-93-527-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-527-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-527-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Refer to the applicable NOFO for more information."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-527-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-527-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiary eligibility is the same as applicant eligibility. Medically underserved communities and populations."
+    },
+    {
+      "id": "fed:law/42-usc-254b",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 254b",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/254b"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-527-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-527-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hrsa.gov",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-527-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-527-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3015944300.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

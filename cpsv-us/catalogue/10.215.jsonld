@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-215",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-215",
+      "title": "Sustainable Agriculture Research and Education",
+      "description": "The purpose of the SARE program, under assistance listing 10.215, is to encourage research and extension projects designed to increase knowledge concerning agricultural production systems that: (1) maintain and enhance the quality and productivity of the soil; (2) conserve soil, water, energy, natural resources, and fish and wildlife habitat; (3) maintain and enhance the quality of surface and ground water; (4) protect the health and safety of persons involved in the food and farm system; (5) promote the well-being of animals; and (6) increase employment opportunities in agriculture. For purposes of this program, sustainable agriculture is defined by section 1404 of the National Agricultural Research, Extension/outreach and Teaching Policy Act of 1977 (7 USC 3103(19)) as an integrated system of plant and animal production practices having a site-specific application that over the long-term will satisfy human food and fiber needs; enhance environmental quality and the natural resource base upon which the agriculture economy depends; make the most efficient use of nonrenewable and on-farm resources and integrate, where appropriate, natural biological cycles and controls; sustain the economic viability of farm and ranch operations; and enhance the quality of life for farmers and ranchers and society as a whole.",
+      "assistanceListingNumber": "10.215",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-215-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-5811-5814",
+        "fed:law/7-usc-5831-5832"
+      ],
+      "source": [
+        "https://sam.gov/fal/1c0c556436f945299810f31a1cfedad7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.215",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-215-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-215-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-215-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-215-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Land-grant colleges or universities, other universities, State agricultural experiment stations, State cooperative extension services, nonprofit organizations, and individuals with demonstrable expertise, or Federal or State governmental entities."
+    },
+    {
+      "id": "fed:law/7-usc-5811-5814",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 5811 - 5814",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/5811"
+      ]
+    },
+    {
+      "id": "fed:law/7-usc-5831-5832",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 5831 - 5832",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/5831"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-215-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-215-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://nifa.usda.gov/program/sustainable-agriculture-program",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-215-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-215-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 816-283-6925.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

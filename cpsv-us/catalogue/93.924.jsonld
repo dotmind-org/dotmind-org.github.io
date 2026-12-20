@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-924",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-924",
+      "title": "Ryan White HIV/AIDS Program Dental Reimbursement and Community Based Dental Partnership Grants",
+      "description": "Dental Reimbursement Program (DRP): The purposes are to: • Improve access to oral health care services for low-income people with HIV. • Support related education and training for the delivery of dental care to people with HIV. This program will reimburse certain costs incurred by eligible entities that have provided uncompensated or partially uncompensated oral health care to people with HIV Community Based Dental Partnership Program (CBDPP): The purpose of this program is to improve access to oral health care services for low-income people with HIV in underserved geographic areas while simultaneously providing education and clinical training for dental students, dental hygiene students, dental residents, or other dental providers in community-based settings.",
+      "assistanceListingNumber": "93.924",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-924-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-924-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ecf02b9ecf1b4e3d991800a4061a4b74/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.924",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-924-website",
+        "fed:channel/health-resources-and-services-administration/al-93-924-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-924-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-924-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants are limited to accredited dental schools and other accredited dental education programs such as dental hygiene programs or those sponsored by a school of dentistry, a hospital, or a public or private institution that offers postdoctoral training in the specialties of dentistry, advanced education in general dentistry, or a dental general practice residency."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-924-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-924-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Specialized group (e.g. health professionals, students, veterans), Private nonprofit institution/organization, Public nonprofit institution/organization Low income, uninsured, and underserved people with HIV."
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-924-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-924-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ryanwhite.hrsa.gov",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-924-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-924-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 443-2075.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

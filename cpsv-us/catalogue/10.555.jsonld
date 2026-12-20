@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-555",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-555",
+      "title": "National School Lunch Program",
+      "description": "To assist States, through cash grants and food donations, in providing a nutritious nonprofit lunch service for school children and to encourage the domestic consumption of nutritious agricultural commodities.",
+      "assistanceListingNumber": "10.555",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-555-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-555-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1751-1758"
+      ],
+      "source": [
+        "https://sam.gov/fal/083a62f6f86f4c8193ef15260a2deafd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.555",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-555-website",
+        "fed:channel/food-and-nutrition-service/al-10-555-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-555-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-555-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, including the District of Columbia and U.S. Territories, as applicable, may apply to administer the National School Lunch Program and work in collaboration with public and nonprofit private schools and residential child care institutions, to provide nutritious lunches for children. All participating schools and institutions must agree to operate a nonprofit food service that is available to all children regardless of race, sex (including gender identity and sexual orientation), color, national origin, age, or disability."
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-555-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-555-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All children enrolled in schools where this program is operating may receive a lunch daily. Eligibility for free, reduced-price, or paid lunches is determined based on the household income and size. Lunch is available free to children who are determined by the local education agency to have household income levels at or below 130 percent, and at a reduced price rate to children from households with incomes higher than 130 but at or below 185 percent of the Federal poverty line. Lunch is available at the paid rate to children who are not eligible for free and reduced-price meals. The Secretary prescribes the income eligibility guidelines for free and reduced-price meals by July 1. These guidelines are revised annually according to the Federal Income Poverty Guidelines. Children from households certified to receive benefits through the Supplemental Nutrition Assistance Program (SNAP), Food Distribution Program on Indian Reservations, or Temporary Assistance for Needy Families, and children in Head Start programs are automatically eligible for free meals. Homeless children, children in certain runaway and homeless youth grant programs, migrant children, and foster children are automatically eligible for free meals. All reimbursable meals served at the free, reduced-price, and paid categories get cash assistance."
+    },
+    {
+      "id": "fed:law/42-usc-1751-1758",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1751, 1758",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1751"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-555-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-555-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: All states and territories that participate in NSLP do so via a federal state agreement.",
+      "endpointURL": "http://www.fns.usda.gov",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-555-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-555-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-305-2054.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

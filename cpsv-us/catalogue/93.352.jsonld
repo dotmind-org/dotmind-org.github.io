@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-352",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-352",
+      "title": "Construction Support",
+      "description": "To renovate existing research facilities and build new research facilities to meet basic and clinical space requirements, laboratory safety, biohazard containment, and animal care standards in order to support the facility demands of NIH research programs.",
+      "assistanceListingNumber": "93.352",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-352-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-283k"
+      ],
+      "source": [
+        "https://sam.gov/fal/afc8addd51004a75b7bb62c803b426c1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.352",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-352-website",
+        "fed:channel/national-institutes-of-health/al-93-352-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-352-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-352-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public/state controlled Nonprofit Institutions/Organizations; Private Institutions of Higher Education; Nonprofit other than Institutions of Higher Education; Nonprofits with 501(c)(3) IRS status (Other than Institutions of Higher Education); and Nonprofits without 501(c)(3) IRS Status (Other than Institutions of Higher Education). Foreign organizations are not eligible"
+    },
+    {
+      "id": "fed:law/42-usc-283k",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 283K",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/283K"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-352-website",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-352-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://orip.nih.gov/construction-and-instruments",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-352-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-352-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 435-0744.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-special-education-and-rehabilitative-services/al-84-246",
+      "type": "PublicService",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-246",
+      "title": "Rehabilitation Short-Term Training",
+      "description": "To support special seminars, institutes, workshops, and other short-term courses in technical matters relating to the vocational, medical, social, and psychological rehabilitation programs, independent living services programs, and client assistance programs.",
+      "assistanceListingNumber": "84.246",
+      "competentAuthority": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-special-education-and-rehabilitative-services/al-84-246-applicant-eligibility",
+        "fed:req/office-of-special-education-and-rehabilitative-services/al-84-246-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ff215294643644a3b6afaee9c41e27e1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.246",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-246-website",
+        "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-246-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-special-education-and-rehabilitative-services",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-special-education-and-rehabilitative-services",
+      "prefLabel": "Office of Special Education and Rehabilitative Services",
+      "title": "Office of Special Education and Rehabilitative Services",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-special-education-and-rehabilitative-services/al-84-246-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-246-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States and public or nonprofit agencies and organizations, including Indian tribes and institutions of higher education may apply."
+    },
+    {
+      "id": "fed:req/office-of-special-education-and-rehabilitative-services/al-84-246-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-246-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals preparing for or employed in positions relating to the rehabilitation of individuals with disabilities will benefit."
+    },
+    {
+      "id": "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-246-website",
+      "type": "Channel",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-246-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The Secretary gives the designated State agency an opportunity to review and comment on applications submitted from within the State that it serves. The procedures to be followed by the applicant and the State are in 34 CFR 75.155 through 75.159. The Education Department General Administrative Regulations at 34 CFR Part 75 applies to this program. New applications are made electronically.",
+      "endpointURL": "https://rsa.ed.gov/about/programs/rehabilitation-training-short-term",
+      "ownedBy": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-246-phone",
+      "type": "Channel",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-246-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 219-2181.",
+      "ownedBy": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agency-for-international-development/al-98-009",
+      "type": "PublicService",
+      "identifier": "agency-for-international-development.al-98-009",
+      "title": "John Ogonowski Farmer-to-Farmer Program",
+      "description": "Improve global food production and marketing by transferring technical skills of the U.S. agricultural community to farmers in participating countries. The purpose of the program is to assist farmers in increasing food production and distribution, by improving the effectiveness of farming and marketing operations.\"",
+      "assistanceListingNumber": "98.009",
+      "competentAuthority": [
+        "fed:org/agency-for-international-development"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/agency-for-international-development/al-98-009-applicant-eligibility",
+        "fed:req/agency-for-international-development/al-98-009-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/77647909909d4a498a7f464d4280fd20/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=98.009",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/agency-for-international-development/al-98-009-website",
+        "fed:channel/agency-for-international-development/al-98-009-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/agency-for-international-development",
+      "type": "PublicOrganisation",
+      "identifier": "agency-for-international-development",
+      "prefLabel": "Agency for International Development",
+      "title": "Agency for International Development",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agency-for-international-development"
+    },
+    {
+      "id": "fed:req/agency-for-international-development/al-98-009-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agency-for-international-development.al-98-009-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The following types of organizations are eligible to apply for grants: agricultural producers, agriculturalists, colleges and universities (including historically black colleges and universities, land grant colleges or universities, and foundations maintained by colleges or universities), private agribusinesses, private organizations (including grassroots organizations with an established and demonstrated capacity to carry out such a bilateral exchange program), private corporations, and nonprofit farm organizations. Applicants must also be registered with USAID (if a U.S. PVO); and waive profits and/or fees under the USAID grant (if a for-profit business)."
+    },
+    {
+      "id": "fed:req/agency-for-international-development/al-98-009-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agency-for-international-development.al-98-009-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Farms, cooperatives, farmers associations, agricultural and food processing and marketing enterprises, rural finance institutions and in some cases public entities seeking assistance in improving agricultural policy and public services to the agricultural sector in developing countries, middle-income countries, emerging markets, sub-Saharan African countries, and Caribbean Basin countries."
+    },
+    {
+      "id": "fed:channel/agency-for-international-development/al-98-009-website",
+      "type": "Channel",
+      "identifier": "agency-for-international-development.al-98-009-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: As may be specified in a published Request for Applications. This would normally include, but would not necessarily be limited to Forms SF-424 and 424A, as well as the applicant organization's name, address, contact person and information; project objectives; funding and budget; proposed partners; executive summary, organizational overview, program description, program management and structure; monitoring and impact assessment; cost proposal with budget narrative; planning matrix; staffing plans with resumes of key personnel; letters from proposed partners evidencing knowledge of the program and agreement to participate; evidence of concurrence from USAID missions in countries of proposed implementation; and a summary of USAID-financed activities conducted over the three years preceding the application.",
+      "endpointURL": "http://www.usaid.gov/our_work/agriculture/farmer_to_farmer.htm",
+      "ownedBy": [
+        "fed:org/agency-for-international-development"
+      ]
+    },
+    {
+      "id": "fed:channel/agency-for-international-development/al-98-009-phone",
+      "type": "Channel",
+      "identifier": "agency-for-international-development.al-98-009-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-567-4688.",
+      "ownedBy": [
+        "fed:org/agency-for-international-development"
+      ]
+    }
+  ]
+}

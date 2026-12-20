@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-defense/al-12-556",
+      "type": "PublicService",
+      "identifier": "dept-of-defense.al-12-556",
+      "title": "Competitive Grants: Promoting K-12 Student Achievement at Military-Connected Schools",
+      "description": "The DoDEA Educational Partnership Grant Program provide resources for local education agencies [LEAs] to meet the academic, social and emotional needs of the highly mobile military-connected students in their community. The Grant Program specifically provides resources to military-connected LEAs to develop and implement projects that are designed to: • Engage students where disciplines converge, including programs that meaningfully integrate science, technology, mathematics, and engineering (STEM) subjects as well as other disciplines such as Career and Technical Education (CTE), arts & humanities. • Designing innovative remote learning experiences to teach literacy, mathematics, computer science, and/or other CTE courses. • Develop partnerships or consortia approaches to implement education and outreach programs with a holistic approach to understanding real-world applications. • Fill gaps in schools that lack necessary infrastructure through innovative programming and/or novel interventions to address student achievement gaps in any curricular subject. OR progress World Languages for military-connected student through one on the following: 1) Establish and implement programs that showcase a meaningful integration of world language(s) across subject areas. Projects under this scope would include world language immersion or partial world language immersion of any of the languages included on the DoD SLL (Appendix D) and/or ASL. 2) Establish and implement an exploratory pilot program that seeks to create new world language experiences for students. For example, this type of project may link native speakers of languages other than English within the LEA with the target schools in order to promote two-way language learning. The language used for this scope must be included on the DoD SLL (Appendix D) and/or ASL. 3) Improve or expand content-based instruction in the target school’s current world language program of one or more of the languages included on the DoD SLL (Appendix D) and/or ASL. 4) Effectively use technology, such as computer-assisted instruction or distance (virtual) learning, to establish or expand course offerings of one or more world languages included on the DoD SLL (Appendix D) and/or ASL.",
+      "assistanceListingNumber": "12.556",
+      "competentAuthority": [
+        "fed:org/dept-of-defense"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/dept-of-defense/al-12-556-applicant-eligibility",
+        "fed:req/dept-of-defense/al-12-556-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2ca1eda63a47471aa847ef8259050147/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.556",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-defense/al-12-556-website",
+        "fed:channel/dept-of-defense/al-12-556-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-defense",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-defense",
+      "prefLabel": "DEPT OF DEFENSE",
+      "title": "DEPT OF DEFENSE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "defense-department"
+    },
+    {
+      "id": "fed:req/dept-of-defense/al-12-556-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-defense.al-12-556-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Awards are be made to local educational agencies (LEAs) on behalf of their eligible school(s). To qualify all participating schools must have a 10 percent or greater military dependent student enrollment. School districts apply on behalf of eligible schools."
+    },
+    {
+      "id": "fed:req/dept-of-defense/al-12-556-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-defense.al-12-556-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "K-12 students are the primary beneficiaries, although the grants may also fund teacher professional development."
+    },
+    {
+      "id": "fed:channel/dept-of-defense/al-12-556-website",
+      "type": "Channel",
+      "identifier": "dept-of-defense.al-12-556-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicants must complete Standard Forms 424,424A, and applicable certifications and representations (e.g., Lobbying) as indicated on Grants.gov. Applications are only accepted through Grants.gov submissions.",
+      "endpointURL": "http://www.dodea.edu/Partnership/grants.cfm",
+      "ownedBy": [
+        "fed:org/dept-of-defense"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-defense/al-12-556-phone",
+      "type": "Channel",
+      "identifier": "dept-of-defense.al-12-556-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 571-372-6026.",
+      "ownedBy": [
+        "fed:org/dept-of-defense"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-435",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-435",
+      "title": "State Mediation Grants",
+      "description": "To assist States in establishing and administering mediation programs and services for agricultural producers, creditors of producers, (as applicable) and persons involved in an issue for which mediation services are provided by a Certified Mediation Program.",
+      "assistanceListingNumber": "10.435",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-435-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/8ab8783c088d412ab5ff9081c224ecc8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.435",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-435-website",
+        "fed:channel/farm-service-agency/al-10-435-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-435-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-435-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States (including the District of Columbia), State-Related Institutions of Higher Education, Public/State Controlled Institutions of Higher Education, State Governments, County Governments, and Non-Profit entities."
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-435-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-435-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/programs-and-services/certified-mediation-program/index",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-435-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-435-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (920) 683-4192.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

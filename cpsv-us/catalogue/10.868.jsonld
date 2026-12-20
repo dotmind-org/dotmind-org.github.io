@@ -1,0 +1,77 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-868",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-868",
+      "title": "Rural Energy for America Program",
+      "description": "(1) Provision of grants and loan guarantees to agricultural producers and rural small businesses to promote energy efficiency improvements and renewable energy systems development. The program provides grants of up to 25% of project costs and/or loan guarantees of up to 75% of project costs to purchase and install energy efficiency improvements and renewable energy systems. (2) Provision of grants to government entities or their instrumentalities, educational institutions, rural electric cooperatives, Resource Conservation and Development Councils, and public power entities to assist with the cost of performing energy audits and renewable energy development assistance for agricultural producers and rural small businesses. Recipients of energy audits must pay at least 25% of the cost of the audit.",
+      "assistanceListingNumber": "10.868",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-868-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-8107"
+      ],
+      "source": [
+        "https://sam.gov/fal/a8c41fa7c1054f729ef2718ee55c694a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.868",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-868-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-868-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-868-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible for renewable energy systems or energy efficiency improvement assistance, an applicant must be an agricultural producer or rural small business. Rural small businesses must be located in a rural area. The applicant or owner must not have an outstanding judgment, delinquent on any Federal debt or debarred from receiving Federal assistance. Under the Energy Audit and Renewable Energy Development Assistance programs eligible applicants include governmental entities and their instrumentalities, educational institutions, rural electric cooperatives, Resource Conservation and Development Councils, and public power entities."
+    },
+    {
+      "id": "fed:law/7-usc-8107",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 8107",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/8107"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-868-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-868-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 4024991198.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

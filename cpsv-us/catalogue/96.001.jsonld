@@ -1,0 +1,114 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/social-security-administration/al-96-001",
+      "type": "PublicService",
+      "identifier": "social-security-administration.al-96-001",
+      "title": "Social Security Disability Insurance",
+      "description": "Social Security pays benefits to people who can’t work because they have a medical condition(s) that’s expected to last at least one year or result in death. Certain members of the individual's family may be eligible for benefits based on the individual's work history.",
+      "assistanceListingNumber": "96.001",
+      "competentAuthority": [
+        "fed:org/social-security-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/social-security-administration/al-96-001-applicant-eligibility",
+        "fed:req/social-security-administration/al-96-001-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://www.ssa.gov/pubs/EN-05-10029.pdf",
+        "https://www.govinfo.gov/link/uscode/42/423",
+        "https://sam.gov/fal/baee9e561da51d7b5d53caab9e90766b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=96.001",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/social-security-administration/al-96-001-online",
+        "fed:channel/social-security-administration/al-96-001-phone",
+        "fed:channel/social-security-administration/al-96-001-in-person"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-423"
+      ],
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "fed:org/social-security-administration",
+      "type": "PublicOrganisation",
+      "identifier": "social-security-administration",
+      "prefLabel": "Social Security Administration",
+      "title": "Social Security Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "social-security-administration"
+    },
+    {
+      "id": "fed:req/social-security-administration/al-96-001-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "social-security-administration.al-96-001-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "A disabled worker is entitled to Social Security disability benefits if he or she has worked for a sufficient period of time under Social Security to be insured, has not attained \"full-benefit retirement age\", has filed an application, and is under a disability as defined in the Social Security law. The law defines disability as the inability to do any substantial gainful activity by reason of any medically determinable physical or mental impairment which can be expected to result in death or which has lasted or can be expected to last for a continuous period of not less than 12 months. The insured status requirements depend upon the age of the applicant and the date they became disabled. Coverage credits under the social security systems of certain foreign countries with which the U.S. has reciprocal agreements may be taken into account to meet the requirements. Certain family members of disabled workers may also be entitled to benefits. : (1) Unmarried children under age 18, or under age 19 for full-time students in elementary or secondary school; (2) unmarried adult offspring at any age if continuously disabled since before age 22; (3) wife or husband at any age if child in his or her care is receiving benefits on worker's Social Security record and is under age 16 or disabled; (4) spouse age 62 or over; and (5) divorced wives or husbands age 62 or over who were married to the worker for at least 10 years. (Benefits are also payable to auxiliaries, including certain disabled widow(er)s, disabled surviving divorced spouses, children under age 19 who are full-time students in an elementary or secondary school, and disabled children of the worker, after the worker dies. See 96.004 \"Social Security-Survivors' Insurance\".) A person at and above full-benefit retirement age (FRA) will not have Social Security benefits reduced because of earnings. In the calendar year in which a beneficiary reaches FRA, benefits are reduced $1 for every $3 of earnings above the limit allowed by law, $56,520 in 2023, but this reduction is applied only to months prior to attainment of FRA. Further, no benefit can be paid to an alien in the United States unless he or she is lawfully present in the United States. In addition, an alien cannot qualify for benefits if he or she never had a work-authorized Social Security Number (SSN) (effective for benefit applications based on SSNs issued after 2003)."
+    },
+    {
+      "id": "fed:req/social-security-administration/al-96-001-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "social-security-administration.al-96-001-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Qualified disabled workers under full retirement age (FRA). Under the definition of disability in the Social Security Law, disability benefits are provided to a person who is unable to engage in any substantial gainful activity by reason of a medically determinable physical or mental impairment that has lasted or is expected to last at least 12 months, or to result in death. Disabled widow(er)s' benefits are covered under survivors insurance. Felony-related impairments and confinement-related impairments cannot be considered in determining whether an individual is under a disability if the individual has been convicted of a felony which was committed after October 19, 1980. Eligibility cannot be based on drug addiction or alcoholism."
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-001-online",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-001-online",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Apply online at www.ssa.gov/disability.",
+      "endpointURL": "https://www.ssa.gov/disability",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-001-phone",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-001-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Call to apply by telephone appointment (about one hour). Toll-free 1-800-772-1213 (TTY 1-800-325-0778), Monday to Friday, 8 a.m. to 7 p.m.",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-001-in-person",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-001-in-person",
+      "category": [
+        "usv:channel-type/in-person"
+      ],
+      "description": "Apply at a local Social Security office, by appointment made through the toll-free number.",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    },
+    {
+      "id": "fed:law/42-usc-423",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 423",
+      "description": "Disability insurance benefit payments",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/423"
+      ]
+    }
+  ]
+}

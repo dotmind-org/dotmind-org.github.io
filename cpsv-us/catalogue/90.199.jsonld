@@ -1,0 +1,74 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/denali-commission/al-90-199",
+      "type": "PublicService",
+      "identifier": "denali-commission.al-90-199",
+      "title": "Shared Services",
+      "description": "Delivery of services of the federal government in the most cost-effective manner by reducing administrative and overhead costs.",
+      "assistanceListingNumber": "90.199",
+      "competentAuthority": [
+        "fed:org/denali-commission"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/denali-commission/al-90-199-applicant-eligibility",
+        "fed:req/denali-commission/al-90-199-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-3121",
+        "fed:law/pl-112-141"
+      ],
+      "source": [
+        "https://sam.gov/fal/4cdb7c511046fd7cebb048670cdcb04b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=90.199",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/denali-commission",
+      "type": "PublicOrganisation",
+      "identifier": "denali-commission",
+      "prefLabel": "Denali Commission",
+      "title": "Denali Commission",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "denali-commission"
+    },
+    {
+      "id": "fed:req/denali-commission/al-90-199-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "denali-commission.al-90-199-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Varies per federal agency requirements."
+    },
+    {
+      "id": "fed:req/denali-commission/al-90-199-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "denali-commission.al-90-199-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public."
+    },
+    {
+      "id": "fed:law/42-usc-3121",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 3121",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/3121"
+      ]
+    },
+    {
+      "id": "fed:law/pl-112-141",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 112-141",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/112/public/141"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-020",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-020",
+      "title": "Charles B. Rangel International Affairs Program",
+      "description": "The purpose of the program is to attract outstanding students who represent all ethnic and social backgrounds and who have an interest in pursuing a Foreign Service career in the U.S. Department of State. These programs develop a source of trained men and women, from academic fields representing the skill needs of the Department who are dedicated to representing America's interests abroad.",
+      "assistanceListingNumber": "19.020",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-020-applicant-eligibility",
+        "fed:req/state-department/al-19-020-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a59b996ef3184637a8444f2be75aaf13/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.020",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-020-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-020-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Assistance supports activities and financial obligations such as tuition costs, student travel, program administration costs and other costs as they relate to the administration of the Charles B. Rangel international Affairs Graduate Fellowship Program."
+    },
+    {
+      "id": "fed:req/state-department/al-19-020-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-020-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Unrestricted by Individual Type."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-medicare-and-medicaid-services/al-93-779",
+      "type": "PublicService",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-779",
+      "title": "Centers for Medicare and Medicaid Services (CMS) Research, Demonstrations and Evaluations",
+      "description": "The Centers for Medicare & Medicaid Services (CMS) conducts research, demonstrations, and evaluations in support of CMS' key role as a beneficiary-centered purchaser of high-quality health care at a reasonable cost. These grants are awarded are in the form of research grants and cooperative agreements; Hispanic health services grants; historically black colleges and university grants. For fiscal years 2010 and 2011, CMS research, demonstrations and evaluations will focus on expanding agency efforts to improve the efficiency of payment, delivery, access and quality of our health care programs that serve millions of beneficiaries.",
+      "assistanceListingNumber": "93.779",
+      "competentAuthority": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/centers-for-medicare-and-medicaid-services/al-93-779-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/cfc71f26aeca41de9937513883b3013f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.779",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-779-website",
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-779-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-medicare-and-medicaid-services",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-medicare-and-medicaid-services",
+      "prefLabel": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "title": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-medicare-medicaid-services"
+    },
+    {
+      "id": "fed:req/centers-for-medicare-and-medicaid-services/al-93-779-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-779-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Grants or cooperative agreements may be made to private, or public agencies or organizations, including State agencies that administer the Medicaid program. Private profit organizations may apply."
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-779-website",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-779-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.cms.hhs.gov/contracts/",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-779-phone",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-779-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (1-800) 633-4277..",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    }
+  ]
+}

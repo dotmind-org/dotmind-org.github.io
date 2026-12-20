@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-136",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-136",
+      "title": "Long-Term Surveillance and Maintenance",
+      "description": "The objectives of the Office of Legacy Management are to manage the Department’s post-closure responsibilities and ensure the future protection of human health and the environment. This Office has control and custody for legacy lands, structures, and facilities and is responsible for maintaining them at levels suitable for their long-term use. This Office also provides environmental assistance to enable communities around the Department of Energy (DOE) sites to address environmental issues.",
+      "assistanceListingNumber": "81.136",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-136-applicant-eligibility",
+        "fed:req/energy-department/al-81-136-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a556942768074a43b0c0c675acfe8a0a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.136",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-136-website",
+        "fed:channel/energy-department/al-81-136-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-136-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-136-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Government - General, State (includes District of Columbia, public institutions of higher education and hospitals), Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals, Sponsored organization, Public nonprofit institution/organization (includes institutions of higher education and hospitals), Other public institution/organization, Federally Recognized Indian Tribal Governments, U.S. Territories and possessions (includes institutions of higher education and hospitals), Profit organization, Private nonprofit institution/organization (includes institutions of higher education and hospitals)."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-136-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-136-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "None"
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-136-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-136-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: After informal communication with DOE Headquarters Office, a formal proposal by the organization interested in doing the work must be submitted through an appropriate official of the corporate entity, organization or institution. A Standard Form 424, Application for Federal Assistance, Standard Form 424A, Budget Information for Non-Construction Programs, Standard Form 424B, Assurances for Non-Construction Programs, and a written proposal should be submitted to the project office and include: a title, objectives, time frame, and a budget breakdown.",
+      "endpointURL": "https://www.energy.gov/lm/office-legacy-management",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-136-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-136-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 586-1431.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

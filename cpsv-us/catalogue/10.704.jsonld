@@ -1,0 +1,58 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-704",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-704",
+      "title": "Law Enforcement Agreements",
+      "description": "Cooperative work between the Forest Service with State and local law enforcement agencies to enhance the enforcement and/or supervision of their laws or ordinances on lands within or part of any unit of the National Forest System. To increase the protection of persons and their property when visiting the National Forest System, and to utilize the opportunity to cooperate with States and Federal agencies in carrying out their specific responsibilities related to the National Forest System.",
+      "assistanceListingNumber": "10.704",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-704-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-551a"
+      ],
+      "source": [
+        "https://sam.gov/fal/1294668419994d5e891c7c3ac47d19aa/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.704",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-704-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-704-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Cooperators include any State or political subdivision (that is, local governments). Cooperative Law Enforcement Agreements are most commonly entered into with county governments."
+    },
+    {
+      "id": "fed:law/16-usc-551a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 551a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/551a"
+      ]
+    }
+  ]
+}

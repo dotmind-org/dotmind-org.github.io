@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-research-service/al-10-001",
+      "type": "PublicService",
+      "identifier": "agricultural-research-service.al-10-001",
+      "title": "Agricultural Research Basic and Applied Research",
+      "description": "ARS provides solutions to agricultural problems that affect Americans every day from field to table. We deliver scientific solutions to national and global agricultural challenges. We provide global leadership in agricultural discoveries through scientific excellence.",
+      "assistanceListingNumber": "10.001",
+      "competentAuthority": [
+        "fed:org/agricultural-research-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/agricultural-research-service/al-10-001-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-3291",
+        "fed:law/7-usc-3319a"
+      ],
+      "source": [
+        "https://sam.gov/fal/9514273ffd814fb58e199ecf53f296eb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.001",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/agricultural-research-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-research-service",
+      "prefLabel": "Agricultural Research Service",
+      "title": "Agricultural Research Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-research-service"
+    },
+    {
+      "id": "fed:req/agricultural-research-service/al-10-001-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-research-service.al-10-001-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Those who may receive assistance and mutual interest cooperative agreements are described in 7 U.S.C. 3318 and whose primary purpose is conducting scientific research. Mutual interest Research Support Agreements are limited to only colleges and universities."
+    },
+    {
+      "id": "fed:law/7-usc-3291",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3291",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3291"
+      ]
+    },
+    {
+      "id": "fed:law/7-usc-3319a",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3319a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3319a"
+      ]
+    }
+  ]
+}

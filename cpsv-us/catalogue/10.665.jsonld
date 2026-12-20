@@ -1,0 +1,74 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-665",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-665",
+      "title": "Schools and Roads - Grants to States",
+      "description": "The objective of the Secure Rural Schools and Community Self-Determination Act is to provide stable and predictable payments to States and counties containing National Forest System lands in order to offset revenue losses resulting from declines in timber receipts. The program is intended to support funding for public schools, road maintenance, and other essential local government services in rural communities historically dependent on National Forest receipts. By authorizing payments based on historical revenue levels rather than current timber harvests, the program seeks to promote fiscal stability for eligible counties and States while supporting sustainable forest management and community well-being.",
+      "assistanceListingNumber": "10.665",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-665-applicant-eligibility",
+        "fed:req/forest-service/al-10-665-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-500",
+        "fed:law/16-usc-7107-7153"
+      ],
+      "source": [
+        "https://sam.gov/fal/2d8810cab0664ec8b1e4dbd19d0cde7d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.665",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-665-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-665-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Title I payments are made to States or territories of the United States to be allocated to counties in which national forests are situated. Title II project funds are reserved in special account in the U.S. Treasury and may be used by the Secretary of Agriculture for the purpose of entering into and implementing cooperative agreements with willing Federal agencies, State and local governments, private and nonprofit entities, and landowners. (16 U.S.C 7122). Title III funds are paid to respective states to be passed-through to participating counties."
+    },
+    {
+      "id": "fed:req/forest-service/al-10-665-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-665-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "A beneficiary of title II special project funds is a person or entity that receives a grant or enters into a cooperative agreement with the Secretary of Agriculture to carry out a project for protection, restoration, and enhancement of fish and wildlife habitat, and other resource objectives consistent with the purposes of the Secure Rural Schools Act on national forests and on non-national forest land where projects would benefit the resources on national forests. (16 U.S.C. 7122) A beneficiary of title III funds is a participating county in which a national forest is situated that has elected to allocate a portion of its State payments for title III county projects."
+    },
+    {
+      "id": "fed:law/16-usc-500",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 500",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/500"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-7107-7153",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 7107-7153",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/7107"
+      ]
+    }
+  ]
+}

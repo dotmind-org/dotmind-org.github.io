@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-191",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-191",
+      "title": "Pandemic Assistance for Cotton Merchandisers (PACM)",
+      "description": "The Pandemic Assistance for Cotton Merchandisers (PACM) program, considering COVID-19 and other supply chain disruptions, provides $100 million to cotton merchandisers.",
+      "assistanceListingNumber": "10.191",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-191-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c8f019b1132a4002a160ea44a0514a68/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.191",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-191-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-191-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    }
+  ]
+}

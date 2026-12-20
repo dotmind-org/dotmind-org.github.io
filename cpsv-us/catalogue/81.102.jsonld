@@ -1,0 +1,73 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-102",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-102",
+      "title": "Student Driven Research and Long Term Monitoring of Selected Populations in the Valley and Ridge Eco-region",
+      "description": "An objective of the Oak Ridge Office of Environmental Management (OREM) is to to maintain a strong, cooperative relationship with local residents, municipalities, and stakeholders. Since the 33,500-acre Oak Ridge Site spans Anderson and Roane counties and contains the City of Oak Ridge, the OREM missions and decisions have a significant impact on local residents. The primary goal for this listing is to provide a mechanism for engaging high school and undergraduate college students in meaningful long-term environmental field studies in the Oak Ridge area.",
+      "assistanceListingNumber": "81.102",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-102-applicant-eligibility",
+        "fed:req/energy-department/al-81-102-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2db552549ec041aab95a373c99c364f6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.102",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-102-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-102-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-102-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-102-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-102-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Scientist/Researchers."
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-102-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-102-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-408-2157. How to apply, as stated in SAM.gov: Renewals only.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

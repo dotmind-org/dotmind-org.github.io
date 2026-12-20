@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-545",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-545",
+      "title": "Farmers’ Market Supplemental Nutrition Assistance Program Support Grants",
+      "description": "These funds are intended to support the participation of farmers’ markets in the Supplemental Nutrition Assistance Program (SNAP.) Specifically, the goals of FMSSG are to increase SNAP accessibility and participation at farmers’ markets, and support the establishment, expansion, and promotion of SNAP/Electronic Benefits Transfer (EBT) services at farmers’ markets.",
+      "assistanceListingNumber": "10.545",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-545-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-545-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-2011-et-seq",
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/f25733f6667d4bc5ac4b6a83703861b1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.545",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-545-website",
+        "fed:channel/food-and-nutrition-service/al-10-545-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-545-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-545-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Nonprofits and institutes of higher education."
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-545-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-545-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Farmers and participants in SNAP"
+    },
+    {
+      "id": "fed:law/7-usc-2011-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 2011 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/2011"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-545-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-545-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fns.usda.gov/grant/snap-mobile-application-cooperative-agreement",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-545-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-545-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-305-2994.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

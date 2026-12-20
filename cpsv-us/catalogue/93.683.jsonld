@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-683",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-683",
+      "title": "Heritable Disorders",
+      "description": "The Heritable Disorders program serves to improve the ability of States 1) to provide newborn and child screening for heritable disorders and 2) to expand screenings as the capacity to screen for genetic and congenital conditions expands Newborn and child screenings occur at intervals across the life span of every child. Newborn screening universally provides early identification and follow-up for treatment of infants affected by certain genetic, metabolic, hormonal and/or functional conditions.",
+      "assistanceListingNumber": "93.683",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-683-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-300b-8-300b-9-300b-10-300b-11-300b-16"
+      ],
+      "source": [
+        "https://sam.gov/fal/282754a5141d4f8bbf45cf8fd779c9a1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.683",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-683-website",
+        "fed:channel/health-resources-and-services-administration/al-93-683-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-683-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-683-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible entities for the Heritable Disorders Program include a State or a political subdivision of a State; a consortium of two or more States of political subdivisions of States; a territory; a health facility or program operated by or pursuant to a contract with or grant from the Indian Health Service; or any other entity with appropriate expertise in newborn screening, as determined by the Secretary."
+    },
+    {
+      "id": "fed:law/42-usc-300b-8-300b-9-300b-10-300b-11-300b-16",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 300b-8, 300b-9, 300b-10, 300b-11, 300b-16",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/300b-8"
+      ],
+      "description": "42 U.S.C. 300b-8, 300b-9, 300b-10, 300b-11, 300b-16"
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-683-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-683-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hrsa.gov",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-683-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-683-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-443-2170.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

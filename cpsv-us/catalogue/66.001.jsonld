@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-001",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-001",
+      "title": "Air Pollution Control Program Support",
+      "description": "The objectives of the §105 program are to assist state, tribal, municipal, intermunicipal, and interstate air pollution control agencies in planning, developing, establishing, improving, and maintaining adequate programs for the continuing prevention and control of air pollution, and/or in the implementation of national primary and secondary air quality standards. The continuing activities funded under Section 105 include: analysis and planning for attainment and maintenance of NAAQS; emission reduction measures; development and operation of air quality monitoring networks, and other air program activities. Specific expectations and deliverables are established through negotiations in grant agreements between regions and air pollution control agencies. EPA is prepared to work collaboratively with air agencies to adjust resources to meet changing priorities. The Office of Air and Radiation's National Program Guidance identifies key priorities and activities expected to be undertaken by EPA Headquarters and Regional offices and implementing air agencies in national areas of focus. OAR’s current NP Guidance can be found at https://www.epa.gov/planandbudget/national-program-guidances. The monitoring guidance outlines monitoring priorities, quality assurance programs, and funding projections. The monitoring appendix may be accessed at https://www.epa.gov/amtic/national-program-manager-npm-guidance-monitoring-appendix.",
+      "assistanceListingNumber": "66.001",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-001-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0a9a147f2df74d8494c2ca19df0bf205/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.001",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-001-website",
+        "fed:channel/environmental-protection-agency/al-66-001-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-001-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-001-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Municipal, Intermunicipal, State, Federally Recognized Indian Tribe, or Interstate or Intertribal with legal responsibility for appropriate air pollution planning, development, establishment, implementation, and maintenance of Clean Air Act air pollution control activities, including management of grant support for those activities, provided such organization furnishes funds for the current year that are equal to or in excess of its recurrent expenditures for the previous year for its approved section 105 air pollution control program. The determination of expenditures is subject to decisions based on provisions of the Clean Air Act and applicable grant regulations. This program is available to each state, territory and possession of the U.S., including the District of Columbia."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-001-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-001-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Issuing office will provide location of application procedure details as appropriate.",
+      "endpointURL": "https://www.epa.gov/aboutepa/about-office-air-and-radiation-oar",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-001-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-001-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-564-5578.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

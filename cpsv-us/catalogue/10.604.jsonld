@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-604",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-604",
+      "title": "Technical Assistance for Specialty Crops Program",
+      "description": "The TASC program is designed to assist U.S. organizations by providing funding for projects that seek to remove, resolve, or mitigate existing or potential sanitary, phytosanitary, or technical barriers that prohibit or threaten the export of U.S. specialty crops. The TASC program is administered by personnel of the Foreign Agricultural Service (FAS) on behalf of the Commodity Credit Corporation.",
+      "assistanceListingNumber": "10.604",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-604-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/632306b4a3e948df9d456d147a4354c4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.604",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-604-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-604-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be approved, an applicant must be a: (1) U.S. government agency; (2) U.S. State government agency; (3) U.S. non-profit trade association; (4) U.S. university; (5) U.S. agricultural cooperative; (6) U.S. private company or (7) any other U.S. organization."
+    }
+  ]
+}

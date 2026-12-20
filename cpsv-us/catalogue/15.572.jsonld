@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-572",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-572",
+      "title": "Agricultural Water Use Efficiency Program",
+      "description": "The objective of the Agricultural Water Conservation Efficiency Program is to invite eligible applicants to leverage their money and resources by cost sharing with Reclamation on projects that save water, improve water management, increase water supply reliability, improve energy efficiency, and benefit endangered species. Projects that achieve this by directly enabling on-farm water conservation or water use efficiency projects that can be undertaken by farmers and ranchers remain a high priority for this program. Reclamation and the USDA's Natural Resource Conservation Service (NRCS) are encouraging water suppliers to work with farmers to identify the roles at play to facilitate and/or assist with on-farm improvements that contribute to water supply reliability in the State of California.",
+      "assistanceListingNumber": "15.572",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-572-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-572-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-11"
+      ],
+      "source": [
+        "https://sam.gov/fal/56aa20338c304f5e9b4cf03cd6215e60/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.572",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-572-website",
+        "fed:channel/bureau-of-reclamation/al-15-572-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-572-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-572-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Indian tribes, irrigation districts, water districts, and other organizations with water and/or power delivery authority located within the State of California. Those not eligible include but are not limited to the following entities: Federal Governments, institutions of higher education, individuals, 501(c)4 and 501(c) 6 organizations."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-572-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-572-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Benefits are for tribes, irrigation districts, water districts, and other organizations with water and/or power delivery authority to facilitate and/or assist with on-farm improvements that contribute to water supply reliability in the State of California."
+    },
+    {
+      "id": "fed:law/pl-111-11",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-11",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/11"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-572-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-572-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.usbr.gov/mp",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-572-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-572-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 916-978-5119.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

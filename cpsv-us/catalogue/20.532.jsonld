@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-transit-administration/al-20-532",
+      "type": "PublicService",
+      "identifier": "federal-transit-administration.al-20-532",
+      "title": "Passenger Ferry Grant Program, Electric or Low-Emitting Ferry Pilot Program, and Ferry Service for Rural Communities Program",
+      "description": "The Passenger Ferry Grant Program provides funding for passenger ferries through a competitive process for capital projects that support passenger ferry systems in urbanized areas, such as ferry vessels, terminals, and related infrastructure. The Electric or Low-Emitting Ferry Pilot Program makes federal funds available to projects that supports the purchase of electric or low-emitting ferry vessels. The Ferry Service for Rural Communities Program makes federal funds available to states to ensure basic essential ferry service is provided to rural areas. Refer to this Assistance Listing (AL) Number for FY24 and FY25 financial obligations. In August 2025, this AL was divided into three program‑specific listings: Electric or Low‑Emitting Passenger Ferry Program – 20.538, Ferry Service for Rural Communities Program – 20.539, and Passenger Ferry Program – 20.540. These new listings will be used by DOT beginning in FY 2026.",
+      "assistanceListingNumber": "20.532",
+      "competentAuthority": [
+        "fed:org/federal-transit-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/federal-transit-administration/al-20-532-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/8ffe93e402854348a97b9e37d3946aa7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.532",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-transit-administration/al-20-532-website",
+        "fed:channel/federal-transit-administration/al-20-532-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-transit-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-transit-administration",
+      "prefLabel": "FEDERAL TRANSIT ADMINISTRATION",
+      "title": "FEDERAL TRANSIT ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-transit-administration"
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-532-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-532-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For the Passenger Ferry Program, eligible applicants are designated recipients or direct recipients of FTA’s Urbanized Area Formula Grants, as well as public entities engaged in providing public transportation passenger ferry service in urban areas that are eligible to be direct recipients. For the Electric or Low-Emitting Ferry Pilot Program are Designated/Direct Recipients of Section 5307 funding, including Designated/Direct Recipients of Section 5311 funding, including States, Territories and Tribal Governments. For the Ferry Service for Rural Communities, eligible recipients are States and territories."
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-532-website",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-532-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.transit.dot.gov/passenger-ferry-grants",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-532-phone",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-532-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023662053.",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    }
+  ]
+}

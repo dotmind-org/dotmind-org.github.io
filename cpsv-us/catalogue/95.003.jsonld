@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/executive-office-of-the-president/al-95-003",
+      "type": "PublicService",
+      "identifier": "executive-office-of-the-president.al-95-003",
+      "title": "DFC NATIONAL COMMUNITY ANTIDRUG COALITION INSTITUTE",
+      "description": "Per the authorizing legislation, for the Drug-Free Communities (DFC) Support Program, as directed by section 4 of Public Law 107–82, as amended by section 8204 of Public Law 115–271.",
+      "assistanceListingNumber": "95.003",
+      "competentAuthority": [
+        "fed:org/executive-office-of-the-president"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/executive-office-of-the-president/al-95-003-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/439b9a110a264ca1abc3c6ffa34f9734/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=95.003",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/executive-office-of-the-president",
+      "type": "PublicOrganisation",
+      "identifier": "executive-office-of-the-president",
+      "prefLabel": "Executive Office of the President",
+      "title": "Executive Office of the President",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "executive-office-of-the-president"
+    },
+    {
+      "id": "fed:req/executive-office-of-the-president/al-95-003-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "executive-office-of-the-president.al-95-003-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Per the statute, an organization eligible for the grant under subsection (a) is any national nonprofit organization that represents, provides technical assistance and training to, and has special expertise and broad, national-level experience in community antidrug coalitions under section 1032 of the National Narcotics Leadership Act of 1988 (21 U.S.C. 1532)."
+    }
+  ]
+}

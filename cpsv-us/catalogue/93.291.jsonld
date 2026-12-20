@@ -1,0 +1,83 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-the-assistant-secretary-for-administration-asa/al-93-291",
+      "type": "PublicService",
+      "identifier": "office-of-the-assistant-secretary-for-administration-asa.al-93-291",
+      "title": "Surplus Property Utilization",
+      "description": "To convey or lease surplus Federal real properties made available by the disposal agency which are needed and usable by eligible organizations and institutions to carry out health programs, including homeless assistance programs.",
+      "assistanceListingNumber": "93.291",
+      "competentAuthority": [
+        "fed:org/office-of-the-assistant-secretary-for-administration-asa"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-the-assistant-secretary-for-administration-asa/al-93-291-applicant-eligibility",
+        "fed:req/office-of-the-assistant-secretary-for-administration-asa/al-93-291-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/40-usc-550",
+        "fed:law/42-usc-11301",
+        "fed:law/pl-114-287"
+      ],
+      "source": [
+        "https://sam.gov/fal/7003722fc8634d749e2d6f79f523bedf/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.291",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/office-of-the-assistant-secretary-for-administration-asa",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-the-assistant-secretary-for-administration-asa",
+      "prefLabel": "OFFICE OF THE ASSISTANT SECRETARY FOR ADMINISTRATION (ASA)",
+      "title": "OFFICE OF THE ASSISTANT SECRETARY FOR ADMINISTRATION (ASA)",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-the-assistant-secretary-for-administration-asa/al-93-291-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-the-assistant-secretary-for-administration-asa.al-93-291-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, their political subdivisions and instrumentalities; tax-supported public health institutions, and nonprofit institutions which (except for institutions which lease property to assist the homeless under Title V of Public Law 100-77) have been held exempt from taxation under Section 501 (c) (3) of the 1986 Internal Revenue Code."
+    },
+    {
+      "id": "fed:req/office-of-the-assistant-secretary-for-administration-asa/al-93-291-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-the-assistant-secretary-for-administration-asa.al-93-291-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Anyone attending, working with or for, or served by the eligible applicants. Examples of potentially eligible use programs are hospitals, public health clinics, water and sewer systems, institutions for the rehabilitation of mentally or physically disabled, health research institutions, homeless assistance facilities, and other institutions with basic health programs."
+    },
+    {
+      "id": "fed:law/40-usc-550",
+      "type": "LegalResource",
+      "uscCitation": "40 U.S.C. 550",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/40/550"
+      ]
+    },
+    {
+      "id": "fed:law/42-usc-11301",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 11301",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/11301"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-287",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-287",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/287"
+      ]
+    }
+  ]
+}

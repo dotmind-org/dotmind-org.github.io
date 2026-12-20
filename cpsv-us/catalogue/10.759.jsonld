@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-759",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-759",
+      "title": "Part 1774 Special Evaluation Assistance for Rural Communities and Households (SEARCH)",
+      "description": "To make predevelopment planning grants for feasibility studies, design assistance, and technical assistance to financially distressed communities in rural areas with populations of 2,500 or fewer inhabitants for water and waste disposal projects.",
+      "assistanceListingNumber": "10.759",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-759-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d81a2c6d43754e5197ba88d7190b0379/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.759",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-utilities-service/al-10-759-website",
+        "fed:channel/rural-utilities-service/al-10-759-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-759-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-759-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be (1) public bodies or governmental entities such as states, municipalities, counties, districts, authorities, and other political subdivisions of a State; (2) nonprofit organizations such as associations, cooperatives, private nonprofit corporations, and institutions of higher education and hospitals; or, (3) Native American Indian tribes on Federal and State reservations, other federally recognized Indian tribes, and Native American Organizations (includes Indian groups, cooperatives, corporations, partnerships, and associations. Applicants must demonstrate that they are financially distressed and unable to fund the project through their own means."
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-759-website",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-759-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/all-programs/water-environmental-programs",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-759-phone",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-759-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 690-1078.",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    }
+  ]
+}

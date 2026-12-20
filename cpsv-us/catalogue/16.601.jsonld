@@ -1,0 +1,55 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-prison-system-bureau-of-prisons/al-16-601",
+      "type": "PublicService",
+      "identifier": "federal-prison-system-bureau-of-prisons.al-16-601",
+      "title": "Corrections Training and Staff Development",
+      "description": "To devise and conduct in various geographical locations, seminars, workshops, and training programs for law enforcement officers, judges and judicial personnel, probation and parole personnel, correctional personnel, welfare workers and other personnel, including lay ex-offenders and paraprofessionals, connected with the treatment and rehabilitation of criminal and juvenile offenders. To develop technical training teams to aid in the development of seminars, workshops, and training programs within the several States and with the State and local agencies which work with prisoners, parolees, probationers, and other offenders.",
+      "assistanceListingNumber": "16.601",
+      "competentAuthority": [
+        "fed:org/federal-prison-system-bureau-of-prisons"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/federal-prison-system-bureau-of-prisons/al-16-601-applicant-eligibility",
+        "fed:req/federal-prison-system-bureau-of-prisons/al-16-601-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a5f7185650b792115d82f5fa8d15f2d2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.601",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/federal-prison-system-bureau-of-prisons",
+      "type": "PublicOrganisation",
+      "identifier": "federal-prison-system-bureau-of-prisons",
+      "prefLabel": "FEDERAL PRISON SYSTEM / BUREAU OF PRISONS",
+      "title": "FEDERAL PRISON SYSTEM / BUREAU OF PRISONS",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/federal-prison-system-bureau-of-prisons/al-16-601-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-prison-system-bureau-of-prisons.al-16-601-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, general units of local government, as well as public and private agencies, educational institutions, organizations, and individuals involved in the development, implementation or operation of correctional programs and services."
+    },
+    {
+      "id": "fed:req/federal-prison-system-bureau-of-prisons/al-16-601-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-prison-system-bureau-of-prisons.al-16-601-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States, general units of local government involved in the development, implementation or operation of correctional programs and services."
+    }
+  ]
+}

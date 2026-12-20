@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-the-secretary/al-20-701",
+      "type": "PublicService",
+      "identifier": "office-of-the-secretary.al-20-701",
+      "title": "University Transportation Centers Program",
+      "description": "The program awards grants to nonprofit institutions of higher learning for the purpose of establishing and operating university transportation centers that conduct research, education, and technology transfer programs addressing regional and national transportation issues.",
+      "assistanceListingNumber": "20.701",
+      "competentAuthority": [
+        "fed:org/office-of-the-secretary"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-the-secretary/al-20-701-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/7343db2d9b294bed95699b06bf2178c8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.701",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-the-secretary/al-20-701-website",
+        "fed:channel/office-of-the-secretary/al-20-701-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-the-secretary",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-the-secretary",
+      "prefLabel": "OFFICE OF THE SECRETARY",
+      "title": "OFFICE OF THE SECRETARY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-the-secretary/al-20-701-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-the-secretary.al-20-701-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For the program's competitive grants, public and private nonprofit institutions of higher learning that have established transportation research programs including community colleges. Non-competitive grants must also be to public and private nonprofit institutions of higher learning but may or may not have established programs."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-the-secretary/al-20-701-website",
+      "type": "Channel",
+      "identifier": "office-of-the-secretary.al-20-701-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.transportation.gov/utc/",
+      "ownedBy": [
+        "fed:org/office-of-the-secretary"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-the-secretary/al-20-701-phone",
+      "type": "Channel",
+      "identifier": "office-of-the-secretary.al-20-701-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023655184.",
+      "ownedBy": [
+        "fed:org/office-of-the-secretary"
+      ]
+    }
+  ]
+}

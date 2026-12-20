@@ -1,0 +1,68 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-675",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-675",
+      "title": "Vision Research - Research Centers",
+      "description": "The mission of the National Eye Institute is to eliminate vision loss and improve quality of life through vision research. To achieve this mission, NEI provides leadership to: 1) Drive innovative research to understand the eye and visual system, prevent and treat vision diseases, and expand opportunities for people who are blind or require vision rehabilitation; 2) Foster collaboration in vision research and clinical care to develop new ideas and share knowledge across other fields; 3) Recruit, inspire, and train talented new generation of individuals to expand and strengthen the vision workforce; 4) Educate health care providers, scientists, policymakers, and the public about advances in vision research and their impact on health and quality of life",
+      "assistanceListingNumber": "93.675",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-675-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d58e259fe63948bc8ae6928ce4083cfe/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.675",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-675-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-675-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-675-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible organizations determined at the NOFO level."
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-675-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-675-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-491-2020.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-165",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-165",
+      "title": "Perishable Agricultural Commodities Act",
+      "description": "The Perishable Agricultural Commodities Act (PACA) was enacted at the request of the fruit and vegetable industry to promote fair trade in the industry. PACA protects businesses dealing in fresh and frozen fruits and vegetables by establishing and enforcing a code of fair business practices and by helping companies resolve business disputes.",
+      "assistanceListingNumber": "10.165",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/individual",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-165-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3a0707eda8d949dfa713e5f332df9872/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.165",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-165-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-165-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Business and industry or individuals may apply for a PACA license."
+    }
+  ]
+}

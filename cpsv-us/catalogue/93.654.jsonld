@@ -1,0 +1,136 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-654",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-654",
+      "title": "Indian Health Service Behavioral Health Programs",
+      "description": "The primary purpose of this program is to reduce the prevalence of suicide among American Indian and Alaska Native (AI/AN) populations. Tribes can accomplish these goals by: 1. Improving care coordination; 2. Expanding behavioral health care services through the use of culturally appropriate evidence-based and practice-based models to address these issues; and 3. Developing or expanding on activities for the Generation Indigenous (Gen-I) Initiative by implementing early intervention strategies for AI/AN youth at risk for suicidal behavior, in addition to any proposed activities for the adult population.",
+      "assistanceListingNumber": "93.654",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/indian-health-service/al-93-654-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/25-usc-13",
+        "fed:law/25-usc-1601-1683",
+        "fed:law/pl-110-161",
+        "fed:law/pl-115-31",
+        "fed:law/pl-116-6",
+        "fed:law/pl-116-94"
+      ],
+      "source": [
+        "https://sam.gov/fal/677ce14f24f64959b492fd45eae6b6ec/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.654",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/indian-health-service/al-93-654-website",
+        "fed:channel/indian-health-service/al-93-654-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-654-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-654-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally recognized Indian tribes; tribal organizations; nonprofit inter-tribal organizations; nonprofit urban Indian organizations contracting with the Indian Health Service under Title V of the Indian Health Care Improvement Act; public or private nonprofit health and education entities; and State and local government health agencies."
+    },
+    {
+      "id": "fed:law/25-usc-13",
+      "type": "LegalResource",
+      "uscCitation": "25 U.S.C. 13",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/25/13"
+      ]
+    },
+    {
+      "id": "fed:law/25-usc-1601-1683",
+      "type": "LegalResource",
+      "uscCitation": "25 U.S.C. 1601-1683",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/25/1601"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-161",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-161",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/161"
+      ]
+    },
+    {
+      "id": "fed:law/pl-115-31",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-31",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/31"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-6",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-6",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/6"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/94"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-654-website",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-654-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.ihs.gov/dgm/",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-654-phone",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-654-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-443-5204.",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    }
+  ]
+}

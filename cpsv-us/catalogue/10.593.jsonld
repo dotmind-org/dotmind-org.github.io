@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-593",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-593",
+      "title": "Bill Emerson National Hunger Fellows and Mickey Leland International Hunger Fellows Programs",
+      "description": "The Bill Emerson Hunger Fellowship Program is to address hunger and poverty in the United States. The Mickey Leland Hunger Fellowship Program is to address international hunger and other humanitarian needs. The purposes of the Fellowships Programs are to: encourage future leaders of the U.S. to pursue careers in humanitarian and public service; recognize the needs of low-income people and hungry people; provide assistance to people in need; seek public policy solutions to the challenges of hunger and poverty; provide training and development opportunities for to such leaders through placement in programs operated by appropriate organizations or entities; and increase awareness of the importance of public service.",
+      "assistanceListingNumber": "10.593",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-593-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/2-usc-1161"
+      ],
+      "source": [
+        "https://sam.gov/fal/a491da2578dc40baacc218466f6e3005/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.593",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-593-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-593-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:law/2-usc-1161",
+      "type": "LegalResource",
+      "uscCitation": "2 U.S.C. 1161",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/2/1161"
+      ]
+    }
+  ]
+}

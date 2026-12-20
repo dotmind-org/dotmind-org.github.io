@@ -1,0 +1,129 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-benefits-administration/al-64-109",
+      "type": "PublicService",
+      "identifier": "veterans-benefits-administration.al-64-109",
+      "title": "Veterans Compensation for Service-Connected Disability",
+      "description": "Compensate Veterans for disabilities incurred in or aggravated during military service according to the average impairment in earning capacity such disability would cause in civilian occupations.",
+      "assistanceListingNumber": "64.109",
+      "competentAuthority": [
+        "fed:org/veterans-benefits-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/veterans-benefits-administration/al-64-109-applicant-eligibility"
+      ],
+      "source": [
+        "https://www.va.gov/disability/how-to-file-claim/",
+        "https://www.va.gov/get-help-from-accredited-representative/",
+        "https://www.govinfo.gov/link/uscode/38/1110",
+        "https://sam.gov/fal/ba577d7b09c348d9bb60978d1cd92143/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.109",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "channels": [
+        "fed:channel/veterans-benefits-administration/al-64-109-online",
+        "fed:channel/veterans-benefits-administration/al-64-109-mail",
+        "fed:channel/veterans-benefits-administration/al-64-109-in-person"
+      ],
+      "inputs": [
+        "fed:evidence/veterans-benefits-administration/va-form-21-526ez"
+      ],
+      "representation": [
+        "fed:representation/veterans-benefits-administration/al-64-109-accredited-representative"
+      ],
+      "legalResources": [
+        "fed:law/38-usc-1110"
+      ],
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "fed:org/veterans-benefits-administration",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-benefits-administration",
+      "prefLabel": "Veterans Benefits Administration",
+      "title": "Veterans Benefits Administration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/veterans-benefits-administration/al-64-109-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-benefits-administration.al-64-109-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Persons who have suffered disabilities resulting from service in the Armed Forces of the United States. The disability must have been incurred during or aggravated by service in the line of duty. Separation from service must have been under other than dishonorable conditions for the period in which the disability was incurred or aggravated."
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-109-online",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-109-online",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "File a claim online. The effective date is set when you start the online form.",
+      "endpointURL": "https://www.va.gov/disability/file-disability-claim-form-21-526ez/",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-109-mail",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-109-mail",
+      "category": [
+        "usv:channel-type/mail"
+      ],
+      "description": "Mail VA Form 21-526EZ to Department of Veterans Affairs, Claims Intake Center, PO Box 4444, Janesville, WI 53547-4444.",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-109-in-person",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-109-in-person",
+      "category": [
+        "usv:channel-type/in-person"
+      ],
+      "description": "Bring the application to a VA regional office.",
+      "endpointURL": "https://www.va.gov/find-locations/?facilityType=benefits",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    },
+    {
+      "id": "fed:evidence/veterans-benefits-administration/va-form-21-526ez",
+      "type": "Evidence",
+      "identifier": "veterans-benefits-administration.va-form-21-526ez",
+      "title": "Application for Disability Compensation Benefits",
+      "formNumber": "21-526EZ",
+      "page": [
+        "https://www.va.gov/forms/21-526ez"
+      ]
+    },
+    {
+      "id": "fed:representation/veterans-benefits-administration/al-64-109-accredited-representative",
+      "type": "Representation",
+      "representativeType": "usv:representative-type/appointed-representative",
+      "description": "An accredited attorney, claims agent or Veterans Service Organization (VSO) representative can help file the claim."
+    },
+    {
+      "id": "fed:law/38-usc-1110",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 1110",
+      "description": "Basic entitlement",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/1110"
+      ]
+    }
+  ]
+}

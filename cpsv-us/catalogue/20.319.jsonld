@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-railroad-administration/al-20-319",
+      "type": "PublicService",
+      "identifier": "federal-railroad-administration.al-20-319",
+      "title": "High-Speed Rail Corridors and Intercity Passenger Rail Service – Capital Assistance Grants",
+      "description": "To assist in financing the capital costs of facilities, infrastructure, and equipment necessary to provide or improve high-speed rail and intercity passenger rail service. Funds were made available pursuant to three authorized programs: Intercity Passenger Rail Service Corridor Capital Assistance, Congestion Grants; and High-Speed Rail Corridor Development.",
+      "assistanceListingNumber": "20.319",
+      "competentAuthority": [
+        "fed:org/federal-railroad-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-railroad-administration/al-20-319-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-26106",
+        "fed:law/pl-111-5"
+      ],
+      "source": [
+        "https://sam.gov/fal/ff0f53cad476427ebf025cef575aa644/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.319",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-railroad-administration/al-20-319-website",
+        "fed:channel/federal-railroad-administration/al-20-319-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-railroad-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-railroad-administration",
+      "prefLabel": "FEDERAL RAILROAD ADMINISTRATION",
+      "title": "FEDERAL RAILROAD ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-railroad-administration"
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-319-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-319-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States (including the District of Columbia), groups of states, interstate compacts, public agencies established by one or more states and having responsibility for providing intercity passenger rail service or high-speed passenger rail service, Amtrak, Amtrak in cooperation with states."
+    },
+    {
+      "id": "fed:law/49-usc-26106",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 26106",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/26106"
+      ]
+    },
+    {
+      "id": "fed:law/pl-111-5",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-5",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/5"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-319-website",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-319-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://railroads.dot.gov/",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-319-phone",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-319-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023089789.",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    }
+  ]
+}

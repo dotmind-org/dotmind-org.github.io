@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-129",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-129",
+      "title": "State and Regional Primary Care Associations (PCAs), National Technical Assistance Programs (NTAPs), and Health Centered Controlled Networks (HCCNs)",
+      "description": "Improve the Quality of Care Provided by Healthcare Systems: Strengthening the overall effectiveness, safety, and patient experience of America’s healthcare systems.",
+      "assistanceListingNumber": "93.129",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-129-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-129-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0b9fc0e6f9854c5ca2ed51426d9a51df/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.129",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-129-website",
+        "fed:channel/health-resources-and-services-administration/al-93-129-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-129-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-129-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include domestic public, private non-profit, and for-profit entities that provide technical assistance to current and potential health centers. Current PCAs, NTAPs, HCCNs or new organizations may apply. Refer to the applicable NOFO for more information."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-129-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-129-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Medically underserved communities and populations."
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-129-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-129-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hrsa.gov/",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-129-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-129-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 594-4300.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

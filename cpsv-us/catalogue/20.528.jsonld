@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-transit-administration/al-20-528",
+      "type": "PublicService",
+      "identifier": "federal-transit-administration.al-20-528",
+      "title": "Rail Fixed Guideway Public Transportation System State Safety Oversight Formula Grant Program",
+      "description": "To improve public transportation safety by assisting States with the financing of safety oversight of rail fixed guideway public transportation systems in the jurisdiction of the state not regulated by the Federal Railroad Administration.",
+      "assistanceListingNumber": "20.528",
+      "competentAuthority": [
+        "fed:org/federal-transit-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-transit-administration/al-20-528-applicant-eligibility",
+        "fed:req/federal-transit-administration/al-20-528-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-5330"
+      ],
+      "source": [
+        "https://sam.gov/fal/e9f66fe7d7f44cd6abbcc1d0064a15d8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.528",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-transit-administration/al-20-528-website",
+        "fed:channel/federal-transit-administration/al-20-528-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-transit-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-transit-administration",
+      "prefLabel": "FEDERAL TRANSIT ADMINISTRATION",
+      "title": "FEDERAL TRANSIT ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-transit-administration"
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-528-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-528-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible States are those with a rail fixed guideway public transportation system within the jurisdiction of the State that is not subject to regulation by the Federal Railroad Administration; or a rail fixed guideway public transportation system in the engineering or construction phase of development within the jurisdiction of the State that will not be subject to regulation by the Federal Railroad Administration. Subrecipients must be public agencies that are eligible to become Federal Transit Administration recipients."
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-528-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-528-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible States are those with a rail fixed guideway public transportation system within the jurisdiction of the State that is not subject to regulation by the Federal Railroad Administration; or a rail fixed guideway public transportation system in the engineering or construction phase of development within the jurisdiction of the State that will not be subject to regulation by the Federal Railroad Administration. Subrecipients must be public agencies that are eligible to become Federal Transit Administration recipients."
+    },
+    {
+      "id": "fed:law/49-usc-5330",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 5330",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/5330"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-528-website",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-528-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.transit.dot.gov/",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-528-phone",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-528-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 366-1646.",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    }
+  ]
+}

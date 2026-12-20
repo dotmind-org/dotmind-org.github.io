@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-400",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-400",
+      "title": "Military Construction, National Guard",
+      "description": "This is a non-discretionary award. To provide Congressionally mandated assistance to the Governors of the 50 States, Guam, Virgin Islands, Puerto Rico, and the District of Columbia to support construction and repair of their National Guard facilities such as training facilities, hangers, runways, and storage facilities for National Guard members and equipment.",
+      "assistanceListingNumber": "12.400",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-400-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-1803"
+      ],
+      "source": [
+        "https://sam.gov/fal/8291e83094344ad1a80562e2592bd0fc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.400",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-army/al-12-400-website",
+        "fed:channel/dept-of-the-army/al-12-400-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-400-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-400-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This is a non-discretionary program. States, local governments, US territories and possessions"
+    },
+    {
+      "id": "fed:law/10-usc-1803",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 1803",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/1803"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-400-website",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-400-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nationalguard.mil/",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-400-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-400-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 240-612-9154.",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    }
+  ]
+}

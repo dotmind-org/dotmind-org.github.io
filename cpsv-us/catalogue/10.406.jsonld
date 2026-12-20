@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-406",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-406",
+      "title": "Farm Operating Loans and Loan Guarantees",
+      "description": "The Farm Service Agency (FSA) offers direct and guaranteed loans to farmers and ranchers to promote, build, and sustain family farms for a thriving agricultural economy. The goal of FSA’s farm loan program is to provide supervised credit and management assistance to eligible farmers to become owners or operators, or both, of family farms or to continue such operations when credit is not available elsewhere.",
+      "assistanceListingNumber": "10.406",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-406-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1941"
+      ],
+      "source": [
+        "https://sam.gov/fal/a1dc2ed6a9d94121b59a155149bc8d28/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.406",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-406-website",
+        "fed:channel/farm-service-agency/al-10-406-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-406-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-406-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "General Eligibility for Direct Loans: The following requirements must be met to qualify for an FSA Direct Operating Loan, unless otherwise stated in the eligibility requirements for the loan: I. Be a family farmer; II. Have a satisfactory credit history; III. Be a citizen of the United States, including Puerto Rico, the U.S. Virgin Islands, Guam, American Samoa, Commonwealth of the Northern Mariana Islands, Republic of Palau, Federated States of Micronesia and the Republic of Marshall Islands; a U.S. non- citizen national or a qualified alien under federal immigration law; IV. Be unable to obtain credit elsewhere at reasonable rates and terms to meet actual needs; V. Have the legal capacity to incur the obligations of the loan; VI. Not have outstanding unpaid judgments obtained by the U.S. in any court, excluding judgments filed in U.S. Tax Courts; VII. Not be delinquent on a federal debt; VIII. Must not have provided FSA with false or misleading documents or statements in the past; IX. Not have been convicted under federal or state laws of planting, cultivating, growing, producing, harvesting, or storing a controlled substance within the last 5 crop years; X. Not have received debt forgiveness from FSA (certain exceptions apply); and XI. Be within the time restrictions as to the number of years they can receive FSA assistance. General Eligibility for Guaranteed Loan Applicants: An applicant, including members of an entity applicant, must meet the following eligibility criteria to obtain a guaranteed loan: I. Be a U.S. citizen or legal resident alien which includes Puerto Rico, the U.S. Virgin Islands, Guam, American Samoa and certain former Pacific Trust Territories II. Have an acceptable credit history as determined by the lender III. Demonstrate ability to repay the loan IV. Provide sufficient security for the loan V. Have the legal capacity to incur the obligations of the loan VI. Be unable to obtain a loan without a guarantee VII. Have not received FSA debt forgiveness on more than three occasions on or prior to April 4, 1996; or any occasion after April 4, 1996 VIII. Be the owner or tenant operator of a family farm after the loan is closed. For Operating Loans, the applicant must be the operator of a family farm after the loan is closed. IX. Not be delinquent on any federal debt X. Not have outstanding unpaid judgments obtained by the U.S. in any court excluding judgments filed in U.S. Tax Courts; XI. Not have provided FSA with false or misleading documents or statements in the past; XII. Not have been convicted under federal or state laws of planting, cultivating, growing, producing, harvesting, or storing a controlled substance within the last 5 crop years. Applications may also be made by entities. Entities are corporations, cooperatives, joint operations, partnerships, trusts, and limited liability companies. Their members/stockholders must meet these same eligibility requirements. The entity must also be authorized to operate a farm or ranch in the state where the land is located. For socially disadvantaged members, they must hold a majority interest in the entity applicant to receive targeted funding."
+    },
+    {
+      "id": "fed:law/7-usc-1941",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1941",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1941"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-406-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-406-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fsa.usda.gov/programs-and-services/farm-loan-programs/index",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-406-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-406-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-5847.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

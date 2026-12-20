@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-675",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-675",
+      "title": "Urban and Community Forestry Program",
+      "description": "This program supports the health and expansion of urban and community forests to improve environmental quality, conserve energy, improve air quality, and enhance community well-being. It provides financial, technical, and educational assistance to states, local governments, and nonprofit organizations for tree planting, maintenance, utilization, and public outreach. The program also administers competitive cost-share grants and works with the National Urban and Community Forestry Advisory Council to develop a national action plan, set research priorities, and promote best practices for urban forestry across the United States.",
+      "assistanceListingNumber": "10.675",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-675-applicant-eligibility",
+        "fed:req/forest-service/al-10-675-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-2105"
+      ],
+      "source": [
+        "https://sam.gov/fal/cbbb386913b84b72be328ac11ca018a5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.675",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-675-website",
+        "fed:channel/forest-service/al-10-675-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-675-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-675-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. State Government (including the District of Columbia), U.S. Territory (or Possession) Government (including freely-associated states), Federally Recognized Indian/Native American/Alaska Native Tribal Government, Interstate Organization, County Government (inclusive of boroughs in Alaska, parishes and other governmental entities with geographic regional control and authority), Nonprofit Organization, Not-for-Profit Organization, Tribal, State, Local, Other Special Disctrict Government, Other Local Government Consortium, Regional Organization (Intrastate), or Other Local Government Combination, Municipality or Township government (inclusive of cities, towns, boroughs (except in Alaska), and villages), Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized)."
+    },
+    {
+      "id": "fed:req/forest-service/al-10-675-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-675-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: U.S. State Government (including the District of Columbia), U.S. Territory (or Possession) Government (including freely-associated states), Federally Recognized Indian/Native American/Alaska Native Tribal Government, Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized), Municipality or Township government (inclusive of cities, towns, boroughs (except in Alaska), and villages), Other Local Government Consortium, Regional Organization (Intrastate), or Other Local Government Combination, Other Special Disctrict Government, Local, State, Tribal, Nonprofit Organization, Not-for-Profit Organization, County Government (inclusive of boroughs in Alaska, parishes and other governmental entities with geographic regional control and authority)."
+    },
+    {
+      "id": "fed:law/16-usc-2105",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2105",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2105"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-675-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-675-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/managing-land/urban-forests/ucf",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-675-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-675-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-594-7554.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

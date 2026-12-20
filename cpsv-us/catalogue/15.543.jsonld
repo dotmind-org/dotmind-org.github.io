@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-543",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-543",
+      "title": "Lake Tahoe Regional Wetlands Development",
+      "description": "To assist in addressing the past degradation of Lake Tahoe and its watershed by undertaking projects to meet the environmental thresholds as defined in the Tahoe Regional Planning Agency’s Environmental Improvement Program (EIP). The environmental thresholds of interest include water quality, soil conservation, wildlife, fisheries and vegetation. To achieve environmental restoration in the Lake Tahoe basin, funded activities may include project planning and implementation, program coordination and management, surveys, monitoring, and public outreach.",
+      "assistanceListingNumber": "15.543",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-543-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-543-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1729225fbf224a0a95acd37b7b309af9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.543",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-543-website",
+        "fed:channel/bureau-of-reclamation/al-15-543-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-543-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-543-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State (includes District of Columbia, public institutions of higher education and hospitals), Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals, Public nonprofit institution/organization (includes institutions of higher education and hospitals), Other public institution/organization, Federally Recognized Indian Tribal Governments, Small business (less than 500 employees), Profit organization, Private nonprofit institution/organization (includes institutions of higher education and hospitals), Quasi-public nonprofit institution/organization, Other private institutions/organizations, State,Native American Organizations (includes Indian groups, cooperatives, corporations, partnerships, associations) State and local agencies, public nonprofit institutions/organizations, other public institutions/organizations, Federally-recognized Indian Tribal governments, profit organizations, private nonprofit institutions/organizations, other private institutions/organizations, and educational or scientific organizations may apply."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-543-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-543-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Awards made under this program are intended to benefit the public by maintaining and improving the environmental quality in general, and water quality in particular, of the Lake Tahoe Basin."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-543-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-543-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program.",
+      "endpointURL": "http://www.usbr.gov/mp",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-543-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-543-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (775) 882-3436.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

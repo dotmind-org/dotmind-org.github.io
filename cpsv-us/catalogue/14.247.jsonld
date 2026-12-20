@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-community-planning-and-development/al-14-247",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-247",
+      "title": "Self-Help Homeownership Opportunity Program",
+      "description": "To facilitate and encourage innovative homeownership opportunities through the provision of self-help homeownership in which the homebuyer contributes a significant amount of sweat equity toward the development of the SHOP units.",
+      "assistanceListingNumber": "14.247",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-community-planning-and-development/al-14-247-applicant-eligibility",
+        "fed:req/assistant-secretary-for-community-planning-and-development/al-14-247-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/6a281874be084d9291f7462d1dcfcf09/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.247",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-247-website",
+        "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-247-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-community-planning-and-development",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-community-planning-and-development",
+      "prefLabel": "ASSISTANT SECRETARY FOR COMMUNITY PLANNING AND DEVELOPMENT",
+      "title": "ASSISTANT SECRETARY FOR COMMUNITY PLANNING AND DEVELOPMENT",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-community-planning-and-development/al-14-247-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-247-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Funds are awarded competitively to national or regional nonprofit organizations or consortia that have capacity and experience in providing or facilitating self-help housing homeownership opportunities. Grantees must use a significant amount of SHOP grant funds in at least two states. Grantees may award grant funds to local non-profit affiliate organizations."
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-community-planning-and-development/al-14-247-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-247-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible homebuyers are low-income families, (including individuals) who are otherwise unable to afford to purchase a dwelling, and who provide significant amounts of sweat equity towards the development of the dwellings."
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-247-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-247-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hudexchange.info/programs/shop/",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-247-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-247-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024026324.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ]
+    }
+  ]
+}

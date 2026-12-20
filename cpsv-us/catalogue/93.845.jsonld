@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-845",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-845",
+      "title": "Promoting Population Health through Increased Capacity in Alcohol Epidemiology",
+      "description": "The purpose of this program is to support the building of capacity in alcohol epidemiology in state and large city Health Departments and help provide the tools needed to perform core public health functions, such as public health surveillance. This increased epidemiologic capacity will help build the public health infrastructure that is needed to address excessive alcohol use; the fourth leading preventable cause of death in the U.S.",
+      "assistanceListingNumber": "93.845",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-845-applicant-eligibility",
+        "fed:req/centers-for-disease-control-and-prevention/al-93-845-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/840c7fa420594724b5b54fb447a0071a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.845",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-845-website",
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-845-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-845-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-845-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State and Local Health Departments. Reference posted NOFOs available on Grants.gov"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-845-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-845-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and local health departments' work may benefit others outside the institution including health professionals, non-profit organizations, and the general public."
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-845-website",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-845-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.cdc.gov",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-845-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-845-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 770-488-2766.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

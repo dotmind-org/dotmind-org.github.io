@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-181",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-181",
+      "title": "Pandemic Relief Activities: Farm and Food Worker Relief Grant Program",
+      "description": "In 2022 USDA awarded grants to 14 non-profit organizations and 1 tribal entity to provide pandemic relief to farm and food workers through October 2024. This Program is no longer making new awards, but funded projects may still actively report expenditures. The Farm and Food Worker Relief (FFWR) Program provided $600 relief payments to eligible farm and food workers who incurred expenses preparing for, preventing exposure to, and responding to the COVID-19 pandemic. Agricultural and meatpacking workers, as well as select grocery workers, were able to receive one relief payment per person if they worked in an eligible front-line job in the U.S. during the COVID-19 pandemic (between January 20, 2020, and May 11, 2023).",
+      "assistanceListingNumber": "10.181",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-181-applicant-eligibility",
+        "fed:req/agricultural-marketing-service/al-10-181-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ab83b498a7014022ae85a475456f774f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.181",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-181-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-181-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-181-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-181-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Farmworkers and/or Meatpacking Workers as defined by the National Agricultural Statistics Service (NASS) and employed as such during the COVID eligibility window. SOC Codes include: Field Workers, 45-2099, Ag Workers 45-2091, Packers and Packagers Livestock Workers, 45-2041, Graders and Sorters 53-7064, Packers and Packagers Meatpacking Workers, 51-3099, Food Processing Workers 51,3023, Slaughterers and Meat Packers"
+    }
+  ]
+}

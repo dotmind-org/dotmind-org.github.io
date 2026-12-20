@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-225",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-225",
+      "title": "Africa Regional Democracy Fund",
+      "description": "This program supports democratic processes and promotes strong democratic norms including the advancement of civil and political rights, freedom of expression, association, peaceful assembly, and access to information, and support the fair and impartial establishment and implementation of policies and laws. The program promotes politically engaged and informed citizenries, active civil society organizations, organized labor, independent and open media, and representative political parties, and supports the implementation of participatory political processes by state institutions, including at the sub-national level.",
+      "assistanceListingNumber": "19.225",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-225-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d56ec0f4a96a4d57bc62cb3d59986ea1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.225",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/state-department/al-19-225-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-225-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-225-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "See www.grants.gov for individual notice of funding opportunities and eligibility requirements."
+    },
+    {
+      "id": "fed:channel/state-department/al-19-225-phone",
+      "type": "Channel",
+      "identifier": "state-department.al-19-225-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 213-6671.",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    }
+  ]
+}

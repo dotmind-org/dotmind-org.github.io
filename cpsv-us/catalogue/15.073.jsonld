@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-geological-survey/al-15-073",
+      "type": "PublicService",
+      "identifier": "us-geological-survey.al-15-073",
+      "title": "Earth Mapping Resources Initiative",
+      "description": "The primary purpose of the Earth Mapping Resources Initiative is to facilitate new geological and geochemical mapping activities, new geophysical data collection (and obtain associated datasets), and new mine waste research and data gathering/acquisition as part of a larger initiative to collect geophysical, geologic, and topographic data in areas of critical mineral potential across the Nation. This effort supports Executive Order 13817 (\"A Federal Strategy to Ensure Secure and Reliable Supplies of Critical Minerals\"). In order to respond to this Executive Order, the US Geological Survey (USGS) established this initiative to support advanced mapping of the geologic resources of the Nation - with the USGS designated as the lead Federal agency for geologic map data. Additionally, as of FY2022, Earth MRI is now mandated by the Infrastructure Investment and Jobs Act (PL 117-58, signed on 11/15/21) - directing the USGS to accelerate efforts to carry out fundamental integrated topographic, geologic, geochemical, and geophysical mapping activities – as well as mine waste research and data gathering - all focused on the assessment of critical minerals. This advanced geologic mapping and airborne geophysics has the potential to significantly close the gap in the essential data needed to enhance economic development and technological innovation, while advancing our understanding of the fundamental ways that geology informs public policy and every aspect of daily life.",
+      "assistanceListingNumber": "15.073",
+      "competentAuthority": [
+        "fed:org/us-geological-survey"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-geological-survey/al-15-073-applicant-eligibility",
+        "fed:req/us-geological-survey/al-15-073-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58",
+        "fed:law/pl-117-81"
+      ],
+      "source": [
+        "https://sam.gov/fal/992d28d0f8c24b739207973ee5fe7c78/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.073",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-geological-survey/al-15-073-website",
+        "fed:channel/us-geological-survey/al-15-073-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-geological-survey",
+      "type": "PublicOrganisation",
+      "identifier": "us-geological-survey",
+      "prefLabel": "U. S. Geological Survey",
+      "title": "U. S. Geological Survey",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "geological-survey"
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-073-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-073-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State geological surveys and related state government agencies may make application for support by a named principal investigator. Due to limited availability of funds to support new external projects, consultation with USGS is strongly recommended prior to submission of applications."
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-073-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-073-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Profit organizations, public nonprofit institutions/organizations, private nonprofit institutions/organizations, and State and local governments, industry and public decision makers, research scientists, engineers, and the general public will ultimately benefit from knowledge gained under the program."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-81",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-81",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/81"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-073-website",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-073-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. This program is subject to the provisions of 2 CFR Part 200 and Department of the Interior regulations 2 CFR Part 1402. Application form Standard Form (SF) 424 must be used. The application requirements as contained in the announcement package and the above regulations must be used for this program. Applications may be made only through the internet site http://www.grants.gov.",
+      "endpointURL": "https://www.usgs.gov/special-topics/earth-mri",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-073-phone",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-073-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 907-786-7442.",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    }
+  ]
+}

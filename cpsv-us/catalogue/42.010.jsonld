@@ -1,0 +1,68 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/library-of-congress/al-42-010",
+      "type": "PublicService",
+      "identifier": "library-of-congress.al-42-010",
+      "title": "Teaching with Primary Sources",
+      "description": "Teaching with Primary Sources (TPS) grants seek to fulfill the mission of the Library of Congress to use its collections to connect with those representing diverse communities, beliefs, and endeavors to engage, inspire, and inform Congress and the American people with a universal and enduring source of knowledge and creativity. TPS grants build a nationwide network of organizations that deliver professional development, write curriculum, and create apps and interactives based on the Library’s digitized primary sources.",
+      "assistanceListingNumber": "42.010",
+      "competentAuthority": [
+        "fed:org/library-of-congress"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/library-of-congress/al-42-010-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/67afbd5f339442048aee4dacbbabd51a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=42.010",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/library-of-congress/al-42-010-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/library-of-congress",
+      "type": "PublicOrganisation",
+      "identifier": "library-of-congress",
+      "prefLabel": "LIBRARY OF CONGRESS",
+      "title": "LIBRARY OF CONGRESS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "library-of-congress"
+    },
+    {
+      "id": "fed:req/library-of-congress/al-42-010-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "library-of-congress.al-42-010-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include: public or private organizations, both not-for profit and for-profit organizations and including institutions of higher education, colleges, universities, professional associations, library systems, cultural institutions, other educational organizations such as K-12 schools, after-school programs, literacy organizations, centers, clubs, associations of home-schooling parents, honor societies, and other professional, civic, regional, state, and community groups, and collaborative partnerships (such as an organization with content expertise paired with a state or regional educational entity); NOFO - 030ADV21R0179 4/22/2021 6 states; public or private agencies, including for-profit agencies; and Indian tribes and tribal organizations. An applicant may be disqualified if the applicant or any principal or employee has been subject to any legal proceeding involving fraud, criminal activity or has been subject to any Federal or state citation for a criminal activity. If so, an explanation must be provided."
+    },
+    {
+      "id": "fed:channel/library-of-congress/al-42-010-phone",
+      "type": "Channel",
+      "identifier": "library-of-congress.al-42-010-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-707-3309.",
+      "ownedBy": [
+        "fed:org/library-of-congress"
+      ]
+    }
+  ]
+}

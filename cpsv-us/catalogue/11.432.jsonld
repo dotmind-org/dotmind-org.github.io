@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-432",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-432",
+      "title": "National Oceanic and Atmospheric Administration (NOAA) Cooperative Institutes",
+      "description": "To increase the effectiveness of research and develop innovative approaches to education in the environmental sciences by facilitating cooperation between government, university, and nonprofit research institutions.",
+      "assistanceListingNumber": "11.432",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-432-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-1540"
+      ],
+      "source": [
+        "https://sam.gov/fal/494e94090f744842b290d609a84f6d37/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.432",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-432-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-432-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-432-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-432-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Allows NOAA to partner with designated Joint and Cooperative Institutes as designated by the Secretary of Commerce for research, education, training, and outreach activities."
+    },
+    {
+      "id": "fed:law/15-usc-1540",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 1540",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/1540"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-432-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-432-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://ci.noaa.gov",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-432-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-432-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-734-1180.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

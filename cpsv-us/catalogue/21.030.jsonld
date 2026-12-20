@@ -1,0 +1,53 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/treas-departmental-offices/al-21-030",
+      "type": "PublicService",
+      "identifier": "treas-departmental-offices.al-21-030",
+      "title": "Emergency Capital Investment Program",
+      "description": "Under the ECIP, Treasury invested $8,570,109,000 in capital directly in 175 credit unions, insured depository institutions, and bank or savings and loan holding companies that are certified Community Development Financial Institutions (CDFIs) or minority depository institutions (MDIs) to, among other things, provide loans, grants, and forbearance for small businesses, and consumers, especially in low-income and underserved communities such as rural and persistent poverty counties that may have been disproportionately impacted by the economic effects of the COVID-19 pandemic. The ECIP is not a grant program. The ECIP is a direct investment program comprising the purchase of preferred stock or subordinated debt instruments from eligible financial institutions. No new awards are being made but existing awards are still active.",
+      "assistanceListingNumber": "21.030",
+      "competentAuthority": [
+        "fed:org/treas-departmental-offices"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/treas-departmental-offices/al-21-030-applicant-eligibility",
+        "fed:req/treas-departmental-offices/al-21-030-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b801dfdbd14b49d09bb40716cfb2fd1c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=21.030",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/treas-departmental-offices",
+      "type": "PublicOrganisation",
+      "identifier": "treas-departmental-offices",
+      "prefLabel": "DEPARTMENTAL OFFICES",
+      "title": "DEPARTMENTAL OFFICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/treas-departmental-offices/al-21-030-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "treas-departmental-offices.al-21-030-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Profit organization, Private nonprofit institution/organization (includes institutions of higher education and hospitals), Other private institutions/organizations"
+    },
+    {
+      "id": "fed:req/treas-departmental-offices/al-21-030-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "treas-departmental-offices.al-21-030-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Unrestricted by Individual Type."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-public-and-indian-housing/al-14-865",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-865",
+      "title": "Public and Indian Housing Indian Loan Guarantee Program",
+      "description": "To provide access to sources of private financing so Native American families can become homeowners in Indian Country.",
+      "assistanceListingNumber": "14.865",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-865-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/12-usc-1515z-13a",
+        "fed:law/pl-116-94",
+        "fed:law/pl-117-328",
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/125a43d59b0e4967946353ba9ff469d8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.865",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-865-website",
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-865-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-public-and-indian-housing",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-public-and-indian-housing",
+      "prefLabel": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "title": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-865-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-865-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "American Indians or Alaska Natives who are members of a federally recognized tribe, federally recognized Indian tribes, Tribally Designated Housing Entities, and Indian Housing Authorities"
+    },
+    {
+      "id": "fed:law/12-usc-1515z-13a",
+      "type": "LegalResource",
+      "uscCitation": "12 U.S.C. 1515z - 13a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/12/1515z"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/94"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-865-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-865-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hud.gov/program_offices/public_indian_housing/ih/homeownership/184",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-865-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-865-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 402-5934.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    }
+  ]
+}

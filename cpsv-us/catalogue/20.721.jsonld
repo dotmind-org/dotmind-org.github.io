@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/pipeline-and-hazardous-materials-safety-administration/al-20-721",
+      "type": "PublicService",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-721",
+      "title": "PHMSA Pipeline Safety Program One Call Grant",
+      "description": "The PHMSA One Call Grant provides funding to State agencies in promoting damage prevention, including changes with their State underground damage prevention laws, related compliance activities, training and public education.",
+      "assistanceListingNumber": "20.721",
+      "competentAuthority": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/pipeline-and-hazardous-materials-safety-administration/al-20-721-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-6106",
+        "fed:law/pl-116-260"
+      ],
+      "source": [
+        "https://sam.gov/fal/6e711f203fca42159a2727a5d7965bd1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.721",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-721-website",
+        "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-721-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/pipeline-and-hazardous-materials-safety-administration",
+      "type": "PublicOrganisation",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration",
+      "prefLabel": "Pipeline and Hazardous Materials Safety Administration",
+      "title": "Pipeline and Hazardous Materials Safety Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "pipeline-and-hazardous-materials-safety-administration"
+    },
+    {
+      "id": "fed:req/pipeline-and-hazardous-materials-safety-administration/al-20-721-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-721-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Only U.S. State governments (including the District of Columbia and Puerto Rico) that meet the eligibility requirements in 49 U.S.C. §6104(b) may apply for the One-Call Grant. To qualify, the State must have a certified pipeline safety program or an agreement with PHMSA under 49 U.S.C. §§60105 or 60106. Eligible State agencies may apply for funding to improve the effectiveness of their State’s One-Call notification program. Grant funds may support activities such as improving one-call systems, enhancing communications and locating capabilities, increasing public education and participation, strengthening recordkeeping, and supporting compliance and enforcement efforts. States may also pass funding through to their One-Call centers if those centers substantially follow nationally recognized best practices. https://uscode.house.gov/view.xhtml?req=granuleid%3AUSC-2023-title49-chapter61&edition=2023"
+    },
+    {
+      "id": "fed:law/49-usc-6106",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 6106",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/6106"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-721-website",
+      "type": "Channel",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-721-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.phmsa.dot.gov/grants/pipeline/one-call-grants",
+      "ownedBy": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-721-phone",
+      "type": "Channel",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-721-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 4805801496.",
+      "ownedBy": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ]
+    }
+  ]
+}

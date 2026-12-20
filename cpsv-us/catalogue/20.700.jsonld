@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/pipeline-and-hazardous-materials-safety-administration/al-20-700",
+      "type": "PublicService",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-700",
+      "title": "Pipeline Safety Program State Base Grant",
+      "description": "To develop, support and maintain inspection and enforcement activities for State gas and hazardous liquid pipeline safety programs.",
+      "assistanceListingNumber": "20.700",
+      "competentAuthority": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/pipeline-and-hazardous-materials-safety-administration/al-20-700-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-260"
+      ],
+      "source": [
+        "https://sam.gov/fal/bc7fbd3563fe4c32a3fc58add26d5575/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.700",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-700-website",
+        "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-700-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/pipeline-and-hazardous-materials-safety-administration",
+      "type": "PublicOrganisation",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration",
+      "prefLabel": "Pipeline and Hazardous Materials Safety Administration",
+      "title": "Pipeline and Hazardous Materials Safety Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "pipeline-and-hazardous-materials-safety-administration"
+    },
+    {
+      "id": "fed:req/pipeline-and-hazardous-materials-safety-administration/al-20-700-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-700-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State Agency. State must have a 60105 Certification or 60106 Agreement with PHMSA. The Department provides Federal funds (limited to congressional appropriations), up to 80 percent of the State's total program costs to any State agency with a certificate under Section 60105 of Title 49, United States Code, an agreement under Section 60106 of Title 49, United States Code, or to any State acting as a DOT agent on interstate pipelines."
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-700-website",
+      "type": "Channel",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-700-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.phmsa.dot.gov/grants/pipeline/pipeline-safety-base-grants",
+      "ownedBy": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-700-phone",
+      "type": "Channel",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-700-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 217-801-8014.",
+      "ownedBy": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ]
+    }
+  ]
+}

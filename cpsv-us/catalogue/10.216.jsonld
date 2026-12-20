@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-216",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-216",
+      "title": "1890 Institution Capacity Building Grants",
+      "description": "The 1890 CBG Program, under Assistance Listing Number 10.216, is designed specifically to build the institutional teaching, research, and Extension capacities of the eligible institutions through cooperative programs with Federal and non-Federal entities. The 1890 CBG Program is designed to achieve three major goals: 1. Advance the professional workforce by attracting and educating students in the food and agricultural sciences, 2. Strengthen linkages among the 1890 Universities, other colleges and universities, USDA, other Federal agencies, and private industry, 3. Enhance and strengthen the quality of teaching/education, research, and extension/outreach programs at the 1890 Universities to establish them as full partners in the U.S. food and agricultural sciences higher education system.",
+      "assistanceListingNumber": "10.216",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-216-applicant-eligibility",
+        "fed:req/national-institute-of-food-and-agriculture/al-10-216-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/6bcde910070b4b538a361a026663ba20/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.216",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-216-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-216-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-216-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-216-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The 1890 land-grant institutions and Tuskegee University. The 1890 land-Grant Institutions are: Alabama A&M University; Alcorn State University; University of Arkansas-Pine Bluff; Delaware State University; Florida A&M University; Fort Valley State University; Kentucky State University; Lincoln University (MO); Langston University; University of Maryland-Eastern Shore; North Carolina A&T State University; Prairie View A&M University; South Carolina State University; Southern University and A&M College; Tennessee State University; Virginia State University; and West Virginia State College."
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-216-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-216-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The seventeen 1890 land-grant institutions and Tuskegee University, non-1890 academic institutions, private industry, the Department of Agriculture, and other public institutions/organizations"
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-216-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-216-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nifa.usda.gov/grants/funding-opportunities/1890-institution-teaching-research-extension-capacity-building-grants",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-216-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-216-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 803-465-3980.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

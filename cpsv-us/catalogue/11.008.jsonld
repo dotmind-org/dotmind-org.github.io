@@ -1,0 +1,94 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-008",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-008",
+      "title": "NOAA Mission-Related Education Awards",
+      "description": "The objectives of the overall program are to facilitate educational activities related to NOAA's mission of science, service and stewardship. Awards may support the education of children, youth, and/or adults through informal or formal (K-16) education projects that address one or more of NOAA's mission goals and the objectives of the NOAA Education Strategic Plan for 2025-2045 (see https://www.noaa.gov/education/reports/2025-2045-noaa-education-strategic-plan)).",
+      "assistanceListingNumber": "11.008",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-008-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/33-usc-893-a"
+      ],
+      "source": [
+        "https://sam.gov/fal/187a630a53b044c0ac446173b0f1e6d0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.008",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-008-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-008-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-008-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-008-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include federal, state, and local governments, tribal entities, universities and colleges, nonprofit and for-profit organizations and/or individuals. Individual Notices of Funding Opportunities may have more restrictive eligibility requirements."
+    },
+    {
+      "id": "fed:law/33-usc-893-a",
+      "type": "LegalResource",
+      "uscCitation": "33 U.S.C. 893 a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/33/893"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-008-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-008-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.noaa.gov/office-education/",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-008-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-008-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 240-676-3538.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-077",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-077",
+      "title": "Community Navigator Pilot Program",
+      "description": "Per the American Rescue Plan, the SBA is authorized to create and administer a $100 million competitive grant program to various entities providing “Community Navigator” services, defined as the outreach, education and technical assistance targeting eligible small businesses to increase awareness of and participation in programs of the Small Business Administration. Community Navigators will focus on current and prospective small businesses to improve access to assistance and programs of Federal, State, Tribal and local entities.",
+      "assistanceListingNumber": "59.077",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-077-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-077-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-2"
+      ],
+      "source": [
+        "https://sam.gov/fal/5f871a0186d64407aa01414cece60f64/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.077",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-077-website",
+        "fed:channel/small-business-administration/al-59-077-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-077-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-077-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Nonprofits having a 501(c) status with the IRS, other than institutions of higher education, economic development organization or similar organization, Native American tribal organization (other than Federally recognized tribal governments), Native American tribal government (Federally recognized), County governments, State governments, City or township governments, SBA Resource Partners (Small Business Development Centers, Women’s Business Centers, SCORE; and Veterans Business Outreach Centers), Community Development Financial Institutions and Nonprofit Colleges and Universities."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-077-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-077-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Small Business Person."
+    },
+    {
+      "id": "fed:law/pl-117-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/2"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-077-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-077-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.sba.gov/navigators",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-077-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-077-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (614) 379-4597.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

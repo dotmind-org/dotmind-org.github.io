@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-203",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-203",
+      "title": "Environmental Finance Center Grants",
+      "description": "The Environmental Finance Center Grant Program provides funding to support Regional and National Environmental Finance Centers (EFCs) in the following categories: 1) Regional Multi-Environmental Media EFCs, 2) Regional Water Infrastructure EFCs with Infrastructure Investment and Jobs Act (IIJA) appropriations, and 3) National Water Infrastructure EFCs with IIJA appropriations. The EFCs work with state and tribal governments, local governments, and the private sector to address the growing costs of environmental protection. The EFCs provide finance-related training, education, and analytical studies to help these regulated parties develop solutions to the difficult \"how-to-pay\" issues associated with meeting environmental standards. The EFCs educate state, tribal, and local governments and businesses on lowering environmental costs, increasing environmental investments, improving financial capacity, identifying appropriate revenue generating mechanisms, and evaluating environmental financing options. EFCs focus on helping smaller parties find ways to obtain financing for their environmental protection responsibilities. In FY 2026, the EFCs will continue providing education, training, technical assistance, and analytic support and outreach to state, tribal and local governments and businesses (with a focus on smaller governments and businesses) on: (1) supporting source reduction, pollution prevention, conservation, resource recovery, reuse, and recycling (sustainable materials management) (2) promoting efficient environmental development, redevelopment, economic development and land use planning financial planning for state and local governments and the private sector; (3) supporting wetlands programs and protection; (4) improving drinking water and wastewater utility water conservation, energy efficiency, management, and capital planning; (5) encouraging environmental jobs and environmental business products and services; (6) promoting innovative ways to finance and otherwise support interstate, state, regional, and local pollution reduction efforts; (7) assisting the owners and operators of small, medium, rural, tribal and under-resourced environmental systems in planning, developing, and obtaining financing for infrastructure projects; (8) developing fiscal planning for utilities that include inventories of critical assets, evaluations of asset performance, energy conservation efforts, operations, maintenance and repair needs and activities, and any required certifications; (9)developing decision tools and financial strategies for adaptation to adverse weather events; and, (10) encouraging the development and use of public-private partnerships, where appropriate in providing environmental services, infrastructure, projects, and activities.",
+      "assistanceListingNumber": "66.203",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-203-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-203-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/831e516937994df0907b19da8532abb4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.203",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-203-website",
+        "fed:channel/environmental-protection-agency/al-66-203-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-203-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-203-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Assistance under this program is available to public and private non-profit universities and colleges and to nonprofit organizations. For certain competitive funding opportunities under this assistance listing, the Agency may limit eligibility to compete to a number or subset of eligible applicants consistent with the Agency’s Assistance Agreement Competition Policy."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-203-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-203-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States, tribes, local governments, businesses and community organizations and the general public are the beneficiaries of this program."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-203-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-203-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/waterfinancecenter",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-203-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-203-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-566-2267.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

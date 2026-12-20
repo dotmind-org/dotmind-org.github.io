@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-647",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-647",
+      "title": "Migratory Bird Conservation",
+      "description": "To maintain and enhance populations and habitats of migratory bird species found in the Upper Midwest (IL, IN, IA, MI, MN, MO, OH, WI) through supporting research, monitoring, and conservation efforts targeted on their behalf. Program focuses on supporting efforts that address priorities identified by national bird conservation partnerships (Partners-In-Flight, North American Waterfowl Management Plan, etc.) as well as networks of regional bird-focused partnerships such as Bird Habitat Joint Ventures, Flyway Councils, and state-level bird conservation initiatives, among others.",
+      "assistanceListingNumber": "15.647",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-647-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-647-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/9e399427a9594e95a9415334085b043a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.647",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-647-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-647-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-647-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-647-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federal, State and local government agencies; Federally-recognized Indian Tribal governments; private nonprofit institutions/organizations; and public nonprofit institutions/organizations."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-647-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-647-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federal, State and local government agencies; Federally-recognized Indian Tribal governments; private nonprofit institutions/organizations; public nonprofit institutions/organizations; and general public."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-647-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-647-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fws.gov/midwest/midwestbird",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-647-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-647-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 612-713-5364.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

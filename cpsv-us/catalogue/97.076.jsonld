@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-immigration-and-customs-enforcement/al-97-076",
+      "type": "PublicService",
+      "identifier": "us-immigration-and-customs-enforcement.al-97-076",
+      "title": "CyberTipline",
+      "description": "This program’s objectives are to promote public awareness of the CyberTipline®, formerly known as the National Child Pornography Tip Line. The CyberTipline® is a registered trademark of the National Center for Missing and Exploited Children and is a law enforcement priority tool. This funding opportunity is intended to support promotional global activities to educate law enforcement, the public, electronic service providers (ESPs) and other entities, of the benefits of using the CyberTipline® to make reports of abduction, abuse, and sexual exploitation of children and to assist law enforcement globally in their investigations and recovery of those children.",
+      "assistanceListingNumber": "97.076",
+      "competentAuthority": [
+        "fed:org/us-immigration-and-customs-enforcement"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/us-immigration-and-customs-enforcement/al-97-076-applicant-eligibility",
+        "fed:req/us-immigration-and-customs-enforcement/al-97-076-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/51e5239efd8f43acadc345b9680f9996/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.076",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-immigration-and-customs-enforcement/al-97-076-website",
+        "fed:channel/us-immigration-and-customs-enforcement/al-97-076-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-immigration-and-customs-enforcement",
+      "type": "PublicOrganisation",
+      "identifier": "us-immigration-and-customs-enforcement",
+      "prefLabel": "U.S. IMMIGRATION AND CUSTOMS ENFORCEMENT",
+      "title": "U.S. IMMIGRATION AND CUSTOMS ENFORCEMENT",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "u-s-immigration-and-customs-enforcement"
+    },
+    {
+      "id": "fed:req/us-immigration-and-customs-enforcement/al-97-076-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-immigration-and-customs-enforcement.al-97-076-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Non-profits with 501©(3) IRS status, other than institution of higher education Non-profits without 501(3) IRS status, other than institution of higher education For-profit organizations other than small businesses Small Businesses"
+    },
+    {
+      "id": "fed:req/us-immigration-and-customs-enforcement/al-97-076-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-immigration-and-customs-enforcement.al-97-076-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public."
+    },
+    {
+      "id": "fed:channel/us-immigration-and-customs-enforcement/al-97-076-website",
+      "type": "Channel",
+      "identifier": "us-immigration-and-customs-enforcement.al-97-076-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.dhs.gov",
+      "ownedBy": [
+        "fed:org/us-immigration-and-customs-enforcement"
+      ]
+    },
+    {
+      "id": "fed:channel/us-immigration-and-customs-enforcement/al-97-076-phone",
+      "type": "Channel",
+      "identifier": "us-immigration-and-customs-enforcement.al-97-076-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 403-1150.",
+      "ownedBy": [
+        "fed:org/us-immigration-and-customs-enforcement"
+      ]
+    }
+  ]
+}

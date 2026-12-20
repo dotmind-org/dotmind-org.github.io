@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-637",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-637",
+      "title": "Migratory Bird Joint Ventures",
+      "description": "The objectives of this program are to support projects that protect, restore, and enhance wetland and upland ecosystems for the conservation of Migratory Birds. Funds support the work of the 23 Migratory Bird Joint Ventures which are independent regional partnerships formed under the auspices of the North American Waterfowl Management Plan that guides the conservation of waterfowl and other migratory birds in North America.",
+      "assistanceListingNumber": "15.637",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-637-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-637-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/71a465efbe3043c3a9795fcfd002a3b3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.637",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-637-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-637-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-637-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-637-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federal, State and local government agencies, Federally recognized Indian Tribal governments, private nonprofit institutions/organizations; public nonprofit institutions/organizations; profit organizations, interstate and intrastate entities, and individuals or families who are also private landowners."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-637-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-637-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General Public."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-637-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-637-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fws.gov/partner/migratory-bird-joint-ventures",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-637-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-637-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703 ) 358-1784.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

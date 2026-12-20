@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-960",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-960",
+      "title": "Technical Agricultural Assistance",
+      "description": "To identify international agricultural issues and problems and apply the most appropriate solutions in agricultural technical assistance and research. Implement capacity building projects that help U.S. trading partners understand and implement science-based international standards and practices. This includes conducting joint or coordinated research, extension, and teaching activities that address problems of significance to food and agriculture in support of the development of a viable and sustainable global agricultural system, the development of a viable and sustainable global agricultural system, antihunger and improved international nutrition efforts, and increased quantity, quality, and availability of food; and working with transitional and more advanced countries in food, agricultural, and related research, development, teaching, and extension (including providing technical assistance, training, and advice to persons from the countries engaged in the activities and the stationing of scientists and other specialists at national and international institutions in the countries)",
+      "assistanceListingNumber": "10.960",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-960-applicant-eligibility",
+        "fed:req/foreign-agricultural-service/al-10-960-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-3291"
+      ],
+      "source": [
+        "https://sam.gov/fal/f780fc2087c34a66b00a6e4268f9e15a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.960",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/foreign-agricultural-service/al-10-960-website",
+        "fed:channel/foreign-agricultural-service/al-10-960-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-960-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-960-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State agricultural experiment stations, State cooperative extension services, all colleges and universities, other research or education institutions and organizations, Federal and private agencies and organizations, individuals, and any other organization, whether foreign or domestic. n.b. Individual Notices of Funding Opportunity may be made available to a subset of these organizations."
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-960-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-960-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Technical assistance provided through these agreements generally benefits agricultural institutions in specified countries or multilateral institutions, or supports programming that does so."
+    },
+    {
+      "id": "fed:law/7-usc-3291",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3291",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3291"
+      ]
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-960-website",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-960-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fas.usda.gov/",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-960-phone",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-960-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027206328.",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    }
+  ]
+}

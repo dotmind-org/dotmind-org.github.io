@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-060",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-060",
+      "title": "Sexual Risk Avoidance Education",
+      "description": "The Sexual Risk Avoidance Education (SRAE) program funds prevention education projects that provide youth with information on how to avoid non-marital sexual activity and other risky behaviors.",
+      "assistanceListingNumber": "93.060",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-060-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-060-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/53ea4c49a4e24debb8b1ddcc18a9cd07/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.060",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-060-website",
+        "fed:channel/administration-for-children-and-families/al-93-060-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-060-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-060-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Awards made under the authority of section 1110 of the Social Security Act, 42 U.S.C. § 1310 shall be made only to public and private entities that agree to use medically accurate information referenced to peer-reviewed publications by educational, scientific, governmental, or health organizations; implement an evidence-based approach integrating research findings with practical implementation that aligns with the needs and desired outcomes for the intended audience; and teach the benefits associated with self-regulation, success sequencing for poverty prevention, healthy relationships, goal setting, and resisting sexual coercion, dating violence, and other youth risk behaviors such as underage drinking or illicit drug use without normalizing teen sexual activity. Applications from individuals (including sole proprietorships) and foreign entities are not eligible and will be disqualified from the merit review and funding under this funding opportunity. Faith-based and community organizations that meet the eligibility requirements are eligible to receive awards under this funding opportunity."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-060-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-060-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Youth populations, ages 10-19 and those who are at risk for non-marital sexual activity and other risk behaviors, benefit from the assistance. Vulnerable populations of youth include, but are not limited to, youth living in under resourced regions and areas with high rates of teen births and STIs, including HIV. Programs must ensure there is no prioritization of any race, color, or national origin of youth."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-060-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-060-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acf.gov/fysb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-060-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-060-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-619-1066.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

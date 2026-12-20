@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-010",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-010",
+      "title": "Office of Technology Transitions (OTT)-Technology Deployment, Demonstration and Commercialization",
+      "description": "The Mission of the Office of Technology Transitions (OTT) is to expand the public impact of the department's research, development, demonstration, and deployment (RDD&D) portfolio to advance the economic, energy and national security interests of the nation. OTT is the front door to U.S. Department of Energy's (DOE) products, facilities and expertise. The office integrates \"market pull\" into its planning to ensure the greatest return on investment from DOE's RDD&D activities to the taxpayer.",
+      "assistanceListingNumber": "81.010",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-010-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-109-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/4c86f6166f8c40f3979f262e66f4936f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.010",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-010-website",
+        "fed:channel/energy-department/al-81-010-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-010-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-010-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "U.S. citizens and lawful permanent residents are eligible to apply for funding as a prime recipient or subrecipient. Domestic Entities For-profit entities, educational institutions, and nonprofits that are incorporated (or otherwise formed) under the laws of a particular state or territory of the United States and have a physical location for business operations in the United States are eligible to apply for funding as a prime recipient or subrecipient. Nonprofit organizations described in section 501(c)(4) of the Internal Revenue Code of 1986 that engaged in lobbying activities after December 31, 1995 are not eligible to apply for funding. State, local, and tribal government entities are eligible to apply for funding as a prime recipient or subrecipient. Federal agencies and instrumentalities (other than DOE) are eligible to apply for funding as a subrecipient, but are not eligible to apply as a prime recipient. Foreign Entities Foreign entities, whether for-profit or otherwise, are eligible to apply for funding under this FOA. Other than as provided in the “Individuals” or “Domestic Entities” sections above, all prime recipients receiving funding under this FOA must be incorporated (or otherwise formed) under the laws of a state or territory of the United States and have a physical location for business operations in the United States. If a foreign entity applies for funding as a prime recipient, it must designate in the Full Application a subsidiary or affiliate incorporated (or otherwise formed) under the laws of a state or territory of the United States to be the prime recipient. The Full Application must state the nature of the corporate relationship between the foreign entity and domestic subsidiary or affiliate. Foreign entities may request a waiver of the requirement to designate a subsidiary in the United States as the prime recipient in the Full Application (i.e., a foreign entity may request that it remains the prime recipient on an award). To do so, the applicant must submit an explicit written waiver request in the Full Application. Appendix C lists the necessary information that must be included in a request to waive this requirement. The applicant does not have the right to appeal OTT’s decision concerning a waiver request. In the waiver request, the applicant must demonstrate to the satisfaction of OTT that it would further the purposes of this FOA and is otherwise in the economic interests of the United States to have a foreign entity serve as the prime recipient. OTT may require additional information before considering the waiver request. A foreign entity may receive funding as a subrecipient. Incorporated Consortia Incorporated consortia, which may include domestic and/or foreign entities, are eligible to apply for funding as a prime recipient or subrecipient. For consortia incorporated (or otherwise formed) under the laws of a state or territory of the United States, please refer to “Domestic Entities” above. For consortia incorporated in foreign countries, please refer to the requirements in “Foreign Entities” above. Each incorporated consortium must have an internal governance structure and a written set of internal rules. Upon request, the consortium must provide a written description of its internal governance structure and its internal rules to the OTT Contracting Officer. Unincorporated Consortia Unincorporated Consortia, which may include domestic and foreign entities, must designate one member of the consortium to serve as the prime recipient/consortium representative. The prime recipient/consortium representative must be incorporated (or otherwise formed) under the laws of a state or territory of the United States. The eligibility of the consortium will be determined by the eligibility of the prime recipient/consortium representative under Section III.A. of the FOA. Upon request, unincorporated consortia must provide the OTT Contracting Officer with a collaboration agreement, commonly referred to as the articles of collaboration, which sets out the rights and responsibilities of each consortium member. This agreement binds the individual consortium members together and should discuss, among other things, the consortium’s: • Management structure; • Method of making payments to consortium members; • Means of ensuring and overseeing members’ efforts on the project; • Provisions for members’ cost sharing contributions; and • Provisions for ownership and rights in intellectual property developed previously or under the agreement."
+    },
+    {
+      "id": "fed:law/pl-109-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-010-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-010-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Application Instructions are included in the Funding Opportunity Announcement.",
+      "endpointURL": "https://eere-exchange.energy.gov/",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-010-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-010-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 720-672-1445.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-683",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-683",
+      "title": "National Fish and Wildlife Foundation",
+      "description": "Created by Congress in 1984, National Fish and Wildlife Foundation (NFWF) directs public conservation dollars to the most pressing environmental needs and matches those investments with private funds. The Foundation’s method is simple and effective to work with a full complement of individuals, foundations, government agencies, nonprofits, and corporations to identify and fund the Nation’s most intractable conservation challenges.",
+      "assistanceListingNumber": "10.683",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-683-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-3701-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/289ff29c52ff472ab4f41d834bc41d9e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.683",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-683-website",
+        "fed:channel/forest-service/al-10-683-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-683-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-683-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Program authorized for the National Fish and Wildlife Foundation (NFWF) only."
+    },
+    {
+      "id": "fed:law/16-usc-3701-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 3701 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/3701"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-683-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-683-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-683-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-683-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-236-0727.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

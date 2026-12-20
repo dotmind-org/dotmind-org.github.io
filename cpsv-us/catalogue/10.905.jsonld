@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-905",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-905",
+      "title": "Plant Materials for Conservation",
+      "description": "To assemble, evaluate, and promote the use of new and improved plant materials for soil, water, and related resource conservation and environmental improvement programs. To develop technology for land management and revegetation with plant materials. To transfer technology on plant materials to conservation partners and the public.",
+      "assistanceListingNumber": "10.905",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/information"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-905-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-590a-f"
+      ],
+      "source": [
+        "https://sam.gov/fal/220cacbc2be3496ebca3fb9b701e795d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.905",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-905-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-905-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The public may access information on conservation plants and technical documents through the website, without restriction and at no cost. Commercial seed growers and nurserymen interested in the commercial production of selected plant materials may obtain foundation and starter plant materials through distributing entities. The public is not eligible to obtain plant materials."
+    },
+    {
+      "id": "fed:law/16-usc-590a-f",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 590a-f",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/590a-f"
+      ]
+    }
+  ]
+}

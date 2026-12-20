@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-530",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-530",
+      "title": "Water Conservation Field Services (WCFS)",
+      "description": "The goal of the Water Conservation Field Services Program (WCFSP) is to proactively encourage water conservation and water use efficiency in the operations of water projects. The WCFSP is designed to assist water users in water management planning and to make more efficient use of existing water supplies. The WCFSP is managed by each of Reclamation’s Regional Offices to address Reclamation-wide water conservation priorities and to meet local goals.",
+      "assistanceListingNumber": "15.530",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-530-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-530-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f107325690b74c4c8eed91110c0408e5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.530",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-530-website",
+        "fed:channel/bureau-of-reclamation/al-15-530-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-530-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-530-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include any State, Tribe, irrigation district, water district, or other organization with water or power delivery authority. Applicants must also be located in Arizona, Alaska, California, Colorado, Hawaii, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Texas, Utah, Washington, Wyoming, American Samoa, Guam, the Northern Mariana Islands, the Virgin Islands, or Puerto Rico."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-530-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-530-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public, entities with water or power delivery authority, state, county, and local governmental entities, and Tribes located in eligible states and territories previously described in applicant eligibility."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-530-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-530-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Notice of Funding Opportunity will contain all information regarding application procedures for submitting applications, instructions, and points of contact.",
+      "endpointURL": "https://www.usbr.gov/waterconservation/",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-530-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-530-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 916-612-7816.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

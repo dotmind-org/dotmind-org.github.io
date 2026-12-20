@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/education-department/al-84-429",
+      "type": "PublicService",
+      "identifier": "education-department.al-84-429",
+      "title": "Education Evaluation and Technical Assistance Grants",
+      "description": "To support education evaluation and technical assistance related to the education sciences that improve the quality of education and, thereby, increase student academic achievement, reduce the achievement gap between high-performing and low-performing students, and increase access to and completion of postsecondary education.",
+      "assistanceListingNumber": "84.429",
+      "competentAuthority": [
+        "fed:org/education-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/education-department/al-84-429-applicant-eligibility",
+        "fed:req/education-department/al-84-429-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/652306d546da4a148d79d14415746484/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.429",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/education-department/al-84-429-website",
+        "fed:channel/education-department/al-84-429-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/education-department",
+      "type": "PublicOrganisation",
+      "identifier": "education-department",
+      "prefLabel": "Department of Education",
+      "title": "Department of Education",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "education-department"
+    },
+    {
+      "id": "fed:req/education-department/al-84-429-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-429-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants that have the ability and capacity to conduct scientifically valid research or seek to build that capacity through a technical assistance program are eligible to apply. Eligible applicants include, but are not limited to, non-profit and for-profit organizations and public and private agencies and institutions, such as colleges and universities."
+    },
+    {
+      "id": "fed:req/education-department/al-84-429-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-429-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Learners, from pre-Kindergarten to postsecondary (education 0-13+), are the ultimate beneficiaries of this program. immediate beneficiaries are direct recipients of support including non-profit and for-profit organizations and public and private agencies and institutions, such as colleges and universities."
+    },
+    {
+      "id": "fed:channel/education-department/al-84-429-website",
+      "type": "Channel",
+      "identifier": "education-department.al-84-429-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Grant competitions are announced in the Federal Register and on the agency website (http://ies.ed.gov/funding/). Standard Form 424 (\"Application for Federal Assistance\"), an application narrative, and required certifications must be submitted by the deadline specified in the Federal Register. The Requests for Application grant notices (available on http://ies.ed.gov/funding/) describe the substantive requirements for applications and provide information on how to prepare and submit applications electronically through Grants.gov. The Application Packages provide all of the required forms and are available on http://www.grants.gov. Letters of Intent are encouraged but not required. Grant applications to Institute of Education Sciences (IES) competitions must be submitted via the Grants.gov government-wide portal that allows potential applicants to find grant opportunities and apply for grants. The Grants.gov registration process can take several weeks. Interested applicants should begin the registration process well in advance of application deadlines. Individuals planning to apply on behalf of their organization must ensure that (1) their institution/organization is registered with Grants.gov and (2) they register themselves as Authorized Organizational Representatives (AORs) well before the competition deadline. Grants.gov registration information can be found at http://www.grants.gov/web/grants/applicants/apply-for-grants.html.",
+      "endpointURL": "https://ies.ed.gov/",
+      "ownedBy": [
+        "fed:org/education-department"
+      ]
+    },
+    {
+      "id": "fed:channel/education-department/al-84-429-phone",
+      "type": "Channel",
+      "identifier": "education-department.al-84-429-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-245-6940.",
+      "ownedBy": [
+        "fed:org/education-department"
+      ]
+    }
+  ]
+}

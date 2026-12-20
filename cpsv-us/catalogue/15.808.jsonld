@@ -1,0 +1,144 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-geological-survey/al-15-808",
+      "type": "PublicService",
+      "identifier": "us-geological-survey.al-15-808",
+      "title": "U.S. Geological Survey Research and Data Collection",
+      "description": "To support research complementary to USGS program efforts in classification of the public lands and examination of the geological structure, water, mineral, and biological resources, and products of the national domain. This entry covers a variety of USGS assistance awards not covered by any other CFDA program entries. Awards are typically supported by funding from internal projects and programs, and funds are not separately budgeted or reserved for external projects or proposals under this entry.",
+      "assistanceListingNumber": "15.808",
+      "competentAuthority": [
+        "fed:org/us-geological-survey"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/us-geological-survey/al-15-808-applicant-eligibility",
+        "fed:req/us-geological-survey/al-15-808-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/43-usc-1457b",
+        "fed:law/43-usc-31",
+        "fed:law/43-usc-36c",
+        "fed:law/43-usc-36d",
+        "fed:law/pl-117-169",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/8168dcff8f3a4cccb6e1e28dfbfc727a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.808",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-geological-survey/al-15-808-website",
+        "fed:channel/us-geological-survey/al-15-808-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-geological-survey",
+      "type": "PublicOrganisation",
+      "identifier": "us-geological-survey",
+      "prefLabel": "U. S. Geological Survey",
+      "title": "U. S. Geological Survey",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "geological-survey"
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-808-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-808-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public nonprofit institutions/organizations, private nonprofit institutions/organizations, and State and local governments may make application for support by a named principal investigator. Due to limited availability of funds to support new external projects, consultation with USGS is strongly recommended prior to submission of applications."
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-808-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-808-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Profit organizations, public nonprofit institutions/organizations, private nonprofit institutions/organizations, and State and local governments, industry and public decision makers, research scientists, engineers, and the general public will ultimately benefit from knowledge gained under the program."
+    },
+    {
+      "id": "fed:law/43-usc-1457b",
+      "type": "LegalResource",
+      "uscCitation": "43 U.S.C. 1457b",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/43/1457b"
+      ]
+    },
+    {
+      "id": "fed:law/43-usc-31",
+      "type": "LegalResource",
+      "uscCitation": "43 U.S.C. 31",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/43/31"
+      ]
+    },
+    {
+      "id": "fed:law/43-usc-36c",
+      "type": "LegalResource",
+      "uscCitation": "43 U.S.C. 36c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/43/36c"
+      ]
+    },
+    {
+      "id": "fed:law/43-usc-36d",
+      "type": "LegalResource",
+      "uscCitation": "43 U.S.C. 36d",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/43/36d"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-169",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-169",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/169"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-808-website",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-808-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: This program is subject to the provisions of 2 CFR Part 200 and Department of the Interior regulations 2 CFR Part 1402. Application form Standard Form (SF) 424 must be used. The application requirements as contained in the announcement package and the above regulations must be used for this program. Applications may be made only through the internet site http://www.grants.gov.",
+      "endpointURL": "https://www.usgs.gov/about/organization/science-support/administration/office-acquisition-and-grants/guide-submitting",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-808-phone",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-808-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 9162789331.",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    }
+  ]
+}

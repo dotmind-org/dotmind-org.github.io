@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-telecommunications-and-information-administration/al-11-036",
+      "type": "PublicService",
+      "identifier": "national-telecommunications-and-information-administration.al-11-036",
+      "title": "Digital Equity Competitive Grant Program",
+      "description": "The Digital Equity Competitive Grant Program was established by Section 60305 of the Infrastructure Investment and Jobs Act of 2021, Public Law 117-58. In May 2025, the Administration announced the termination of the awards made under this assistant listing number due to lack of alignment with the Administration's priorities.",
+      "assistanceListingNumber": "11.036",
+      "competentAuthority": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-telecommunications-and-information-administration/al-11-036-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/21ce5859069e43b2905e93e31637a925/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.036",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-telecommunications-and-information-administration/al-11-036-website",
+        "fed:channel/national-telecommunications-and-information-administration/al-11-036-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-telecommunications-and-information-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-telecommunications-and-information-administration",
+      "prefLabel": "National Telecommunications and Information Administration",
+      "title": "National Telecommunications and Information Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-telecommunications-and-information-administration"
+    },
+    {
+      "id": "fed:req/national-telecommunications-and-information-administration/al-11-036-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-telecommunications-and-information-administration.al-11-036-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The following entities are eligible to apply for grants under this Program if the entity is not serving, and has not served, as the administering entity for a State under 47 U.S.C. §1723(b): (1) A political subdivision, agency, or instrumentality of a State, including an agency of a State that is responsible for administering or supervising adult education and literacy activities, or for providing public housing, in the State. (2) An Indian Tribe, an Alaska Native entity, or a Native Hawaiian organization. (3) A foundation, corporation, institution, or association that is – a. A not-for-profit entity; and b. Not a school. (4) A community anchor institution. (5) A local educational agency. (6) An entity that carries out a workforce development program. (7) A partnership between any of the entities described in paragraphs (1) through (6). U.S. Territories may apply for the territorial set aside provided for at 47 U.S.C. §1724(j)(3) by submitting an application consistent with the NOFO."
+    },
+    {
+      "id": "fed:channel/national-telecommunications-and-information-administration/al-11-036-website",
+      "type": "Channel",
+      "identifier": "national-telecommunications-and-information-administration.al-11-036-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ntia.gov",
+      "ownedBy": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-telecommunications-and-information-administration/al-11-036-phone",
+      "type": "Channel",
+      "identifier": "national-telecommunications-and-information-administration.al-11-036-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024822048.",
+      "ownedBy": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ]
+    }
+  ]
+}

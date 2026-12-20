@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-070",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-070",
+      "title": "Experienced Services Program",
+      "description": "The ESP program provides funding that allows agencies to enter into agreements with non-profit organizations to provide opportunities to qualified individuals 55 years of age and older who have specific technical skills and abilities not available or underrepresented at current staffing levels. Qualified individuals who are part of the ESP will support Reclamation in managing, developing, and protecting water and related resources. ESP participants will provide technical assistance and support to Reclamation in developing and executing projects in an environmentally and economically sound manner in the interest of the American public. The ESP participants will not replace or displace current Reclamation employees.",
+      "assistanceListingNumber": "15.070",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-070-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-070-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/837a97393c8f41af99a636b2d5680c4e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.070",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-070-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-070-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This program is limited to qualified non-profit organizations subject to 26 USC 501 c(3) of the tax code, and must be designated by the Secretary of Labor under Title V of the Older Americans Act of 1965. Proof of establishment must be submitted with the application."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-070-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-070-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Private non-profit organizations that support career advancement and placement for individuals 55 years of age and older. Individuals 55 years of age and older."
+    }
+  ]
+}

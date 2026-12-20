@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-143",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-143",
+      "title": "NIEHS Superfund Hazardous Substances_Basic Research and Education",
+      "description": "The NIEHS Superfund Basic Research and Training Program is authorized through the Superfund Amendments and Reauthorization Act (SARA) of 1986. This includes the following research and training areas directed towards understanding and attenuating the public health effects resulting from exposure to hazardous substances: (1) advanced techniques for the detection, assessment, and evaluation of the effect on human health of hazardous substances; (2) methods to assess the risks to human health presented by hazardous substances; (3) methods and technologies to detect hazardous substances in the environment; and (4) basic biological, chemical, and physical methods to reduce the amount and toxicity of hazardous substances.",
+      "assistanceListingNumber": "93.143",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-143-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/9fd4a39c74064ee0b7b91eff4b4d3116/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.143",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-143-website",
+        "fed:channel/national-institutes-of-health/al-93-143-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-143-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-143-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An accredited institution of higher education, as defined in the Higher Education Act, 20 U.S.C. (annotated) 3381, may submit an application and receive a grant for support of research by a named principal investigator. Subcontracts may be made with public and private organizations, including: generators of hazardous wastes; persons involved in the detection, assessment, evaluation, and treatment of hazardous substances; owners and operators of facilities at which hazardous substances are located; and State, local and Tribal governments. Nonprofit organizations which are incorporated under 501(c)(4) are prohibited from receiving grants. Organizations applying for a grant under the SBIR/STTR programs must qualify as a U.S.-owned Small Business Concern (SBC)."
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-143-website",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-143-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.niehs.nih.gov/research/supported/centers/srp/index.cfm",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-143-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-143-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (984) 287-3267.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

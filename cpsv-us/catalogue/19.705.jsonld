@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-international-narcotics-and-law-enforcement-affairs/al-19-705",
+      "type": "PublicService",
+      "identifier": "bureau-of-international-narcotics-and-law-enforcement-affairs.al-19-705",
+      "title": "Trans-National Crime",
+      "description": "Combat criminal networks and syndicates that operates across international borders.",
+      "assistanceListingNumber": "19.705",
+      "competentAuthority": [
+        "fed:org/bureau-of-international-narcotics-and-law-enforcement-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-international-narcotics-and-law-enforcement-affairs/al-19-705-applicant-eligibility",
+        "fed:req/bureau-of-international-narcotics-and-law-enforcement-affairs/al-19-705-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2a62a86129734b05b605664e6113292f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.705",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-international-narcotics-and-law-enforcement-affairs/al-19-705-website",
+        "fed:channel/bureau-of-international-narcotics-and-law-enforcement-affairs/al-19-705-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-international-narcotics-and-law-enforcement-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-international-narcotics-and-law-enforcement-affairs",
+      "prefLabel": "BUREAU OF INTERNATIONAL NARCOTICS AND LAW ENFORCEMENT AFFAIRS",
+      "title": "BUREAU OF INTERNATIONAL NARCOTICS AND LAW ENFORCEMENT AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-international-narcotics-and-law-enforcement-affairs/al-19-705-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-international-narcotics-and-law-enforcement-affairs.al-19-705-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Please see announcements in www.grants.gov."
+    },
+    {
+      "id": "fed:req/bureau-of-international-narcotics-and-law-enforcement-affairs/al-19-705-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-international-narcotics-and-law-enforcement-affairs.al-19-705-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Please see announcements in www.grants.gov."
+    },
+    {
+      "id": "fed:channel/bureau-of-international-narcotics-and-law-enforcement-affairs/al-19-705-website",
+      "type": "Channel",
+      "identifier": "bureau-of-international-narcotics-and-law-enforcement-affairs.al-19-705-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.state.gov/p/inl",
+      "ownedBy": [
+        "fed:org/bureau-of-international-narcotics-and-law-enforcement-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-international-narcotics-and-law-enforcement-affairs/al-19-705-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-international-narcotics-and-law-enforcement-affairs.al-19-705-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-716-1829.",
+      "ownedBy": [
+        "fed:org/bureau-of-international-narcotics-and-law-enforcement-affairs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-116",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-116",
+      "title": "Project Grants and Cooperative Agreements for Tuberculosis Control Programs",
+      "description": "This program supports entities to conduct TB preventive health service programs to assist in carrying out tuberculosis (TB) control activities designed to prevent transmission of infection and disease. Financial assistance is provided to TB programs to ensure that the program needs for core TB prevention and control activities, human resource development and public health laboratories are met. In addition, objectives include: finding all cases of active tuberculosis and ensuring completion of therapy; finding and screening persons who have had contact with TB patients, evaluating them for TB infection and disease, and ensuring completion of appropriate treatment; and conducting TB surveillance and TB public health laboratory activities that are essential to addressing these priorities. Each of these core activities (completion of therapy, contact investigation, TB surveillance, and TB laboratory activities) is essential to effective TB prevention and control.",
+      "assistanceListingNumber": "93.116",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-116-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/83e291497b0d48e4864e7f9fc1339e83/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.116",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-116-website",
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-116-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-116-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-116-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Dependent upon the individual NOFO, eligibility may range from open competition, limited competition, single-source, domestic and/or international in accordance with the authorizing legislation."
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-116-website",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-116-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.cdc.gov",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-116-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-116-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 4046398432.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

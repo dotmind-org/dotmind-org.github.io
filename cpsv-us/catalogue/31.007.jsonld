@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/export-import-bank-of-the-us/al-31-007",
+      "type": "PublicService",
+      "identifier": "export-import-bank-of-the-us.al-31-007",
+      "title": "Export - Loan Guarantee/Insured Loans",
+      "description": "The Export-Import Bank of the United States (Ex-Im Bank or the Bank) is an independent executive agency and a wholly-owned U.S. government corporation. Ex-Im Bank is the official export-credit agency of the United States. Its mission is to support U.S. exports by providing export financing through its loan, guarantee and insurance programs in cases where the private sector is unable or unwilling to provide financing or when such support is necessary to level the playing field due to financing provided by foreign governments to their exporters that compete with U.S. exporters. By facilitating the financing of U.S. exports, Ex-Im Bank helps companies create and maintain U.S. jobs.",
+      "assistanceListingNumber": "31.007",
+      "competentAuthority": [
+        "fed:org/export-import-bank-of-the-us"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "requirements": [
+        "fed:req/export-import-bank-of-the-us/al-31-007-applicant-eligibility",
+        "fed:req/export-import-bank-of-the-us/al-31-007-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/31a6458faaf97236cd0eab56dd671d16/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=31.007",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/export-import-bank-of-the-us",
+      "type": "PublicOrganisation",
+      "identifier": "export-import-bank-of-the-us",
+      "prefLabel": "EXPORT-IMPORT BANK OF THE U.S.",
+      "title": "EXPORT-IMPORT BANK OF THE U.S.",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "export-import-bank"
+    },
+    {
+      "id": "fed:req/export-import-bank-of-the-us/al-31-007-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "export-import-bank-of-the-us.al-31-007-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Anyone/general public."
+    },
+    {
+      "id": "fed:req/export-import-bank-of-the-us/al-31-007-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "export-import-bank-of-the-us.al-31-007-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Small business, Profit organization, Anyone/general public, Small Business Person."
+    }
+  ]
+}

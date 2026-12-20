@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-040",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-040",
+      "title": "Diesel Emissions Reduction Act (DERA) State Grants",
+      "description": "The Diesel Emissions Reduction Act, 42 U.S.C. 16131 et seq., as amended, authorizes EPA to award assistance agreements to states and territories to develop and implement such grant, rebates, and loan programs in the states and territories as are appropriate to meet state and territory needs and goals relating to the reduction of diesel emissions. In providing grants, rebates, and loans under this program, states must give priority to projects which: maximize public health benefits; are the most cost-effective; serve areas with the highest population density, that are poor air quality areas (including nonattainment or maintenance of national ambient air quality standards for a criteria pollutant; Federal Class I areas; or areas with toxic air pollutant concerns); serve areas that receive a disproportionate quantity of air pollution from diesel fleets, including truck stops, ports, rail yards, terminals, construction sites, schools, and distribution centers or that use a community-based multi-stakeholder collaborative process to reduce toxic emissions; will only include a certified engine configuration or verified technology that has a long expected useful life; maximize the useful life of any certified engine configuration or verified technology used or funded by the eligible entity; and conserve diesel fuel.",
+      "assistanceListingNumber": "66.040",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-040-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-040-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-16133"
+      ],
+      "source": [
+        "https://sam.gov/fal/25a6a03102374af0a2cd5344565be4d9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.040",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-040-website",
+        "fed:channel/environmental-protection-agency/al-66-040-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-040-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-040-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Assistance under this program is available to the 50 states and the District of Columbia, Puerto Rico, the Virgin Islands, American Samoa, Guam, and the Northern Mariana Islands."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-040-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-040-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Owners of eligible diesel-powered vehicles and equipment. Both public owned fleets and privately owned fleets may benefit."
+    },
+    {
+      "id": "fed:law/42-usc-16133",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 16133",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/16133"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-040-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-040-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicants, except in limited circumstances approved by the Agency, must submit all initial applications for funding through Grants.gov.",
+      "endpointURL": "https://www.epa.gov/dera/state",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-040-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-040-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-564-1409.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

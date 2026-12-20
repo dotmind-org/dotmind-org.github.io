@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-science-foundation/al-47-079",
+      "type": "PublicService",
+      "identifier": "national-science-foundation.al-47-079",
+      "title": "International Science and Engineering",
+      "description": "To enable the U.S. to maintain its leadership within the global scientific community by strengthening international partnerships to advance scientific discovery and contribute to the security and welfare of the Nation; to develop a globally engaged U.S. science and engineering workforce by providing U.S. students and faculty with international research and education experiences.",
+      "assistanceListingNumber": "47.079",
+      "competentAuthority": [
+        "fed:org/national-science-foundation"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-science-foundation/al-47-079-applicant-eligibility",
+        "fed:req/national-science-foundation/al-47-079-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1862"
+      ],
+      "source": [
+        "https://sam.gov/fal/c1a77e1c860643fcb31c14a9c828908f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=47.079",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-science-foundation",
+      "type": "PublicOrganisation",
+      "identifier": "national-science-foundation",
+      "prefLabel": "National Science Foundation",
+      "title": "National Science Foundation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-science-foundation"
+    },
+    {
+      "id": "fed:req/national-science-foundation/al-47-079-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-science-foundation.al-47-079-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/national-science-foundation/al-47-079-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-science-foundation.al-47-079-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Not applicable."
+    },
+    {
+      "id": "fed:law/42-usc-1862",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1862",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1862"
+      ]
+    }
+  ]
+}

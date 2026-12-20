@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/drug-enforcement-administration/al-16-003",
+      "type": "PublicService",
+      "identifier": "drug-enforcement-administration.al-16-003",
+      "title": "Law Enforcement Assistance Narcotics and Dangerous Drugs Technical Laboratory Publications",
+      "description": "To disseminate scientific information on the detection and analysis of narcotics and dangerous drugs.",
+      "assistanceListingNumber": "16.003",
+      "competentAuthority": [
+        "fed:org/drug-enforcement-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/drug-enforcement-administration/al-16-003-applicant-eligibility",
+        "fed:req/drug-enforcement-administration/al-16-003-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1a3d2dfa5a053a1c53806118424217da/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.003",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/drug-enforcement-administration",
+      "type": "PublicOrganisation",
+      "identifier": "drug-enforcement-administration",
+      "prefLabel": "Drug Enforcement Administration",
+      "title": "Drug Enforcement Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "drug-enforcement-administration"
+    },
+    {
+      "id": "fed:req/drug-enforcement-administration/al-16-003-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "drug-enforcement-administration.al-16-003-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Forensic laboratories or scientists doing work for law enforcement agencies."
+    },
+    {
+      "id": "fed:req/drug-enforcement-administration/al-16-003-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "drug-enforcement-administration.al-16-003-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Forensic laboratories or scientists doing work for law enforcement agencies."
+    }
+  ]
+}

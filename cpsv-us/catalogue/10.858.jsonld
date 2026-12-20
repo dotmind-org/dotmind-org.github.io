@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-858",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-858",
+      "title": "Denali Commission Grants and Loans",
+      "description": "This program assists the Denali Commission in lowering the cost of energy for families and individuals in areas with extremely high per-household energy costs (275% of the national average or higher). Funds may be used to finance energy generation, transmission and distribution initiatives to assist with equalizing household energy costs in areas where local conditions cause higher than national average energy costs.",
+      "assistanceListingNumber": "10.858",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-858-applicant-eligibility",
+        "fed:req/rural-utilities-service/al-10-858-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/93a693e7d6364b6f9ba1a1ffc4244ec2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.858",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-858-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-858-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Denali Commission, a Federal Agency, is the only eligible applicant."
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-858-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-858-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries are residents of rural communities in Alaska with extremely high energy costs. Eligible beneficiary communities must apply for assistance directly to the Denali Commission and eligible projects must be on Denali Commission Annual Approved Work Plan."
+    }
+  ]
+}

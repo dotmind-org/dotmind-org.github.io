@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-398",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-398",
+      "title": "Cancer Research Manpower",
+      "description": "To make available support to nonprofit and for-profit institutions interested in providing biomedical training opportunities for individuals interested in careers in basic, clinical, and prevention research important to the National Cancer Program.",
+      "assistanceListingNumber": "93.398",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-398-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/045b9346bd3c4b43ac83b2f49cd57db9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.398",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-398-website",
+        "fed:channel/national-institutes-of-health/al-93-398-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-398-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-398-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "University, college, hospital, public agency, or nonprofit research institution for institutional grants and individuals for fellowships. The applicant institution must be able to provide the staff and facilities and be responsible for the selection of trainees and overall direction of the training. Selected awardees must be citizens of the United States or be admitted to the United States for permanent residency. Career and Cancer Education awards may be given to for-profit institutions."
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-398-website",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-398-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.cancer.gov/researchandfunding/training",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-398-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-398-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 240-276-6038.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

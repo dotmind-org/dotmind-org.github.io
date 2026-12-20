@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/asst-secretary-for-housing-federal-housing-commissioner/al-14-126",
+      "type": "PublicService",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-126",
+      "title": "Mortgage Insurance Cooperative Projects",
+      "description": "Enables nonprofit cooperative ownership housing corporations or trusts to develop or sponsor the development of housing projects to be operated as cooperatives. Section 213 allows investors to provide good quality multifamily housing to be sold to such nonprofit corporations or trusts upon completion of construction or rehabilitation.",
+      "assistanceListingNumber": "14.126",
+      "competentAuthority": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-126-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/6394ba223bdd42869618bbbb9c0fc2a2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.126",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-126-website",
+        "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-126-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/asst-secretary-for-housing-federal-housing-commissioner",
+      "type": "PublicOrganisation",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner",
+      "prefLabel": "ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER",
+      "title": "ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-126-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-126-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible mortgagors are nonprofit cooperatives, ownership housing corporations or trusts which may either sponsor projects directly, sell individual units to cooperative members, or purchase projects from investor-sponsors (builders, developers, or others who meet HUD requirements)."
+    },
+    {
+      "id": "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-126-website",
+      "type": "Channel",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-126-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hud.gov/program_offices/housing/mfh",
+      "ownedBy": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ]
+    },
+    {
+      "id": "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-126-phone",
+      "type": "Channel",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-126-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024022579.",
+      "ownedBy": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ]
+    }
+  ]
+}

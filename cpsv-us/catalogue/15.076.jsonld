@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-076",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-076",
+      "title": "Musselshell-Judith Rural Water System",
+      "description": "The purpose of this act is to ensure a safe and adequate municipal, rural, and industrial water supply for the citizens of Judith Basin, Wheatland, Golden Valley, Musselshell, and portions of Yellowstone and Fergus counties in the state of Montana.",
+      "assistanceListingNumber": "15.076",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-076-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-076-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-260"
+      ],
+      "source": [
+        "https://sam.gov/fal/bbee3420a2904a54ae99bc24e28f3122/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.076",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-076-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-076-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Central Montana Regional Water Authority"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-076-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-076-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Citizens of Dawson, Garfield, McCone, Prairie, Richland, Judith Basin, Wheatland, Golden Valley, Fergus, Yellowstone, and Musselshell Counties in the State of Montana; and McKenzie County, North Dakota."
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    }
+  ]
+}

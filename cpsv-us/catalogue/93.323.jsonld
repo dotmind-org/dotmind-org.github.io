@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-323",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-323",
+      "title": "Epidemiology and Laboratory Capacity for Infectious Diseases (ELC)",
+      "description": "The purpose of this program is to protect the public health and safety of the American people by enhancing the capacity of public health agencies to effectively detect, respond, prevent and control known and emerging (or re-emerging) infectious diseases. This is accomplished by providing financial and technical resources to: (1) strengthen epidemiologic capacity; (2) enhance laboratory capacity; (3) improve health information systems; and (4) enhance collaboration among epidemiology, laboratory, and information systems components of public health departments.",
+      "assistanceListingNumber": "93.323",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-323-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/85695e3f52044825a862627d4b3f2339/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.323",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-323-website",
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-323-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-323-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-323-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To maximize the impact of available funding, the ELC program has chosen to leverage the legislative authorities associated with this funding to limit recipients to those meeting the population thresholds described below. Working with recipients of sizeable populations allows ELC to take advantage of economy of scale in implementing programs and reducing the marginal cost of additional resources added per population served. This strategy allows ELC to reach the greatest number of people for its budget while also balancing the need for direct support to some of the United States’ largest cities and counties. Pursuant to 42 USC 300hh-31, eligible applicants include: 1. The 51 State health departments or their bona fide agents, including the District of Columbia. 2. Local health agencies or their bona fide agents, if they serve a city population of 1.5M or more (i.e., Chicago, Houston, New York City, Philadelphia). If the city does not have a public health department, then the county covering the jurisdiction may apply (i.e., Los Angeles, CA covered by Los Angeles County and Phoenix, AZ covered by Maricopa County). 3. All U.S. territories and affiliates in the Caribbean and Pacific (American Samoa, Commonwealth of the Northern Mariana Islands, Federated States of Micronesia, Guam, Puerto Rico, Republic of Palau, Republic of the Marshall Islands, and U.S. Virgin Islands). *Population for county and city jurisdictions. Source: U.S. Census Bureau, Population Division - Annual Estimates of the Resident Population for Counties in the United States: April 1, 2020, to July 1, 2021 - Release Date: March 2022."
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-323-website",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-323-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.cdc.gov/elc",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-323-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-323-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 4046394577.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

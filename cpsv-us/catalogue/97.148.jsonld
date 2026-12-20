@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-148",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-148",
+      "title": "National Cybersecurity Preparedness Consortium",
+      "description": "The National Cybersecurity Preparedness Consortium program enables state, local, tribal and territorial emergency response communities to address emerging cybersecurity threats and close capability gaps through the development and delivery of cybersecurity learning solutions that strengthen the nation’s preparedness. The New World Kirkpatrick Model is applied for analyzing and evaluating the results of training and educational programs. This model considers any style of training, both informal and formal, to assess learning.",
+      "assistanceListingNumber": "97.148",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-148-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3708a9f562524aa794ab6d0ca48a2278/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.148",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-148-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-148-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-148-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "University of Arkansas, Criminal Justice Institute (Executive Agent for the NCPC)"
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-148-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-148-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 18003686498.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

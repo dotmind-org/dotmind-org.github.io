@@ -1,0 +1,74 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-913",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-913",
+      "title": "Farm and Ranch Lands Protection Program",
+      "description": "To provide funding to eligible entities to purchase conservation easements to limit conversion to non-agricultural uses of farm and ranch lands that contain prime, unique, or important soils; that contain historical and archaeological resources; or that support the policy of a state or local farmland protection program.",
+      "assistanceListingNumber": "10.913",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-913-applicant-eligibility",
+        "fed:req/natural-resources-conservation-service/al-10-913-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-3830",
+        "fed:law/pl-104-127"
+      ],
+      "source": [
+        "https://sam.gov/fal/66bcfcc3485d48418e1962842dcf023a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.913",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-913-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-913-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: State, Local."
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-913-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-913-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: State, Local."
+    },
+    {
+      "id": "fed:law/16-usc-3830",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 3830",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/3830"
+      ]
+    },
+    {
+      "id": "fed:law/pl-104-127",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 104-127",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/104/public/127"
+      ]
+    }
+  ]
+}

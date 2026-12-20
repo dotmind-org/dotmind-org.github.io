@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-land-management/al-15-249",
+      "type": "PublicService",
+      "identifier": "bureau-of-land-management.al-15-249",
+      "title": "Tribal Forest Protection Act",
+      "description": "The goal of the Tribal Forest Protection Act (TFPA) is to address forest health, forest fire hazard, and other land health issues on Bureau of Land Management (BLM)-managed lands to prevent them from spreading and impacting Tribal lands and communities. Tribes propose projects on BLM-managed lands and the BLM has 120 days to respond to the request by indicating the steps to be taken, including initiation of any necessary review under the National Environmental Policy Act or of the potential of entering into an agreement or contract to implement the project. TFPA is a direct award authority.",
+      "assistanceListingNumber": "15.249",
+      "competentAuthority": [
+        "fed:org/bureau-of-land-management"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-land-management/al-15-249-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/55f302b2685d474c97231dd0e96b9b79/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.249",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-land-management/al-15-249-website",
+        "fed:channel/bureau-of-land-management/al-15-249-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-land-management",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-land-management",
+      "prefLabel": "Bureau of Land Management",
+      "title": "Bureau of Land Management",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "land-management-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-land-management/al-15-249-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-land-management.al-15-249-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be an Indian Tribe, Band, Nation, or other organized group or community, including and Alaska Native Village or regional or village corporation as defined in or established pursuant to the Alaska Native Claims Settlement Act (85 Stat. 688) [43 USC 1601 et seq.], which is recognized as eligible for the special programs and services provided by the United States to Indians because of their status as Indians."
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-249-website",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-249-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Directed awards will be issued. A Standard Form 424, Application for Federal Financial Assistance, Standard Form 424A, Budget Information for Non-Construction, Standard Form 424B Assurances for Non-Construction, and a written proposal, budget spreadsheet, a budget narrative/breakdown, and any other requirements specified in the funding opportunity notice and must be submitted.",
+      "endpointURL": "http://www.blm.gov//wo/st/en/prog/more/forest_and_woodland.html",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-249-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-249-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2028490990.",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    }
+  ]
+}

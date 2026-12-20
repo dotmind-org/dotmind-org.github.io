@@ -1,0 +1,77 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-378",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-378",
+      "title": "Biofuel Producer Program",
+      "description": "The Biofuel Producer Program will make payments to eligible biofuel producers for unexpected market losses because of COVID-19.",
+      "assistanceListingNumber": "10.378",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-378-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-136"
+      ],
+      "source": [
+        "https://sam.gov/fal/c84a2f252d294804a5d61a16518a3f39/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.378",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-378-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-378-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-378-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Federally Recognized Indian/Native American/Alaska Native Tribal Government, For-Profit Organization, Small Business Person."
+    },
+    {
+      "id": "fed:law/pl-116-136",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-136",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/136"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-378-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-378-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7122544366.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-698",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-698",
+      "title": "Elder Justice Act – Adult Protective Services",
+      "description": "To enhance and improve coordinated systems of adult protective services provided by states and local communities for older adults and adults with disabilities. The objective of these services is to investigate reports of abuse and exploitation, provide support and case management, and connect those facing abuse to a variety of protective, emergency, and support services to allow older adults and adults with disabilities to safely remain in their homes and communities. Providing adult protective services through this program insures that older adults and adults with disabilities are able to remain safe in the community.",
+      "assistanceListingNumber": "93.698",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-698-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-148"
+      ],
+      "source": [
+        "https://sam.gov/fal/f1a7d2d91bd542c68f3dd3e7327c309f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.698",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-698-website",
+        "fed:channel/administration-for-community-living-acl/al-93-698-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-698-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-698-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Only States, the District of Columbia, and US Territories which have legal responsibility for providing adult protective services are eligible to receive these grants. The eligible entity for these awards is the agency or unit of state government legally responsible for providing adult protective services in each state and territory (EJA Section 2042(b)(3)(B))."
+    },
+    {
+      "id": "fed:law/pl-111-148",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-148",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/148"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-698-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-698-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://acl.gov/",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-698-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-698-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-795-7342.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

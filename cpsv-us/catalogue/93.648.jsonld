@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-648",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-648",
+      "title": "Child Welfare Research Training or Demonstration",
+      "description": "This program supports research and demonstration projects which are of national or regional significance and special projects for the demonstration of new methods which show promise of substantial contribution to the advancement of child welfare. Projects are intended to demonstrate the utilization of research in the field of child welfare to encourage experimental and special types of child welfare services, and provide professional education opportunities to prospective and current child welfare agency staff and to develop competency-based training curricula and special projects for training child welfare personnel in specific areas.",
+      "assistanceListingNumber": "93.648",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-648-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-648-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1dccd697667540c89063757a340fa203/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.648",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-648-website",
+        "fed:channel/administration-for-children-and-families/al-93-648-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-648-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-648-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include public or other nonprofit institutions of higher learning, public or other nonprofit agencies or organizations engaged in research on child welfare activities; state or local public agencies responsible for administering, or supervising the administration of the title IV-B plan; and public or other nonprofit institutions of higher learning for special projects for training personnel for work in the field of child welfare. Please see the Notice of Funding Opportunity (NOFO) for further information."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-648-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-648-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries are people who work in, or who are considering working in child welfare related fields, as well as children and families who have been removed, or are at risk of removal from their homes."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-648-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-648-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.hhs.gov/cb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-648-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-648-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 205-8594.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

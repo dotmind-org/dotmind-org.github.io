@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-433",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-433",
+      "title": "State Underground Water Source Protection",
+      "description": "To foster development and implementation of underground injection control (UIC) programs under the Safe Drinking Water Act (SDWA). The objective of the grant program is to provide financial assistance to eligible states, territories, and tribes for the implementation of their UIC Program. The fundamental goal of the program, and the grants, is to ensure that underground sources of drinking water are protected from endangering injection activities.",
+      "assistanceListingNumber": "66.433",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-433-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-433-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5a8e7cf6cd1040e0aec261795543ef37/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.433",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-433-website",
+        "fed:channel/environmental-protection-agency/al-66-433-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-433-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-433-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, U.S. Territories and possessions, and Indian Tribes that qualify as Programs that have delegated primary Enforcement Authority pursuant to Safe Drinking Water Act (SDWA) amendments of 1986."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-433-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-433-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States, U.S. Territories, and Indian Tribes"
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-433-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-433-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Issuing office will provide location of application procedure details as appropriate.",
+      "endpointURL": "https://www.epa.gov/uic",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-433-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-433-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-564-3149.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

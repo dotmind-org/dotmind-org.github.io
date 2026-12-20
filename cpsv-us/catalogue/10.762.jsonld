@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-762",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-762",
+      "title": "Solid Waste Management Grants",
+      "description": "The objectives of the program are to reduce or eliminate pollution of water resources and improve planning and management of solid waste sites.",
+      "assistanceListingNumber": "10.762",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-762-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/9ac5e970ebeb48e9894324a6b629e392/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.762",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-utilities-service/al-10-762-website",
+        "fed:channel/rural-utilities-service/al-10-762-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-762-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-762-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Entities eligible for grants are nonprofit organizations, including: Private, nonprofit organizations that have been granted tax exempt status by the Internal Revenue Service (IRS); and public bodies including local governmental-based multijurisdictional organizations. Applicants must have the proven ability, background, experience, legal authority, and actual capacity to provide technical assistance and/or training on a regional basis to eligible beneficiaries."
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-762-website",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-762-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/all-programs/water-environmental-programs",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-762-phone",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-762-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 690-1078.",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    }
+  ]
+}

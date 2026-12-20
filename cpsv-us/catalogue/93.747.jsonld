@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-747",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-747",
+      "title": "Elder Abuse Prevention Interventions Program",
+      "description": "To develop, implement, and evaluate successful or promising interventions, practices, and programs to prevent elder abuse, neglect, and exploitation, including adult protective services programs. Through this program, ACL hopes to demonstrate how existing research can be used to craft new, useful programs to address elder abuse, neglect, and exploitation and improve and enhance adult protective services programming.",
+      "assistanceListingNumber": "93.747",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-747-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/cd8dabd5316b40cf9e4606db018e262a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.747",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-747-website",
+        "fed:channel/administration-for-community-living-acl/al-93-747-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-747-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-747-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible entities for grants authorized under Section 411 of the Older Americans Act are: domestic public or private non-profit entities including state and local governments, Indian tribal governments and organizations (American Indian/Alaskan Native/Native American), faith-based organizations, community-based organizations, hospitals, and institutions of higher education, are eligible. For grants authorized under Section 2042 of the Patient Protection and Affordable Care Act, state government entities are eligible to apply."
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-747-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-747-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acl.gov",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-747-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-747-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-795-7342.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-benefits-administration/al-64-128",
+      "type": "PublicService",
+      "identifier": "veterans-benefits-administration.al-64-128",
+      "title": "Vocational Training and Rehabilitation Benefits for Children of Vietnam Veterans and Certain other Veterans",
+      "description": "To provide services to children of Vietnam Veterans born with spina bifida (except for spina bifida occulta), children of Women Vietnam Veterans born with certain birth defects, and children of certain Korea and Thailand service Veterans born with Spina Bifida. Chapter 18 enables a qualified child to prepare for and attain suitable employment.",
+      "assistanceListingNumber": "64.128",
+      "competentAuthority": [
+        "fed:org/veterans-benefits-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/veterans-benefits-administration/al-64-128-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/38-usc-1804",
+        "fed:law/pl-104-204"
+      ],
+      "source": [
+        "https://sam.gov/fal/192a3c3fed1842b0a3f7ec167b98cba9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.128",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/veterans-benefits-administration",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-benefits-administration",
+      "prefLabel": "Veterans Benefits Administration",
+      "title": "Veterans Benefits Administration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/veterans-benefits-administration/al-64-128-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-benefits-administration.al-64-128-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Children who have spina bifida or certain other birth defects (except spina bifida occulta) and are biological children of Veterans with qualifying service in the Republic of South Vietnam, Republic of Korea, or Republic of Thailand may be eligible for various VA benefits, to include monthly monetary compensation, health care and vocational training depending on the child's degree of disability. The monetary compensation may be paid at one of three disability severity levels."
+    },
+    {
+      "id": "fed:law/38-usc-1804",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 1804",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/1804"
+      ]
+    },
+    {
+      "id": "fed:law/pl-104-204",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 104-204",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/104/public/204"
+      ]
+    }
+  ]
+}

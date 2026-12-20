@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-617",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-617",
+      "title": "PL-480 Market Development and Technical Assistance",
+      "description": "Uses available foreign currencies repaid to the United States to provide assistance in the implementation of market development and agricultural technical assistance activities.",
+      "assistanceListingNumber": "10.617",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-617-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1736g-3"
+      ],
+      "source": [
+        "https://sam.gov/fal/64f874c2580e48a5a1b9a3763a8be07b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.617",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-617-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-617-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Priority applicants will be U.S. agricultural non profit trade organizations who will conduct market development and technical assistance activities designed to increase or maintain U.S. agricultural exports."
+    },
+    {
+      "id": "fed:law/7-usc-1736g-3",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1736g-3",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1736g-3"
+      ]
+    }
+  ]
+}

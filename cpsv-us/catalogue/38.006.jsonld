@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-financial-institutions-examination-council-appraisal-subcommittee/al-38-006",
+      "type": "PublicService",
+      "identifier": "federal-financial-institutions-examination-council-appraisal-subcommittee.al-38-006",
+      "title": "State Appraiser Agency Support Grants",
+      "description": "To provide State Appraiser Regulatory Agencies with funds to advance the appraiser regulatory field, including, but not limited to, developing and attending trainings, improving appraiser credentialing and investigation and complaint processes, and expanding credentialing opportunities in under-served markets and other activities.",
+      "assistanceListingNumber": "38.006",
+      "competentAuthority": [
+        "fed:org/federal-financial-institutions-examination-council-appraisal-subcommittee"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-financial-institutions-examination-council-appraisal-subcommittee/al-38-006-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2a36077f29b24fe7aaa9a55e4b5203d7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=38.006",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-financial-institutions-examination-council-appraisal-subcommittee/al-38-006-website",
+        "fed:channel/federal-financial-institutions-examination-council-appraisal-subcommittee/al-38-006-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-financial-institutions-examination-council-appraisal-subcommittee",
+      "type": "PublicOrganisation",
+      "identifier": "federal-financial-institutions-examination-council-appraisal-subcommittee",
+      "prefLabel": "FEDERAL FINANCIAL INSTITUTIONS EXAMINATION COUNCIL APPRAISAL SUBCOMMITTEE",
+      "title": "FEDERAL FINANCIAL INSTITUTIONS EXAMINATION COUNCIL APPRAISAL SUBCOMMITTEE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "appraisal-subcommittee-of-the-federal-financial-institutions-examination-council"
+    },
+    {
+      "id": "fed:req/federal-financial-institutions-examination-council-appraisal-subcommittee/al-38-006-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-financial-institutions-examination-council-appraisal-subcommittee.al-38-006-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Only State Appraiser Certifying and Licensing Agencies in the 50 states, the District of Columbia, the Commonwealth of Puerto Rico, the Commonwealth of the Northern Mariana Islands, Guam, and the United States Virgin Islands are eligible."
+    },
+    {
+      "id": "fed:channel/federal-financial-institutions-examination-council-appraisal-subcommittee/al-38-006-website",
+      "type": "Channel",
+      "identifier": "federal-financial-institutions-examination-council-appraisal-subcommittee.al-38-006-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicants must submit the following items described in the NOFA Application Facesheet Application Narrative Budget Form, SF 424A Budget Narrative Certification and Assurances",
+      "endpointURL": "https://www.asc.gov/Grants.aspx",
+      "ownedBy": [
+        "fed:org/federal-financial-institutions-examination-council-appraisal-subcommittee"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-financial-institutions-examination-council-appraisal-subcommittee/al-38-006-phone",
+      "type": "Channel",
+      "identifier": "federal-financial-institutions-examination-council-appraisal-subcommittee.al-38-006-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-792-1168.",
+      "ownedBy": [
+        "fed:org/federal-financial-institutions-examination-council-appraisal-subcommittee"
+      ]
+    }
+  ]
+}

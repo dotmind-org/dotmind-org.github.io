@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-transit-administration/al-20-500",
+      "type": "PublicService",
+      "identifier": "federal-transit-administration.al-20-500",
+      "title": "Federal Transit Capital Investment Grants",
+      "description": "The Capital Investment Grant Program is the Federal Government’s primary financial resource for supporting transit capital projects that are locally planned, implemented, and operated. It provides funding for fixed guideway investments such as new and expanded heavy rail, commuter rail, light rail, streetcar, bus rapid transit, and ferries as well as corridor-based bus rapid transit investments that emulate the features of rail.",
+      "assistanceListingNumber": "20.500",
+      "competentAuthority": [
+        "fed:org/federal-transit-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-transit-administration/al-20-500-applicant-eligibility",
+        "fed:req/federal-transit-administration/al-20-500-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-5309",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/d346cf7415ab47fa8840260fc5fff1c2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.500",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-transit-administration/al-20-500-website",
+        "fed:channel/federal-transit-administration/al-20-500-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-transit-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-transit-administration",
+      "prefLabel": "FEDERAL TRANSIT ADMINISTRATION",
+      "title": "FEDERAL TRANSIT ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-transit-administration"
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-500-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-500-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public agencies, including States; municipalities and other subdivisions of States; public agencies and instrumentalities of one or more States; and public corporations, boards, and commissions established under State law. Applicant must have legal, financial, and technical capacity to carry out proposed project, including safety and security aspects, and maintain facilities and equipment purchased with Federal assistance. Private non-profit organizations are not eligible direct recipients."
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-500-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-500-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Public agencies, including States; municipalities and other subdivisions of States; public agencies and instrumentalities of one or more States; and public corporations, boards, and commissions established under State law. Applicant must have legal, financial, and technical capacity to carry out proposed project, including safety and security aspects, and maintain facilities and equipment purchased with Federal assistance. Private non-profit organizations are not eligible direct recipients."
+    },
+    {
+      "id": "fed:law/49-usc-5309",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 5309",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/5309"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-500-website",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-500-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fta.dot.gov",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-500-phone",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-500-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 366-8977.",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    }
+  ]
+}

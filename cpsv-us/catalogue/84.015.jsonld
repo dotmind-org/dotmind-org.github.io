@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-postsecondary-education/al-84-015",
+      "type": "PublicService",
+      "identifier": "office-of-postsecondary-education.al-84-015",
+      "title": "National Resource Centers Program for Foreign Language and Area Studies or Foreign Language and International Studies Program and Foreign Language and Area Studies Fellowship Program",
+      "description": "Centers: To promote instruction in modern foreign languages and area and international studies that are critical to national needs by supporting the establishment, strengthening and operation of such programs at colleges and universities. Centers may focus on undergraduate training only or may be comprehensive, including undergraduate, graduate, and professional training components. Fellowships: To meet the needs of the United States for experts in modern foreign languages combined with area studies and world affairs by supporting fellowships for undergraduate and graduate study at institutions of higher education.",
+      "assistanceListingNumber": "84.015",
+      "competentAuthority": [
+        "fed:org/office-of-postsecondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-postsecondary-education/al-84-015-applicant-eligibility",
+        "fed:req/office-of-postsecondary-education/al-84-015-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a4e9b56a5a56406ba1c416887f29fcf4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.015",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-postsecondary-education/al-84-015-website",
+        "fed:channel/office-of-postsecondary-education/al-84-015-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-postsecondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-postsecondary-education",
+      "prefLabel": "Office of Postsecondary Education",
+      "title": "Office of Postsecondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-015-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-015-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Centers: U.S. institutions of higher education or consortia of institutions of higher education are eligible to apply. Applying institutions provide evidence of existing resources and institutional commitment to language and area and international studies through a curriculum that provides instruction dealing with a particular country or world area and its languages, or with international studies and modern foreign languages, including the international aspects of professional or other fields of study. Fellowships: Accredited U.S. institutions of higher education or consortia of institutions of higher education offering area or international studies programs combined with language study are eligible to apply for allocations of fellowships."
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-015-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-015-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Centers: U.S. institutions of higher education or consortia of institutions of higher education will benefit. Fellowships: Undergraduate and graduate students enrolled in funded centers and programs will benefit. Student candidates must be U.S. citizens or nationals or permanent residents training in area or international studies and in modern foreign languages programs that have or are developing performance-based language instruction. Undergraduate students must be engaged in intermediate level study or advanced study of a less commonly taught language. Training must be undertaken through an institution that has an allocation of Foreign Language and Area Studies (FLAS) Fellowships."
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-015-website",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-015-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Eligible institutions may submit proposals for the funding of centers only, fellowships only, or both when the announcement of a new competition is issued in the Federal Register. Application forms and guidelines for the submission of proposals are available from the Office of the International and Foreign Language Education at the Department of Education.",
+      "endpointURL": "http://www.ed.gov/programs/iegpsnrc/",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-015-phone",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-015-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-5690.",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    }
+  ]
+}

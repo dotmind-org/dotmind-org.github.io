@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/northern-border-regional-commission/al-90-601",
+      "type": "PublicService",
+      "identifier": "northern-border-regional-commission.al-90-601",
+      "title": "Northern Border Regional Development",
+      "description": "The Northern Border Regional Commission is a Federal-State governmental agency concerned with the economic well-being of the citizens, businesses, and communities within a 60-county region of Maine, New Hampshire, New York, and Vermont. The region has had chronic and continuous long-term economic distress. The NBRC partnership is made up of a Federal Co-Chair and the Governors of the four participating States, and competitive grant rounds are open twice a year.",
+      "assistanceListingNumber": "90.601",
+      "competentAuthority": [
+        "fed:org/northern-border-regional-commission"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/northern-border-regional-commission/al-90-601-applicant-eligibility",
+        "fed:req/northern-border-regional-commission/al-90-601-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-110-346"
+      ],
+      "source": [
+        "https://sam.gov/fal/5879aa55ee3e4f9d9917d2ae9fb66bcc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=90.601",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/northern-border-regional-commission/al-90-601-website",
+        "fed:channel/northern-border-regional-commission/al-90-601-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/northern-border-regional-commission",
+      "type": "PublicOrganisation",
+      "identifier": "northern-border-regional-commission",
+      "prefLabel": "NORTHERN BORDER REGIONAL COMMISSION",
+      "title": "NORTHERN BORDER REGIONAL COMMISSION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "northern-border-regional-commission"
+    },
+    {
+      "id": "fed:req/northern-border-regional-commission/al-90-601-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "northern-border-regional-commission.al-90-601-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Government - General · Interstate · Intrastate · State (includes District of Columbia, public institutions of higher education and hospitals) · Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals · Public nonprofit institution/organization (includes institutions of higher education and hospitals) · Other public institution/organization · Federally Recognized Indian Tribal Governments · Private nonprofit institution/organization (includes institutions of higher education and hospitals) · Quasi-public nonprofit institution/organization · State"
+    },
+    {
+      "id": "fed:req/northern-border-regional-commission/al-90-601-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "northern-border-regional-commission.al-90-601-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "No additional information."
+    },
+    {
+      "id": "fed:law/pl-110-346",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-346",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/346"
+      ]
+    },
+    {
+      "id": "fed:channel/northern-border-regional-commission/al-90-601-website",
+      "type": "Channel",
+      "identifier": "northern-border-regional-commission.al-90-601-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.nbrc.gov",
+      "ownedBy": [
+        "fed:org/northern-border-regional-commission"
+      ]
+    },
+    {
+      "id": "fed:channel/northern-border-regional-commission/al-90-601-phone",
+      "type": "Channel",
+      "identifier": "northern-border-regional-commission.al-90-601-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 603-369-3001.",
+      "ownedBy": [
+        "fed:org/northern-border-regional-commission"
+      ]
+    }
+  ]
+}

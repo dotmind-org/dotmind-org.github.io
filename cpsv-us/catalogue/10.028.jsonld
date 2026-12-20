@@ -1,0 +1,109 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/animal-and-plant-health-inspection-service/al-10-028",
+      "type": "PublicService",
+      "identifier": "animal-and-plant-health-inspection-service.al-10-028",
+      "title": "Wildlife Services",
+      "description": "To reduce damage caused by mammals and birds and those mammal and bird species that are reservoirs for zoonotic diseases, (except for urban rodent control through control and research activities). Wherever feasible, humane methods will be emphasized.",
+      "assistanceListingNumber": "10.028",
+      "competentAuthority": [
+        "fed:org/animal-and-plant-health-inspection-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/animal-and-plant-health-inspection-service/al-10-028-applicant-eligibility",
+        "fed:req/animal-and-plant-health-inspection-service/al-10-028-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-8351-8352",
+        "fed:law/7-usc-8353"
+      ],
+      "source": [
+        "https://sam.gov/fal/b1302eba4fe84bd99dc3bafb90fedede/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.028",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/animal-and-plant-health-inspection-service/al-10-028-website",
+        "fed:channel/animal-and-plant-health-inspection-service/al-10-028-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/animal-and-plant-health-inspection-service",
+      "type": "PublicOrganisation",
+      "identifier": "animal-and-plant-health-inspection-service",
+      "prefLabel": "Animal and Plant Health Inspection Service",
+      "title": "Animal and Plant Health Inspection Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "animal-and-plant-health-inspection-service"
+    },
+    {
+      "id": "fed:req/animal-and-plant-health-inspection-service/al-10-028-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "animal-and-plant-health-inspection-service.al-10-028-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. State Government (including the District of Columbia), Other Local Government Consortium, Regional Organization (Intrastate), or Other Local Government Combination, Nonprofit Organization, Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized), Not-for-Profit Organization."
+    },
+    {
+      "id": "fed:req/animal-and-plant-health-inspection-service/al-10-028-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "animal-and-plant-health-inspection-service.al-10-028-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States, local jurisdictions, U.S. Territorial government agencies, federally recognized Indian tribal governments, public and private institutions and organizations, farmers, ranchers, agricultural producers, and land/property owners benefit from Federal assistance in the control of nuisance mammals and birds and those mammal and bird species that are reservoirs for zoonotic diseases."
+    },
+    {
+      "id": "fed:law/7-usc-8351-8352",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 8351-8352",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/8351"
+      ]
+    },
+    {
+      "id": "fed:law/7-usc-8353",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 8353",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/8353"
+      ]
+    },
+    {
+      "id": "fed:channel/animal-and-plant-health-inspection-service/al-10-028-website",
+      "type": "Channel",
+      "identifier": "animal-and-plant-health-inspection-service.al-10-028-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Notice of Funding Opportunities (NOFO) for this listing will be posted on Grants.gov. All applications must be received by the established deadline.",
+      "endpointURL": "http://www.aphis.usda.gov",
+      "ownedBy": [
+        "fed:org/animal-and-plant-health-inspection-service"
+      ]
+    },
+    {
+      "id": "fed:channel/animal-and-plant-health-inspection-service/al-10-028-phone",
+      "type": "Channel",
+      "identifier": "animal-and-plant-health-inspection-service.al-10-028-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 851-2835.",
+      "ownedBy": [
+        "fed:org/animal-and-plant-health-inspection-service"
+      ]
+    }
+  ]
+}

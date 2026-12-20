@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/community-development-financial-institutions/al-21-014",
+      "type": "PublicService",
+      "identifier": "community-development-financial-institutions.al-21-014",
+      "title": "Community Development Financial Institutions Bond Guarantee Program",
+      "description": "To support community development lending and investment by providing a source of long-term capital to certified Community Development Financial Institutions (CDFIs) for economic and community development in low-income communities and underserved rural areas.",
+      "assistanceListingNumber": "21.014",
+      "competentAuthority": [
+        "fed:org/community-development-financial-institutions"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/community-development-financial-institutions/al-21-014-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-240"
+      ],
+      "source": [
+        "https://sam.gov/fal/d6fbf3ce4253459aa8effcd296d26b25/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=21.014",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/community-development-financial-institutions/al-21-014-website",
+        "fed:channel/community-development-financial-institutions/al-21-014-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/community-development-financial-institutions",
+      "type": "PublicOrganisation",
+      "identifier": "community-development-financial-institutions",
+      "prefLabel": "COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS",
+      "title": "COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/community-development-financial-institutions/al-21-014-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "community-development-financial-institutions.al-21-014-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Act defines Eligible CDFIs and authorizes the Community Development Financial Institutions Fund (CDFI Fund) to determine which entities may serve as Qualified Issuers."
+    },
+    {
+      "id": "fed:law/pl-111-240",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-240",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/240"
+      ]
+    },
+    {
+      "id": "fed:channel/community-development-financial-institutions/al-21-014-website",
+      "type": "Channel",
+      "identifier": "community-development-financial-institutions.al-21-014-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.cdfifund.gov",
+      "ownedBy": [
+        "fed:org/community-development-financial-institutions"
+      ]
+    },
+    {
+      "id": "fed:channel/community-development-financial-institutions/al-21-014-phone",
+      "type": "Channel",
+      "identifier": "community-development-financial-institutions.al-21-014-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 653-0300.",
+      "ownedBy": [
+        "fed:org/community-development-financial-institutions"
+      ]
+    }
+  ]
+}

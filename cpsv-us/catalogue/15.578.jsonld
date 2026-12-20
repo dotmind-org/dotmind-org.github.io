@@ -1,0 +1,85 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-578",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-578",
+      "title": "Multiyear Drought Mitigation in Other Reclamation River Basins Program",
+      "description": "Multiyear voluntary reduction in diversion of water or consumptive water use, to mitigate the impacts of drought in the Reclamation States, with priority given to other basins experiencing long-term drought (comparable to the Colorado River Basin), to be implemented in compliance with applicable environmental law.",
+      "assistanceListingNumber": "15.578",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-578-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-578-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-169"
+      ],
+      "source": [
+        "https://sam.gov/fal/ab021d6484bd451a88ba75d2ed1a9af7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.578",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-578-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-578-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-578-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Federally Recognized Indian Tribal Governments, Special District Government, State, Other public institution/organization, County Government, City or Township Government."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-578-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-578-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Water users."
+    },
+    {
+      "id": "fed:law/pl-117-169",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-169",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/169"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-578-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-578-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-513-0543.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

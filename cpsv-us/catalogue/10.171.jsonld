@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-171",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-171",
+      "title": "Organic Certification Cost Share Programs",
+      "description": "The objective of Organic Certification Cost Share Programs (OCCSP) is to provide cost share assistance to producers and handlers who are obtaining organic certification for the first time or renewing their previous certification.",
+      "assistanceListingNumber": "10.171",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-171-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1524-and-6523",
+        "fed:law/pl-113-79"
+      ],
+      "source": [
+        "https://sam.gov/fal/384fdb840f7c4623a12c21959bbc9555/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.171",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-171-website",
+        "fed:channel/farm-service-agency/al-10-171-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-171-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-171-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State Agencies are eligible to establish an agreement to administer the program within their State. To be eligible for cost share payments, a producer or handler must possess USDA organic certification at the time of application and have paid fees/expenses related to its initial certification or renewal of its certification from a certifying agent. FSA county offices accept applications directly from producers and handlers."
+    },
+    {
+      "id": "fed:law/7-usc-1524-and-6523",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1524 and 6523",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1524"
+      ]
+    },
+    {
+      "id": "fed:law/pl-113-79",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 113-79",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/113/public/79"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-171-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-171-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/resources/programs/organic-certification-cost-share-program-occsp",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-171-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-171-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (229) 850-0194.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

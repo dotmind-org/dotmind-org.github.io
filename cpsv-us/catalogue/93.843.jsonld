@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-843",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-843",
+      "title": "ACL Assistive Technology State Grants for Protection and Advocacy",
+      "description": "To support protection and advocacy services through the systems established to provide protection and advocacy services under the Developmental Disabilities Assistance and Bill of Rights Act for the purpose of assisting in the acquisition, utilization, or maintenance of assistive technology or assistive technology services for individuals with disabilities.",
+      "assistanceListingNumber": "93.843",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-843-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/27240e1c465a40798fe115537c5ee2fb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.843",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-843-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-843-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Designated protection and advocacy agencies in States and outlying areas only."
+    }
+  ]
+}

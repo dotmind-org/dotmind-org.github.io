@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-435",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-435",
+      "title": "Southeast Area Monitoring and Assessment Program",
+      "description": "To maintain a cooperative State and Federal partnership to provide a continuing source of fisheries dependent statistics to support fishery management in the States' Territorial Sea and the U.S. Exclusive Economic Zone.",
+      "assistanceListingNumber": "11.435",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-435-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-753-a"
+      ],
+      "source": [
+        "https://sam.gov/fal/7decf9e687b245eb85477c0040b9e8a6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.435",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-435-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-435-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-435-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-435-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are the Marine Fishery Conservation agencies of the States of Alabama, Florida, Georgia, Louisiana, Mississippi, North Carolina, South Carolina, Texas, Puerto Rico, the U.S. Virgin Islands, the Atlantic and Gulf States Marine Fishery Commissions."
+    },
+    {
+      "id": "fed:law/16-usc-753-a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 753 a.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/753"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-435-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-435-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fisheries.noaa.gov/southeast/funding-financial-services/southeast-area-monitoring-and-assessment-program-seamap#:~:text=The%20Southeast%20Area%20Monitoring%20and,data%20in%20the%20southeastern%20U.S.&text=A%20main%20goal%20is%20to,information%20possible%20to%20make%20decisions",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-435-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-435-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-427-8771.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

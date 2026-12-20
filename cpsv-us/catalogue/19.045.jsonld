@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-disaster-and-humanitarian-response/al-19-045",
+      "type": "PublicService",
+      "identifier": "bureau-of-disaster-and-humanitarian-response.al-19-045",
+      "title": "International Disaster and Humanitarian Response",
+      "description": "DHR’s objective is to strengthen and coordinate the U.S. government’s response to overseas humanitarian crises while advancing policy leadership in food security, nutrition, and long-term agricultural research and innovation.",
+      "assistanceListingNumber": "19.045",
+      "competentAuthority": [
+        "fed:org/bureau-of-disaster-and-humanitarian-response"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant",
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-disaster-and-humanitarian-response/al-19-045-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/514cfe7144114506809fd83c180fdf63/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.045",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-disaster-and-humanitarian-response/al-19-045-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-disaster-and-humanitarian-response",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-disaster-and-humanitarian-response",
+      "prefLabel": "BUREAU OF DISASTER AND HUMANITARIAN RESPONSE",
+      "title": "BUREAU OF DISASTER AND HUMANITARIAN RESPONSE",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-disaster-and-humanitarian-response/al-19-045-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-disaster-and-humanitarian-response.al-19-045-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Unrestricted by Entity Type, Unrestricted by Individual Type."
+    },
+    {
+      "id": "fed:channel/bureau-of-disaster-and-humanitarian-response/al-19-045-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-disaster-and-humanitarian-response.al-19-045-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202.286.8724.",
+      "ownedBy": [
+        "fed:org/bureau-of-disaster-and-humanitarian-response"
+      ]
+    }
+  ]
+}

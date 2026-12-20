@@ -1,0 +1,73 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-281",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-281",
+      "title": "Workforce Opportunities in Regional Careers II",
+      "description": "WORC II is designed to expand the high demand workforce talent pipeline that supports NNSA missions, particularly in the two-state region of Georgia and South Carolina that surrounds the Savannah River Site. WORC II involves four main components to support NNSA’s growing workforce development needs: • Fiscal Management & Program Administration – The SRSCRO serves this role in the program and provides a single point of contact for NNSA as it has since 2016. • College/University Talent Pipeline Development – Apprenticeship Program Support, WORC II Success Coaching & Coordination, Pipeline Scholarships, Recruitment, Retention, Equipment & Supplies in Programs that support NNSA mission through five regional academic partners. • K-12 Pipeline Development – Career Camps, STEM Skill Development Programs to spark the next generation of workers needed to fulfill NNSA’s long-term missions through established partnerships with regional education centers.",
+      "assistanceListingNumber": "81.281",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-281-applicant-eligibility",
+        "fed:req/energy-department/al-81-281-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/081862729bd745efbee8b1177c40531e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.281",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-281-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-281-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-281-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public and private nonprofit institutions."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-281-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-281-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Public and private nonprofit institutions. The Federal government will also benefit from this grant."
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-281-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-281-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3019037423.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

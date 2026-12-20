@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-424",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-424",
+      "title": "Surveys, Studies, Investigations, Demonstrations, and Training Grants - Section 1442 of the Safe Drinking Water Act",
+      "description": "To support developing, expanding, planning, implementing, and improving environmental training associated with source water and drinking water. To develop and expand capabilities of programs to carry out the purposes of the Safe Drinking Water Act (SDWA). Funding priorities continue to include providing assistance for the following training activities: (1) training personnel who manage or operate public water systems; (2) training personnel for occupations involving the public health aspects of providing safe drinking water; (3) training to develop and expand the capabilities of states and municipalities to carry out the SDWA; and (4) expanding, planning, implementing, and improving training to enable small public water systems to meet the requirements of SDWA.",
+      "assistanceListingNumber": "66.424",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-424-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-424-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7759fe6884ba4b9faa5c3d5752b8a1c0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.424",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-424-website",
+        "fed:channel/environmental-protection-agency/al-66-424-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-424-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-424-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Assistance under this program is generally available to States, local governments, territories, Indian Tribes, and possessions of the U.S. (including the District of Columbia); public and private universities and colleges; hospitals; laboratories; and public or private nonprofit institutions. Nonprofit organizations described in Section 501(c)(4) of the Internal Revenue Code that engage in lobbying activities as defined in Section 3 of the Lobbying Disclosure Act of 1995 are not eligible to apply. For certain competitive funding opportunities under this assistance listing, the Agency may limit eligibility to compete to a number or subset of eligible applicants consistent with the Agency's Policy for the Competition of Assistance Agreements."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-424-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-424-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and local governments, U.S. territories and possessions, Indian Tribes, universities and colleges, hospitals, laboratories, and other public and private nonprofit institutions."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-424-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-424-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/ground-water-and-drinking-water/drinking-water-grants",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-424-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-424-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-564-4433.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

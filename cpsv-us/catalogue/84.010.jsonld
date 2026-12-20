@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-010",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-010",
+      "title": "Title I Grants to Local Educational Agencies",
+      "description": "To help local educational agencies (LEAs) improve teaching and learning in high-poverty schools in particular for children failing, or most at-risk of failing, to meet challenging State academic standards.",
+      "assistanceListingNumber": "84.010",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-010-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-010-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/20-usc-6301-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/c3f4371c8e324d39a680e0a0b34aa7d5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.010",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-010-website",
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-010-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-010-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-010-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "SEAs including for the Outlying Areas and the Secretary of the Interior. Local educational agencies (LEAs) and Indian tribal schools are subgrantees."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-010-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-010-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "In a targeted assistance program, children who are failing, or most at risk of failing, to meet challenging State academic standards. In a schoolwide program, all children in the school."
+    },
+    {
+      "id": "fed:law/20-usc-6301-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "20 U.S.C. 6301 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/20/6301"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-010-website",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-010-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. SEAs apply for funds as part of Title I, Part A, State plans submitted to the Department of Education in accordance with Section 1111 of the ESEA or as part of a consolidated State plan submitted under Section 8302 of the ESEA. The plan remains in effect for the duration of the SEA's participation in Title I, Part A, but must be updated to reflect substantive changes. Participating LEAs must file an approved plan with their SEAs.",
+      "endpointURL": "https://oese.ed.gov/offices/office-of-formula-grants/school-support-and-accountability/title-i-part-a-program/",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-010-phone",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-010-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202)453-5514.",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    }
+  ]
+}

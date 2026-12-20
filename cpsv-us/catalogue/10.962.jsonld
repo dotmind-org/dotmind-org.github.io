@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-962",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-962",
+      "title": "Cochran Fellowship Program",
+      "description": "Awards will enhance knowledge and skills to assist eligible countries to develop agricultural systems (which may include agricultural extension services) necessary to meet the food and fiber needs of their domestic populations; and strengthen and enhance trade linkages between eligible countries and agricultural interests in the United States or between agricultural interests in the United States and regulatory systems governing sanitary and phytosanitary standards for agricultural products that may enter the United States and may pose risks to human, animal, or plant life or health.",
+      "assistanceListingNumber": "10.962",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-962-applicant-eligibility",
+        "fed:req/foreign-agricultural-service/al-10-962-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-3293"
+      ],
+      "source": [
+        "https://sam.gov/fal/220ece804d7d4879a960543edcbe64bb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.962",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-962-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-962-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State Cooperative Institutions, Colleges and Universities, Private voluntary organizations, Nonprofit agricultural organizations or cooperatives, Nongovernmental organizations, or other private entities, which are registered, headquartered, and based in the United States. n.b. Individual Notices of Funding Opportunity may be made available to a subset of these organizations."
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-962-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-962-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Fellows are selected from the public and private sectors in eligible countries. In general, fellows are identified by USDA/FAS prior to award."
+    },
+    {
+      "id": "fed:law/7-usc-3293",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3293",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3293"
+      ]
+    }
+  ]
+}

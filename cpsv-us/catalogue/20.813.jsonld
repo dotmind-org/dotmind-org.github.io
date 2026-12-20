@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/maritime-administration/al-20-813",
+      "type": "PublicService",
+      "identifier": "maritime-administration.al-20-813",
+      "title": "Maritime Security Fleet Program or Ship Operations Cooperation Program",
+      "description": "The MSP helps sustain a fleet of 60 active, commercially viable, militarily useful, privately-owned vessels operating under U.S. registry to meet national defense and other security requirements. Participating operators are required to make their ships and commercial transportation resources available upon request by the Secretary of Defense during times of war or national emergency.",
+      "assistanceListingNumber": "20.813",
+      "competentAuthority": [
+        "fed:org/maritime-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/maritime-administration/al-20-813-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-112-238"
+      ],
+      "source": [
+        "https://sam.gov/fal/1cf957f5109946adbfe13bb20e65eca6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.813",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/maritime-administration",
+      "type": "PublicOrganisation",
+      "identifier": "maritime-administration",
+      "prefLabel": "MARITIME ADMINISTRATION",
+      "title": "MARITIME ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "maritime-administration"
+    },
+    {
+      "id": "fed:req/maritime-administration/al-20-813-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "maritime-administration.al-20-813-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "U.S. citizens and operators of U.S. flag vessels."
+    },
+    {
+      "id": "fed:law/pl-112-238",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 112-238",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/112/public/238"
+      ]
+    }
+  ]
+}

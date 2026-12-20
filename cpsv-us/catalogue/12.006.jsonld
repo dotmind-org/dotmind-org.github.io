@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/immediate-office-of-the-secretary-of-defense/al-12-006",
+      "type": "PublicService",
+      "identifier": "immediate-office-of-the-secretary-of-defense.al-12-006",
+      "title": "National Defense Education Program",
+      "description": "To obtain support or partner with like-minded organizations in the management, development, implementation, research/evaluation, and furthering of new and existing partnerships between the Department of Defense and its National Defense Education Program (NDEP) for Science, Technology, Engineering, and Mathematics (STEM) education and outreach activities, and other educational outreach efforts, as well as STEM workforce development initiatives across the PreK through College continuum, to include skilled trades and advanced manufacturing that do not require four-year degrees . The scope will cover all 50 states, U.S. territories, and DoDEA schools.",
+      "assistanceListingNumber": "12.006",
+      "competentAuthority": [
+        "fed:org/immediate-office-of-the-secretary-of-defense"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/immediate-office-of-the-secretary-of-defense/al-12-006-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b46663511f5745688eb36c5aad74f94d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.006",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/immediate-office-of-the-secretary-of-defense/al-12-006-website",
+        "fed:channel/immediate-office-of-the-secretary-of-defense/al-12-006-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/immediate-office-of-the-secretary-of-defense",
+      "type": "PublicOrganisation",
+      "identifier": "immediate-office-of-the-secretary-of-defense",
+      "prefLabel": "IMMEDIATE OFFICE OF THE SECRETARY OF DEFENSE",
+      "title": "IMMEDIATE OFFICE OF THE SECRETARY OF DEFENSE",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/immediate-office-of-the-secretary-of-defense/al-12-006-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "immediate-office-of-the-secretary-of-defense.al-12-006-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Please refer to funding opportunity announcement for specific eligibility requirements. Profit is not allowed."
+    },
+    {
+      "id": "fed:channel/immediate-office-of-the-secretary-of-defense/al-12-006-website",
+      "type": "Channel",
+      "identifier": "immediate-office-of-the-secretary-of-defense.al-12-006-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://dodstem.us",
+      "ownedBy": [
+        "fed:org/immediate-office-of-the-secretary-of-defense"
+      ]
+    },
+    {
+      "id": "fed:channel/immediate-office-of-the-secretary-of-defense/al-12-006-phone",
+      "type": "Channel",
+      "identifier": "immediate-office-of-the-secretary-of-defense.al-12-006-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 5713726715.",
+      "ownedBy": [
+        "fed:org/immediate-office-of-the-secretary-of-defense"
+      ]
+    }
+  ]
+}

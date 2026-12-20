@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-568",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-568",
+      "title": "Low-Income Home Energy Assistance",
+      "description": "The objective of the Low Income Home Energy Assistance Program (LIHEAP) is to make awards available to states, the District of Columbia, U.S. territories, and Native American tribes and tribal organizations for the purpose of assisting eligible households to meet immediate home energy needs. The target population is low-income households, especially those with the lowest incomes and the highest home energy costs or needs in relation to income and family size. There are four components of LIHEAP: (1) block grants, (2) energy Emergency Contingency funds, (3) Leveraging Incentive awards, and (4) the Residential Energy Assistance Challenge Program (REACH). Block grant funds are distributed by formula to recipients who design their own programs according to very broad federal guidelines. Emergency Contingency funds may be awarded to recipients in the event of a natural disaster or other emergency and typically must be utilized under the normal statutory and regulatory requirements that apply to block grants. Leveraging Incentive funds allows for HHS to set aside a portion of appropriated funding to reward recipients that have acquired non-federal resources to provide services to LIHEAP-eligible households beyond what could be provided by other federal funds. The REACH program makes competitive awards available to recipients to help eligible households reduce their energy vulnerability through community-based organizations. Contingency funds, Leveraging Incentive awards, and REACH funding are only administered when funding for those components is available and allocated to them. This program is administered by the Department of Health and Human Services (HHS) Administration for Children and Families (ACF) Office of Community Services.",
+      "assistanceListingNumber": "93.568",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-568-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-568-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/89cac7c2cb214edb8fa0f303393971f8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.568",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-568-website",
+        "fed:channel/administration-for-children-and-families/al-93-568-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-568-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-568-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All States, the District of Columbia, federally and State-recognized Indian Tribal governments and organizations, the Commonwealth of Puerto Rico, Guam, American Samoa, the U.S. Virgin Islands, and the Commonwealth of the Northern Mariana Islands may receive direct awards. Only LIHEAP recipients active in FY 2024 received IIJA LIHEAP awards. They did so without the need for a separate application."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-568-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-568-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Households with incomes up to the greater of 150 percent of the Federal Poverty Guidelines (FPG) or 60 percent of the estimated State Median Income (SMI) are eligible for benefits—depending on the parameters set by the Recipient State, Tribe or U.S. Territory. Recipients may establish lower income eligibility levels, but they may not set the limit below 110 percent of FPG. Training and Technical Assistance Grants/Contracts: States, the District of Columbia, Indian tribes or tribal organizations, and Territories managing LIHEAP programs are the intended beneficiaries of the technical assistance services. Citizens of Compacts of Free Association (COFA) countries (the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau) residing in the United States are included in the definition of qualified non-citizens and are eligible as of March 9, 2024, for LIHEAP."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-568-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-568-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Each State. Territory, or Tribe desiring to receive an allotment for any federal fiscal year shall submit an application (LIHEAP Model Plan) via the ACF Online Data Collection (OLDC) system no later than September 1st each year, unless otherwise directed by ACF. The prospective recipient's Model Plan must contain certification of the federal LIHEAP assurances by the chief executive officer of the State (Tribal Chief/Chairperson), or his/her designee. The Model Plan must include an explanation of how the entity sought public participation on the Model Plan and to what extent their Model Plan and policies changed as a result of the public comments received.",
+      "endpointURL": "https://www.acf.hhs.gov/ocs/low-income-home-energy-assistance-program-liheap",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-568-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-568-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024014830.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

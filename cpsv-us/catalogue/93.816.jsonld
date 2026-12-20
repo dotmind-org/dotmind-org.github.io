@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-816",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-816",
+      "title": "Preventing Heart Attacks and Strokes in High Need Areas",
+      "description": "The purpose of program is to support implementation of population-wide and priority population approaches to prevent and control high blood pressure, and reduce health disparities associated with high blood pressure, among adults in Mississippi's 18-county Delta Region, which is a high burden, underserved, rural area.",
+      "assistanceListingNumber": "93.816",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-816-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3149e8f2819643839cc83bd1edfe0881/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.816",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-816-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-816-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Financial assistance from this listing will be provided only to the Mississippi Department of Health /Mississippi Delta Health Collaborative (MDHC)."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/railroad-retirement-board/al-57-006",
+      "type": "PublicService",
+      "identifier": "railroad-retirement-board.al-57-006",
+      "title": "Social Insurance for Railroad Workers",
+      "description": "Provide income security for railroad workers who are unemployed or unable to work due to illness or injury.",
+      "assistanceListingNumber": "57.006",
+      "competentAuthority": [
+        "fed:org/railroad-retirement-board"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/railroad-retirement-board/al-57-006-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/45-usc-352",
+        "fed:law/45-usc-353",
+        "fed:law/pl-116-136",
+        "fed:law/pl-117-2"
+      ],
+      "source": [
+        "https://sam.gov/fal/db6fa3b22bdd453b8d5cbbf684d58d3f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=57.006",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/railroad-retirement-board/al-57-006-website",
+        "fed:channel/railroad-retirement-board/al-57-006-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/railroad-retirement-board",
+      "type": "PublicOrganisation",
+      "identifier": "railroad-retirement-board",
+      "prefLabel": "Railroad Retirement Board",
+      "title": "Railroad Retirement Board",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "railroad-retirement-board"
+    },
+    {
+      "id": "fed:req/railroad-retirement-board/al-57-006-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "railroad-retirement-board.al-57-006-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Under the Railroad Unemployment Insurance Act, an employee must have earned at least $4,737.50 in calendar year 2023 or $4,962.50 in 2024, counting no more than $1,895 for any one month in 2023 or $1,985 in 2024. Those who were first employed in the rail industry in 2023 or 2024 must also have had at least five months of creditable railroad service in that year."
+    },
+    {
+      "id": "fed:law/45-usc-352",
+      "type": "LegalResource",
+      "uscCitation": "45 U.S.C. 352",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/45/352"
+      ]
+    },
+    {
+      "id": "fed:law/45-usc-353",
+      "type": "LegalResource",
+      "uscCitation": "45 U.S.C. 353",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/45/353"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-136",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-136",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/136"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/2"
+      ]
+    },
+    {
+      "id": "fed:channel/railroad-retirement-board/al-57-006-website",
+      "type": "Channel",
+      "identifier": "railroad-retirement-board.al-57-006-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.RRB.gov",
+      "ownedBy": [
+        "fed:org/railroad-retirement-board"
+      ]
+    },
+    {
+      "id": "fed:channel/railroad-retirement-board/al-57-006-phone",
+      "type": "Channel",
+      "identifier": "railroad-retirement-board.al-57-006-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (312) 751-4932.",
+      "ownedBy": [
+        "fed:org/railroad-retirement-board"
+      ]
+    }
+  ]
+}

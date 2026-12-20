@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/maritime-administration/al-20-808",
+      "type": "PublicService",
+      "identifier": "maritime-administration.al-20-808",
+      "title": "Capital Construction Fund",
+      "description": "To provide for replacement vessels, additional vessels or reconstructed vessels, built and documented under the laws of the United States for operation in the United States foreign, Great Lakes, Marine Highways or noncontiguous domestic trades.",
+      "assistanceListingNumber": "20.808",
+      "competentAuthority": [
+        "fed:org/maritime-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/maritime-administration/al-20-808-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/46-usc-53501-53517"
+      ],
+      "source": [
+        "https://sam.gov/fal/6746ac08a2004510b68b24bf88c7ea68/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.808",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/maritime-administration",
+      "type": "PublicOrganisation",
+      "identifier": "maritime-administration",
+      "prefLabel": "MARITIME ADMINISTRATION",
+      "title": "MARITIME ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "maritime-administration"
+    },
+    {
+      "id": "fed:req/maritime-administration/al-20-808-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "maritime-administration.al-20-808-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An applicant must be a U.S. citizen, own or lease one or more eligible vessels, have a program for the acquisition, construction or reconstruction of a qualified vessel and demonstrate the financial capabilities to accomplish the program."
+    },
+    {
+      "id": "fed:law/46-usc-53501-53517",
+      "type": "LegalResource",
+      "uscCitation": "46 U.S.C. 53501 - 53517",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/46/53501"
+      ]
+    }
+  ]
+}

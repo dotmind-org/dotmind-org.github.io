@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-endowment-for-the-arts/al-45-025",
+      "type": "PublicService",
+      "identifier": "national-endowment-for-the-arts.al-45-025",
+      "title": "Promotion of the Arts Partnership Agreements",
+      "description": "To develop and maintain partnerships with the state and jurisdictional arts agencies (SAAs) and their regional arts organizations (RAOs) to advance the mission of the National Endowment for the Arts. Partnerships with the SAAs and RAOs enable the support of a variety of arts activities in communities across the nation.",
+      "assistanceListingNumber": "45.025",
+      "competentAuthority": [
+        "fed:org/national-endowment-for-the-arts"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-endowment-for-the-arts/al-45-025-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/20-usc-951-et-seq",
+        "fed:law/pl-116-136"
+      ],
+      "source": [
+        "https://sam.gov/fal/cdd022694ca84415914f43371f89aed3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=45.025",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-endowment-for-the-arts/al-45-025-website",
+        "fed:channel/national-endowment-for-the-arts/al-45-025-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-endowment-for-the-arts",
+      "type": "PublicOrganisation",
+      "identifier": "national-endowment-for-the-arts",
+      "prefLabel": "National Endowment for the Arts",
+      "title": "National Endowment for the Arts",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-endowment-for-the-arts"
+    },
+    {
+      "id": "fed:req/national-endowment-for-the-arts/al-45-025-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-endowment-for-the-arts.al-45-025-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Agencies that are officially designated as the state arts agency by the state government in each of the 50 States and six special U.S. jurisdictions, and that meet the National Endowment for the Arts' eligibility requirements for SAAs as outlined in the Partnership Agreements guidelines on our website; regional arts organizations that represent state arts agencies and that meet the National Endowment for the Arts' eligibility requirements for RAOs as outlined in the Partnership Agreements guidelines on our website; and organizations providing support services to state and regional arts agencies at a national level."
+    },
+    {
+      "id": "fed:law/20-usc-951-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "20 U.S.C. 951 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/20/951"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-136",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-136",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/136"
+      ]
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-arts/al-45-025-website",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-arts.al-45-025-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.arts.gov",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-arts"
+      ]
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-arts/al-45-025-phone",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-arts.al-45-025-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-682-5469.",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-arts"
+      ]
+    }
+  ]
+}

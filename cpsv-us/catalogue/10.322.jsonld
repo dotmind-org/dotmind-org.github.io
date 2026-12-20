@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-322",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-322",
+      "title": "Distance Education Grants for Institutions of Higher Education in Insular Areas",
+      "description": "Grants can be used to acquire the equipment, instrumentation, and infrastructure necessary to teach students and teachers about technology; develop degree or certificate programs using distance education technology; and train teachers how to use technology in the classroom.",
+      "assistanceListingNumber": "10.322",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-322-applicant-eligibility",
+        "fed:req/national-institute-of-food-and-agriculture/al-10-322-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-3362"
+      ],
+      "source": [
+        "https://sam.gov/fal/3859cee470aa466484fde675447b8074/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.322",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-322-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-322-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-322-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-322-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Individual land-grant colleges and universities, and other institutions that have secured land-grant status through Federal legislation, and which are located in Insular Areas are automatically eligible for awards under the DEG grants program, either as direct applicants or as parties to a consortium agreement."
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-322-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-322-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individual land-grant colleges and universities, and other institutions that have secured land-grant status through Federal legislation, and which are located in Insular Areas are automatically eligible for awards under the DEG grants program, either as direct applicants or as parties to a consortium agreement."
+    },
+    {
+      "id": "fed:law/7-usc-3362",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3362",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3362"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-322-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-322-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://nifa.usda.gov/program/resident-instruction-grants-riia-and-distance-education-grants-deg-institutions-higher",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-322-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-322-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 816-599-1916.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

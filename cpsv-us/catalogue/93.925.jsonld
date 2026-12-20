@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-925",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-925",
+      "title": "Scholarships for Health Professions Students from Disadvantaged Backgrounds",
+      "description": "The Scholarships for Disadvantaged Students (SDS) program increases diversity in the health professions and nursing workforce by providing awards to eligible health professions schools for use in awarding scholarships to students from disadvantaged backgrounds who have financial need, including students who are members of racial and ethnic minority groups. The SDS program aims to increase the: 1) number of graduates practicing in primary care, 2) enrollment and retention of full-time students from disadvantaged backgrounds, including students who are members of racial and ethnic minority groups, and 3) number of graduates working in medically underserved communities (MUCs). Schools provide scholarships, maintain and operate a program to recruit and retain students from disadvantaged backgrounds that encourages completion of school and service in primary care and in medically underserved communities.",
+      "assistanceListingNumber": "93.925",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-925-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-925-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/28221fde58324a1ba5e9935ed790368a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.925",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-925-website",
+        "fed:channel/health-resources-and-services-administration/al-93-925-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-925-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-925-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Accredited public or non-profit private schools of medicine, nursing, osteopathic medicine, dentistry, pharmacy, podiatric medicine, optometry, veterinary medicine, chiropractic, allied health, public health, a school offering a graduate program in behavioral and mental health practice, or an entity providing programs for the training of physician assistants. 1) At least 20 percent of the total enrollment (full-time enrolled) of a degree program over three specified academic years period must be students from disadvantaged backgrounds; and 2) At least 20 percent of the total graduates (who were full-time students) of a degree program over three specified academic years period must have been from disadvantaged backgrounds. Faith-based and community-based organizations, Federally Recognized Indian Tribal Government and Native American Organizations are eligible to apply if all other eligibility requirements are met."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-925-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-925-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Students who are citizens, nationals, or lawful permanent residents of the United States or the District of Columbia, the Commonwealths of Puerto Rico or the Northern Mariana Islands, the U.S. Virgin Islands, Guam, the American Samoa, the Republic of Palau, the Republic of the Marshall Islands, the Federated States of Micronesia; and enrolled full-time in health professions or nursing schools. A student who is in this country on a student or visitor's visa is not eligible."
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-925-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-925-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://bhw.hrsa.gov/funding/apply-grant",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-925-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-925-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 443-1173.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

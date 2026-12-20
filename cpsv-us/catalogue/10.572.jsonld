@@ -1,0 +1,108 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-572",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-572",
+      "title": "WIC Farmers' Market Nutrition Program (FMNP)",
+      "description": "The purposes of the WIC Farmers’ Market Nutrition Program (FMNP) are: (1) To provide fresh, nutritious, unprepared, locally grown fruits, vegetables, and herbs from farmers, farmers’ markets, and roadside stands to women, infants, and children who participate in the Special Supplemental Nutrition Program for Women, Infants and Children (WIC); and (2) To expand the awareness, use, and sales at farmers’ markets and roadside stands.",
+      "assistanceListingNumber": "10.572",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-572-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-572-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1786",
+        "fed:law/pl-117-2"
+      ],
+      "source": [
+        "https://sam.gov/fal/aac6f52141b84758b32bb1561a274c65/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.572",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-572-website",
+        "fed:channel/food-and-nutrition-service/al-10-572-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-572-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-572-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Each WIC State agency desiring to administer the FMNP shall annually submit a State Plan of Operations and enter into a written agreement with FNS for the administration of the Program in the jurisdiction of the State agency. New State agencies are selected based on the availability of funds, after base grants for currently participating State agencies. Participating State agencies select local FMNP agencies based on the concentration of eligible WIC participants and access to farmers' markets."
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-572-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-572-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Women, infants (over 4 months old), and children (ages 1 year up to age 5) who have been certified to receive WIC Program benefits or are on a waiting list for WIC certification are eligible to participate in the FMNP. State agencies may serve some or all of these categories."
+    },
+    {
+      "id": "fed:law/42-usc-1786",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1786",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1786"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/2"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-572-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-572-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Funding is provided via a federal/state agreement and must be budgeted in the State Plan of Operations.",
+      "endpointURL": "http://www.fns.usda.gov/fmnp/wic-farmers-market-nutrition-program-fmnp",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-572-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-572-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7033052746.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

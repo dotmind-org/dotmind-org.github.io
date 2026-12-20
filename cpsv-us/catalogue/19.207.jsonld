@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-207",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-207",
+      "title": "William D. Clarke, Sr. Fellowship",
+      "description": "Develop new Diplomatic Security talent for the Department of State’s Foreign Service at the graduate level; individuals who are dedicated to pursuing Foreign Service careers and can effectively, “respond to the complex challenges of modern diplomacy and international relations,” particularly in the vital Diplomatic Security realm. The program seeks to attract and recruit highly talented and qualified candidates to a Foreign Service career in the U.S. Department of State through a program of educational support and professional development.",
+      "assistanceListingNumber": "19.207",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-207-applicant-eligibility",
+        "fed:req/state-department/al-19-207-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/03b15391d2d5438e9bbec9336e84b8f3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.207",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-207-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-207-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public nonprofit institution/organization (includes institutions of higher education and hospitals), other public institution/organization, non-government - general, minority group, private nonprofit institution/organization (includes institutions of higher education and hospitals), quasi-public nonprofit institution/organization."
+    },
+    {
+      "id": "fed:req/state-department/al-19-207-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-207-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Minority group, specialized group (e.g. health professionals, students, veterans), private nonprofit institution/organization, quasi-public nonprofit organization, education professional, U.S. citizen, public nonprofit institution/organization, other public institution/organization."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-130",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-130",
+      "title": "Coronavirus Food Assistance Program 1",
+      "description": "CFAP provides direct financial assistance to producers of eligible agricultural commodities where prices and market supply chains have been impacted by the COVID-19 pandemic.",
+      "assistanceListingNumber": "10.130",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-130-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-136"
+      ],
+      "source": [
+        "https://sam.gov/fal/0a1826921e22465ab0f2c7bb38c65103/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.130",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-130-website",
+        "fed:channel/farm-service-agency/al-10-130-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-130-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-130-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be a citizen of the United States; resident alien; partnership of citizens of the United States; corporation, limited liability company, or other organizational structure organized under State law; Indian Tribe or Tribal organization; or foreign person or foreign entity who meets all requirements of 7 CFR part 1400. Applicants must have had a share in the eligible commodity. An average adjusted gross income limit of $900,000 applies unless at least 75 percent of the average AGI was derived from farming, ranching, or forestry related activities."
+    },
+    {
+      "id": "fed:law/pl-116-136",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-136",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/136"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-130-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-130-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.farmers.gov/",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-130-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-130-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027209882.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

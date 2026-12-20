@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-special-education-and-rehabilitative-services/al-84-250",
+      "type": "PublicService",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-250",
+      "title": "American Indian Vocational Rehabilitation Services",
+      "description": "To make grants to the governing bodies of Indian tribes (and consortia of such governing bodies) located on Federal and State reservations to provide vocational rehabilitation services to American Indians with disabilities who reside on or near such reservations, consistent with their individual strengths, resources, priorities, concerns, abilities, capabilities, interests and informed choice, so that they may prepare for and engage in high-quality employment that will increase opportunities for economic self-sufficiency.",
+      "assistanceListingNumber": "84.250",
+      "competentAuthority": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-special-education-and-rehabilitative-services/al-84-250-applicant-eligibility",
+        "fed:req/office-of-special-education-and-rehabilitative-services/al-84-250-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c65a475d960744e2ab47473a2006afb3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.250",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-250-website",
+        "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-250-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-special-education-and-rehabilitative-services",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-special-education-and-rehabilitative-services",
+      "prefLabel": "Office of Special Education and Rehabilitative Services",
+      "title": "Office of Special Education and Rehabilitative Services",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-special-education-and-rehabilitative-services/al-84-250-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-250-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The definition of “Indian Tribe\" includes Tribal Organizations as defined in section 4(l) of the Indian Self-Determination and Education Assistance Act (25 U.S.C. 450b(l)). AIVRS grant competition: Governing bodies of Indian tribes located on Federal and State reservations (and consortia of such governing bodies) may apply. Training and technical assistance grant: State, local, or tribal governments, non-profit organizations, or institutions of higher education may apply."
+    },
+    {
+      "id": "fed:req/office-of-special-education-and-rehabilitative-services/al-84-250-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-250-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "American Indians with disabilities residing on or near a Federal or State reservation who meet the definition of an individual with a disability in Section 7 (9) of the Rehabilitation Act."
+    },
+    {
+      "id": "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-250-website",
+      "type": "Channel",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-250-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The Education Department General Administrative Regulations at 34 CFR Part 75 apply to this program. Applications must be submitted electronically to Grants.gov or through other methods, according to instructions specified in the Notice Inviting Applications.",
+      "endpointURL": "https://www2.ed.gov/programs/vramerind/index.html",
+      "ownedBy": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-250-phone",
+      "type": "Channel",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-250-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-245-6379.",
+      "ownedBy": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-721",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-721",
+      "title": "Infrastructure Investment and Jobs Act Temporary Bridge Program",
+      "description": "Provide direct federal support to States and Indian Tribes to establish rental programs for temporary bridges, bridge mats, or other temporary water crossing structures, to minimize stream bed disturbance on non-Federal land and Federal land. The program includes funding to States and Indian Tribes for purchase of short and medium span temporary metal and timber bridge and Roadway mats. Programs may include rental, no-cost rental, and rent-to-own options.",
+      "assistanceListingNumber": "10.721",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-721-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-6592a"
+      ],
+      "source": [
+        "https://sam.gov/fal/06fceeab50b146939388b66b73605134/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.721",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-721-website",
+        "fed:channel/forest-service/al-10-721-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-721-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-721-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State (includes District of Columbia) & Federally Recognized Indian Tribes/Tribal Governments"
+    },
+    {
+      "id": "fed:law/16-usc-6592a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 6592a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/6592a"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-721-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-721-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/science-technology/energy-forest-products/wood-innovation",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-721-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-721-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 501-802-7412.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-transit-administration/al-20-531",
+      "type": "PublicService",
+      "identifier": "federal-transit-administration.al-20-531",
+      "title": "Technical Assistance and Workforce Development",
+      "description": "This program aims to strengthen public transportation systems nationwide by providing technical assistance, developing industry standards, and supporting workforce training. The goal is to help transit agencies improve service delivery, operate safely and efficiently, meet federal requirements under 49 U.S.C. Chapter 53, and ensure that workers have the skills needed for modern transit operations. Funding supports activities such as developing best practices for system safety and security, training and certification programs for frontline workers, assistance with compliance requirements including ADA and Buy America, research on workforce needs, and support for the National Transit Institute to deliver training for public transportation professionals. Through these efforts, the program helps agencies maintain reliable operations, adopt new practices, strengthen their workforce, and enhance mobility for the public.",
+      "assistanceListingNumber": "20.531",
+      "competentAuthority": [
+        "fed:org/federal-transit-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/federal-transit-administration/al-20-531-applicant-eligibility",
+        "fed:req/federal-transit-administration/al-20-531-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-5314",
+        "fed:law/pl-114-94"
+      ],
+      "source": [
+        "https://sam.gov/fal/f980546a42754c1fa60f8d00a948817f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.531",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-transit-administration/al-20-531-website",
+        "fed:channel/federal-transit-administration/al-20-531-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-transit-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-transit-administration",
+      "prefLabel": "FEDERAL TRANSIT ADMINISTRATION",
+      "title": "FEDERAL TRANSIT ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-transit-administration"
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-531-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-531-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federal Government departments, agencies, and instrumentalities of the Government; Metropolitan Planning Organizations; State and local governmental entities; providers of public transportation; and national non-profit organizations (that have the appropriate demonstrated capacity to provide public transportation-related technical assistance); public four-year degree-granting institutions of higher education, as defined in section 101(a) of the Higher Education Act of 1965 (20 U.S.C. 1001(a)) to carry-out the duties of the institute."
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-531-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-531-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State, Local, Public nonprofit institution/organization and Private nonprofit institution/organization. Specific applicant eligibility may vary with different program areas within this section."
+    },
+    {
+      "id": "fed:law/49-usc-5314",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 5314",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/5314"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/94"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-531-website",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-531-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.transit.dot.gov/research",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-531-phone",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-531-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 366-9261.",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/substance-abuse-and-mental-health-services-administration/al-93-997",
+      "type": "PublicService",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-997",
+      "title": "Assisted Outpatient Treatment",
+      "description": "With this program, SAMHSA aims to reduce the incidence and/or the duration of psychiatric hospitalization, homelessness, incarcerations, and interaction with the criminal justice system while improving the health and social outcomes of individuals with SMI.",
+      "assistanceListingNumber": "93.997",
+      "competentAuthority": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/substance-abuse-and-mental-health-services-administration/al-93-997-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-113-93"
+      ],
+      "source": [
+        "https://sam.gov/fal/13be7972f4d44e7ca8125b461aa8224d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.997",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-997-website",
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-997-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/substance-abuse-and-mental-health-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "substance-abuse-and-mental-health-services-administration",
+      "prefLabel": "Substance Abuse and Mental Health Services Administration",
+      "title": "Substance Abuse and Mental Health Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "substance-abuse-and-mental-health-services-administration"
+    },
+    {
+      "id": "fed:req/substance-abuse-and-mental-health-services-administration/al-93-997-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-997-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "states, counties, cities mental health systems (including state mental health authorities), mental health courts, or any other entity with authority under the law of the state in which the applicant grantee is located to implement, monitor, and oversee AOT programs."
+    },
+    {
+      "id": "fed:law/pl-113-93",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 113-93",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/113/public/93"
+      ]
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-997-website",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-997-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.samhsa.gov",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-997-phone",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-997-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2402761418.",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    }
+  ]
+}

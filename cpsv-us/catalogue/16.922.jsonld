@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/criminal-division/al-16-922",
+      "type": "PublicService",
+      "identifier": "criminal-division.al-16-922",
+      "title": "Equitable Sharing Program",
+      "description": "The Department of Justice Asset Forfeiture Program is a nationwide law enforcement initiative that removes the tools of crime from criminal organizations, deters crime and deprives wrongdoers of their criminal proceeds, and recovers property that may be used to compensate victims. Equitable sharing further enhances the law enforcement mission by fostering cooperation among federal, state, and local law enforcement agencies. Federal law authorizes the Attorney General to share federally forfeited property with participating state and local law enforcement agencies. The exercise of this authority is discretionary and limited by statute. The Attorney General is not required to share property in any case.",
+      "assistanceListingNumber": "16.922",
+      "competentAuthority": [
+        "fed:org/criminal-division"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/criminal-division/al-16-922-applicant-eligibility",
+        "fed:req/criminal-division/al-16-922-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e0d9595d7d1f1c8eb5e6f2a1f7140689/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.922",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/criminal-division/al-16-922-website",
+        "fed:channel/criminal-division/al-16-922-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/criminal-division",
+      "type": "PublicOrganisation",
+      "identifier": "criminal-division",
+      "prefLabel": "Criminal Division",
+      "title": "Criminal Division",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/criminal-division/al-16-922-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "criminal-division.al-16-922-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "A state or local law enforcement agency meeting eligibility requirements set forth in the Guide and that directly participates in an investigation or prosecution resulting in a federal forfeiture may request an equitable share of the net proceeds of the forfeiture. For purposes of equitable sharing, the Department of Justice defines a law enforcement agency as a state or local government organization authorized to engage in, as its primary function, the investigation and apprehension, or the prosecution of individuals suspected or convicted of offenses against the criminal laws of the United States or of any state, county, municipality, or territory of the United States. A state National Guard generally does not meet the law enforcement agency criteria for participation in the Program because its primary mission is a military or other non-law enforcement purpose. However, a National Guard Counterdrug unit may qualify for sharing if: (1) It is a distinct unit of a state National Guard that has counterdrug activities as its primary mission and receives funding solely for this purpose; or (2) It is a military police or similar state National Guard unit that provides support to federal law enforcement agencies in counterdrug activities."
+    },
+    {
+      "id": "fed:req/criminal-division/al-16-922-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "criminal-division.al-16-922-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "A state or local law enforcement agency meeting eligibility requirements set forth in the Guide and that directly participates in an investigation or prosecution that results in a federal forfeiture may request an equitable share of the net proceeds of the forfeiture."
+    },
+    {
+      "id": "fed:channel/criminal-division/al-16-922-website",
+      "type": "Channel",
+      "identifier": "criminal-division.al-16-922-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: After the seizure or forfeiture of an identified asset, a participating state or local agency meeting all requirements set forth in the Guide may request a share of the property by submitting a Form DAG-71, Equitable Sharing Request Form, to the federal seizing agency. A separate Form DAG-71 must be completed for each asset to be shared.",
+      "endpointURL": "http://www.justice.gov/criminal/afmls/equitable-sharing/",
+      "ownedBy": [
+        "fed:org/criminal-division"
+      ]
+    },
+    {
+      "id": "fed:channel/criminal-division/al-16-922-phone",
+      "type": "Channel",
+      "identifier": "criminal-division.al-16-922-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-514-1263.",
+      "ownedBy": [
+        "fed:org/criminal-division"
+      ]
+    }
+  ]
+}

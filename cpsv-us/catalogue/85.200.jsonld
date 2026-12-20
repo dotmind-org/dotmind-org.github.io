@@ -1,0 +1,53 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/barry-goldwater-scholarship-and-excellence-in-education-fund/al-85-200",
+      "type": "PublicService",
+      "identifier": "barry-goldwater-scholarship-and-excellence-in-education-fund.al-85-200",
+      "title": "Barry M. Goldwater Scholarship Program",
+      "description": "Established by Congress in 1986 to serve as a living memorial to honor the lifetime work of Senator Barry Goldwater through the operation of an education scholarship program, financed by a permanent trust fund endowment. By providing scholarships to college sophomores and juniors who intend to pursue research careers in the natural sciences, mathematics, and engineering, the Goldwater Foundation is helping ensure that the U.S. is producing the number of highly-qualified professionals the Nation needs in these critical fields.",
+      "assistanceListingNumber": "85.200",
+      "competentAuthority": [
+        "fed:org/barry-goldwater-scholarship-and-excellence-in-education-fund"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/barry-goldwater-scholarship-and-excellence-in-education-fund/al-85-200-applicant-eligibility",
+        "fed:req/barry-goldwater-scholarship-and-excellence-in-education-fund/al-85-200-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/78e6607429164c45a7e3fd3be8ae5ddb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=85.200",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/barry-goldwater-scholarship-and-excellence-in-education-fund",
+      "type": "PublicOrganisation",
+      "identifier": "barry-goldwater-scholarship-and-excellence-in-education-fund",
+      "prefLabel": "BARRY GOLDWATER SCHOLARSHIP AND EXCELLENCE IN EDUCATION FUND",
+      "title": "BARRY GOLDWATER SCHOLARSHIP AND EXCELLENCE IN EDUCATION FUND",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/barry-goldwater-scholarship-and-excellence-in-education-fund/al-85-200-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "barry-goldwater-scholarship-and-excellence-in-education-fund.al-85-200-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Undergraduate sophomore and junior level students, at two and four year U.S. accredited colleges and universities, must be nominated by the institution's Goldwater Campus Representative."
+    },
+    {
+      "id": "fed:req/barry-goldwater-scholarship-and-excellence-in-education-fund/al-85-200-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "barry-goldwater-scholarship-and-excellence-in-education-fund.al-85-200-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "U.S. citizens or nationals, permanent residents (must provide additional documentation), college sophomores and juniors will benefit."
+    }
+  ]
+}

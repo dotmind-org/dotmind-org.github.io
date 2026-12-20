@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-medicare-and-medicaid-services/al-93-634",
+      "type": "PublicService",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-634",
+      "title": "Support for Ombudsman and Beneficiary Counseling Programs for States Participating in Financial Alignment Model Demonstrations for Dually Eligible Individuals",
+      "description": "CMS is presenting this Funding Opportunity Announcement (FOA) to ensure that the beneficiaries of the Financial Alignment Demonstration models – as well as their caregivers and authorized representatives -- have access to person-centered assistance in resolving problems and selecting appropriate health care coverage related to the Plans and providers.",
+      "assistanceListingNumber": "93.634",
+      "competentAuthority": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-medicare-and-medicaid-services/al-93-634-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/dd205959e0fd4a238884db9fe7dc316e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.634",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-634-website",
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-634-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-medicare-and-medicaid-services",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-medicare-and-medicaid-services",
+      "prefLabel": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "title": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-medicare-medicaid-services"
+    },
+    {
+      "id": "fed:req/centers-for-medicare-and-medicaid-services/al-93-634-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-634-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States which have signed an MOU with CMS to implement one of the financial alignment demonstration models."
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-634-website",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-634-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.cms.gov/Medicare-Medicaid-Coordination/Medicare-and-Medicaid-Coordination/Medicare-Medicaid-Coordination-Office/FinancialModelstoSupportStatesEffortsinCareCoordination.html",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-634-phone",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-634-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 4107868200.",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    }
+  ]
+}

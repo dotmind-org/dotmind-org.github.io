@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/directory-national-cemetery-administration/al-64-206",
+      "type": "PublicService",
+      "identifier": "directory-national-cemetery-administration.al-64-206",
+      "title": "VA Outer Burial Receptacle Allowance Program",
+      "description": "Monetary allowance for an outer burial receptacle (OBR) for any casketed burial in a VA national cemetery, or in a VA grant funded cemetery (a cemetery that is the subject of a grant to a State or Tribal Organization under 38 U.S.C. 2408) where a privately-purchased OBR, has been used in lieu of a Government-furnished graveliner, or where the State or Tribal Organization provided the OBR at time of interment at no cost to the decedent’s family or other responsible party.",
+      "assistanceListingNumber": "64.206",
+      "competentAuthority": [
+        "fed:org/directory-national-cemetery-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual",
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/directory-national-cemetery-administration/al-64-206-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/596c3afcff66477cb5746563772ebc5b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.206",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/directory-national-cemetery-administration/al-64-206-website",
+        "fed:channel/directory-national-cemetery-administration/al-64-206-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/directory-national-cemetery-administration",
+      "type": "PublicOrganisation",
+      "identifier": "directory-national-cemetery-administration",
+      "prefLabel": "DIRECTORY/NATIONAL CEMETERY ADMINISTRATION",
+      "title": "DIRECTORY/NATIONAL CEMETERY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/directory-national-cemetery-administration/al-64-206-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "directory-national-cemetery-administration.al-64-206-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Veteran (including dependents), Tribal, State."
+    },
+    {
+      "id": "fed:channel/directory-national-cemetery-administration/al-64-206-website",
+      "type": "Channel",
+      "identifier": "directory-national-cemetery-administration.al-64-206-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.cem.va.gov",
+      "ownedBy": [
+        "fed:org/directory-national-cemetery-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/directory-national-cemetery-administration/al-64-206-phone",
+      "type": "Channel",
+      "identifier": "directory-national-cemetery-administration.al-64-206-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 314-416-6324.",
+      "ownedBy": [
+        "fed:org/directory-national-cemetery-administration"
+      ]
+    }
+  ]
+}

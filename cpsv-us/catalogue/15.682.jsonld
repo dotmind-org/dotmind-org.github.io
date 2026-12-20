@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-682",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-682",
+      "title": "Experienced Services",
+      "description": "Enable the agency to work with select NGOs to fill a wide variety of temporary human resource needs with skilled, experienced workers, aged 55 and older, while also providing opportunities to qualified older Americans to have meaningful work and fair wages.",
+      "assistanceListingNumber": "15.682",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-682-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-682-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/26bd941bcaec4fd8867bcf35472e8d05/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.682",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-682-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-682-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be nonprofits and eligible to receive funds from the Department of Labor under Title V of the Older Americans Act (Senior Community Service Employment Program)."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-682-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-682-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals (Americans, age 55 and older) who qualify for temporary positions, as described in approved position descriptions provided by the contracting, Federal agency. These individuals may include Federal pension recipients."
+    }
+  ]
+}

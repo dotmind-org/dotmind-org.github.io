@@ -1,0 +1,75 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-affairs-department/al-64-037",
+      "type": "PublicService",
+      "identifier": "veterans-affairs-department.al-64-037",
+      "title": "VA U.S. Paralympics Monthly Assistance Allowance Program",
+      "description": "To promote the lifelong health and to motivate, encourage and sustain participation and competition in adaptive sports from the local level through elite levels among disabled Veterans and disabled members of the Armed Forces through partnerships with VA clinical personnel as well as national and community-based adaptive sports programs. To provide monthly assistance allowance to a Veteran with a disability as authorized by 38 U.S.C 322(d) for qualifying athletes, whether categorized as emerging or national team athletes.",
+      "assistanceListingNumber": "64.037",
+      "competentAuthority": [
+        "fed:org/veterans-affairs-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/veterans-affairs-department/al-64-037-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/38-usc-521a",
+        "fed:law/pl-110-389",
+        "fed:law/pl-114-223"
+      ],
+      "source": [
+        "https://sam.gov/fal/5a1bc0b992b943a5abf4e172b40b91de/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.037",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/veterans-affairs-department",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-affairs-department",
+      "prefLabel": "Department of Veterans Affairs",
+      "title": "Department of Veterans Affairs",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "veterans-affairs-department"
+    },
+    {
+      "id": "fed:req/veterans-affairs-department/al-64-037-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-affairs-department.al-64-037-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To receive an allowance, a disabled Veteran must submit a complete application, as well as established training and competition plans and is responsible for turning in monthly and quarterly reports in order to continue receiving the monthly assistance allowance. The disability of the Veteran may be service-connected or non-service-connected if the veteran meets the minimum military standard or higher in his or her respective Paralympic or Olympic sport at a recognized competition level. The Veteran also must meet eligibility criteria established by the International Paralympic Committee for participants in Paralympic sports or by the International Olympic Committee for participants in Olympic sports."
+    },
+    {
+      "id": "fed:law/38-usc-521a",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 521A",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/521A"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-389",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-389",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/389"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-223",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-223",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/223"
+      ]
+    }
+  ]
+}

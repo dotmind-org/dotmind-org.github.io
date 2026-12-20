@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/substance-abuse-and-mental-health-services-administration/al-93-150",
+      "type": "PublicService",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-150",
+      "title": "Projects for Assistance in Transition from Homelessness (PATH)",
+      "description": "To provide resources to reduce or eliminate homelessness for individuals with serious mental illnesses (SMI) and co-occurring substance use disorders (COD) who are experiencing homelessness or at imminent risk of becoming homeless. PATH funds are used to provide a menu of allowable services, including outreach, case management, and services not traditionally supported by mental health programs.",
+      "assistanceListingNumber": "93.150",
+      "competentAuthority": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/substance-abuse-and-mental-health-services-administration/al-93-150-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-290cc-21-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/747313443ec940f3a423fd71225e6b62/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.150",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-150-website",
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-150-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/substance-abuse-and-mental-health-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "substance-abuse-and-mental-health-services-administration",
+      "prefLabel": "Substance Abuse and Mental Health Services Administration",
+      "title": "Substance Abuse and Mental Health Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "substance-abuse-and-mental-health-services-administration"
+    },
+    {
+      "id": "fed:req/substance-abuse-and-mental-health-services-administration/al-93-150-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-150-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "PATH grants are distributed annually to all 50 states, the District of Columbia, Puerto Rico, the Northern Mariana Islands, Guam, American Samoa, and the U.S. Virgin Islands. Each state or territory solicits proposals and awards funds to local public or nonprofit organizations, known as PATH providers."
+    },
+    {
+      "id": "fed:law/42-usc-290cc-21-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 290cc-21 et seq",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/290cc-21"
+      ]
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-150-website",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-150-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.samhsa.gov/communities/homelessness-programs-resources/grants/path",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-150-phone",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-150-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 240-276-0421.",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    }
+  ]
+}

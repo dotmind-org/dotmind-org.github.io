@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-681",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-681",
+      "title": "Office of Disease Prevention",
+      "description": "The Office of Disease Prevention (ODP) is the lead office at the National Institutes of Health (NIH) responsible for assessing, facilitating, and stimulating research in disease prevention, and disseminating the results of this research to improve public health.",
+      "assistanceListingNumber": "93.681",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-681-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-109-482"
+      ],
+      "source": [
+        "https://sam.gov/fal/6b7d2cdc962942ccbeb7039a924692f6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.681",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-681-website",
+        "fed:channel/national-institutes-of-health/al-93-681-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-681-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-681-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants should review the eligibility information in individual notices of funding opportunity."
+    },
+    {
+      "id": "fed:law/pl-109-482",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-482",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/482"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-681-website",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-681-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://prevention.nih.gov/",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-681-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-681-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-827-5561.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-164",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-164",
+      "title": "Indian Health Service Educational Loan Repayment",
+      "description": "To ensure that the Indian Health Service (IHS) has an adequate supply of trained health professionals for Indian health program facilities by providing for the repayment of educational loans for participants who agree (by written contract) to serve an applicable period of time at a facility IHS has designated as a loan repayment priority site or in a designated specialty at a site with an appropriate position.",
+      "assistanceListingNumber": "93.164",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/indian-health-service/al-93-164-applicant-eligibility",
+        "fed:req/indian-health-service/al-93-164-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/8b61b98f94324c84ba563e0d9645f118/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.164",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-164-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-164-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible individuals must be enrolled: (1) In a course of study or program in an accredited institution, as determined by the Secretary, within any State and be scheduled to complete such course of study in the same year such as individual applies to participate in such program; (2) in an approved graduate training program in a health profession; (3) have a degree in health profession and a license to practice a health profession; (4) be eligible for, or hold, an appointment as a commissioned officer in the Regular or Reserve Corps of the Public Health Service (PHS); (5) be eligible for selection for civilian service in the Regular or Reserve Corps of the PHS; (6) meet the professional standards for civil service employment in the IHS; (7) be employed with an Indian health program funded under Public Law 93-638, Indian Self-Determination, Title V of Public Law 94-437 and its amendments or the Buy Indian Act (25 U.S.C. 47); (8) submit an application to participate in the IHS Loan Repayment Program. The term \"State\" is defined in Section 331 (i)(4) of the PHS Act."
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-164-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-164-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Health professionals who have Government (Federal, State, local) and commercial unpaid educational loans will benefit from this program."
+    }
+  ]
+}

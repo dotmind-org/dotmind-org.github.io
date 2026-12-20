@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-standards-and-technology/al-11-078",
+      "type": "PublicService",
+      "identifier": "national-institute-of-standards-and-technology.al-11-078",
+      "title": "Forensic Science Grant Program",
+      "description": "To provide financial assistance to support forensic science research, foundation studies, and standards development.",
+      "assistanceListingNumber": "11.078",
+      "competentAuthority": [
+        "fed:org/national-institute-of-standards-and-technology"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-standards-and-technology/al-11-078-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-272",
+        "fed:law/15-usc-278",
+        "fed:law/pl-117-167"
+      ],
+      "source": [
+        "https://sam.gov/fal/97e97fc42d8c4b7b969d5103209ae12f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.078",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-institute-of-standards-and-technology",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-standards-and-technology",
+      "prefLabel": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY",
+      "title": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-standards-and-technology"
+    },
+    {
+      "id": "fed:req/national-institute-of-standards-and-technology/al-11-078-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-standards-and-technology.al-11-078-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Unrestricted by Entity Type."
+    },
+    {
+      "id": "fed:law/15-usc-272",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 272",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/272"
+      ],
+      "description": "15 U.S.C. § 272(b) and (c)"
+    },
+    {
+      "id": "fed:law/15-usc-278",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 278",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/278"
+      ],
+      "description": "15 U.S.C. § 278g-1(e)"
+    },
+    {
+      "id": "fed:law/pl-117-167",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-167",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/167"
+      ],
+      "description": "Title II, Division B, the Research and Development, Competition, and Innovation Act (Pub. L. 117-167)"
+    }
+  ]
+}

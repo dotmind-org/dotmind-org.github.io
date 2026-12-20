@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-508",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-508",
+      "title": "Providing Water to At-Risk Natural Desert Terminal Lakes",
+      "description": "All funding has been obligated; no new projects expected before the Desert Terminal Lakes authority terminates.",
+      "assistanceListingNumber": "15.508",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-508-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-508-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4a05b31861974ad6809150c68e55b75d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.508",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-508-website",
+        "fed:channel/bureau-of-reclamation/al-15-508-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-508-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-508-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All funding has been obligated, if additional funding is realized, the following would apply: State and local public agencies, Indian tribes, nonprofit organizations, educational institutions, and individuals may submit a proposal which will be considered by Reclamation. Foreign entities and Federal agencies are not eligible to apply."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-508-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-508-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All funding has been obligated, if additional funding is realized, the following would apply: State and local entities, public nonprofit institutions/organizations, other public institutions/organizations, Federally recognized Indian Tribal Governments, individuals, small businesses, profit organizations, private organizations, quasi-public nonprofit organizations, other private institutions/organization, general public, Native American organizations, higher education institutions, irrigation districts, municipal water authorities, farmers/ranchers/agriculture producers, and land/property owners."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-508-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-508-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: All funding has been obligated, if additional funding is realized, the following would apply: Funding is allowed for work for the benefit of at-risk terminal lakes and to carry out research, support, and conservation activities for associated fish, wildlife, plant, and habitat resources in Nevada and California. For Summit Lake, Reclamation will only accept proposals from the Summit Lake Paiute Tribe, since the lake is entirely within the reservation boundaries and any proposal affecting the lake would need the consent of the Tribe; the exception is if DTL funding is reprogrammed in another DTL grant for Summit Lake. For all other terminal lakes, Reclamation may accept applications after the applicant provides enough pre-application information to Reclamation to assure that the proposed work will be for the benefit of at-risk natural desert terminal lakes and associated riparian and watershed resources in Nevada and California or fund designated activities, the associated cost is reasonable, and it is likely Reclamation can satisfy its federal Indian trust, endangered species, environmental, and other responsibilities. If funding becomes available, and sole source qualifications do not apply, discretionary funding opportunities will be posted. Submission of a complete technical proposal and a project budget proposal in accordance with the instructions in the FOA is mandatory. In addition, applicants must submit all applicable SF424 forms, which are referenced in the FOA.",
+      "endpointURL": "http://www.usbr.gov/mp/lbao/",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-508-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-508-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (775) 882-3436.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-301",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-301",
+      "title": "Small Rural Hospital Improvement Grant Program",
+      "description": "The Small Rural Hospital Improvement Program supports eligible small rural hospitals in meeting value-based payment and care goals for their respective organizations through purchases of hardware, software, and training.",
+      "assistanceListingNumber": "93.301",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-301-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-301-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/af12e723850d4cf6972b61335f0efb47/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.301",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-301-website",
+        "fed:channel/health-resources-and-services-administration/al-93-301-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-301-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-301-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The State Office of Rural Health (SORH) will be the official award recipient acting as fiscal intermediary for all eligible hospitals within its state. Each SORH will be charged with organizing the distribution of funds to eligible hospitals. Eligible hospitals within the territories that do not have access to a SORH apply to the SHIP program individually. Tribally operated hospitals under Titles I and V of P.L. 93-638 are eligible to apply."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-301-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-301-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Small rural hospitals must meet the following eligibility requirements in order to be eligible for SHIP funds: 1) “eligible small rural hospital” is defined as a non-federal, short-term general acute care hospital that: (i) is located in a rural area as defined in 42 U.S.C. 1395ww(d) and (ii) has 49 available beds or fewer, as reported on the hospital’s most recently filed Medicare Cost Report; 2) “rural area” is defined as either: (1) located outside of a Metropolitan Statistical Area (MSA); (2) located within a rural census tract of a MSA, as determined under the Goldsmith Modification or the Rural Urban Commuting Areas (RUCAs) or (3) is being treated as if being located in a rural area pursuant to 42 U.S.C. 1395ww(d)(8)(E); and, 3) Eligible small rural hospitals may be for-profit or not-for-profit, including faith-based. Hospitals in U.S. territories as well as tribally operated hospitals under Titles I and V of P.L. 93-638 are eligible to the extent that such hospitals meet the above criteria."
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-301-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-301-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hrsa.gov",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-301-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-301-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 443-0491.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

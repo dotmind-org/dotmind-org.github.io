@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-921",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-921",
+      "title": "Rivers, Trails and Conservation Assistance",
+      "description": "BEGINNING 9/2/2025 DO NOT USE THIS ASSISTANCE LISTING - EFFORTS UNDERWAY TO ARCHIVE/RETIRE IN 2026. The Rivers, Trails and Conservation Assistance Program implements the natural resource conservation and outdoor recreation mission of the National Park Service in communities across America.",
+      "assistanceListingNumber": "15.921",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant",
+        "usv:service-kind/information"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-921-applicant-eligibility",
+        "fed:req/national-park-service/al-15-921-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/af23d283b5c8420b838a4f1bf7d23e9a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.921",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-park-service/al-15-921-website",
+        "fed:channel/national-park-service/al-15-921-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-921-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-921-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private nonprofit organizations and Federal, State and local government agencies."
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-921-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-921-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Private nonprofit organizations and Federal, State and local government agencies."
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-921-website",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-921-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Application deadline: June 30 Email completed applications to the Program Manager who serves your state or contact them for guidance on mailing a printed version (see list at the end of the application) Please include the following in your Application Package: 1. Completed application form 2. Site location map 3. A minimum of 3 commitment letters that describe each partner’s role, responsibility, and contribution to the project 4. Optional supplemental information that can help us learn more about your project (for example, background documents, examples of media coverage, additional maps, list of links to resources, project photos, etc.) - Applicants will be notified of decisions before November 1. - Project start times will be coordinated with applicants who have been selected for assistance",
+      "endpointURL": "http://www.nps.gov/rtca",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-921-phone",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-921-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 354-6922.",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-336",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-336",
+      "title": "Teacher Quality Partnership Grants",
+      "description": "To improve student achievement; improve the quality of new and prospective teachers by improving the preparation of prospective teachers and enhancing professional development activities for new teachers; hold teacher preparation programs at institutions of higher education (IHEs) accountable for preparing highly qualified teachers; and recruit highly qualified individuals, including minorities and individuals from other occupations, into the teaching force.",
+      "assistanceListingNumber": "84.336",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-336-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-336-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/633095dc58f14d36938523ff7d9ec0e6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.336",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-336-website",
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-336-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-336-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-336-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States and partnerships that consist of at least one institution of higher education, a school, department or program of education within the partner institution, one school of arts and sciences within the partner institution, one high-need local educational agency, and a high-need school or a consortium of high-need schools served by the high-need local educational agency. A high-need local educational agency; is an agency that serves an elementary school or secondary school located in an area containing: (1) A high percentage of individuals or families with incomes below the poverty line, (2) a high percentage of secondary teachers not teaching in the content area that they were trained to teach, or (3) a high teacher turnover rate. An accredited institution of higher education, with a teacher training program must demonstrate the following: (A) A graduate from the teacher training program exhibits strong performance on State-determined qualifying assessments for new teachers through demonstrating that 80 percent or more of the graduates of the program intending to enter the field of teaching have passed all of the applicable State qualification assessments for new teachers including an assessment of each prospective teacher's subject matter knowledge in the content area or areas in which the teacher intends to teach; (B) be ranked among the highest-performing teacher preparation programs in the State as determined by the State; (C) the teacher training program requires all the students of the program to participate in intensive clinical experience that meets high academic standards in the case of secondary candidates to successfully complete an academic major in the subject area in which the candidate intends to teach; (D) competence through a high level of performance in relevant content area; (F) successful completion of an academic major in the arts and sciences in the case of elementary school candidates, or (G) competence through a high level of performance in core academic subjects areas. (Note: Entities that may constitute a partnership are specifically listed in the Law.)"
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-336-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-336-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Students in high-need schools and school districts are the primary beneficiaries."
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-336-website",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-336-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: In any fiscal year in which funds are available for new awards, the Department of Education publishes a notice in the Federal Register inviting applications and establishing a deadline date.",
+      "endpointURL": "http://www2.ed.gov/programs/tqpartnership/index.html",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-336-phone",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-336-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 401-9501.",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    }
+  ]
+}

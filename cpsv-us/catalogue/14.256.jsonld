@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-community-planning-and-development/al-14-256",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-256",
+      "title": "Neighborhood Stabilization Program (Recovery Act Funded)",
+      "description": "Neighborhood stabilization through acquisition and rehabilitation, land banking, disposition, or demolition of abandoned and foreclosed residential property. Also, to develop viable urban communities, by providing decent housing and a suitable living environment, and by expanding economic opportunities, principally for persons of low and moderate income.",
+      "assistanceListingNumber": "14.256",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-community-planning-and-development/al-14-256-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/cfdb4d1c5c004ca0bf075d0b24aef2f2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.256",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-256-website",
+        "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-256-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-community-planning-and-development",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-community-planning-and-development",
+      "prefLabel": "ASSISTANT SECRETARY FOR COMMUNITY PLANNING AND DEVELOPMENT",
+      "title": "ASSISTANT SECRETARY FOR COMMUNITY PLANNING AND DEVELOPMENT",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-community-planning-and-development/al-14-256-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-256-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": ".Establish financing mechanisms (down-payment assistance) for low- to moderate-income homebuyers. Purchase and rehabilitate foreclosed or abandoned homes. Create and operate land banks to manage vacant properties. Demolish blighted structures to prepare for redevelopment."
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-256-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-256-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hud.gov",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-256-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-256-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 708-3587.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ]
+    }
+  ]
+}

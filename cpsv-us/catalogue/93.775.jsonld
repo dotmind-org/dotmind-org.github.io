@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-medicare-and-medicaid-services/al-93-775",
+      "type": "PublicService",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-775",
+      "title": "State Medicaid Fraud Control Units",
+      "description": "To investigate and prosecute Medicaid provider fraud as well as patient abuse or neglect in health facilities and board and care facilities and of Medicaid beneficiaries in non-institutional or other settings.",
+      "assistanceListingNumber": "93.775",
+      "competentAuthority": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-medicare-and-medicaid-services/al-93-775-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2ceb4ae51ad0469aafa5d3741fc13748/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.775",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-775-website",
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-775-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-medicare-and-medicaid-services",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-medicare-and-medicaid-services",
+      "prefLabel": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "title": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-medicare-medicaid-services"
+    },
+    {
+      "id": "fed:req/centers-for-medicare-and-medicaid-services/al-93-775-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-775-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, the District of Columbia, and the U.S. Territories. An established State Medicaid Fraud Control Unit must be a single identifiable entity of the State government which the Secretary certifies (and the Office of Inspector General annually re-certifies) as complying with the requirements of 1903(q) of the Social Security Act (42 CFR 1007) regarding location, function and procedure. Applicants must also comply with section 1902 (a)(61) of the Act as amended by the Omnibus Budget Reconciliation Act of 1993. Tribes (American Indian/Alaskan Native/Native American) are not eligible to apply."
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-775-website",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-775-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.oig.hhs.gov",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-775-phone",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-775-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-731-8516.",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    }
+  ]
+}

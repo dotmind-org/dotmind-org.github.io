@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-044",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-044",
+      "title": "Wildfire Smoke Preparedness in Community Buildings Grant Program",
+      "description": "The EPA is providing grants to states, federally recognized Tribes, public pre-schools, local educational agencies, and non-profit organizations for the assessment, prevention, control, or abatement of wildfire smoke hazards in community buildings and related activities. These grants are provided under Section 103(b)(3) of the Clean Air Act as supplemented by authority provided in the 2024 Consolidated Appropriations Act and the 2025 Consolidated Appropriations Act to fund abatement activities. The Wildfire Smoke Preparedness in Community Buildings grant program aims to prioritize projects targeting public buildings or buildings that serve the public, with a demonstrated wildfire smoke risk. Priority project types include smoke readiness planning, outreach and training for smoke readiness, indoor and outdoor air quality monitoring, deployment of portable air cleaners, identification and preparation of cleaner air spaces or shelters, and significant improvements to buildings such as upgrading and repairing heating, ventilation, and air conditioning (HVAC) units or systems and weatherization necessary to protect occupants from hazards stemming from wildfires.",
+      "assistanceListingNumber": "66.044",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-044-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/612f9bf477474cc6a0cd94520cc12993/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.044",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-044-website",
+        "fed:channel/environmental-protection-agency/al-66-044-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-044-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-044-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Assistance under this program is available to states, federally recognized Tribes, public pre-schools, local educational agencies as defined in 20 U.S.C. 7801 (30), and public and private non-profit organizations. The term “state” is defined in section 302(d) of the Clean Air Act and includes the District of Columbia, the Commonwealth of Puerto Rico and specified U.S. Territories and possessions. EPA uses the definition of Nonprofit organization at 2 CFR 200.1 for this program, but nonprofit institutions of higher education are eligible to apply for funding. For certain competitive funding opportunities under this assistance listing, the Agency may limit eligibility to compete to a number or subset of eligible applicants consistent with the Agency's Assistance Agreement Competition Policy."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-044-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-044-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/indoor-air-quality-iaq/wildfire-smoke-preparedness-community-buildings-grant-program",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-044-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-044-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-343-9874.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/treas-departmental-offices/al-21-032",
+      "type": "PublicService",
+      "identifier": "treas-departmental-offices.al-21-032",
+      "title": "Local Assistance and Tribal Consistency Fund",
+      "description": "Section 605 of the Social Security Act (the Act), as added by section 9901 of the American Rescue Plan Act of 2021, Pub. L. No. 117-2 (Mar. 11, 2021), established the Local Assistance and Tribal Consistency Fund (LATCF). The LATCF provides $2 billion in total funding for payment by Treasury to eligible revenue sharing counties and eligible Tribal governments across fiscal years 2022 and 2023. Section 103 of Division LL of the Consolidated Appropriations Act, 2023, amended section 605 of the Social Security Act and made additional funding available across fiscal years 2023 and 2024 for payments to eligible revenue sharing consolidated governments. Under the LATCF program, eligible revenue sharing counties, eligible revenue sharing consolidated governments, and eligible Tribal governments may use funds provided under a payment made under this program for any governmental purpose other than a lobbying activity. No new awards are being made but existing projects are still active.",
+      "assistanceListingNumber": "21.032",
+      "competentAuthority": [
+        "fed:org/treas-departmental-offices"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/treas-departmental-offices/al-21-032-applicant-eligibility",
+        "fed:req/treas-departmental-offices/al-21-032-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-2",
+        "fed:law/pl-117-328"
+      ],
+      "source": [
+        "https://sam.gov/fal/af8c38243fe04367b64a06b7a7869998/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=21.032",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/treas-departmental-offices/al-21-032-website",
+        "fed:channel/treas-departmental-offices/al-21-032-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/treas-departmental-offices",
+      "type": "PublicOrganisation",
+      "identifier": "treas-departmental-offices",
+      "prefLabel": "DEPARTMENTAL OFFICES",
+      "title": "DEPARTMENTAL OFFICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/treas-departmental-offices/al-21-032-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "treas-departmental-offices.al-21-032-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "LATCF funding is available for eligible Tribal governments, eligible revenue sharing counties (defined to include, in addition to certain counties, the District of Columbia, the Commonwealth of Puerto Rico, Guam, and the United States Virgin Islands), and eligible revenue sharing consolidated governments."
+    },
+    {
+      "id": "fed:req/treas-departmental-offices/al-21-032-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "treas-departmental-offices.al-21-032-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Local, Federally Recognized Indian Tribal Governments, U.S. Territories"
+    },
+    {
+      "id": "fed:law/pl-117-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/2"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:channel/treas-departmental-offices/al-21-032-website",
+      "type": "Channel",
+      "identifier": "treas-departmental-offices.al-21-032-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Not Applicable. No new awards will be made in FY 2026.",
+      "endpointURL": "https://home.treasury.gov/policy-issues/covid19-economic-relief/assistance-for-state-local-and-tribal-governments/local-assistance-and-tribal-consistency-fund",
+      "ownedBy": [
+        "fed:org/treas-departmental-offices"
+      ]
+    },
+    {
+      "id": "fed:channel/treas-departmental-offices/al-21-032-phone",
+      "type": "Channel",
+      "identifier": "treas-departmental-offices.al-21-032-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-622-2000.",
+      "ownedBy": [
+        "fed:org/treas-departmental-offices"
+      ]
+    }
+  ]
+}

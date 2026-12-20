@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/employment-and-training-administration/al-17-271",
+      "type": "PublicService",
+      "identifier": "employment-and-training-administration.al-17-271",
+      "title": "Work Opportunity Tax Credit Program (WOTC)",
+      "description": "This federal tax credit was designed to help individuals from certain targeted groups who consistently face significant barriers to employment move from economic dependency to self-sufficiency. Businesses are encouraged to hire targeted group members in order to claim the tax credit against wages paid to eligible new hire(s) during their first year of employment. WOTC joins other workforce programs that incentivize workplace diversity and facilitate access to good jobs for American workers.",
+      "assistanceListingNumber": "17.271",
+      "competentAuthority": [
+        "fed:org/employment-and-training-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/employment-and-training-administration/al-17-271-applicant-eligibility",
+        "fed:req/employment-and-training-administration/al-17-271-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a0462ab64cf742e0adb8a88351f8c625/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.271",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/employment-and-training-administration/al-17-271-website",
+        "fed:channel/employment-and-training-administration/al-17-271-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/employment-and-training-administration",
+      "type": "PublicOrganisation",
+      "identifier": "employment-and-training-administration",
+      "prefLabel": "EMPLOYMENT AND TRAINING ADMINISTRATION",
+      "title": "EMPLOYMENT AND TRAINING ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "employment-and-training-administration"
+    },
+    {
+      "id": "fed:req/employment-and-training-administration/al-17-271-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "employment-and-training-administration.al-17-271-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States (not individuals), the District of Columbia, the U.S. Virgin Islands, and Puerto Rico. The \"designated local agency,\" also known as the State Workforce Agency (SWA), is the designated state employment security agency (established in accordance with the Wagner-Peyser Act of June 6, 1933, as amended (29 U.S.C. 49–49n)) authorized to administer the WOTC."
+    },
+    {
+      "id": "fed:req/employment-and-training-administration/al-17-271-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "employment-and-training-administration.al-17-271-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries are all employers seeking to hire members of WOTC targeted groups, and members of those targeted groups seeking employment. The ten different targeted groups have statutory definitions (Public Law 104-188, as amended) with specific eligibility requirements that must be verified by the State Workforce Agency (SWA) before a WOTC certification can be issued to an employer. Participating employers and/or their authorized representatives must submit their certification requests to the appropriate SWA using IRS Form 8850 and ETA Form 9061/9062 within 28 calendar days of the new hire's start date. IRS Form 8850 should be submitted with ETA Form 9061/9062, and any required supporting documentation to prove targeted group eligibility."
+    },
+    {
+      "id": "fed:channel/employment-and-training-administration/al-17-271-website",
+      "type": "Channel",
+      "identifier": "employment-and-training-administration.al-17-271-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.dol.gov/agencies/eta/wotc",
+      "ownedBy": [
+        "fed:org/employment-and-training-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/employment-and-training-administration/al-17-271-phone",
+      "type": "Channel",
+      "identifier": "employment-and-training-administration.al-17-271-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2026933912.",
+      "ownedBy": [
+        "fed:org/employment-and-training-administration"
+      ]
+    }
+  ]
+}

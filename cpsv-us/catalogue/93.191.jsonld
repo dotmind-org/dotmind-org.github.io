@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-191",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-191",
+      "title": "Graduate Psychology Education",
+      "description": "The purpose of the Graduate Psychology Education Program is to train doctoral health service psychology students, interns, and postdoctoral residents in integrated, interdisciplinary behavioral health. The program focuses on opioid use disorder (OUD) and other substance use disorder (SUD) prevention, treatment, and recovery services, and trauma informed care. The program prepares trainees for practice in community-based primary care settings in high need and high demand areas, including in underserved and rural communities. The program also requires development for health service psychology faculty.",
+      "assistanceListingNumber": "93.191",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-191-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-191-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/48-usc-294-294e-1"
+      ],
+      "source": [
+        "https://sam.gov/fal/665c6323512440aca19f5c012bb61bb8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.191",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-191-website",
+        "fed:channel/health-resources-and-services-administration/al-93-191-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-191-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-191-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are accredited doctoral, internship, and/or post-doctoral residency programs of health service psychology (including clinical psychology, counseling, and school psychology). The training program must be accredited by a nationally recognized accrediting agency, approved for such purposes by the U.S. Department of Education. Federally Recognized Indian Tribal Government and Native American Organizations may apply if otherwise eligible."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-191-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-191-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Doctoral students, doctoral interns, and post-doctoral residents receiving a stipend in the GPE Program must be a citizen of the United States, a non-citizen national of the United States, an individual lawfully admitted for permanent residence to the United States, and any other “qualified alien” under section 431(b) of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996, Pub. L. 104-193, as amended."
+    },
+    {
+      "id": "fed:law/48-usc-294-294e-1",
+      "type": "LegalResource",
+      "uscCitation": "48 U.S.C. 294; 294e-1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/48/294"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-191-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-191-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hrsa.gov",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-191-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-191-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3015944400.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

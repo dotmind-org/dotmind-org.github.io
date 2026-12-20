@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-science-foundation/al-47-075",
+      "type": "PublicService",
+      "identifier": "national-science-foundation.al-47-075",
+      "title": "Social, Behavioral, and Economic Sciences",
+      "description": "To contribute to the scientific strength and welfare of the United States through the promotion of fundamental research and workforce training and through the monitoring and assessment of the resources invested in the country’s science and engineering enterprise.",
+      "assistanceListingNumber": "47.075",
+      "competentAuthority": [
+        "fed:org/national-science-foundation"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-science-foundation/al-47-075-applicant-eligibility",
+        "fed:req/national-science-foundation/al-47-075-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1862"
+      ],
+      "source": [
+        "https://sam.gov/fal/f6564d5d9c914e69929c26e77f099e4e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=47.075",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-science-foundation",
+      "type": "PublicOrganisation",
+      "identifier": "national-science-foundation",
+      "prefLabel": "National Science Foundation",
+      "title": "National Science Foundation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-science-foundation"
+    },
+    {
+      "id": "fed:req/national-science-foundation/al-47-075-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-science-foundation.al-47-075-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/national-science-foundation/al-47-075-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-science-foundation.al-47-075-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Specific Restrictions Determined at NOFO Level."
+    },
+    {
+      "id": "fed:law/42-usc-1862",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1862",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1862"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-583",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-583",
+      "title": "Truckee-Carson Basins Research and Data Collection",
+      "description": "To support research complementary to Reclamation program efforts for the implementation and administration of the Truckee River Operating Agreement (TROA) and the Newlands Project Operating Criteria and Procedures (OCAP).",
+      "assistanceListingNumber": "15.583",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-583-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-583-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0b62767f2399497b9053e58e0805a1e8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.583",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-583-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-583-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-583-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State and local agencies, public nonprofit institutions/organizations, other public institutions/organizations, Federally recognized Indian Tribal governments, private nonprofit institutions/organizations, other private institutions/organizations, and educational or scientific organizations may apply."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-583-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-583-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Awards under this program are intended to benefit those affected by the implementation and administration of TROA and OCAP."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-583-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-583-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7758823436.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

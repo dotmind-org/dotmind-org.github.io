@@ -1,0 +1,124 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-public-and-indian-housing/al-14-862",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-862",
+      "title": "Indian Community Development Block Grant Program",
+      "description": "The purpose of the Indian Community Development Block Grant (ICDBG) program is the development of viable American Indian and Alaska Native communities, including the creation of decent housing, suitable living environments, and economic opportunities primarily for persons with low- and moderate-incomes.",
+      "assistanceListingNumber": "14.862",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-862-applicant-eligibility",
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-862-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-5301-et-seq",
+        "fed:law/pl-117-103",
+        "fed:law/pl-117-328",
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/5718bf61773e4b9da3d1c4d4d9dc1914/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.862",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-862-website",
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-862-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-public-and-indian-housing",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-public-and-indian-housing",
+      "prefLabel": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "title": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-862-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-862-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are any Indian tribe, band, group, or nation, including Alaska Indians, Aleuts, and Eskimos, and any Alaska native village of the United States which is considered an eligible recipient under Title I of the Indian Self-Determination and Education Assistance Act (25 U.S.C. 450) or which had been an eligible recipient under the State and Local Fiscal Assistance Act of 1972 (31 U.S.C. 1221). Eligible recipients under the Indian Self-Determination and Education Assistance Act will be determined by the Bureau of Indian Affairs and eligible recipients under the State and Local Fiscal Assistance Act of 1972 are those that have been determined eligible by the Department of Treasury, Office of Revenue Sharing. Tribal organizations which are eligible under Title I of the Indian Self-Determination and Education Assistance Act may apply on behalf of any Indian tribe, band, group, nation, or Alaska native village eligible under that act for funds under this part when one or more of these entities have authorized the tribal organization to do so through concurring resolutions. Such resolutions must accompany the application for funding. Eligible tribal organizations under Title I of the Indian Self-Determination and Education Assistance Act will be determined by the Bureau of Indian Affairs or the Indian Health Service, as appropriate. An applicant must be eligible as an Indian tribe or as a tribal organization, as required by 24 CFR 1003.5, by the application deadline date of the NOFA."
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-862-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-862-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The primary beneficiaries are families that meet the criteria of NAHASDA and 24 CFR 1003.208."
+    },
+    {
+      "id": "fed:law/42-usc-5301-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 5301 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/5301"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-103",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-103",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/103"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-862-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-862-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hud.gov/program_offices/public_indian_housing/ih/grants/icdbg",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-862-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-862-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 402-5934.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    }
+  ]
+}

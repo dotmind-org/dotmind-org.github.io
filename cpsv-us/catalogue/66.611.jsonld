@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-611",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-611",
+      "title": "Environmental Policy and Innovation Grants",
+      "description": "The goals of this assistance program are to (1) support analyses, studies, evaluations, workshops, conferences, and demonstration projects that lead to reduced pollutants generated and conservation of natural resources; (2) improve economic information and analytic methods to support studies, surveys, analyses, evaluations, conferences, workshops, and demonstration projects on the benefits, costs, and impacts of environmental programs; (3) improve economic information and analytic methods to support studies, surveys, analyses, evaluations, conferences, workshops, and demonstration projects of incentive-based and voluntary environmental management strategies and mechanisms; (4) support research to explore and develop strategies and mechanisms for those in the economic, social, governmental, and environmental arenas to use in environmental management decisions.",
+      "assistanceListingNumber": "66.611",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-611-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c306dd2e1fac4bfebfbc9c7b5110138e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.611",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-611-website",
+        "fed:channel/environmental-protection-agency/al-66-611-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-611-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-611-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Assistance under this program is generally available to States and local governments, territories and possessions, foreign governments, international organizations, Indian Tribes, interstate organizations, intrastate organizations, and possessions of the U.S., including the District of Columbia, public and private universities and colleges, hospitals, laboratories, other public or private nonprofit institutions, and individuals. Nonprofit organizations described in Section 501(c)(4) of the Internal Revenue Code that engage in lobbying activities as defined in Section 3 of the Lobbying Disclosure Act of 1995 are not eligible to apply. For profit organizations are generally not eligible for funding. Some of EPA's statutes may limit assistance to specific types of interested applicants. See \"Authorization\" listed above. National laboratories funded by Federal Agencies (Federally-Funded Research and Development Centers, \"FFRDCs\") may not apply. FFRDC employees may cooperate or collaborate with eligible applicants within the limits imposed by applicable legislation and regulations. They may participate in planning, conducting, and analyzing the research directed by the applicant, but may not direct projects on behalf of the applicant organization. The institution, organization, or governance receiving the award may provide funds through its grant from the EPA to an FFRDC for research personnel, supplies, equipment, and other expenses directly related to the research. Federal Agencies may not apply. Federal employees are not eligible to serve in a principal leadership role on a grant, and may not receive salaries or augment their Agency's appropriations in other ways through grants made by this program. For certain competitive funding opportunities under this assistance listing, the Agency may limit eligibility to compete to a number or subset of eligible applicants consistent with the Agency's Policy for Competition of Assistance Agreements."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-611-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-611-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/aboutepa/about-office-policy-and-regulatory-management",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-611-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-611-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-566-2295.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

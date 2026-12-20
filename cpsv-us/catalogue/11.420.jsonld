@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-420",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-420",
+      "title": "Coastal Zone Management Estuarine Research Reserves",
+      "description": "To assist States in establishing and operating National Estuarine Research Reserves as natural field laboratories for monitoring, research, and public education on the natural and human processes occurring within coastal estuaries.",
+      "assistanceListingNumber": "11.420",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-420-applicant-eligibility",
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-420-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1451"
+      ],
+      "source": [
+        "https://sam.gov/fal/6624628d41a546aa802977494e0892c2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.420",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-420-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-420-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Land acquisition, development, operation, and facilities construction grants are available to any coastal State and, in some cases, public or private person, including those bordering the Great Lakes. For the purposes of the Coastal Zone Management Act, the coastal State also applies to Puerto Rico, the U.S. Virgin Islands, Guam, American Samoa, and the Commonwealth of the Northern Mariana Islands. The Governor shall designate the State agency or entity to be the applicant. Competitive research grants are available to any coastal State or qualified public or private person. Education grants are available to any coastal State entity."
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-420-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-420-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Any coastal State including those bordering the Great Lakes, as well as Puerto Rico, the U.S. Virgin Islands, Guam, American Samoa, and the Commonwealth of the Northern Mariana Islands are eligible for reserve operation, land acquisition, or construction awards where a reserve has been designated and for development awards for designating new reserves. Also qualified students are eligible to apply for research fellowship grants."
+    },
+    {
+      "id": "fed:law/16-usc-1451",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1451",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1451"
+      ]
+    }
+  ]
+}

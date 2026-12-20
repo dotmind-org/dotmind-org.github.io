@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-coast-guard/al-97-136",
+      "type": "PublicService",
+      "identifier": "us-coast-guard.al-97-136",
+      "title": "Boating Safety Data Collection and Analysis Grant Program",
+      "description": "The Boating Safety Data Collection and Analysis Grant is designed to collect data nationwide and produce a National Recreational Boating Safety Survey (NRBSS) and provide consultancy services to measure recreational boating activity utilizing the data collected from this effort.",
+      "assistanceListingNumber": "97.136",
+      "competentAuthority": [
+        "fed:org/us-coast-guard"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/us-coast-guard/al-97-136-applicant-eligibility",
+        "fed:req/us-coast-guard/al-97-136-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/46-usc-131"
+      ],
+      "source": [
+        "https://sam.gov/fal/857b406db09b4753b8c8b6dc4ec0e934/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.136",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-coast-guard/al-97-136-website",
+        "fed:channel/us-coast-guard/al-97-136-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-coast-guard",
+      "type": "PublicOrganisation",
+      "identifier": "us-coast-guard",
+      "prefLabel": "U.S. COAST GUARD",
+      "title": "U.S. COAST GUARD",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "coast-guard"
+    },
+    {
+      "id": "fed:req/us-coast-guard/al-97-136-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-coast-guard.al-97-136-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Nonprofit with 501C3 IRS Status (Other than Institution of Higher Education), Other (specify)."
+    },
+    {
+      "id": "fed:req/us-coast-guard/al-97-136-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-coast-guard.al-97-136-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Anyone/general public."
+    },
+    {
+      "id": "fed:law/46-usc-131",
+      "type": "LegalResource",
+      "uscCitation": "46 U.S.C. 131",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/46/131"
+      ]
+    },
+    {
+      "id": "fed:channel/us-coast-guard/al-97-136-website",
+      "type": "Channel",
+      "identifier": "us-coast-guard.al-97-136-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://uscgboating.org/statistics/national-recreational-boating-safety-survey.php",
+      "ownedBy": [
+        "fed:org/us-coast-guard"
+      ]
+    },
+    {
+      "id": "fed:channel/us-coast-guard/al-97-136-phone",
+      "type": "Channel",
+      "identifier": "us-coast-guard.al-97-136-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023721055.",
+      "ownedBy": [
+        "fed:org/us-coast-guard"
+      ]
+    }
+  ]
+}

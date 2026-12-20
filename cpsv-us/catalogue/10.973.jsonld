@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-973",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-973",
+      "title": "Emergency Grain Storage Facility Assistance Program",
+      "description": "The Emergency Grain Storage Facility Assistance Program (EGSFP) will provide assistance to producers affected by: tornadoes that passed through Kentucky in December 2021; derechos, floods, hurricanes, and winter storms that swept through Illinois, Iowa, Minnesota, Missouri, North Dakota, South Dakota, and Tennessee in 2022. EGSFP will help impacted producers who are currently struggling with a lack of available grain storage and resources needed to properly store their grain crop. Producers in eligible areas will receive direct payments to assist with marketing and storage disruptions. EGSFP will provide a cost-share payment to assist grain producers with building new or used on-farm grain storage capacity and purchase drying and handling equipment.",
+      "assistanceListingNumber": "10.973",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-973-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/8b2e3d7a731e4a5ba980f602b0d33a2a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.973",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-973-website",
+        "fed:channel/farm-service-agency/al-10-973-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-973-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-973-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be a citizen of the United States; resident alien; partnership of citizens of the United States; corporation, limited liability company, or other organizational structure organized under State law; Indian Tribe or Tribal organization. A producer must be in compliance with highly erodible land conservation and wetland conservation provisions, commonly referred to as the conservation compliance provisions."
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-973-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-973-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.farmers.gov/",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-973-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-973-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-690-2350.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

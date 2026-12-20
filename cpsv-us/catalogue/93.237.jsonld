@@ -1,0 +1,117 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-237",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-237",
+      "title": "Special Diabetes Program for Indians Diabetes Prevention and Treatment Projects",
+      "description": "To promote improved health care among American Indians/Alaska Natives through special diabetes prevention and treatment services with objectives and priorities determined at the local level. Since FY 2016, this program includes a new grant application process that directs Community-Directed Diabetes Programs to identify and implement at least one Indian Health Diabetes Best Practice with defined goals, objectives and key measures based on community assessment and results of diabetes care and outcomes audit. The funding mechanism is a competitive grant program.",
+      "assistanceListingNumber": "93.237",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/indian-health-service/al-93-237-applicant-eligibility",
+        "fed:req/indian-health-service/al-93-237-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-105-33",
+        "fed:law/pl-110-275",
+        "fed:law/pl-111-309"
+      ],
+      "source": [
+        "https://sam.gov/fal/d2a4d29e712b4f4c8984d642675be759/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.237",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/indian-health-service/al-93-237-website",
+        "fed:channel/indian-health-service/al-93-237-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-237-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-237-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Public Health Service Act, as amended, states that the following groups are eligible to apply for grants: Indian Health Service (IHS) entities: Indian tribes or tribal organizations who operate an Indian Health program. This includes program under a contract, grant, cooperative agreement or compact with the IHS under the Indian Self-Determination Act; and Urban Indian organizations that operate an urban Indian Health program. This includes programs under a grant or contract with the IHS under Title V of the Indian Health Care Improvement Act."
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-237-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-237-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "American Indians/Alaskan Natives will be the ultimate beneficiaries of the funded projects through either prevention or direct treatment services."
+    },
+    {
+      "id": "fed:law/pl-105-33",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 105-33",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/105/public/33"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-275",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-275",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/275"
+      ]
+    },
+    {
+      "id": "fed:law/pl-111-309",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-309",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/309"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-237-website",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-237-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The preferred method for receipt of applications is electronic submission through Grants.gov. However, should any technical problems arise regarding the submission, please contact Grants.gov Customer Support at 1-800-518-4726 or support@grants.gov. The Contact Center is open 24 hours a day, 7 days a week (except for Federal holidays). To submit an application electronically, please use the http://www.Grants.gov apply site. You may not e-mail an electronic copy of a grant application to us. This program is subject to the provisions of either 45 CFR 75. Grant applications will be reviewed under an Objective Review process. Applications will be ranked. Grants will be awarded based on the results of the Objective Review process.",
+      "endpointURL": "http://www.ihs.gov/DGM",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-237-phone",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-237-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-443-5204.",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/insular-affairs/al-15-875",
+      "type": "PublicService",
+      "identifier": "insular-affairs.al-15-875",
+      "title": "Economic, Social, and Political Development of the Territories",
+      "description": "The Office of Insular Affairs carries out the Secretary of the Interior's responsibilities for U.S.-affiliated insular areas. These include the territories of American Samoa, the Commonwealth of the Northern Mariana Islands (CNMI), Guam, and the U.S. Virgin Islands (USVI). Additionally, OIA administers and oversees Federal assistance to three freely associated states (FAS): the Federated States of Micronesia (FSM), the Republic of the Marshall Islands (RMI) and the Republic of Palau (Palau).",
+      "assistanceListingNumber": "15.875",
+      "competentAuthority": [
+        "fed:org/insular-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/insular-affairs/al-15-875-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0cfbcd61331b43849fecde90e6a457db/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.875",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/insular-affairs/al-15-875-website",
+        "fed:channel/insular-affairs/al-15-875-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/insular-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "insular-affairs",
+      "prefLabel": "INSULAR AFFAIRS",
+      "title": "INSULAR AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/insular-affairs/al-15-875-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "insular-affairs.al-15-875-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "U.S. Territories and possessions (includes institutions of higher education and hospitals) Eligible applicants are the U.S. territories of American Samoa, the Commonwealth of the Northern Mariana Islands, Guam, and the U.S. Virgin Islands; the state of Hawaii; the Freely Associated States of the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau; and any non-profit institutions/organizations whose missions directly benefit the seven insular areas."
+    },
+    {
+      "id": "fed:channel/insular-affairs/al-15-875-website",
+      "type": "Channel",
+      "identifier": "insular-affairs.al-15-875-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Application procedures vary. Please contact the Headquarters Office for specific information. The standard SF-424 forms are required for project grants with the exception of projects funded by the Compacts of Free Association. Please review Grants.gov and GrantSolutions.gov for more information.",
+      "endpointURL": "http://www.doi.gov/oia",
+      "ownedBy": [
+        "fed:org/insular-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/insular-affairs/al-15-875-phone",
+      "type": "Channel",
+      "identifier": "insular-affairs.al-15-875-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202)208-3913.",
+      "ownedBy": [
+        "fed:org/insular-affairs"
+      ]
+    }
+  ]
+}

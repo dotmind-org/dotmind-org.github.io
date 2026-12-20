@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-archives-and-records-administration/al-89-003",
+      "type": "PublicService",
+      "identifier": "national-archives-and-records-administration.al-89-003",
+      "title": "National Historical Publications and Records Grants",
+      "description": "To undertake a wide-range of activities related to the preservation, publication, and use of documentary sources relating to the history of the United States.",
+      "assistanceListingNumber": "89.003",
+      "competentAuthority": [
+        "fed:org/national-archives-and-records-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-archives-and-records-administration/al-89-003-applicant-eligibility",
+        "fed:req/national-archives-and-records-administration/al-89-003-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-108-383"
+      ],
+      "source": [
+        "https://sam.gov/fal/19a6f0e75d2d55671701b542a390be42/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=89.003",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-archives-and-records-administration/al-89-003-website",
+        "fed:channel/national-archives-and-records-administration/al-89-003-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-archives-and-records-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-archives-and-records-administration",
+      "prefLabel": "National Archives and Records Administration",
+      "title": "National Archives and Records Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-archives-and-records-administration"
+    },
+    {
+      "id": "fed:req/national-archives-and-records-administration/al-89-003-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-archives-and-records-administration.al-89-003-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State and local governments, U.S. territorial agencies, federally and State recognized Indian tribes (see 44 U.S.C. 2504), and educational and other nonprofit institutions (e.g., universities, colleges, libraries, historical societies, museums, university presses, archives, etc.)."
+    },
+    {
+      "id": "fed:req/national-archives-and-records-administration/al-89-003-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-archives-and-records-administration.al-89-003-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and local governments, U.S. territorial agencies, federally and State recognized Indian tribes, and educational and other nonprofit institutions."
+    },
+    {
+      "id": "fed:law/pl-108-383",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 108-383",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/108/public/383"
+      ]
+    },
+    {
+      "id": "fed:channel/national-archives-and-records-administration/al-89-003-website",
+      "type": "Channel",
+      "identifier": "national-archives-and-records-administration.al-89-003-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applications to the NHPRC must be submitted via www.grants.gov. Guidelines and application instructions are available online at www.archives.gov/nhprc.",
+      "endpointURL": "http://www.archives.gov/nhprc",
+      "ownedBy": [
+        "fed:org/national-archives-and-records-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-archives-and-records-administration/al-89-003-phone",
+      "type": "Channel",
+      "identifier": "national-archives-and-records-administration.al-89-003-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3018371910.",
+      "ownedBy": [
+        "fed:org/national-archives-and-records-administration"
+      ]
+    }
+  ]
+}

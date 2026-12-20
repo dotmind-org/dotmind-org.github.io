@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-037",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-037",
+      "title": "Water Resources on Indian Lands",
+      "description": "To support Indian tribes in the effective and efficient management, planning, and use of their water resources.",
+      "assistanceListingNumber": "15.037",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-037-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-037-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/8c626fce4e33463999179f2078caacb7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.037",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-037-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-037-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-037-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-037-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and Native American Organizations authorized by Indian tribal governments."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-037-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-037-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and their members and Native American Organizations."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-037-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-037-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The Bureau's application and prioritization procedure for water programs funding has been published as a Notice in the Federal Register, Vol. 70, No. 201, Wednesday, October 19, 2005 (\"Notice of Revised Instructions for Preparing and Prioritizing Water Program Funding Requests\"). Completed applications should be submitted by the established deadline to the local BIA agency office listed in Appendix IV of the Catalog.",
+      "endpointURL": "https://www.bia.gov/bia/ots/dwp/wr",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-037-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-037-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 720 310 1282.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

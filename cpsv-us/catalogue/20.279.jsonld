@@ -1,0 +1,76 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-highway-administration/al-20-279",
+      "type": "PublicService",
+      "identifier": "federal-highway-administration.al-20-279",
+      "title": "National Highway Performance Program (NHPP)",
+      "description": "The purposes of this program are: to provide support for the condition and performance of the National Highway System (NHS); to provide support for the construction of new facilities on the NHS; and to ensure that investments of Federal-aid funds in highway construction are directed to support progress toward the achievement of performance targets established in a State's asset management plan for the NHS;",
+      "assistanceListingNumber": "20.279",
+      "competentAuthority": [
+        "fed:org/federal-highway-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-highway-administration/al-20-279-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/23-usc-119"
+      ],
+      "source": [
+        "https://sam.gov/fal/590e3a88294e496ab2df5f15f94378fc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.279",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-highway-administration/al-20-279-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-highway-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-highway-administration",
+      "prefLabel": "FEDERAL HIGHWAY ADMINISTRATION",
+      "title": "FEDERAL HIGHWAY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-highway-administration"
+    },
+    {
+      "id": "fed:req/federal-highway-administration/al-20-279-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-highway-administration.al-20-279-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: State."
+    },
+    {
+      "id": "fed:law/23-usc-119",
+      "type": "LegalResource",
+      "uscCitation": "23 U.S.C. 119",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/23/119"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-highway-administration/al-20-279-phone",
+      "type": "Channel",
+      "identifier": "federal-highway-administration.al-20-279-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023665880.",
+      "ownedBy": [
+        "fed:org/federal-highway-administration"
+      ]
+    }
+  ]
+}

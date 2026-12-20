@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-population-refugees-and-migration/al-19-518",
+      "type": "PublicService",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-518",
+      "title": "Overseas Refugee Assistance Programs for Western Hemisphere",
+      "description": "Provide life-saving assistance to refugees, forcibly displaced persons, stateless persons, and vulnerable migrants in countries throughout Latin America and the Caribbean.",
+      "assistanceListingNumber": "19.518",
+      "competentAuthority": [
+        "fed:org/bureau-of-population-refugees-and-migration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-518-applicant-eligibility",
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-518-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-2601-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/cf702ee0ff544100bcf3c55176fee4e6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.518",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-population-refugees-and-migration/al-19-518-website",
+        "fed:channel/bureau-of-population-refugees-and-migration/al-19-518-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-population-refugees-and-migration",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-population-refugees-and-migration",
+      "prefLabel": "Bureau of Population, Refugees, and Migration",
+      "title": "Bureau of Population, Refugees, and Migration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-518-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-518-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: International Organization, Nonprofit Organization."
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-518-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-518-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: International Organization, Nonprofit Organization, Refugee."
+    },
+    {
+      "id": "fed:law/22-usc-2601-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 2601 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/2601"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-population-refugees-and-migration/al-19-518-website",
+      "type": "Channel",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-518-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.state.gov/bureaus-offices/under-secretary-for-civilian-security-democracy-and-human-rights/bureau-of-population-refugees-and-migration/",
+      "ownedBy": [
+        "fed:org/bureau-of-population-refugees-and-migration"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-population-refugees-and-migration/al-19-518-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-518-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-453-9279.",
+      "ownedBy": [
+        "fed:org/bureau-of-population-refugees-and-migration"
+      ]
+    }
+  ]
+}

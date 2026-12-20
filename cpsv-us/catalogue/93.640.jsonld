@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-medicare-and-medicaid-services/al-93-640",
+      "type": "PublicService",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-640",
+      "title": "Basic Health Program (Affordable Care Act)",
+      "description": "Section 1331 of the Affordable Care Act gives states the option of creating a Basic Health Program (BHP), a health benefits coverage program for low-income residents who would otherwise be eligible to purchase coverage through the Health Insurance Marketplace. The program is for specified individuals who do not qualify for Medicaid but whose income does not exceed 200 percent of the federal poverty level (FPL).",
+      "assistanceListingNumber": "93.640",
+      "competentAuthority": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-medicare-and-medicaid-services/al-93-640-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3aff7f1f627940f6b50c710f11c2c775/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.640",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-640-website",
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-640-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-medicare-and-medicaid-services",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-medicare-and-medicaid-services",
+      "prefLabel": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "title": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-medicare-medicaid-services"
+    },
+    {
+      "id": "fed:req/centers-for-medicare-and-medicaid-services/al-93-640-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-640-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any State that submits a BHP Blueprint may be considered for certification by the Secretary of HHS."
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-640-website",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-640-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.medicaid.gov/basic-health-program/basic-health-program.html",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-640-phone",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-640-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 410-786-2237.",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    }
+  ]
+}

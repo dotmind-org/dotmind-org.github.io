@@ -1,0 +1,82 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-standards-and-technology/al-11-059",
+      "type": "PublicService",
+      "identifier": "national-institute-of-standards-and-technology.al-11-059",
+      "title": "Information Technology Laboratory Grant Program",
+      "description": "The ITL Grant Program provides financial assistance to support the conduct of research or a recipient’s portion of collaborative research consistent with the ITL’s missions to support research in the following fields: applied and computational mathematics; artificial intelligence; biometrics; cloud computing; cyber-physical systems; cybersecurity; forensic science, high-performance computing; human centered computing; information access; information processing and understanding; Internet of Things (IoT), metrology infrastructure for modeling and simulation; multimodal data and testing; privacy engineering; and statistical design, analysis, and interpretation.",
+      "assistanceListingNumber": "11.059",
+      "competentAuthority": [
+        "fed:org/national-institute-of-standards-and-technology"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business",
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-standards-and-technology/al-11-059-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e2c56a58e6ce4216a202dc151273a62b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.059",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-standards-and-technology/al-11-059-website",
+        "fed:channel/national-institute-of-standards-and-technology/al-11-059-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-standards-and-technology",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-standards-and-technology",
+      "prefLabel": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY",
+      "title": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-standards-and-technology"
+    },
+    {
+      "id": "fed:req/national-institute-of-standards-and-technology/al-11-059-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-standards-and-technology.al-11-059-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include institutions of higher education, non-profit organizations, for-profit organizations, state and local governments, Indian tribes, hospitals, foreign public entities, and foreign governments. ITL seeks to collaborate with a wide range of organizations and encourages minority-serving institutions of higher education and community colleges to apply. Please note that individuals and unincorporated sole proprietors are not considered “non-Federal entities” and are not eligible to apply under this NOFO."
+    },
+    {
+      "id": "fed:channel/national-institute-of-standards-and-technology/al-11-059-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-standards-and-technology.al-11-059-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nist.gov/itl/how-work-us/itl-grants-program",
+      "ownedBy": [
+        "fed:org/national-institute-of-standards-and-technology"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-standards-and-technology/al-11-059-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-standards-and-technology.al-11-059-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-975-6994.",
+      "ownedBy": [
+        "fed:org/national-institute-of-standards-and-technology"
+      ]
+    }
+  ]
+}

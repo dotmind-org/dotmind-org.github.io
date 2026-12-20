@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-200",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-200",
+      "title": "Grants for Agricultural Research, Special Research Grants",
+      "description": "To carry out research, to facilitate or expand promising breakthroughs in areas of the food and agricultural sciences of importance to the nation and to facilitate or expand on-going State-Federal food and agricultural research programs. Programs Listed under 10.200 are: 1. Global Change Ultraviolet Radiation Monitoring and Research Program (GC/UV-B) 2. Special Research Grants Program Potato Breeding Research",
+      "assistanceListingNumber": "10.200",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-200-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e5f9a3a4684441ffa4e48f6dcae94fad/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.200",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-200-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-200-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-200-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-200-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Special Research Grants: State agricultural experiment stations, all colleges and universities, other research institutions and organizations, Federal agencies, private organizations or corporations and individuals having a demonstrable capacity to conduct research activities to facilitate or expand promising breakthroughs in areas of the food and agricultural sciences of importance to the United States."
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-200-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-200-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://nifa.usda.gov/grants",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-200-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-200-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027200740.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

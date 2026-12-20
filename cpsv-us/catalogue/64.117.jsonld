@@ -1,0 +1,45 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-benefits-administration/al-64-117",
+      "type": "PublicService",
+      "identifier": "veterans-benefits-administration.al-64-117",
+      "title": "Survivors and Dependents Educational Assistance",
+      "description": "To provide educational opportunities to the dependents of certain disabled and deceased Veterans.",
+      "assistanceListingNumber": "64.117",
+      "competentAuthority": [
+        "fed:org/veterans-benefits-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/veterans-benefits-administration/al-64-117-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/156f4c37813d4b738e163b290b012fe2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.117",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/veterans-benefits-administration",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-benefits-administration",
+      "prefLabel": "Veterans Benefits Administration",
+      "title": "Veterans Benefits Administration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/veterans-benefits-administration/al-64-117-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-benefits-administration.al-64-117-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Spouses, surviving spouses, and children (including stepchild or adopted child) between age 18 and 26 of veterans who died from service-connected disabilities, of living veterans whose service-connected disabilities are considered permanently and totally disabling, of those who died from any cause while such service-connected disabilities were in existence, of servicepersons who have been listed for a total of more than 90 days as currently missing in action, or as currently prisoners of war, a service member who VA determines has a service connected permanent and total disability and at the time of VA's determination is a member of the Armed Forces who is hospitalized or receiving outpatient medical care, services, or treatment; and is likely to be discharged or released from service for this service-connected disability. Children under the age of 18 may be eligible under special circumstances."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-on-violence-against-women/al-16-736",
+      "type": "PublicService",
+      "identifier": "office-on-violence-against-women.al-16-736",
+      "title": "Transitional Housing Assistance for Victims of Domestic Violence, Dating Violence, Stalking, or Sexual Assault",
+      "description": "To provide transitional housing assistance and related support services to minors, adults, and their dependents who are homeless, or in need of transitional housing or other housing assistance, as a result of a situation of domestic violence, dating violence, sexual assault, or stalking; and for whom emergency shelter services or other crisis intervention services are unavailable or insufficient.",
+      "assistanceListingNumber": "16.736",
+      "competentAuthority": [
+        "fed:org/office-on-violence-against-women"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-on-violence-against-women/al-16-736-applicant-eligibility",
+        "fed:req/office-on-violence-against-women/al-16-736-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/34-usc-12351"
+      ],
+      "source": [
+        "https://sam.gov/fal/393fd8563df045d5b220d739fb0dbc23/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.736",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-on-violence-against-women/al-16-736-website",
+        "fed:channel/office-on-violence-against-women/al-16-736-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-on-violence-against-women",
+      "type": "PublicOrganisation",
+      "identifier": "office-on-violence-against-women",
+      "prefLabel": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "title": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-736-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-736-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are States, Indian tribal governments, units of local government, and other organizations, including domestic violence and sexual assault victim service providers, domestic violence and sexual assault coalitions, other nonprofit, nongovernmental organizations, population-specific organizations, or community-based and culturally specific organizations, that have a documented history of effective work concerning domestic violence, dating violence, sexual assault, or stalking."
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-736-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-736-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries include minors, adults, and their dependants who are homeless or in need of transitional housing or other housing assistance, as a result of a situation of domestic violence; and for whom emergency shelter services or other crisis intervention services are unavailable or insufficient."
+    },
+    {
+      "id": "fed:law/34-usc-12351",
+      "type": "LegalResource",
+      "uscCitation": "34 U.S.C. 12351",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/34/12351"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-736-website",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-736-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicants must apply through the on-line Grants.gov portal and the Department of Justice's JustGrants System.",
+      "endpointURL": "https://www.justice.gov/ovw",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-736-phone",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-736-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023076026.",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    }
+  ]
+}

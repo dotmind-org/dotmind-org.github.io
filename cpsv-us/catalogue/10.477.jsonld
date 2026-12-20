@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-safety-and-inspection-service/al-10-477",
+      "type": "PublicService",
+      "identifier": "food-safety-and-inspection-service.al-10-477",
+      "title": "Meat, Poultry, and Egg Products Inspection",
+      "description": "To ensure that all meat, poultry, and egg products produced in plants and shipped in commerce are safe, wholesome, and accurately labeled. Its purpose is to protect public health by enforcing strict standards for food safety, proper labeling, and humane handling during slaughter and processing.",
+      "assistanceListingNumber": "10.477",
+      "competentAuthority": [
+        "fed:org/food-safety-and-inspection-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/food-safety-and-inspection-service/al-10-477-applicant-eligibility",
+        "fed:req/food-safety-and-inspection-service/al-10-477-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-450"
+      ],
+      "source": [
+        "https://sam.gov/fal/ad6798c2f6764a1ba333aa47919c3d19/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.477",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-safety-and-inspection-service/al-10-477-website",
+        "fed:channel/food-safety-and-inspection-service/al-10-477-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-safety-and-inspection-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-safety-and-inspection-service",
+      "prefLabel": "Food Safety and Inspection Service",
+      "title": "Food Safety and Inspection Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-safety-and-inspection-service"
+    },
+    {
+      "id": "fed:req/food-safety-and-inspection-service/al-10-477-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-safety-and-inspection-service.al-10-477-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility is limited to State agencies who have \"At Least Equal to\" programs under Assistance Listing 10.475"
+    },
+    {
+      "id": "fed:req/food-safety-and-inspection-service/al-10-477-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-safety-and-inspection-service.al-10-477-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public (meat, poultry, and egg products.)"
+    },
+    {
+      "id": "fed:law/7-usc-450",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 450",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/450"
+      ]
+    },
+    {
+      "id": "fed:channel/food-safety-and-inspection-service/al-10-477-website",
+      "type": "Channel",
+      "identifier": "food-safety-and-inspection-service.al-10-477-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fsis.usda.gov",
+      "ownedBy": [
+        "fed:org/food-safety-and-inspection-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-safety-and-inspection-service/al-10-477-phone",
+      "type": "Channel",
+      "identifier": "food-safety-and-inspection-service.al-10-477-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (970) 492-7184.",
+      "ownedBy": [
+        "fed:org/food-safety-and-inspection-service"
+      ]
+    }
+  ]
+}

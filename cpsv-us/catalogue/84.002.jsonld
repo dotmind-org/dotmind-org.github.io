@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-career-technical-and-adult-education/al-84-002",
+      "type": "PublicService",
+      "identifier": "office-of-career-technical-and-adult-education.al-84-002",
+      "title": "Adult Education - Basic Grants to States",
+      "description": "To fund local programs of adult education and literacy services, including workplace literacy services, family literacy services, and English literacy and integrated English literacy-civics education programs. Participation in these programs is limited to adults and out-of-school youths aged 16 and older who do not have a high school diploma or equivalent and who are not enrolled or required to be enrolled in a secondary school under State law. See 29 U.S.C. 3271.",
+      "assistanceListingNumber": "84.002",
+      "competentAuthority": [
+        "fed:org/office-of-career-technical-and-adult-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-career-technical-and-adult-education/al-84-002-applicant-eligibility",
+        "fed:req/office-of-career-technical-and-adult-education/al-84-002-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/74d4b358e61f42c588f9c522649c8ef4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.002",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-career-technical-and-adult-education/al-84-002-website",
+        "fed:channel/office-of-career-technical-and-adult-education/al-84-002-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-career-technical-and-adult-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-career-technical-and-adult-education",
+      "prefLabel": "Office of Career, Technical, and Adult Education",
+      "title": "Office of Career, Technical, and Adult Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-career-technical-and-adult-education/al-84-002-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-career-technical-and-adult-education.al-84-002-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Formula grants are made to designated eligible State agencies that under State law are responsible for administering or supervising statewide policy for adult education and literacy, including such entities as State educational agencies (SEAs), postsecondary agencies, or workforce agencies. State agencies must provide direct and equitable access to: local educational agencies; public or private nonprofit agencies; community-based organizations of demonstrated effectiveness; institutions of higher education; volunteer literacy organizations of demonstrated effectiveness; libraries; public housing authorities; nonprofit institutions not described above that have the ability to provide literacy services to adults and families; and consortia of the entities described above."
+    },
+    {
+      "id": "fed:req/office-of-career-technical-and-adult-education/al-84-002-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-career-technical-and-adult-education.al-84-002-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Adults and out-of-school youths who are 16 years of age and older, who are not enrolled or required to be enrolled in secondary school under State law, and who lack sufficient mastery of basic educational skills to enable them to function effectively in society or do not have a secondary school diploma or its recognized equivalent, and have not achieved an equivalent level of education, or are unable to speak, read, or write the English language."
+    },
+    {
+      "id": "fed:channel/office-of-career-technical-and-adult-education/al-84-002-website",
+      "type": "Channel",
+      "identifier": "office-of-career-technical-and-adult-education.al-84-002-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Application: Yes OMB Circular No. A-102 applies to this program: Yes Program is covered under OMB Circular No. A-110: No Each State desiring to receive funds under this program shall submit and have approved a WIOA unified State plan or a WIOA combined State plan.",
+      "endpointURL": "http://www2.ed.gov/about/offices/list/ovae/pi/AdultEd/index.html",
+      "ownedBy": [
+        "fed:org/office-of-career-technical-and-adult-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-career-technical-and-adult-education/al-84-002-phone",
+      "type": "Channel",
+      "identifier": "office-of-career-technical-and-adult-education.al-84-002-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 987-1330.",
+      "ownedBy": [
+        "fed:org/office-of-career-technical-and-adult-education"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-housing-service/al-10-495",
+      "type": "PublicService",
+      "identifier": "rural-housing-service.al-10-495",
+      "title": "Farm Labor Housing Technical Assistance Grants",
+      "description": "Provide grant funds to qualified private and public nonprofit (NP) agencies to provide technical assistance to other qualified organizations to obtain loans and grants for the construction of domestic and migrant farm labor housing projects.",
+      "assistanceListingNumber": "10.495",
+      "competentAuthority": [
+        "fed:org/rural-housing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/rural-housing-service/al-10-495-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f8c5e4a91a2a4c5a88d47ed0df1bc892/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.495",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-housing-service/al-10-495-website",
+        "fed:channel/rural-housing-service/al-10-495-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-housing-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-housing-service",
+      "prefLabel": "RURAL HOUSING SERVICE",
+      "title": "RURAL HOUSING SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-housing-service"
+    },
+    {
+      "id": "fed:req/rural-housing-service/al-10-495-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-housing-service.al-10-495-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Qualified private and public nonprofit (NP) agencies."
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-495-website",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-495-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rd.usda.gov",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-495-phone",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-495-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-400-1027.",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    }
+  ]
+}

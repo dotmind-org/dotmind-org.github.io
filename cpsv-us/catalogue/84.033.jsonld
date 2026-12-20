@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-federal-student-aid/al-84-033",
+      "type": "PublicService",
+      "identifier": "office-of-federal-student-aid.al-84-033",
+      "title": "Federal Work-Study Program",
+      "description": "To provide part-time employment to eligible postsecondary students to help meet educational expenses and encourage students receiving program assistance to participate in community service activities.",
+      "assistanceListingNumber": "84.033",
+      "competentAuthority": [
+        "fed:org/office-of-federal-student-aid"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-federal-student-aid/al-84-033-applicant-eligibility",
+        "fed:req/office-of-federal-student-aid/al-84-033-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3825408a119044828f23b308dbffa06c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.033",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-federal-student-aid/al-84-033-website",
+        "fed:channel/office-of-federal-student-aid/al-84-033-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-federal-student-aid",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-federal-student-aid",
+      "prefLabel": "Office of Federal Student Aid",
+      "title": "Office of Federal Student Aid",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-federal-student-aid/al-84-033-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-federal-student-aid.al-84-033-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Higher education institutions (public, private nonprofit, postsecondary vocational, and proprietary) meeting eligibility requirements may apply."
+    },
+    {
+      "id": "fed:req/office-of-federal-student-aid/al-84-033-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-federal-student-aid.al-84-033-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Undergraduate, graduate, or professional students enrolled or accepted for enrollment as regular students; are maintaining satisfactory academic progress in accordance with the standards and practices of the institution; have financial need; do not owe a refund on a Title IV grant; are not in default on a Title IV loan; file a statement of educational purpose; file a statement of registration compliance (Selective Service); and meet citizen/resident requirements may benefit."
+    },
+    {
+      "id": "fed:channel/office-of-federal-student-aid/al-84-033-website",
+      "type": "Channel",
+      "identifier": "office-of-federal-student-aid.al-84-033-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Participating institutions submit a Fiscal Operations Report/Application to Participate in Federal Student Financial Aid programs (ED Form 646-1) which is mailed to institutions of postsecondary education each summer by the Office of Federal Student Aid. New institutions submit only the application form.",
+      "endpointURL": "https://studentaid.ed.gov/sa/",
+      "ownedBy": [
+        "fed:org/office-of-federal-student-aid"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-federal-student-aid/al-84-033-phone",
+      "type": "Channel",
+      "identifier": "office-of-federal-student-aid.al-84-033-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (800) 433-3243..",
+      "ownedBy": [
+        "fed:org/office-of-federal-student-aid"
+      ]
+    }
+  ]
+}

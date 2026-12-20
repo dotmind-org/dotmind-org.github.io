@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-drug-administration/al-93-486",
+      "type": "PublicService",
+      "identifier": "food-and-drug-administration.al-93-486",
+      "title": "Food Safety and Nutrition",
+      "description": "Food Safety and Nutrition initiatives support innovative approaches to ensuring food is a source of wellness.",
+      "assistanceListingNumber": "93.486",
+      "competentAuthority": [
+        "fed:org/food-and-drug-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/food-and-drug-administration/al-93-486-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2fb3078df3054c1bb8581dfcb2113b7e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.486",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/food-and-drug-administration",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-drug-administration",
+      "prefLabel": "Food and Drug Administration",
+      "title": "Food and Drug Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-drug-administration"
+    },
+    {
+      "id": "fed:req/food-and-drug-administration/al-93-486-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-drug-administration.al-93-486-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    }
+  ]
+}

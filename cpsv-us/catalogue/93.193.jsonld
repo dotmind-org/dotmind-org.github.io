@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-193",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-193",
+      "title": "Urban Indian Health Services",
+      "description": "Grants provide health-related services to Urban Indians including: (1) Alcohol and substance abuse prevention, treatment, rehabilitation, and education; (2) Mental health needs assessment and services; (3) Health promotion and disease prevention services; (4) Immunization services; and (5) HIV/AIDS prevention and care. Cooperative Agreement provides services and advocacy for Urban Indian Organizations including: (1) Public policy; (2) Research and data; (3) training and technical assistance; (4) Education, public relations and marketing.",
+      "assistanceListingNumber": "93.193",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/indian-health-service/al-93-193-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4e41feb3f45b44e7a13359ce4e3e235d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.193",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/indian-health-service/al-93-193-website",
+        "fed:channel/indian-health-service/al-93-193-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-193-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-193-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Urban Indian organizations, as defined by 25 U.S.C. 1603(29), operating a Title V Urban Indian Health Program that currently has a grant or contract with the IHS under Title V of the Indian Health Care Improvement Act, (Pub. L. 93-437)."
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-193-website",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-193-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ihs.gov/DGM",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-193-phone",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-193-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 443-5204.",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    }
+  ]
+}

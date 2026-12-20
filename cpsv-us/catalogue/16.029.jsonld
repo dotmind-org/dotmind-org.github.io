@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-on-violence-against-women/al-16-029",
+      "type": "PublicService",
+      "identifier": "office-on-violence-against-women.al-16-029",
+      "title": "Office on Violence Against Women Special Projects",
+      "description": "To promote promising or innovative practices to respond to violence against women, including domestic violence, dating violence, sexual assault, and stalking.",
+      "assistanceListingNumber": "16.029",
+      "competentAuthority": [
+        "fed:org/office-on-violence-against-women"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-on-violence-against-women/al-16-029-applicant-eligibility",
+        "fed:req/office-on-violence-against-women/al-16-029-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1b552838503140a88b423ccd660bdd64/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.029",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-on-violence-against-women/al-16-029-website",
+        "fed:channel/office-on-violence-against-women/al-16-029-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-on-violence-against-women",
+      "type": "PublicOrganisation",
+      "identifier": "office-on-violence-against-women",
+      "prefLabel": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "title": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-029-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-029-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Further information will be available in occasional notices of funding opportunity (NOFO) under the program."
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-029-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-029-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries will be specified in any notices of funding opportunity (NOFO) issued under this program."
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-029-website",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-029-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicants must apply through the on-line Grants.gov portal and the Department of Justice's JustGrants System.",
+      "endpointURL": "https://www.justice.gov/ovw",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-029-phone",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-029-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023076026.",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    }
+  ]
+}

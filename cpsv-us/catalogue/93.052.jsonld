@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-052",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-052",
+      "title": "National Family Caregiver Support, Title III, Part E",
+      "description": "To assist States, Territories in providing multifaceted systems of support services for: (1) Family caregivers; and (2) older relative caregivers. Services to be provided include: information to caregivers about available services; assistance to caregivers in gaining access to the services; individual counseling, and caregiver training to caregivers to assist the caregivers in making decisions and solving problems relating to their caregiving roles; respite care to enable caregivers to be temporarily relieved from their caregiving responsibilities; and supplemental services, on a limited basis, to complement the care provided by caregivers.",
+      "assistanceListingNumber": "93.052",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-052-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0ad913bb4a614f90ab0f25b3a63d56cc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.052",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-052-website",
+        "fed:channel/administration-for-community-living-acl/al-93-052-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-052-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-052-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Formula grants: State governments and U.S. Territories, with distribution to designated area agencies on aging through an approved State plan and intrastate funding formula."
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-052-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-052-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acl.gov",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-052-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-052-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-795-7342.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

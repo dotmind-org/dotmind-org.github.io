@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-605",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-605",
+      "title": "Quality Samples Program",
+      "description": "The Quality Samples Program is designed to encourage the development and expansion of export markets for U.S. agricultural commodities by assisting U.S. entities in providing commodity samples to potential foreign importers to promote a better understanding and appreciation for the high quality of U.S. agricultural commodities.",
+      "assistanceListingNumber": "10.605",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-605-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e7ef36cb4b4b4e509722aca683329e34/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.605",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-605-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-605-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be approved, an applicant must be a U.S. private or government entity."
+    }
+  ]
+}

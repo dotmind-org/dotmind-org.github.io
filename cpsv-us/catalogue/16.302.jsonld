@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-bureau-of-investigation/al-16-302",
+      "type": "PublicService",
+      "identifier": "federal-bureau-of-investigation.al-16-302",
+      "title": "Law Enforcement Assistance FBI Field Police Training",
+      "description": "To develop the professional skills of criminal justice personnel.",
+      "assistanceListingNumber": "16.302",
+      "competentAuthority": [
+        "fed:org/federal-bureau-of-investigation"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-bureau-of-investigation/al-16-302-applicant-eligibility",
+        "fed:req/federal-bureau-of-investigation/al-16-302-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/50d172699b9103b54ed7c979488e11f2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.302",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/federal-bureau-of-investigation",
+      "type": "PublicOrganisation",
+      "identifier": "federal-bureau-of-investigation",
+      "prefLabel": "Federal Bureau of Investigation",
+      "title": "Federal Bureau of Investigation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-bureau-of-investigation"
+    },
+    {
+      "id": "fed:req/federal-bureau-of-investigation/al-16-302-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-bureau-of-investigation.al-16-302-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All authorized municipal, county, local, and State criminal justice personnel."
+    },
+    {
+      "id": "fed:req/federal-bureau-of-investigation/al-16-302-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-bureau-of-investigation.al-16-302-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All authorized municipal, county, local, and State criminal justice personnel."
+    }
+  ]
+}

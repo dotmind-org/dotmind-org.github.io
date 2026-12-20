@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-754",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-754",
+      "title": "Higher Blends Infrastructure Incentive Program",
+      "description": "The Higher Blends Infrastructure Incentive Program (HBIIP) is a new program that will expand the availability of domestic ethanol and biodiesel by incentivizing the expansion of sales of renewable fuels. To accompany the program, a new online grant application system has been developed to be used in applying for participation in the HBIIP grant program. The HBIIP grant program includes infrastructure projects for fueling station companies and fuel distribution facility companies.",
+      "assistanceListingNumber": "10.754",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-754-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2fe0eb2544a6441eb82be6df2afe86cc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.754",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-754-website",
+        "fed:channel/rural-business-cooperative-service/al-10-754-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-754-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-754-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Owners of transportation fueling and fuel distribution facilities located in the United States and its territories may apply for this program. Eligible entities would include—fueling stations, convenience stores, hypermarket retailer fueling stations, fleet facilities, and similar entities with equivalent capital investments, as well as fuel/biodiesel terminal operations, midstream partners, and heating oil distribution facilities or equivalent entities. Applicants must include all proposed activity under a single application."
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-754-website",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-754-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rd.usda.gov/hbiip",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-754-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-754-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 402-318-8195.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

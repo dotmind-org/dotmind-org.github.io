@@ -1,0 +1,103 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-475",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-475",
+      "title": "Geographic Programs - Gulf of America Program",
+      "description": "The objectives of the Gulf of America Program, housed within the Gulf of America Division (GAD), are (1) To assist States, Indian Tribes, interstate agencies, and other public or nonprofit organizations in developing and demonstrating innovative approaches relating to the causes, effects, extent, prevention, reduction, and elimination of water pollution; and (2) To expand and strengthen cooperative efforts to restore and protect the health and productivity of the Gulf of America through research, studies, experiments, and training, in ways consistent with the economic well-being of the region. In Fiscal Year 2026 priorities include projects that will: 1) deliver significant results to achieve the environmental outcomes of improved health of the Gulf of America by restoring, protecting and enhancing habitat, improving water quality, improving the region’s ability to withstand storm events, and furthering environmental awareness; and 2) assisting communities adversely affected by environmental and human health harms or risks. Through the Infrastructure Investment and Jobs Act (IIJA) funding, the GAD will also prioritize projects focused on water quality, ecosystem and wetland restoration, stormwater treatment and control, nature-based infrastructure, restoration due to storm events, resilient shorelines, and environmental awareness.",
+      "assistanceListingNumber": "66.475",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-475-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-118-42",
+        "fed:law/pl-119-4"
+      ],
+      "source": [
+        "https://sam.gov/fal/186c400ab7d943ce91dca687d47b42c3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.475",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-475-website",
+        "fed:channel/environmental-protection-agency/al-66-475-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-475-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-475-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. State Government (including the District of Columbia), Interstate Organization, Local, Nonprofit Organization, Federally Recognized Indian/Native American/Alaska Native Tribal Government, Other."
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ],
+      "description": "2024 Appropriations Act"
+    },
+    {
+      "id": "fed:law/pl-119-4",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 119-4",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/119/public/4"
+      ],
+      "description": "2025 Appropriations Act"
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-475-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-475-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/gulfofamerica",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-475-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-475-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 228-679-5879.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

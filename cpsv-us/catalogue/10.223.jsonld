@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-223",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-223",
+      "title": "Hispanic Serving Institutions Education Grants",
+      "description": "The objective of this program is to promote and strengthen the ability of Hispanic-Serving Institutions to carry out higher education programs in the food and agricultural sciences. These programs aim to attract outstanding students and produce graduates capable of enhancing the Nation's food and agricultural scientific and professional work force. Grants under this program will be awarded to: (1) support the activities of consortia of Hispanic-Serving Institutions to enhance educational equity for underrepresented students; (2) strengthen institutional educational capacities including libraries, curriculum, faculty, scientific instrumentation, instruction delivery systems, and student recruitment and retention, in order to respond to identified State, regional, national, or international educational needs in the food and agricultural sciences; (3) attract and support undergraduate and graduate students from underrepresented groups in order to prepare them for careers related to the food, agricultural, and natural resource systems of the United States, beginning with the mentoring of students at the high school level and continuing with the provision of financial support for students through their attainment of a doctoral degree; and (4) facilitate cooperative initiatives between two or more Hispanic-Serving Institutions, or between Hispanic-Serving Institutions and units of State government or the private sector, to maximize the development and use of resources, such as faculty, facilities, and equipment, to improve food and agricultural sciences teaching programs.",
+      "assistanceListingNumber": "10.223",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-223-applicant-eligibility",
+        "fed:req/national-institute-of-food-and-agriculture/al-10-223-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-3241"
+      ],
+      "source": [
+        "https://sam.gov/fal/496c8022ef3840c6b10249a9d6624ed7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.223",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-223-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-223-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-223-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-223-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Hispanic serving institutions are eligible to receive funds under this program. \"Hispanic serving institutions\" means an institution of higher education which, at the time of application, has an enrollment of undergraduate full-time equivalent students that is at least 25 percent Hispanic students, and which (1) admits as regular students only persons having a certificate of graduation from a school providing secondary education, or the recognized equivalent of such certificate; (2) is a public or other nonprofit institutions accredited by a nationally recognized accrediting body; and (3) is legally authorized to provide a program of education beyond the secondary level for which a 2-year associate, baccalaureate, or higher degree is awarded. Applications may be submitted by, and awards may only be made to, public or other non-profit Hispanic-Serving Institutions as defined in the definitions section of this solicitation."
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-223-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-223-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Minority group Graduate Student Spanish Origin State Public nonprofit institution/organization Other public institution/organization Applications may only be submitted by Hispanic-Serving Institutions. To be considered an HSI, institutions must have a minimum of 25 percent undergraduate full-time Hispanic enrollment. Failure to meet an eligibility criterion by the application deadline may result in the application being excluded from consideration and, even though an application may be reviewed, will preclude NIFA from making an award."
+    },
+    {
+      "id": "fed:law/7-usc-3241",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3241",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3241"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-223-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-223-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://nifa.usda.gov/program/hispanic-serving-institutions-education-grants-program",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-223-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-223-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-531-0633.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

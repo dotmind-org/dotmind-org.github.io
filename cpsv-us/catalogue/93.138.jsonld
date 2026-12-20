@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/substance-abuse-and-mental-health-services-administration/al-93-138",
+      "type": "PublicService",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-138",
+      "title": "Protection and Advocacy for Individuals with Mental Illness",
+      "description": "The purpose of the PAIMI program is to pursue administrative, legal, and other appropriate remedies to address complaints of abuse, neglect, and rights violations. The PAIMI program is also intended to protect and advocate for the rights of adults with significant mental illness (SMI) and children/youth with significant emotional disturbances (SED) through activities to ensure the enforcement of the Constitution, and federal and state statutes.",
+      "assistanceListingNumber": "93.138",
+      "competentAuthority": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/substance-abuse-and-mental-health-services-administration/al-93-138-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-6041-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/dbc6bb0403164993896ac157124dd830/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.138",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-138-website",
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-138-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/substance-abuse-and-mental-health-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "substance-abuse-and-mental-health-services-administration",
+      "prefLabel": "Substance Abuse and Mental Health Services Administration",
+      "title": "Substance Abuse and Mental Health Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "substance-abuse-and-mental-health-services-administration"
+    },
+    {
+      "id": "fed:req/substance-abuse-and-mental-health-services-administration/al-93-138-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-138-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility is statutorily limited to “eligible systems” within the states, the District of Columbia, the American Indian Consortium, American Samoa, Guam, the Commonwealth of the Northern Mariana Islands, the Commonwealth of Puerto Rico, and the U.S. Virgin Islands. The term “eligible system” means the system established in a state/territory to protect and advocate for the rights of persons with developmental disabilities under subtitle C of the Developmental Disabilities Assistance and Bill of Rights Act of 2000 [42 U.S.C. 15053]."
+    },
+    {
+      "id": "fed:law/42-usc-6041-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 6041 et seq",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/6041"
+      ]
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-138-website",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-138-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.samhsa.gov/mental-health/serious-mental-illness/paimi",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-138-phone",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-138-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 240-276-0421.",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    }
+  ]
+}

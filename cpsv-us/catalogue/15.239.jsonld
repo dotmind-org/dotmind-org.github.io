@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-land-management/al-15-239",
+      "type": "PublicService",
+      "identifier": "bureau-of-land-management.al-15-239",
+      "title": "Management Initiatives",
+      "description": "To provide a variety of Bureau of Land Management financial assistance awards not covered by any other program entry. This program will support mission program efforts for the management, protection, and development of public lands managed by the Bureau of Land Management and continues to advance the Department of the Interior's priorities. Awards are typically supported by funding one-time specific legislation and internal projects and programs.",
+      "assistanceListingNumber": "15.239",
+      "competentAuthority": [
+        "fed:org/bureau-of-land-management"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-land-management/al-15-239-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d95eef9a891b4ff0b0c8664aa07c402e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.239",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-land-management/al-15-239-website",
+        "fed:channel/bureau-of-land-management/al-15-239-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-land-management",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-land-management",
+      "prefLabel": "Bureau of Land Management",
+      "title": "Bureau of Land Management",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "land-management-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-land-management/al-15-239-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-land-management.al-15-239-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: State (includes District of Columbia, public institutions of higher education and hospitals), Federally Recognized Indian Tribal Governments, Private nonprofit institution/organization (includes institutions of higher education and hospitals), County Government, City or Township Government, Indian/Native American Tribally Designated Organization, Nonprofit with 501C3 IRS Status (Other than Institution of Higher Education)."
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-239-website",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-239-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR, Part 200, Subpart C—Pre-Federal Award Requirements and Contents of Federal Awards. A Standard Form 424, Application for Federal Assistance, Standard Form 424A, Budget Information for Non-Construction Programs, Standard Form 424B, Assurances for Non-Construction Programs, and a written proposal, budget spreadsheet, a budget narrative/breakdown, and any other requirements specified in the Notice of Funding Opportunity Notice and must be submitted through www.grants.gov. State plan is not required for this application.",
+      "endpointURL": "http://www.blm.gov/",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-239-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-239-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (303) 236-6677.",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    }
+  ]
+}

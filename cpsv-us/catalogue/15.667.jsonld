@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-667",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-667",
+      "title": "Highlands Conservation",
+      "description": "To conserve priority lands and natural resources and recognize the importance of the water, forest, agricultural, wildlife, recreational, and cultural resources, and the national significance of the Highlands region of the United States. Preserve and protect high-priority conservation land in the Highland regions.",
+      "assistanceListingNumber": "15.667",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-667-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-667-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/08aabffe217146a4a9f9fe2b9b8e3eec/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.667",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-667-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-667-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-667-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-667-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any State Agency with authority to own and manage land located within the Highlands region for conservation purposes may apply by identifying the source of non-Federal funds, describing the management objectives for the project land, identifying the purpose of the use of the land, and providing that the land will not be converted, used or disposed of for a purpose inconsistent with land conservation. State Conservation Agencies, or Counties and Municipalities within the Highlands Region, are eligible to receive grant funds and hold the fee or conservation easement interest in the acquired land."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-667-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-667-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries are State Agencies with authority to own and manage land within the Highlands region for conservation purposes, including the Palisades Interstate Park Commission, as well as Counties and Municipalities located within the Highlands Region."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-667-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-667-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: It is the responsibility of the Highland States to submit projects to the U.S Fish and Wildlife Service for funding.",
+      "endpointURL": "https://fws.gov/program/highlands-conservation-act",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-667-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-667-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (413)800-5201.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

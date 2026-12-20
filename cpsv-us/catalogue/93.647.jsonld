@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-647",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-647",
+      "title": "Social Services Research and Demonstration",
+      "description": "The Social Services Research and Demonstration program (SSRD) was authorized to promote research and demonstration projects related to the prevention and reduction of dependency, or to improve the administration and effectiveness of programs intended to prevent or reduce dependency.",
+      "assistanceListingNumber": "93.647",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-647-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1310"
+      ],
+      "source": [
+        "https://sam.gov/fal/5bb8904438a04bf09be2d09646356e15/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.647",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-647-website",
+        "fed:channel/administration-for-children-and-families/al-93-647-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-647-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-647-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Awards eligibility is limited to CSBG state associations, tribes that were funded directly by CSBG in FFY 2025, and CSBG-funded territories."
+    },
+    {
+      "id": "fed:law/42-usc-1310",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1310",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1310"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-647-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-647-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.hhs.gov/opre",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-647-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-647-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-795-7809.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

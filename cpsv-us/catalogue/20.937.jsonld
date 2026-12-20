@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-the-secretary/al-20-937",
+      "type": "PublicService",
+      "identifier": "office-of-the-secretary.al-20-937",
+      "title": "National Infrastructure Project Assistance (Mega Projects)",
+      "description": "The goal of the National Infrastructure Project Assistance (Mega Projects) program is to identify and award grant funding to transportation projects that will generate national or regional economic, mobility, and or safety benefits.",
+      "assistanceListingNumber": "20.937",
+      "competentAuthority": [
+        "fed:org/office-of-the-secretary"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-the-secretary/al-20-937-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/0fa3d6a5c9794fcbba17ad12ff6c4e09/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.937",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-the-secretary/al-20-937-website",
+        "fed:channel/office-of-the-secretary/al-20-937-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-the-secretary",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-the-secretary",
+      "prefLabel": "OFFICE OF THE SECRETARY",
+      "title": "OFFICE OF THE SECRETARY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-the-secretary/al-20-937-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-the-secretary.al-20-937-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants for Mega grants are: (1) a State or a group of States; (2) a metropolitan planning organization; (3) a unit of local government; (4) a political subdivision of a State; (5) a special purpose district or public authority with a transportation function, including a port authority; (6) a Tribal government or a consortium of Tribal governments; (7) a partnership between Amtrak and 1 or more entities described in subparagraphs (1) through (6); and (8) a group of entities described in any of subparagraphs (1) through (7)."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-the-secretary/al-20-937-website",
+      "type": "Channel",
+      "identifier": "office-of-the-secretary.al-20-937-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.transportation.gov/grants/mega-grant-program",
+      "ownedBy": [
+        "fed:org/office-of-the-secretary"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-the-secretary/al-20-937-phone",
+      "type": "Channel",
+      "identifier": "office-of-the-secretary.al-20-937-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 734-437-4744.",
+      "ownedBy": [
+        "fed:org/office-of-the-secretary"
+      ]
+    }
+  ]
+}

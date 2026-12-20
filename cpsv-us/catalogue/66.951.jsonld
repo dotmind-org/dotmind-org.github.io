@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-951",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-951",
+      "title": "Environmental Education Grants Program",
+      "description": "The Environmental Education Grants Program supports projects that design, demonstrate, and/or disseminate practices, methods, or techniques related to environmental education and teacher training. As required by the National Environmental Education Act, Sec. 6, this grant program provides financial support for environmental education projects that increase public awareness and knowledge about local environmental issues and provide project participants with the skills necessary to make informed decisions and to take responsible actions toward the environment. These grant projects are implemented by schools, universities, state and local government environmental and educational agencies, tribal education agencies, nonprofit 501 (c)(3) organizations, and other eligible entities.",
+      "assistanceListingNumber": "66.951",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-951-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-951-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/639e5f7ed64445439890740428e9e3fd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.951",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-951-website",
+        "fed:channel/environmental-protection-agency/al-66-951-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-951-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-951-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicant organizations may be located in the United States or U.S. Territories. The majority of the educational activities must take place in the United States, Canada, or Mexico. \"Tribal education agencies\" that are eligible to apply include a school or community college which is controlled by an Indian tribe, band, or nation, which is recognized as eligible for special programs and services provided by the United States to Indians because of their status as Indians and which is not administered by the Bureau of Indian Education. Tribal organizations do not qualify unless they meet those criteria or the environmental agency or nonprofit criteria listed above. The terms for eligibility are defined in Section 3 of the NEEA and 40 CFR 47.105. For certain competitive funding opportunities under this assistance listing, the Agency may limit eligibility to compete to a number or subset of eligible applicants consistent with the Agency's Assistance Agreement Competition Policy."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-951-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-951-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Education (0-8), education (9-12), education (13+), Public nonprofit institutions and Private nonprofit organizations, state and local government agencies, and Freely Associated States."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-951-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-951-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/education/grants",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-951-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-951-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 564-3155.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

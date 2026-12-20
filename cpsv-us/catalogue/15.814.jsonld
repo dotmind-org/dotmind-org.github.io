@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-geological-survey/al-15-814",
+      "type": "PublicService",
+      "identifier": "us-geological-survey.al-15-814",
+      "title": "National Geological and Geophysical Data Preservation",
+      "description": "To preserve and provide access to geological, geophysical, and engineering samples (and any related data) extracted from the Earth to improve the breadth of information available and to inform science and decision making now and in the future.",
+      "assistanceListingNumber": "15.814",
+      "competentAuthority": [
+        "fed:org/us-geological-survey"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-geological-survey/al-15-814-applicant-eligibility",
+        "fed:req/us-geological-survey/al-15-814-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c9efa95a043a4bf4b3b514df7172a3fc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.814",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-geological-survey/al-15-814-website",
+        "fed:channel/us-geological-survey/al-15-814-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-geological-survey",
+      "type": "PublicOrganisation",
+      "identifier": "us-geological-survey",
+      "prefLabel": "U. S. Geological Survey",
+      "title": "U. S. Geological Survey",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "geological-survey"
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-814-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-814-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State geological surveys are eligible to apply. For State geological surveys organized under a State university system, such universities may submit a proposal on behalf of or through the State geological survey."
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-814-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-814-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Research scientists, engineers, and the general public will ultimately benefit from the program."
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-814-website",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-814-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: This program is subject to the provisions of 2 CFR Part 200 and Department of the Interior regulations 2 CFR Part 1402 and 43 CFR Part 12. Application form Standard Form (SF) 424 must be used. The application requirements as contained in the announcement package and the above regulations must be used for this program. Applications may be made only through the internet site http://www.grants.gov.",
+      "endpointURL": "https://datapreservation.usgs.gov",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-814-phone",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-814-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (720) 292-8595.",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-188",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-188",
+      "title": "Organic Market Development Grant (OMDG) Program",
+      "description": "The Organic Market Development Grant (OMDG) supports the development of new and expanded organic markets by providing additional resources and certainty for businesses transitioning to organic or initiating new organic production and processing capacity. By investing in certified organic, expanding capacity for aggregation, processing, manufacturing, storing, transporting, wholesaling, distribution, or consumer markets, the anticipated increase in market activity will both address demand for domestically produced agricultural products and the critical need for additional market paths identified by domestic organic producers.",
+      "assistanceListingNumber": "10.188",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-188-applicant-eligibility",
+        "fed:req/agricultural-marketing-service/al-10-188-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/33c9c689177641f4b8cfe03ee023edae/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.188",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-188-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-188-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-188-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-188-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Local, Public nonprofit institution/organization, Other public institution/organization, Federally Recognized Indian Tribal Governments, Individual/Family, Minority group, Specialized group (e.g. health professionals, students, veterans), Small business, Profit organization, Private nonprofit institution/organization, Anyone/general public, Native American Organizations, Farmer/Rancher/Agriculture Producer, Small Business Person, Consumer, Black, American Indian, Spanish Origin, Asian, Other Non-White, Migrant, U.S. Citizen, Refugee/Alien, Women, School, Moderate Income, Low Income, Major Metropolis (over 250,000), Other Urban, Suburban, Rural"
+    }
+  ]
+}

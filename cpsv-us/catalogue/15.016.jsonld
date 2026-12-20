@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-land-management/al-15-016",
+      "type": "PublicService",
+      "identifier": "bureau-of-land-management.al-15-016",
+      "title": "Experienced Services Program",
+      "description": "ESP participants provide technical assistance and support to BLM in the development and execution of activities that benefit the general public and provide support to BLM employees. The program will provide opportunities to qualified individuals 55 years of age and older, who have specific technical skills and abilities not available or underrepresented at current BLM staffing levels. The ESP participants will not replace or displace current BLM employees.",
+      "assistanceListingNumber": "15.016",
+      "competentAuthority": [
+        "fed:org/bureau-of-land-management"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-land-management/al-15-016-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ecc421ae81e84dbc8ea4574d7f5ab2b1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.016",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-land-management/al-15-016-website",
+        "fed:channel/bureau-of-land-management/al-15-016-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-land-management",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-land-management",
+      "prefLabel": "Bureau of Land Management",
+      "title": "Bureau of Land Management",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "land-management-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-land-management/al-15-016-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-land-management.al-15-016-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Public nonprofit institution/organization (includes institutions of higher education and hospitals)."
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-016-website",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-016-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Notice of Funding Opportunities (NOFO) for this listing will be posted on Grants.gov (opens in new window) (opens in new window). 2 CFR, Part 200, Subpart C—Pre-Federal Award Requirements and Contents of Federal Awards. A Standard Form 424, Application for Federal Assistance, Standard Form 424A, Budget Information for Non-Construction Programs, Standard Form 424B, Assurances for Non-Construction Programs, and a written proposal, budget spreadsheet, a budget narrative/breakdown, and any otheOpportunity Notice and must be submitted through www.grants.gov. State plan is not required for this application requirements. specified in the Notice of Funding",
+      "endpointURL": "http://www.blm.gov/",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-016-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-016-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 303-236-4001.",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    }
+  ]
+}

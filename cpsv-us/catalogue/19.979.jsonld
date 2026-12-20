@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-african-affairs/al-19-979",
+      "type": "PublicService",
+      "identifier": "bureau-of-african-affairs.al-19-979",
+      "title": "Regional Peace and Security",
+      "description": "This program supports U.S. foreign policy goals in sub-Saharan Africa through a variety of programs and policies designed to bolster peace and security.",
+      "assistanceListingNumber": "19.979",
+      "competentAuthority": [
+        "fed:org/bureau-of-african-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-african-affairs/al-19-979-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7b81ff3721f5455e933fe142258048fa/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.979",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-african-affairs/al-19-979-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-african-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-african-affairs",
+      "prefLabel": "Bureau of African Affairs",
+      "title": "Bureau of African Affairs",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-african-affairs/al-19-979-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-african-affairs.al-19-979-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Please see www.Grants.gov for individual solicitation opportunities."
+    },
+    {
+      "id": "fed:channel/bureau-of-african-affairs/al-19-979-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-african-affairs.al-19-979-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2026477158.",
+      "ownedBy": [
+        "fed:org/bureau-of-african-affairs"
+      ]
+    }
+  ]
+}

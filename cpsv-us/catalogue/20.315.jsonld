@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-railroad-administration/al-20-315",
+      "type": "PublicService",
+      "identifier": "federal-railroad-administration.al-20-315",
+      "title": "National Railroad Passenger Corporation Grants",
+      "description": "To provide financial assistance to support the operation of and capital investment in intercity passenger rail service in the United States.",
+      "assistanceListingNumber": "20.315",
+      "competentAuthority": [
+        "fed:org/federal-railroad-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/federal-railroad-administration/al-20-315-applicant-eligibility",
+        "fed:req/federal-railroad-administration/al-20-315-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b8f9646a6a7c4b32bf5486c48f10dec3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.315",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-railroad-administration/al-20-315-website",
+        "fed:channel/federal-railroad-administration/al-20-315-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-railroad-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-railroad-administration",
+      "prefLabel": "FEDERAL RAILROAD ADMINISTRATION",
+      "title": "FEDERAL RAILROAD ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-railroad-administration"
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-315-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-315-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "As directed by authorizing and appropriating statute, assistance is available only to the National Railroad Passenger Corporation (Amtrak)."
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-315-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-315-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "As directed by authorizing and appropriating statute, assistance is available only to the National Railroad Passenger Corporation (Amtrak)."
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-315-website",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-315-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://railroads.dot.gov",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-315-phone",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-315-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023089789.",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    }
+  ]
+}

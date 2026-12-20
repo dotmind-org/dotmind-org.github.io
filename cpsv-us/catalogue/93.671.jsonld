@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-671",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-671",
+      "title": "Family Violence Prevention and Services/Domestic Violence Shelter and Supportive Services",
+      "description": "The purpose of this program is to increase public awareness and support primary and secondary prevention of family violence, domestic violence, and dating violence; and assist States and Tribes in efforts to provide immediate shelter and supportive services for victims/survivors. The funding for this Program is available to States, the District of Columbia, the Commonwealth of Puerto Rico and the territories of Guam, American Samoa, the United States Virgin Islands, the Commonwealth of the Northern Mariana Islands, Native American Tribes (including Alaska Native Villages) and Tribal Organizations.",
+      "assistanceListingNumber": "93.671",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-671-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-10401",
+        "fed:law/pl-111-320"
+      ],
+      "source": [
+        "https://sam.gov/fal/3015e0f3af024354b8d9c67a9db247b8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.671",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-671-website",
+        "fed:channel/administration-for-children-and-families/al-93-671-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-671-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-671-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants for the State Grants are the 50 States, the District of Columbia, the Commonwealth of Puerto Rico, and the U.S. territories of Guam, American Samoa, the United States Virgin Islands, and the Commonwealth of the Northern Mariana Islands. Eligible applicants for the Tribal Grants are the federally recognized Indian Tribes (including Alaska Native Villages), or a tribal organization or nonprofit private organization authorized by an Indian Tribe."
+    },
+    {
+      "id": "fed:law/42-usc-10401",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 10401",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/10401"
+      ]
+    },
+    {
+      "id": "fed:law/pl-111-320",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-320",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/320"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-671-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-671-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.hhs.gov/ofvps",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-671-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-671-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2065395452.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

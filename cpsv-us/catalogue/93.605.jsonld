@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-605",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-605",
+      "title": "Kinship Navigators",
+      "description": "This program provides awards for the purpose of helping children who are in, or at risk of entering, foster care to reconnect with family members.",
+      "assistanceListingNumber": "93.605",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-605-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-605-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/95842b590bdb4b29960f408532e47446/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.605",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-605-website",
+        "fed:channel/administration-for-children-and-families/al-93-605-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-605-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-605-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State, local or tribal child welfare agencies, private nonprofit organizations. Private nonprofit organizations must have experience in working with foster children or children in kinship care arrangements. Institutions of higher education as defined under section 101 of the Higher Education Act of 1965 (20 U.S.C. 1001)."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-605-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-605-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Children at risk of entering foster care and their families."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-605-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-605-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.hhs.gov/cb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-605-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-605-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-205-8172.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

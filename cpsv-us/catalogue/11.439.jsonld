@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-439",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-439",
+      "title": "Marine Mammal Data Program",
+      "description": "Nondiscretionary funding under this authorization provides support to State and federal agencies for the collection and analysis of information on marine mammals that occur in U.S waters and interact with State and federal managed fisheries and other marine resources. Information collected is used by the State and Federal governments to conserve marine mammals, address or resolve conflicts between marine mammals, fisheries and living marine resources, and to improve their understanding of the health of individual marine mammals as well as marine mammal populations. Discretionary funds may be announced in the Federal Register under competitive programs to undertake research in subjects which are relevant to the protection and conservation of marine mammals.",
+      "assistanceListingNumber": "11.439",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-439-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1361",
+        "fed:law/16-usc-1421f-1"
+      ],
+      "source": [
+        "https://sam.gov/fal/58031ec3be114abaa8ebe86a9ac1cd89/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.439",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-439-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-439-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-439-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-439-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State governments and quasi-public nonprofit institutions or organizations. U.S. Marine Mammal Stranding Network participants, including state and local governments, academia, aquaria, non profits, private individuals and organizations. Eligibility may vary under programs announced in the Federal Register."
+    },
+    {
+      "id": "fed:law/16-usc-1361",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1361",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1361"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-1421f-1",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1421f-1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1421f-1"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-439-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-439-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fisheries.noaa.gov/topic/marine-mammal-protection",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-439-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-439-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-427-8711.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

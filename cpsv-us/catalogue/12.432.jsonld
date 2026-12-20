@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-432",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-432",
+      "title": "U.S. Military Academy Athletic Programs at West Point",
+      "description": "To support the athletic programs of the U.S. Military Academy at West Point, NY.",
+      "assistanceListingNumber": "12.432",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-432-applicant-eligibility",
+        "fed:req/dept-of-the-army/al-12-432-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-4362",
+        "fed:law/10-usc-7462"
+      ],
+      "source": [
+        "https://sam.gov/fal/4be39204dfb444e3864609f9096d959e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.432",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-army/al-12-432-website",
+        "fed:channel/dept-of-the-army/al-12-432-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-432-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-432-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The intent is to issue a cooperative agreement, without using competitive procedures, to the Army West Point Athletic Association in accordance with 10 U.S.C. 4362(a)(1) and subject to the conditions in 10 U.S.C. 4362(g)."
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-432-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-432-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "No additional information."
+    },
+    {
+      "id": "fed:law/10-usc-4362",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 4362",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/4362"
+      ]
+    },
+    {
+      "id": "fed:law/10-usc-7462",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 7462",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/7462"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-432-website",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-432-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.arl.army.mil/business/broad-agency-announcements/",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-432-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-432-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 9195494266.",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    }
+  ]
+}

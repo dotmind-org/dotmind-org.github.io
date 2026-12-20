@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-land-management/al-15-015",
+      "type": "PublicService",
+      "identifier": "bureau-of-land-management.al-15-015",
+      "title": "Good Neighbor Authority",
+      "description": "The Good Neighbor Authority (GNA) is intended to expand limited federal capacity to implement and plan forest, rangeland, and watershed restoration projects by facilitating partnerships with authorized states, counties, and federally recognized Indian tribes. The GNA authority specifically allows BLM to enhance state-federal relationships and addressing cross-boundary land restoration needs to include treating insect-and disease-infested trees; reducing hazardous fuels; any other activities to restore or improve forest, rangeland, and watershed health, including fish and wildlife habitat. This type of work has reduced wildfire risk to habitat, communities, and state trust lands; creates greater forest and watershed resilience against drought, insects, disease, and wildfire and expands much-needed work across state and federal lands.",
+      "assistanceListingNumber": "15.015",
+      "competentAuthority": [
+        "fed:org/bureau-of-land-management"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-land-management/al-15-015-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c34e625e6cc94ffbb56202921d15efbe/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.015",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-land-management/al-15-015-website",
+        "fed:channel/bureau-of-land-management/al-15-015-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-land-management",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-land-management",
+      "prefLabel": "Bureau of Land Management",
+      "title": "Bureau of Land Management",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "land-management-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-land-management/al-15-015-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-land-management.al-15-015-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The term “good neighbor agreement” means a cooperative agreement (Single Source or Competitive) entered into between the Secretary and a Governor or county, as applicable, to carry out authorized restoration services under this section. The term “Governor” means the Governor or any other appropriate executive official of an affected State or Indian tribe. Infrastructure Investment and Jobs Act (IIJA) Public Law 117-58, Section 40804(b) Ecosystem Restoration with funding limited to states and Indian tribes to conduct treatment on Federal lands only."
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-015-website",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-015-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.blm.gov/programs/natural-resources",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-015-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-015-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2028490990.",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    }
+  ]
+}

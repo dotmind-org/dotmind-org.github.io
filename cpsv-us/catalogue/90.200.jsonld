@@ -1,0 +1,55 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/delta-regional-authority/al-90-200",
+      "type": "PublicService",
+      "identifier": "delta-regional-authority.al-90-200",
+      "title": "Delta Regional Authority",
+      "description": "The Delta Regional Authority (DRA) is a federal-state partnership serving a 240-county/parish area in an eight-state region. Led by a Federal Co-Chairman and the governors of each participating state, the DRA is designed to remedy severe and chronic economic distress by stimulating economic development and fostering partnerships that will have a positive impact on the region's economy. Help economically distressed communities to leverage other federal and state programs which are focused on basic infrastructure development, transportation improvements, business development, and job training services.",
+      "assistanceListingNumber": "90.200",
+      "competentAuthority": [
+        "fed:org/delta-regional-authority"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/delta-regional-authority/al-90-200-applicant-eligibility",
+        "fed:req/delta-regional-authority/al-90-200-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3324742d9f0f47e4a017c0a062d76243/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=90.200",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/delta-regional-authority",
+      "type": "PublicOrganisation",
+      "identifier": "delta-regional-authority",
+      "prefLabel": "DELTA REGIONAL AUTHORITY",
+      "title": "DELTA REGIONAL AUTHORITY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "delta-regional-authority"
+    },
+    {
+      "id": "fed:req/delta-regional-authority/al-90-200-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "delta-regional-authority.al-90-200-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Authority may approve grants to States and public and nonprofit entities. All proposed projects must meet the clarification notes as part of the pre-application and the requirements of the State Delta plan which must be approved annually by the Authority."
+    },
+    {
+      "id": "fed:req/delta-regional-authority/al-90-200-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "delta-regional-authority.al-90-200-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public."
+    }
+  ]
+}

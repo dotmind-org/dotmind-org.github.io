@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-bureau-of-investigation/al-16-308",
+      "type": "PublicService",
+      "identifier": "federal-bureau-of-investigation.al-16-308",
+      "title": "Indian Country Investigations",
+      "description": "To provide training to the Bureau of Indian Affairs (BIA) and Tribal Law Enforcement Officers in conjunction with the Bureau of Indian Affairs Office of Justice Services to better conduct investigations in Indian Country. Coordination of the development of training curriculum with the BIA; and conduct training seminars in law enforcement techniques throughout the country. To coordinate investigative activities within Indian Country.",
+      "assistanceListingNumber": "16.308",
+      "competentAuthority": [
+        "fed:org/federal-bureau-of-investigation"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-bureau-of-investigation/al-16-308-applicant-eligibility",
+        "fed:req/federal-bureau-of-investigation/al-16-308-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a22932a0282b30cf9be48237b591487a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.308",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/federal-bureau-of-investigation",
+      "type": "PublicOrganisation",
+      "identifier": "federal-bureau-of-investigation",
+      "prefLabel": "Federal Bureau of Investigation",
+      "title": "Federal Bureau of Investigation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-bureau-of-investigation"
+    },
+    {
+      "id": "fed:req/federal-bureau-of-investigation/al-16-308-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-bureau-of-investigation.al-16-308-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "BIA Investigators, Tribal Law Enforcement Officers and other law enforcement officers assigned to work in Indian Country."
+    },
+    {
+      "id": "fed:req/federal-bureau-of-investigation/al-16-308-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-bureau-of-investigation.al-16-308-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "BIA Investigators, Tribal Law Enforcement Officers and other law enforcement officers assigned to work in Indian Country."
+    }
+  ]
+}

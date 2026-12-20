@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-680",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-680",
+      "title": "Forest Health Protection",
+      "description": "To assist State Foresters, State Agriculture or Plant Regulatory Officials, equivalent State officials, or other official representatives, subdivisions of states, agencies, institutions (public and private), organizations (profit or nonprofit), and individuals on non-Federal lands. Activities include: conducting surveys to detect and assess insect, disease, invasive plant and other stressors; monitoring and reporting on the health of forests and trees; recommending measures to prevent, retard, slow the spread, control, suppress or eradicate incipient, potential, threatening or emergency forest and tree pests; planning, organizing, directing, and performing such measures; providing technical and scientific information, advice, and related assistance; developing applied methods and technology to improve management of forest health; providing information on pesticides and their use; promoting implementation of appropriate silvicultural or management techniques to improve forest health; and taking other actions deemed necessary to accomplish the objectives and purposes of the Forest Health Protection program. Assistance to tribal lands held in trust by the United States Government is provided directly by the Forest Service, and thus are not included in this cooperative program. However, other tribal lands, such as Alaska Native Corporation Lands, that are not held in trust are included.",
+      "assistanceListingNumber": "10.680",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-680-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-2104"
+      ],
+      "source": [
+        "https://sam.gov/fal/a3c17fe0f5164fecbef5465128f2c1d8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.680",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-680-website",
+        "fed:channel/forest-service/al-10-680-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-680-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-680-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State Forestry, State Agriculture or equivalent State agencies, subdivisions of states, Alaska native corporations and tribal governments (for lands not held in trust), institutions (public and private), organizations (profit and non-profit), and municipalities are eligible. All States, the District of Columbia, Puerto Rico, the Virgin Islands, the Northern Mariana Islands, the Trust Territory of the Pacific Islands, and the territories and possessions of the United States are eligible."
+    },
+    {
+      "id": "fed:law/16-usc-2104",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2104",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2104"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-680-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-680-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/science-technology/forest-health",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-680-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-680-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 771-245-5837.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

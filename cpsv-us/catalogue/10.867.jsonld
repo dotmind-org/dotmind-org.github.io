@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-867",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-867",
+      "title": "Bioenergy Program for Advanced Biofuels",
+      "description": "The purpose of this subpart is to support and ensure an expanding production of advanced biofuels by providing payments to eligible advanced biofuel producers.",
+      "assistanceListingNumber": "10.867",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-867-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-8105"
+      ],
+      "source": [
+        "https://sam.gov/fal/b55dcb88f0bc4ef48c2dbd6292b45a98/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.867",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-867-website",
+        "fed:channel/rural-business-cooperative-service/al-10-867-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-867-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-867-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Advance Biofuel Producer - an individual, corporation, company, foundation, association, labor organization, firm, partnership, society, joint stock company, group of organizations, or non-profit entity that produces and sells an advanced biofuel. An individual, corporation, company, foundation, association, labor company, group of organizations, or non-profit entity that blends or otherwise combines advanced biofuels into a blended biofuel is not considered an advanced biofuel producer under this Program."
+    },
+    {
+      "id": "fed:law/7-usc-8105",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 8105",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/8105"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-867-website",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-867-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/repowering-assistance-program",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-867-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-867-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-205-2421.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

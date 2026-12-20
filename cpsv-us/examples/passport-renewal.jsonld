@@ -1,0 +1,173 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state/passport-renewal-adult",
+      "type": "PublicService",
+      "identifier": "state.passport-renewal-adult",
+      "title": "Renew an adult U.S. passport",
+      "description": "Adults who meet the renewal criteria can renew a U.S. passport book, passport card or both without appearing in person, either online through the Online Passport Renewal system or by mailing Form DS-82.",
+      "keyword": ["passport", "renewal", "DS-82", "travel"],
+      "competentAuthority": ["fed:org/state-consular-affairs"],
+      "serviceKind": ["usv:service-kind/document-issuance"],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "providedByHISP": true,
+      "audience": ["usv:audience/individual"],
+      "spatial": ["country:USA"],
+      "language": ["lang:ENG"],
+      "events": ["fed:event/traveling-abroad"],
+      "requirements": ["fed:req/state/passport-renewal-eligible"],
+      "rules": ["fed:rule/state/passport-renewal-by-mail"],
+      "inputs": ["fed:evidence/state/ds-82", "fed:evidence/state/most-recent-passport", "fed:evidence/state/passport-photo"],
+      "outputs": ["fed:output/state/passport-book", "fed:output/state/passport-card"],
+      "costs": ["fed:cost/state/renewal-book", "fed:cost/state/renewal-card", "fed:cost/state/renewal-book-and-card"],
+      "channels": ["fed:channel/state/passport-renewal-online", "fed:channel/state/passport-renewal-mail"],
+      "legalResources": ["fed:law/22-usc-211a", "fed:law/22-cfr-51", "fed:law/22-cfr-22-1"],
+      "source": [
+        "https://travel.state.gov/content/travel/en/passports/have-passport/renew.html",
+        "https://travel.state.gov/content/travel/en/passports/how-apply/fees.html"
+      ],
+      "lastVerified": "2026-12-19"
+    },
+
+    {
+      "id": "fed:org/state-consular-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "state-consular-affairs",
+      "prefLabel": "U.S. Department of State, Bureau of Consular Affairs",
+      "title": "U.S. Department of State, Bureau of Consular Affairs",
+      "spatial": ["country:USA"],
+      "federalRegisterAgency": "state-department",
+      "page": ["https://travel.state.gov/"]
+    },
+
+    {
+      "id": "fed:event/traveling-abroad",
+      "type": "LifeEvent",
+      "identifier": "traveling-abroad",
+      "title": "Traveling abroad",
+      "category": ["usv:life-event/traveling-abroad"]
+    },
+
+    {
+      "id": "fed:req/state/passport-renewal-eligible",
+      "type": "Requirement",
+      "identifier": "state.passport-renewal-eligible",
+      "title": "Eligible to renew without appearing in person",
+      "supportingEvidence": ["fed:evidence/state/most-recent-passport"],
+      "fulfils": ["fed:rule/state/passport-renewal-by-mail"]
+    },
+
+    {
+      "id": "fed:rule/state/passport-renewal-by-mail",
+      "type": "Rule",
+      "identifier": "state.passport-renewal-by-mail",
+      "title": "Criteria for renewing by mail or online",
+      "description": "The applicant can submit their most recent passport, which is undamaged apart from normal wear, was issued when they were 16 or older and was issued within the last 15 years, and is in their current name or they can document the name change.",
+      "implements": ["fed:law/22-cfr-51"]
+    },
+
+    {
+      "id": "fed:evidence/state/ds-82",
+      "type": "Evidence",
+      "identifier": "state.ds-82",
+      "title": "Form DS-82, U.S. Passport Renewal Application for Eligible Individuals",
+      "formNumber": "DS-82",
+      "ombControlNumber": "1405-0020"
+    },
+    {
+      "id": "fed:evidence/state/most-recent-passport",
+      "type": "Evidence",
+      "identifier": "state.most-recent-passport",
+      "title": "Most recent U.S. passport",
+      "supportsRequirement": ["fed:req/state/passport-renewal-eligible"]
+    },
+    {
+      "id": "fed:evidence/state/passport-photo",
+      "type": "Evidence",
+      "identifier": "state.passport-photo",
+      "title": "Passport photo meeting Department of State requirements"
+    },
+
+    {
+      "id": "fed:output/state/passport-book",
+      "type": "Output",
+      "identifier": "state.passport-book",
+      "title": "U.S. passport book"
+    },
+    {
+      "id": "fed:output/state/passport-card",
+      "type": "Output",
+      "identifier": "state.passport-card",
+      "title": "U.S. passport card",
+      "description": "Valid for land and sea travel to Canada, Mexico, Bermuda and the Caribbean; not valid for international air travel."
+    },
+
+    {
+      "id": "fed:cost/state/renewal-book",
+      "type": "Cost",
+      "identifier": "state.renewal-book",
+      "description": "Application fee, adult passport book renewal (Form DS-82).",
+      "value": 130,
+      "currency": "cur:USD",
+      "definedBy": "fed:org/state-consular-affairs"
+    },
+    {
+      "id": "fed:cost/state/renewal-card",
+      "type": "Cost",
+      "identifier": "state.renewal-card",
+      "description": "Application fee, adult passport card renewal (Form DS-82).",
+      "value": 30,
+      "currency": "cur:USD",
+      "definedBy": "fed:org/state-consular-affairs"
+    },
+    {
+      "id": "fed:cost/state/renewal-book-and-card",
+      "type": "Cost",
+      "identifier": "state.renewal-book-and-card",
+      "description": "Application fee, adult passport book and card renewal (Form DS-82).",
+      "value": 160,
+      "currency": "cur:USD",
+      "definedBy": "fed:org/state-consular-affairs"
+    },
+
+    {
+      "id": "fed:channel/state/passport-renewal-online",
+      "type": "Channel",
+      "identifier": "state.passport-renewal-online",
+      "category": ["usv:channel-type/online"],
+      "description": "Online Passport Renewal, for eligible applicants.",
+      "endpointURL": "https://travel.state.gov/content/travel/en/passports/have-passport/renew.html",
+      "ownedBy": ["fed:org/state-consular-affairs"]
+    },
+    {
+      "id": "fed:channel/state/passport-renewal-mail",
+      "type": "Channel",
+      "identifier": "state.passport-renewal-mail",
+      "category": ["usv:channel-type/mail"],
+      "description": "Mail the completed DS-82 with the most recent passport, a photo and the fee. Acceptance facilities do not take DS-82 renewals.",
+      "inputs": ["fed:evidence/state/ds-82"],
+      "ownedBy": ["fed:org/state-consular-affairs"]
+    },
+
+    {
+      "id": "fed:law/22-usc-211a",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 211a",
+      "page": ["https://www.govinfo.gov/link/uscode/22/211a"]
+    },
+    {
+      "id": "fed:law/22-cfr-51",
+      "type": "LegalResource",
+      "cfrCitation": "22 CFR Part 51",
+      "page": ["https://www.ecfr.gov/current/title-22/part-51"]
+    },
+    {
+      "id": "fed:law/22-cfr-22-1",
+      "type": "LegalResource",
+      "cfrCitation": "22 CFR 22.1",
+      "description": "Schedule of fees for consular services.",
+      "page": ["https://www.ecfr.gov/current/title-22/section-22.1"]
+    }
+  ]
+}

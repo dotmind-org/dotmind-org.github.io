@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-postsecondary-education/al-84-019",
+      "type": "PublicService",
+      "identifier": "office-of-postsecondary-education.al-84-019",
+      "title": "Overseas Programs - Faculty Research Abroad",
+      "description": "To contribute to the development and improvement of modern foreign language and area studies in the U.S. by providing opportunities for scholars to conduct research abroad.",
+      "assistanceListingNumber": "84.019",
+      "competentAuthority": [
+        "fed:org/office-of-postsecondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-postsecondary-education/al-84-019-applicant-eligibility",
+        "fed:req/office-of-postsecondary-education/al-84-019-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e958a8205a024d58b102150490b3ba05/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.019",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-postsecondary-education/al-84-019-website",
+        "fed:channel/office-of-postsecondary-education/al-84-019-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-postsecondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-postsecondary-education",
+      "prefLabel": "Office of Postsecondary Education",
+      "title": "Office of Postsecondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-019-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-019-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Institutions of higher education may apply."
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-019-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-019-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "A faculty member is eligible to receive an award if he or she (a)(1) Is a citizen or national of the United States; or (2) Is a permanent resident of the United States; (b) Is employed by an institution of higher education; (c) Has been engaged in teaching relevant to his or her foreign language or area studies specialization for the two years immediately preceding the date of the award; (d) Proposes research relevant to his or her modern foreign language or area specialization which is not dissertation research for a doctoral degree; and (e) Possesses sufficient foreign language skills to carry out the research project"
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-019-website",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-019-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Faculty members may address requests for general information to the Advanced Training and Research Team (ATRT), IEPS. Completed applications should be submitted directly to the faculty member's employing institution, which will then be submitted to the Department via e-Application.",
+      "endpointURL": "http://www.ed.gov/programs/iegpsfra/",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-019-phone",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-019-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 502-7589..",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    }
+  ]
+}

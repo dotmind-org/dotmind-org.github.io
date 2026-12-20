@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-geological-survey/al-15-820",
+      "type": "PublicService",
+      "identifier": "us-geological-survey.al-15-820",
+      "title": "National and Regional Climate Adaptation Science Centers",
+      "description": "To enable the National and Regional Climate Adaptation Science Centers (NRCASC) to be responsive to the research and management needs of Federal and State agencies.",
+      "assistanceListingNumber": "15.820",
+      "competentAuthority": [
+        "fed:org/us-geological-survey"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/us-geological-survey/al-15-820-applicant-eligibility",
+        "fed:req/us-geological-survey/al-15-820-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-110-161"
+      ],
+      "source": [
+        "https://sam.gov/fal/c5fced521534495782a71ad3352fcc2f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.820",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-geological-survey/al-15-820-website",
+        "fed:channel/us-geological-survey/al-15-820-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-geological-survey",
+      "type": "PublicOrganisation",
+      "identifier": "us-geological-survey",
+      "prefLabel": "U. S. Geological Survey",
+      "title": "U. S. Geological Survey",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "geological-survey"
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-820-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-820-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "There are eight (8) DOI Regional Climate Adaptation Science Centers (RCASC); each CASC has a single \"Host Institution\" that is eligible to apply on behalf of themselves and members of the CASC university consortium: Alaska CASC: University of Alaska, Fairbanks; Southeast CASC: North Carolina State University, Raleigh; Northwest CASC: University of Washington, Seattle; Southwest CASC: University of Arizona, Tucson; North Central CASC: University of Colorado, Boulder; South Central CASC: Oklahoma University, Norman; Northeast CASC: University of Massachusetts, Amherst; Pacific Islands CASC: University of Hawaii, Manoa."
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-820-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-820-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Research scientists, policy makers, natural resource managers, educators, and the general public will benefit from the program."
+    },
+    {
+      "id": "fed:law/pl-110-161",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-161",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/161"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-820-website",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-820-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: This program is subject to the provisions of 2 CFR Part 200 and Department of the Interior regulations 2 CFR Part 1402. Application form Standard Form (SF) 424 must be used. The application requirements as contained in the announcement package and the above regulations must be used for this program. Applications may be made only through the internet site http://www.grants.gov.",
+      "endpointURL": "https://www.usgs.gov/programs/climate-adaptation-science-centers",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-820-phone",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-820-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 648-4607.",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    }
+  ]
+}

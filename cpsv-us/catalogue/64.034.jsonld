@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-affairs-department/al-64-034",
+      "type": "PublicService",
+      "identifier": "veterans-affairs-department.al-64-034",
+      "title": "VA Grants for Adaptive Sports Programs for Disabled Veterans and Disabled Members of the Armed Forces",
+      "description": "To provide grants to eligible adaptive sports entities to plan, develop, manage, and implement programs to provide adaptive sports activities for Veterans and members of the Armed Forces with disabilities.",
+      "assistanceListingNumber": "64.034",
+      "competentAuthority": [
+        "fed:org/veterans-affairs-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/veterans-affairs-department/al-64-034-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/38-usc-521a",
+        "fed:law/pl-110-389"
+      ],
+      "source": [
+        "https://sam.gov/fal/40717a662c9348d595c80ca426ce956a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.034",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/veterans-affairs-department/al-64-034-website"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/veterans-affairs-department",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-affairs-department",
+      "prefLabel": "Department of Veterans Affairs",
+      "title": "Department of Veterans Affairs",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "veterans-affairs-department"
+    },
+    {
+      "id": "fed:req/veterans-affairs-department/al-64-034-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-affairs-department.al-64-034-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Non-Federal Government entity with significant experience in managing a large-scale adaptive sports program for persons with disabilities if those disabilities are those that many disabled veterans and disabled members of the Armed Forces have. To demonstrate significant experience, all the key personnel identified in the adaptive sports grant application of the entity must have experience implementing the adaptive sports activities to be provided and have experience working with persons with disabilities that many disabled veterans and disabled members of the Armed Forces to be served through the adaptive sports grant have. The experience must be for two continuous years immediately prior to the date of submission to VA of the grant application. When more than one entity would be engaged in the provision of the adaptive sport activities, the entity applying for the adaptive sports grant must provide documentation that verifies that through the partnership, it has the experience necessary to implement all of the adaptive sports activities proposed in the adaptive sports grant application."
+    },
+    {
+      "id": "fed:law/38-usc-521a",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 521A",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/521A"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-389",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-389",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/389"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-affairs-department/al-64-034-website",
+      "type": "Channel",
+      "identifier": "veterans-affairs-department.al-64-034-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.va.gov/adaptivesports",
+      "ownedBy": [
+        "fed:org/veterans-affairs-department"
+      ]
+    }
+  ]
+}

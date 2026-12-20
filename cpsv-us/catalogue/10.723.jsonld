@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-723",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-723",
+      "title": "Community Project Funds - Congressionally Directed Spending",
+      "description": "These are specific projects selected by Congress for funding through the 2022 Consolidated Appropriations Act.",
+      "assistanceListingNumber": "10.723",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-723-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-103"
+      ],
+      "source": [
+        "https://sam.gov/fal/85efd318b32d474cbe9baac2e4563d85/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.723",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-723-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-723-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-723-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. State Government (including the District of Columbia), Department or Agency of a U.S. State Government, Department or Agency of a U.S. Territorial Government, County Government (inclusive of boroughs in Alaska, parishes and other governmental entities with geographic regional control and authority), Other Local Government Consortium, Regional Organization (Intrastate), or Other Local Government Combination, State, Territorial, Tribal, Nonprofit Organization, Not-for-Profit Organization."
+    },
+    {
+      "id": "fed:law/pl-117-103",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-103",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/103"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-723-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-723-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-384-7192.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

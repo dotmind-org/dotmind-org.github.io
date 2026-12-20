@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-069",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-069",
+      "title": "Conservation Reserve Program",
+      "description": "The Conservation Reserve Program (CRP) is a voluntary USDA program which contracts directly with landowners and operators to cost-effectively implement conservation practices that conserve and improve the nation’s natural resources. The program’s objectives are to protect the nation's long-term capacity to produce food and fiber; to reduce soil erosion and sedimentation, improve water quality, and create or enhance wildlife habitat.",
+      "assistanceListingNumber": "10.069",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-069-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-3831-3835a",
+        "fed:law/pl-115-334"
+      ],
+      "source": [
+        "https://sam.gov/fal/374aea621d354fe7b2f82f3fd7b83cad/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.069",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-069-website",
+        "fed:channel/farm-service-agency/al-10-069-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-069-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-069-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible participants may include: individual; trust – revocable; trust – irrevocable; general partnership; State and local government; joint venture; churches, charities, and non-profit organizations; corporations; public schools; limited liability companies; BIA or Indian represented by BIA; limited partnerships; limited liability partnership; individuals operating a small business; limited liability limited partnerships; Indian tribal ventures. Estate Payment limitation, adjusted gross income provisions and certain payment eligibility requirements apply."
+    },
+    {
+      "id": "fed:law/16-usc-3831-3835a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 3831-3835a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/3831"
+      ]
+    },
+    {
+      "id": "fed:law/pl-115-334",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-334",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/334"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-069-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-069-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fsa.usda.gov/programs-and-services/conservation-programs/conservation-reserve-program/index",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-069-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-069-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-1421.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

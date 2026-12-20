@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-067",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-067",
+      "title": "Strengthening Tribal Nations",
+      "description": "To provide funding to advance nation-to-nation relationships, support Indian families and protect Indian country, support sustainable stewardship of trust resources, and advance Indian education.",
+      "assistanceListingNumber": "15.067",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-067-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-067-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1c67659ede704361930d77936624e61c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.067",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-067-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-067-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-067-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-067-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-067-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-067-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "American Indians/Alaska Natives will be the ultimate beneficiaries of the funded projects either directly or indirectly depending upon the nature of the project."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-067-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-067-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.bia.gov",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-067-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-067-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2022083559.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

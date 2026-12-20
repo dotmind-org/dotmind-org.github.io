@@ -1,0 +1,53 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-356",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-356",
+      "title": "Alaska Native Educational Programs",
+      "description": "To support projects that recognize and address the unique educational needs of Alaska Native students, to recognize the role of Alaska Native languages and cultures and to integrate Alaska Native languages and cultures into education, to support supplemental education programs that benefit Alaska Natives, and to ensure the maximum participation by Alaska Native educators and leaders in programs designed to serve Alaska Native students.",
+      "assistanceListingNumber": "84.356",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-356-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-356-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/abde95d2804b4a9bbe33e6c0cc2807d0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.356",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-356-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-356-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Alaska Native organizations with experience operating Alaska Native education programs; Alaska Native organizations that do not have experience operating Alaska Native education programs, but that apply in partnership with: a State educational agency (SEA) or an Alaska Native organization that operates an Alaska Native education program; or an entity located in Alaska and predominantly governed by Alaska Natives that has experience operating Alaska Native programs and is granted an official charter or sanction from at least one Alaska Native tribe or Alaska Native organization to carry out such programs."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-356-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-356-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Alaska Natives as defined in the Alaska Native Claims Settlement Act."
+    }
+  ]
+}

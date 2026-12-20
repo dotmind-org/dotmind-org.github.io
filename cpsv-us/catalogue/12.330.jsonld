@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/onr/al-12-330",
+      "type": "PublicService",
+      "identifier": "onr.al-12-330",
+      "title": "Science, Technology, Engineering & Mathematics (STEM) Education, Outreach and Workforce Program",
+      "description": "To support educational programs in Science, Technology, Engineering and Mathematics (STEM) Education, Outreach and Workforce Program",
+      "assistanceListingNumber": "12.330",
+      "competentAuthority": [
+        "fed:org/onr"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/onr/al-12-330-applicant-eligibility",
+        "fed:req/onr/al-12-330-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7f2293fcd16549b79f2a6b552e855863/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.330",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/onr/al-12-330-website",
+        "fed:channel/onr/al-12-330-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/onr",
+      "type": "PublicOrganisation",
+      "identifier": "onr",
+      "prefLabel": "ONR",
+      "title": "ONR",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/onr/al-12-330-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "onr.al-12-330-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All responsible sources from public nonprofit institutions/organizations to include elementary, middle and high schools, private non-profit institutions/organizations, small businesses, profit organizations, and other private institutions/organizations may submit proposals. Grants cannot be awarded to individuals."
+    },
+    {
+      "id": "fed:req/onr/al-12-330-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "onr.al-12-330-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Black Colleges and Universities (HBCUs), and Minority Institutions (MIs)."
+    },
+    {
+      "id": "fed:channel/onr/al-12-330-website",
+      "type": "Channel",
+      "identifier": "onr.al-12-330-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.onr.navy.mil",
+      "ownedBy": [
+        "fed:org/onr"
+      ]
+    },
+    {
+      "id": "fed:channel/onr/al-12-330-phone",
+      "type": "Channel",
+      "identifier": "onr.al-12-330-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 948-215-0220.",
+      "ownedBy": [
+        "fed:org/onr"
+      ]
+    }
+  ]
+}

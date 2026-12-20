@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-024",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-024",
+      "title": "Emergency Food and Shelter National Board Program",
+      "description": "This program does not accept unsolicited proposals; the only eligible applicant to FEMA for EFSP funds is the Emergency Food and Shelter Program National Board. EFSP funding is sub-awarded by the National Board to supplement the on-going efforts of local service organizations to provide emergency food and shelter to those in need. The goal and objective of the program is to assist those experiencing, or at risk of experiencing, hunger and/or homelessness. Program funds support the National Preparedness Goal (NPG) by complementing actions undertaken to achieve an “all-of-Nation preparedness approach that optimizes the use of available resources.” When a disaster strikes, it is often the poor or those with economic vulnerabilities who suffer the most. By providing emergency economic assistance that keeps people off the streets, from being evicted from their homes, or with groceries to prevent hunger, the EFSP prepares a population that could otherwise be even more adversely impacted by a disaster situation and mitigates potential burdens imposed on recovery efforts to assist such people. For additional details on the NPG, please refer to http://www.fema.gov/pdf/prepared/npg.pdf. FYs 2019, 2021, 2022, and 2023 supplemental program funding was provided to EFSP for humanitarian relief, such as shelter and other services to migrant families and individuals encountered by the U.S. Department of Homeland Security (DHS).",
+      "assistanceListingNumber": "97.024",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-024-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-024-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-11331-11346"
+      ],
+      "source": [
+        "https://sam.gov/fal/b317f5e1ba1a49929a07671cb45071f7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.024",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-024-website",
+        "fed:channel/federal-emergency-management-agency/al-97-024-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-024-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-024-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The only eligible applicant to FEMA for EFSP funds is the Emergency Food and Shelter Program National Board. EFSP funding is sub-awarded by the National Board to supplement the on-going efforts of local service organizations to provide emergency food and shelter to those in need."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-024-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-024-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The only eligible applicant to FEMA for EFSP funds is the Emergency Food and Shelter Program National Board. EFSP funding is sub-awarded by the National Board to supplement the on-going efforts of local service organizations to provide emergency food and shelter to those in need. The National Board determines which jurisdictions have the highest need for EFSP funding by using a formula based on unemployment and poverty statistics to determine allocations to counties and cities. Service agencies receiving funds from the National Board, via sub-award made by the community’s Local Board, must use these funds to supplement, not replace, their current efforts as this program allows them to extend and expand upon existing services. Humanitarian relief funding is provided to eligible organizations providing shelter, food, transportation, basic heath and first aid (including COVID-19 testing) and other supportive services to migrant families and individuals encountered by DHS."
+    },
+    {
+      "id": "fed:law/42-usc-11331-11346",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 11331-11346",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/11331"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-024-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-024-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Upon issuance of a Notification of Funding Opportunity by FEMA, the EFSP National Board submits its application to FEMA via the current grants system.",
+      "endpointURL": "http://www.fema.gov",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-024-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-024-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202.646.2500.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

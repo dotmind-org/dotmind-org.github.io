@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-consular-affairs/al-19-043",
+      "type": "PublicService",
+      "identifier": "bureau-of-consular-affairs.al-19-043",
+      "title": "Study of International Parental Child Abduction",
+      "description": "To understand better the harmful effects of international parental child abduction on abducted children and left-behind parents to lay the groundwork for futures studies and to improve the supports and services for affected families in the United States.",
+      "assistanceListingNumber": "19.043",
+      "competentAuthority": [
+        "fed:org/bureau-of-consular-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-consular-affairs/al-19-043-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-9122"
+      ],
+      "source": [
+        "https://sam.gov/fal/bb8ff41e9e024ca886ffe660e4c27f98/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.043",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-consular-affairs/al-19-043-website",
+        "fed:channel/bureau-of-consular-affairs/al-19-043-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-consular-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-consular-affairs",
+      "prefLabel": "BUREAU OF CONSULAR AFFAIRS",
+      "title": "BUREAU OF CONSULAR AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-consular-affairs/al-19-043-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-consular-affairs.al-19-043-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public and private institutions of higher education; Public and private nonprofit organizations; Public and private research institutions."
+    },
+    {
+      "id": "fed:law/22-usc-9122",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 9122",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/9122"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-consular-affairs/al-19-043-website",
+      "type": "Channel",
+      "identifier": "bureau-of-consular-affairs.al-19-043-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://travel.state.gov/content/travel/en/International-Parental-Child-Abduction.html",
+      "ownedBy": [
+        "fed:org/bureau-of-consular-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-consular-affairs/al-19-043-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-consular-affairs.al-19-043-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 888-407-4747.",
+      "ownedBy": [
+        "fed:org/bureau-of-consular-affairs"
+      ]
+    }
+  ]
+}

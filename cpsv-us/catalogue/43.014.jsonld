@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-aeronautics-and-space-administration/al-43-014",
+      "type": "PublicService",
+      "identifier": "national-aeronautics-and-space-administration.al-43-014",
+      "title": "Congressionally Directed Programs",
+      "description": "NASA Community Projects/NASA Special Projects are provided by Congress for specific projects or programs in such a manner that the allocation (a) circumvents a merit-based or competitive allocation process, (b) applies to a very limited number of individuals or entities or (c) otherwise curtails the ability of the Executive Branch to independently manage the agency budget.",
+      "assistanceListingNumber": "43.014",
+      "competentAuthority": [
+        "fed:org/national-aeronautics-and-space-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-aeronautics-and-space-administration/al-43-014-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/a2c014c5c08e4e4cb1422babc4d75b01/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=43.014",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-aeronautics-and-space-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-aeronautics-and-space-administration",
+      "prefLabel": "National Aeronautics and Space Administration",
+      "title": "National Aeronautics and Space Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-aeronautics-and-space-administration"
+    },
+    {
+      "id": "fed:req/national-aeronautics-and-space-administration/al-43-014-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-aeronautics-and-space-administration.al-43-014-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Community Projects/Special Projects are specified in the Explanatory Statement, by reference, and the intended recipient of a Community Project/Special Project is designated in the Explanatory Statement pursuant to the statute."
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    }
+  ]
+}

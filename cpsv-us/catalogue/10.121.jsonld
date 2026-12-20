@@ -1,0 +1,83 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-121",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-121",
+      "title": "Emergency Commodity Assistance Program",
+      "description": "ECAP will issue a 1-time economic assistance payment to eligible producers of an eligible commodity for the 2024 crop year if the Secretary determines that the expected gross return per acre for the eligible commodity is less than the expected cost of production per acre for that eligible commodity.",
+      "assistanceListingNumber": "10.121",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/insurance"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/individual",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-121-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7be9668c775243cfb342330551aba3ae/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.121",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-121-website",
+        "fed:channel/farm-service-agency/al-10-121-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-121-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-121-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any producer who has eligible economic losses for the 2024 crop year and report their interest in the covered commodity."
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-121-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-121-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/resources/programs/emergency-commodity-assistance-program",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-121-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-121-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-253-9843.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

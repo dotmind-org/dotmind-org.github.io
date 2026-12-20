@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-006",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-006",
+      "title": "8(a) Business Development Program",
+      "description": "To foster business ownership by individuals who are both socially and economically disadvantaged; and to promote the competitive viability of such firms by providing business development and mentoring assistance including, but not limited to, management and technical assistance, access to capital and other forms of financial assistance, business training and counseling, and access to sole source and limited competition Federal contract opportunities, to help the firms to achieve competitive viability.",
+      "assistanceListingNumber": "59.006",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-006-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-006-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/6603063d298f412b936b6f7300581cd4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.006",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-006-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-006-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Firms applying for 8(a) program participation must meet certain requirements which include, but are not limited to: (a) Status as a small business; (b) at least 51 percent unconditional ownership, control and management of the business by an American citizen(s) determined by SBA to be socially and economically disadvantaged, or by an economically disadvantaged Indian Tribe, Alaska Native Corporation, Native Hawaiian Organization or Community Development Corporations; and (c) demonstrated potential for success; and (d) possess good character."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-006-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-006-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Socially and economically disadvantaged individuals and small businesses owned and operated by such individuals; Indian Tribe, Alaska Native Corporation, Native Hawaiian Organization and Community Development Corporations."
+    }
+  ]
+}

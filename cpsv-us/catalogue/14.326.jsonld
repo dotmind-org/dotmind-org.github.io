@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/asst-secretary-for-housing-federal-housing-commissioner/al-14-326",
+      "type": "PublicService",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-326",
+      "title": "Project Rental Assistance Program of the Section 811 Supportive Housing for Persons with Disabilities (811 PRA).",
+      "description": "The Project Rental Assistance (PRA) provides funding to state housing agencies for project-based rental operating assistance for extremely low-income persons with disabilties. The primary purpose is to identify, stimulate, and support innovate state-level strategies that will transform and increase housing for low-income persons with disabilities while also making available appropriate support and services.",
+      "assistanceListingNumber": "14.326",
+      "competentAuthority": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-326-applicant-eligibility",
+        "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-326-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-8013"
+      ],
+      "source": [
+        "https://sam.gov/fal/e112451af0e0471c95b902d6010457c5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.326",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-326-website",
+        "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-326-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/asst-secretary-for-housing-federal-housing-commissioner",
+      "type": "PublicOrganisation",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner",
+      "prefLabel": "ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER",
+      "title": "ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-326-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-326-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any housing agency currently allocating Low Income Housing Tax Credits (LIHTC) under IRS Section 42 or any housing or Community Development Agency currently allocating and overseeing in good standing HOME Funds or the Section 8 Program or a similar program are eligible applicants, and only one housing agency per state is eligible. Only states that are developing partnerships or that have existing partnerships with State Health Care and Human Service Agency or agencies and the state Medicaid Agency for supportive services are eligible."
+    },
+    {
+      "id": "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-326-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-326-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Extremely low-income non-elderly (18-61 years of age) persons with disabilities that are eligible for community-based, long-term care as provided through Medicaid waivers, Medicaid state plan options or other appropriate services. Eligible applicants will provide these PRA project-based rental assistance funds to not more than 25% of the units in multifamily developments for extremely low-income persons with disabilities which are the beneficiaries."
+    },
+    {
+      "id": "fed:law/42-usc-8013",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 8013",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/8013"
+      ]
+    },
+    {
+      "id": "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-326-website",
+      "type": "Channel",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-326-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hud.gov/program_offices/housing/mfh/grants/section811ptl",
+      "ownedBy": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ]
+    },
+    {
+      "id": "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-326-phone",
+      "type": "Channel",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-326-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024022651.",
+      "ownedBy": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ]
+    }
+  ]
+}

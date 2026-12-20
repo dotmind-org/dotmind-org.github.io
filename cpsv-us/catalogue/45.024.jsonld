@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-endowment-for-the-arts/al-45-024",
+      "type": "PublicService",
+      "identifier": "national-endowment-for-the-arts.al-45-024",
+      "title": "Promotion of the Arts Grants to Organizations and Individuals",
+      "description": "To support opportunities for Americans throughout the nation to experience the arts, foster and celebrate America's artistic heritage and cultural legacy, benefit from arts education at all stages of life, and support arts and health programs.",
+      "assistanceListingNumber": "45.024",
+      "competentAuthority": [
+        "fed:org/national-endowment-for-the-arts"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-endowment-for-the-arts/al-45-024-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/20-usc-951-et-seq",
+        "fed:law/pl-116-136"
+      ],
+      "source": [
+        "https://sam.gov/fal/96f35fdfb762402eaff80e85e669bd21/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=45.024",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-endowment-for-the-arts/al-45-024-website",
+        "fed:channel/national-endowment-for-the-arts/al-45-024-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-endowment-for-the-arts",
+      "type": "PublicOrganisation",
+      "identifier": "national-endowment-for-the-arts",
+      "prefLabel": "National Endowment for the Arts",
+      "title": "National Endowment for the Arts",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-endowment-for-the-arts"
+    },
+    {
+      "id": "fed:req/national-endowment-for-the-arts/al-45-024-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-endowment-for-the-arts.al-45-024-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Tax-exempt organizations meeting the following conditions may apply: (1) No part of any earnings may benefit a private stockholder or individual, and (2) donations to the organization are allowable as charitable deductions under Section 170(c) of the Internal Revenue Code. Examples of eligible organizations are arts institutions, arts service organizations, local arts agencies, official units of state and local governments, federally recognized tribal communities, and Indian tribes. Generally, an organization may submit only one application for a single project per year; must have a five-year history of arts programming prior to the application deadline; and must have submitted acceptable final reports by the due date for all National Endowment for the Arts grants previously received. Certain master artists who have made extraordinary contributions to the arts in the United States are eligible for honorary fellowships awarded on the basis of nominations. Individuals must be U.S. citizens or permanent residents. See respective notices of funding opportunity for more information."
+    },
+    {
+      "id": "fed:law/20-usc-951-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "20 U.S.C. 951 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/20/951"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-136",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-136",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/136"
+      ]
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-arts/al-45-024-website",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-arts.al-45-024-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.arts.gov",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-arts"
+      ]
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-arts/al-45-024-phone",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-arts.al-45-024-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2026825400.",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-arts"
+      ]
+    }
+  ]
+}

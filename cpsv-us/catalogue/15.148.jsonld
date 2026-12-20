@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-148",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-148",
+      "title": "Tribal Energy Development Capacity Grants",
+      "description": "To provide development grants to Indian tribes for use in developing and sustaining the managerial and technical capacity needed to develop their energy resources, and to properly account for resulting energy production and revenues. Proposals from tribes should strive to achieve the following stated goals: Evaluated the type and range of energy development activities that a tribe way want to assume under a TERA; Determine the current level of scientific, technical, administrative, for financial management capacity of the tribe to assume responsibility for the identified development activities; and determine which scientific, technical, administrative, or financial management capacities need enhancement and what process and/or procedures the grantee may use to eliminate these capacity gaps.",
+      "assistanceListingNumber": "15.148",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-148-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-148-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3d7b33df6c4f4627b8504fa2879aee91/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.148",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-148-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-148-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-148-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-148-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-148-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-148-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Tribal Governments and their members."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-148-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-148-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applications must meet all requirements published in the Federal Register notice and be submitted to IEED, Division of Indian Energy Policy Development, Room 20 - South Interior Building, 1951 Constitution Avenue, NW, Washington, DC 20245.",
+      "endpointURL": "https://www.bia.gov/service/grants/tedc",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-148-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-148-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 720-207-8063.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

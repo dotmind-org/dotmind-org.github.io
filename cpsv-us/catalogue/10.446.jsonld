@@ -1,0 +1,109 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-housing-service/al-10-446",
+      "type": "PublicService",
+      "identifier": "rural-housing-service.al-10-446",
+      "title": "Rural Community Development Initiative",
+      "description": "To develop the capacity and ability of private, nonprofit community-based housing and community development organizations, low-income rural communities and/or federally recognized Indian tribes to undertake projects to improve housing, community facilities, and community and economic development projects in rural areas.",
+      "assistanceListingNumber": "10.446",
+      "competentAuthority": [
+        "fed:org/rural-housing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/rural-housing-service/al-10-446-applicant-eligibility",
+        "fed:req/rural-housing-service/al-10-446-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1926",
+        "fed:law/pl-106-78"
+      ],
+      "source": [
+        "https://sam.gov/fal/29af709b9b1e42f4822cfe9b44c0786c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.446",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-housing-service/al-10-446-website",
+        "fed:channel/rural-housing-service/al-10-446-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-housing-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-housing-service",
+      "prefLabel": "RURAL HOUSING SERVICE",
+      "title": "RURAL HOUSING SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-housing-service"
+    },
+    {
+      "id": "fed:req/rural-housing-service/al-10-446-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-housing-service.al-10-446-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This program provides grants to eligible intermediaries (qualified private, non-profit or public organizations) to provide financial and technical assistance to eligible private, non-profit community-based housing and community development organizations, low-income rural communities and/or federally recognized Indian tribes proposing to carry out projects to improve housing, community facilities, and community and economic development projects in rural areas."
+    },
+    {
+      "id": "fed:req/rural-housing-service/al-10-446-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-housing-service.al-10-446-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Recipient entities must be legally organized private, nonprofit community-based housing and community development organizations, low-income rural communities, and Federally recognized Indian Tribes."
+    },
+    {
+      "id": "fed:law/7-usc-1926",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1926",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1926"
+      ]
+    },
+    {
+      "id": "fed:law/pl-106-78",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-78",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/78"
+      ],
+      "description": "The Rural Community Development Initiative (RCDI) program was created by Congress in 1999 (pub. L. 106-78)."
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-446-website",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-446-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rd.usda.gov/programs-services/rural-community-development-initiative-grants",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-446-phone",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-446-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (406) 585-2508.",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    }
+  ]
+}

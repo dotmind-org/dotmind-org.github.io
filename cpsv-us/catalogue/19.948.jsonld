@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-permanent-mission-to-the-organization-of-american-states/al-19-948",
+      "type": "PublicService",
+      "identifier": "us-permanent-mission-to-the-organization-of-american-states.al-19-948",
+      "title": "Organization of American States Programs",
+      "description": "Funds shall be for Organization of American States development assistance programs; building of democracy and restoration of peace; and supporting the work of the Inter-American Commission on Human Rights and the Special Rapporteur for Freedom of Expression",
+      "assistanceListingNumber": "19.948",
+      "competentAuthority": [
+        "fed:org/us-permanent-mission-to-the-organization-of-american-states"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/us-permanent-mission-to-the-organization-of-american-states/al-19-948-applicant-eligibility",
+        "fed:req/us-permanent-mission-to-the-organization-of-american-states/al-19-948-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-2222"
+      ],
+      "source": [
+        "https://sam.gov/fal/fc0f7944590643599c4e4f96e35e34e0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.948",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-permanent-mission-to-the-organization-of-american-states/al-19-948-website",
+        "fed:channel/us-permanent-mission-to-the-organization-of-american-states/al-19-948-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-permanent-mission-to-the-organization-of-american-states",
+      "type": "PublicOrganisation",
+      "identifier": "us-permanent-mission-to-the-organization-of-american-states",
+      "prefLabel": "U.S. Permanent Mission to the Organization of American States",
+      "title": "U.S. Permanent Mission to the Organization of American States",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/us-permanent-mission-to-the-organization-of-american-states/al-19-948-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-permanent-mission-to-the-organization-of-american-states.al-19-948-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All funds may only be provided to the Organization of American States, a public international organization."
+    },
+    {
+      "id": "fed:req/us-permanent-mission-to-the-organization-of-american-states/al-19-948-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-permanent-mission-to-the-organization-of-american-states.al-19-948-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Public International Organization"
+    },
+    {
+      "id": "fed:law/22-usc-2222",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 2222",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/2222"
+      ]
+    },
+    {
+      "id": "fed:channel/us-permanent-mission-to-the-organization-of-american-states/al-19-948-website",
+      "type": "Channel",
+      "identifier": "us-permanent-mission-to-the-organization-of-american-states.al-19-948-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Public International Organization Terms and Conditions Apply",
+      "endpointURL": "http://usoas.usmission.gov",
+      "ownedBy": [
+        "fed:org/us-permanent-mission-to-the-organization-of-american-states"
+      ]
+    },
+    {
+      "id": "fed:channel/us-permanent-mission-to-the-organization-of-american-states/al-19-948-phone",
+      "type": "Channel",
+      "identifier": "us-permanent-mission-to-the-organization-of-american-states.al-19-948-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202647-9376.",
+      "ownedBy": [
+        "fed:org/us-permanent-mission-to-the-organization-of-american-states"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-988",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-988",
+      "title": "Good Neighbor Authority - Recreation",
+      "description": "The Good Neighbor Authority (GNA) is intended to expand limited federal capacity to implement Recreation enhancement or improvement services: The term \"recreation enhancement or improvement services\" means- (A) establishing, repairing, restoring, improving, relocating, constructing, or reconstructing new or existing- (i) trails or trailheads; (ii) campgrounds and camping areas; (iii) cabins; (iv) picnic areas or other day use areas; (v) shooting ranges; (vi) restroom or shower facilities; (vii) paved or permanent roads or parking areas that serve existing recreation facilities or areas; (viii) fishing piers, wildlife viewing platforms, docks, or other constructed features at a recreation site; (ix) boat landings; (x) hunting or fishing sites;",
+      "assistanceListingNumber": "15.988",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-988-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e7e5784fb4824bf3aa9bde13692953e0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.988",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-park-service/al-15-988-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-988-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-988-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The term “good neighbor agreement” means a cooperative agreement (Single Source or Competitive) entered into between the Secretary and a Governor or county, as applicable, to carry out authorized recreation services under this section. Eligible partners include a Governor, Indian Tribe, or county “Governors” includes other appropriate executive officials of an affected state or the Commonwealth of Puerto Rico “County” includes appropriate executive official of an affected county or of a compact of the affected counties when multiple counties are affected. 16 USC 8571 defines the term \"good neighbor agreement\" means a cooperative agreement or contract (including a sole source contract) entered into between the Secretary and a Governor, Indian Tribe, or county, as applicable, to carry out authorized recreation services under this subchapter. (6) Governor The term \"Governor\" means the Governor or any other appropriate executive official of an affected State or the Commonwealth of Puerto Rico"
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-988-phone",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-988-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3039692065. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Notice of Funding Opportunities (NOFO) for this listing will be posted on Grants.gov (opens in new window)(opens in new window).",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    }
+  ]
+}

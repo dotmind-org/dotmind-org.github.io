@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-standards-and-technology/al-11-601",
+      "type": "PublicService",
+      "identifier": "national-institute-of-standards-and-technology.al-11-601",
+      "title": "Calibration Program",
+      "description": "To provide a consistent system of physical measurement in the United States of America.",
+      "assistanceListingNumber": "11.601",
+      "competentAuthority": [
+        "fed:org/national-institute-of-standards-and-technology"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-standards-and-technology/al-11-601-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-271-et-seq-national-institute-of-standards-and-technology-act-as-amended"
+      ],
+      "source": [
+        "https://sam.gov/fal/1ff0bcc71846436d830de296dee2eabc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.601",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-institute-of-standards-and-technology",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-standards-and-technology",
+      "prefLabel": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY",
+      "title": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-standards-and-technology"
+    },
+    {
+      "id": "fed:req/national-institute-of-standards-and-technology/al-11-601-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-standards-and-technology.al-11-601-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Calibrations and tests are provided on a fee basis to state and local governments, academic institutions, scientific laboratories, industrial firms, corporations, and individuals."
+    },
+    {
+      "id": "fed:law/15-usc-271-et-seq-national-institute-of-standards-and-technology-act-as-amended",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 271 et seq., National Institute of Standards and Technology Act, as amended",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/271"
+      ]
+    }
+  ]
+}

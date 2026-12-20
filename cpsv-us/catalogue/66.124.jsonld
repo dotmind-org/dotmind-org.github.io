@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-124",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-124",
+      "title": "Geographic Programs – Coastal Wetlands Planning Protection and Restoration Act",
+      "description": "The EPA Region 6 Coastal Wetlands Planning, Protection and Restoration Act (CWPPRA) program assist federal, state, and local partners to develop, design, and build Louisiana coastal restoration projects. Since 1990, EPA has sponsored the engineering, design, and construction of projects benefiting some 13,000 acres of restored or protected wetlands, marshes, headlands, and barrier islands. EPA Region 6 is one of five federal agencies working with the State of Louisiana to restore coastal Louisiana wetlands.",
+      "assistanceListingNumber": "66.124",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-124-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-124-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2b48f570937a4fd59614948233a8a5ec/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.124",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-124-website",
+        "fed:channel/environmental-protection-agency/al-66-124-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-124-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-124-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants for assistance include State and local governments, including their universities and colleges."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-124-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-124-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and local governments, including their universities and colleges involved in administering coastal wetlands protection, restoration and/or management programs or programs related to or that complement coastal wetlands protection programs."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-124-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-124-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/la/water-louisiana",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-124-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-124-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 214- 665-8423.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

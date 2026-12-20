@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-on-violence-against-women/al-16-588",
+      "type": "PublicService",
+      "identifier": "office-on-violence-against-women.al-16-588",
+      "title": "Violence Against Women Formula Grants",
+      "description": "To assist States, Indian tribal governments, tribal courts, State and local courts, and units of local government to develop and strengthen effective law enforcement and prosecution strategies to combat violent crimes against women, and develop and strengthen victim services in cases involving crimes against women. The Program encourages the development and implementation of effective, victim-centered law enforcement, prosecution, and court strategies to address violent crimes against women and the development and enhancement of victim services in cases involving violent crimes against women.",
+      "assistanceListingNumber": "16.588",
+      "competentAuthority": [
+        "fed:org/office-on-violence-against-women"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-on-violence-against-women/al-16-588-applicant-eligibility",
+        "fed:req/office-on-violence-against-women/al-16-588-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/34-usc-10441-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/9487f7d7568a45ff96d37913802c99b3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.588",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-on-violence-against-women/al-16-588-website",
+        "fed:channel/office-on-violence-against-women/al-16-588-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-on-violence-against-women",
+      "type": "PublicOrganisation",
+      "identifier": "office-on-violence-against-women",
+      "prefLabel": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "title": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-588-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-588-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All States, Puerto Rico, Guam, American Samoa, the Virgin Islands, the Northern Mariana Islands, and the District of Columbia, are eligible."
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-588-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-588-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and local units of government, nonprofit nongovernmental victim service programs, state, local, and tribal courts, and Indian tribal governments."
+    },
+    {
+      "id": "fed:law/34-usc-10441-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "34 U.S.C. 10441 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/34/10441"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-588-website",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-588-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicants must apply through the on-line Grants.gov portal and the Department of Justice's JustGrants System.",
+      "endpointURL": "https://www.justice.gov/ovw",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-588-phone",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-588-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023076026.",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    }
+  ]
+}

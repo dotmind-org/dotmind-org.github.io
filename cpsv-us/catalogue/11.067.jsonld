@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-standards-and-technology/al-11-067",
+      "type": "PublicService",
+      "identifier": "national-institute-of-standards-and-technology.al-11-067",
+      "title": "Physical Measurement Laboratory (PML) Grant Program",
+      "description": "To support the conduct of measurement science, standards development research, and collaborative efforts within the mission of NIST’s Physical Measurement Laboratory.",
+      "assistanceListingNumber": "11.067",
+      "competentAuthority": [
+        "fed:org/national-institute-of-standards-and-technology"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-standards-and-technology/al-11-067-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-7501-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/cc4f350e68cc45e3a43093a624ed43b8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.067",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-standards-and-technology/al-11-067-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-standards-and-technology",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-standards-and-technology",
+      "prefLabel": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY",
+      "title": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-standards-and-technology"
+    },
+    {
+      "id": "fed:req/national-institute-of-standards-and-technology/al-11-067-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-standards-and-technology.al-11-067-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Nonprofit Organization, For-Profit Organization, State, Local, Tribal, Foreign Government."
+    },
+    {
+      "id": "fed:law/15-usc-7501-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 7501 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/7501"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-standards-and-technology/al-11-067-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-standards-and-technology.al-11-067-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-768-4502.",
+      "ownedBy": [
+        "fed:org/national-institute-of-standards-and-technology"
+      ]
+    }
+  ]
+}

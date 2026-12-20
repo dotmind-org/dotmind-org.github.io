@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-citizenship-and-immigration-services/al-97-154",
+      "type": "PublicService",
+      "identifier": "us-citizenship-and-immigration-services.al-97-154",
+      "title": "Citizenship Integration Training Academy",
+      "description": "The Office of Citizenship, Partnership and Engagement (OCPE), within US. Citizenship and Immigration Services (USCIS), Department of Homeland Security (DHS), is charged with promoting instruction and training on the rights and responsibilities of citizenship. USCIS recognizes that naturalization is a key milestone in the civic integration of immigrants. Naturalization requirements, such as knowledge of English and of U.S. history and civics, encourage civic learning and build a strong foundation upon which immigrants can fully integrate into society. Through preparing for naturalization, immigrants will gain the tools to become successful citizens and meet their responsibilities as United States citizens. The goal of the Citizenship and Integration Grant Program is to expand the availability of high-quality citizenship preparation services for lawful permanent residents (LPRs) across the nation and to provide opportunities for lawful permanent residents to gain the knowledge and training necessary to integrate into the fabric of American society. The Citizenship and Integration Grant Program supports the objectives of Executive Order 14012, Restoring Faith in Our Legal Immigration Systems and Strengthening Integration and Inclusion Efforts for New Americans, by promoting integration, inclusion, and citizenship. Furthermore, the goals of the Citizenship and Integration Grant Program address the DHS mission to enforce and administer our immigration laws as stated in the 2014 Quadrennial Homeland Security Review as the program provides lawful permanent residents instruction on the rights and responsibilities of U.S. citizenship and information and support on how to apply for naturalization within the authorized practice of immigration law.",
+      "assistanceListingNumber": "97.154",
+      "competentAuthority": [
+        "fed:org/us-citizenship-and-immigration-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/us-citizenship-and-immigration-services/al-97-154-applicant-eligibility",
+        "fed:req/us-citizenship-and-immigration-services/al-97-154-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/100a7edb33dd4eccbe8435fb3f0f358c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.154",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-citizenship-and-immigration-services/al-97-154-website",
+        "fed:channel/us-citizenship-and-immigration-services/al-97-154-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-citizenship-and-immigration-services",
+      "type": "PublicOrganisation",
+      "identifier": "us-citizenship-and-immigration-services",
+      "prefLabel": "U.S. CITIZENSHIP AND IMMIGRATION SERVICES",
+      "title": "U.S. CITIZENSHIP AND IMMIGRATION SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "u-s-citizenship-and-immigration-services"
+    },
+    {
+      "id": "fed:req/us-citizenship-and-immigration-services/al-97-154-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-citizenship-and-immigration-services.al-97-154-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Public nonprofit institution/organization (includes institutions of higher education and hospitals), Private nonprofit institution/organization (includes institutions of higher education and hospitals), State, Federally Recognized Indian Tribal Governments."
+    },
+    {
+      "id": "fed:req/us-citizenship-and-immigration-services/al-97-154-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-citizenship-and-immigration-services.al-97-154-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Refugee/Alien."
+    },
+    {
+      "id": "fed:channel/us-citizenship-and-immigration-services/al-97-154-website",
+      "type": "Channel",
+      "identifier": "us-citizenship-and-immigration-services.al-97-154-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Each Notice of Funding Opportunity reports the deadline for applications. 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Application deadline and other information are contained in the Notice of Funding Opportunity announcements",
+      "endpointURL": "http://www.uscis.gov/grants",
+      "ownedBy": [
+        "fed:org/us-citizenship-and-immigration-services"
+      ]
+    },
+    {
+      "id": "fed:channel/us-citizenship-and-immigration-services/al-97-154-phone",
+      "type": "Channel",
+      "identifier": "us-citizenship-and-immigration-services.al-97-154-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 612-418-1887.",
+      "ownedBy": [
+        "fed:org/us-citizenship-and-immigration-services"
+      ]
+    }
+  ]
+}

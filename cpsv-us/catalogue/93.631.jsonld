@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-631",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-631",
+      "title": "Developmental Disabilities Projects of National Significance",
+      "description": "To provide for grants, contracts and cooperative agreements for projects of national significance that create opportunities for individuals with intellectual and developmental disabilities to directly and fully contribute to, and participate in, all facets of community life; and support the development of national and State policies that reinforce, promote the self-determination, independence, productivity, and integration and inclusion of individuals with intellectual and developmental disabilities in all facets of community life.",
+      "assistanceListingNumber": "93.631",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-631-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-15081-15083",
+        "fed:law/pl-106-402"
+      ],
+      "source": [
+        "https://sam.gov/fal/e8adfedf8475496aabed6a99477cb5af/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.631",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-631-website",
+        "fed:channel/administration-for-community-living-acl/al-93-631-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-631-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-631-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "In general, any State, local, public or private nonprofit organization or agency may apply."
+    },
+    {
+      "id": "fed:law/42-usc-15081-15083",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 15081-15083",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/15081"
+      ]
+    },
+    {
+      "id": "fed:law/pl-106-402",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-402",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/402"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-631-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-631-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acl.gov/Programs/AIDD/Index.aspx",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-631-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-631-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027957401.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

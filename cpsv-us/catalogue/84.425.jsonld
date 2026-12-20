@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/education-department/al-84-425",
+      "type": "PublicService",
+      "identifier": "education-department.al-84-425",
+      "title": "Education Stabilization Fund",
+      "description": "To prevent, prepare for, and respond to the coronavirus COVID-19 disease pandemic.",
+      "assistanceListingNumber": "84.425",
+      "competentAuthority": [
+        "fed:org/education-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/education-department/al-84-425-applicant-eligibility",
+        "fed:req/education-department/al-84-425-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-136"
+      ],
+      "source": [
+        "https://sam.gov/fal/a9ebad1bf215462181414ed0c14eae39/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.425",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/education-department/al-84-425-website",
+        "fed:channel/education-department/al-84-425-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/education-department",
+      "type": "PublicOrganisation",
+      "identifier": "education-department",
+      "prefLabel": "Department of Education",
+      "title": "Department of Education",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "education-department"
+    },
+    {
+      "id": "fed:req/education-department/al-84-425-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-425-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: State, State (includes District of Columbia, public institutions of higher education and hospitals)."
+    },
+    {
+      "id": "fed:req/education-department/al-84-425-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-425-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State educational agencies, local educational agencies, colleges, universities, and other education-related entities, and their students, faculty, staff, and employees, will benefit."
+    },
+    {
+      "id": "fed:law/pl-116-136",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-136",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/136"
+      ]
+    },
+    {
+      "id": "fed:channel/education-department/al-84-425-website",
+      "type": "Channel",
+      "identifier": "education-department.al-84-425-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Contact the program office for additional information.",
+      "endpointURL": "https://www.ed.gov/teaching-and-administration/safe-learning-environments/covid-19/covid-19-resources-for-schools-students-and-families",
+      "ownedBy": [
+        "fed:org/education-department"
+      ]
+    },
+    {
+      "id": "fed:channel/education-department/al-84-425-phone",
+      "type": "Channel",
+      "identifier": "education-department.al-84-425-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 401-8368.",
+      "ownedBy": [
+        "fed:org/education-department"
+      ]
+    }
+  ]
+}

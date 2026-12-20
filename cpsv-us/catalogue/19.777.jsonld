@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-777",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-777",
+      "title": "100,000 Strong in the Americas Innovation Fund",
+      "description": "WHA’s signature hemisphere-wide 100K Strong Initiative provides funds to teams of U.S. and regional education institutions to build partnerships that expand access to educational exchanges and training opportunities in the Americas. 100K Strong champions American excellence and innovation, creates long-term public-private-academic sector partnerships that ensure a stronger, more secure, and prosperous Hemisphere. 100K Strong benefits U.S. economies and projects American innovation and strength by establishing deep, long-term institutional partnerships that also counter China’s influence in the Western Hemisphere. Primary goals include following: a) increase number of grants available to HEIs throughout the Western Hemisphere; b) foster connectivity between HEIs in the region; 3) promote and select competitive 100K program proposals from HEIs; 4) monitor 100K projects and support HEI-grant recipients during implementation and reporting; 5) conduct evaluation of impact of 100K grants on HEI recipients and students/faculty; 6) distribute targeted 100K-branded materials; 7) identify and cultivate non-USG funds from regional private, public, academic sectors in coordination with WHA-DC and WHA Posts.",
+      "assistanceListingNumber": "19.777",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-777-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/32fe0c6b48cf4b908318202bc86bc32b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.777",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/state-department/al-19-777-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-777-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-777-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Must consult specific announcement as posted. on grants.gov or via Letter of Invitation (limited competition) in coordination with regional Bureau and A/GA"
+    },
+    {
+      "id": "fed:channel/state-department/al-19-777-phone",
+      "type": "Channel",
+      "identifier": "state-department.al-19-777-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2026558226.",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    }
+  ]
+}

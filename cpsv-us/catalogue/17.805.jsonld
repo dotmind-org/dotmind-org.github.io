@@ -1,0 +1,110 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-employment-and-training-services/al-17-805",
+      "type": "PublicService",
+      "identifier": "veterans-employment-and-training-services.al-17-805",
+      "title": "Homeless Veterans’ Reintegration Program",
+      "description": "The Homeless Veterans’ Reintegration Program (HVRP) is the only federal grant to focus exclusively on competitive employment for veterans experiencing homelessness. The HVRP has strong partnerships between public, private, and nonprofit organizations, especially those that employ and partner with veterans who have experienced homelessness, to deliver services to veterans experiencing or at risk of homelessness assisting them in overcoming barriers to employment.",
+      "assistanceListingNumber": "17.805",
+      "competentAuthority": [
+        "fed:org/veterans-employment-and-training-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/veterans-employment-and-training-services/al-17-805-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/38-usc-2021",
+        "fed:law/38-usc-2021a",
+        "fed:law/38-usc-2023"
+      ],
+      "source": [
+        "https://sam.gov/fal/176efb945f064e30a9b5dd5337634657/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.805",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/veterans-employment-and-training-services/al-17-805-website",
+        "fed:channel/veterans-employment-and-training-services/al-17-805-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/veterans-employment-and-training-services",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-employment-and-training-services",
+      "prefLabel": "VETERANS EMPLOYMENT AND TRAINING SERVICES",
+      "title": "VETERANS EMPLOYMENT AND TRAINING SERVICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/veterans-employment-and-training-services/al-17-805-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-employment-and-training-services.al-17-805-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "• State governments • County governments • City or township governments • Special district governments • Public and State-controlled institutions of higher education • Native American tribal governments (federally recognized) • Public housing authorities/Indian housing authorities • Native American tribal organizations (other than federally recognized tribal governments) • Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education • Nonprofits without 501(c)(3) status with the IRS, other than institutions of higher education • Private institutions of higher education • For-profit organizations other than small businesses • Small businesses • U.S. Territories or Possessions • Native American Tribally Designated Organizations • State and Local Workforce Development Boards (SWDB/LWDB) established under the Workforce Innovation and Opportunity Act (WIOA) • Faith-based organizations • Other State and Local Government Agencies"
+    },
+    {
+      "id": "fed:law/38-usc-2021",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 2021",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/2021"
+      ]
+    },
+    {
+      "id": "fed:law/38-usc-2021a",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 2021A",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/2021A"
+      ]
+    },
+    {
+      "id": "fed:law/38-usc-2023",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 2023",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/2023"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-employment-and-training-services/al-17-805-website",
+      "type": "Channel",
+      "identifier": "veterans-employment-and-training-services.al-17-805-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.dol.gov/agencies/vets/programs/hvrp",
+      "ownedBy": [
+        "fed:org/veterans-employment-and-training-services"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-employment-and-training-services/al-17-805-phone",
+      "type": "Channel",
+      "identifier": "veterans-employment-and-training-services.al-17-805-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-604-0845.",
+      "ownedBy": [
+        "fed:org/veterans-employment-and-training-services"
+      ]
+    }
+  ]
+}

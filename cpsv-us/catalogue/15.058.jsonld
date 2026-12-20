@@ -1,0 +1,51 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-058",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-058",
+      "title": "Indian Post Secondary Schools",
+      "description": "To provide postsecondary educational opportunities for American Indian Students.",
+      "assistanceListingNumber": "15.058",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-058-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-058-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/37c95253d63c44029328bdf966f0677f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.058",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-058-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-058-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "American Indians and Alaskan Natives."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-058-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-058-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "American Indians and Alaskan Natives."
+    }
+  ]
+}

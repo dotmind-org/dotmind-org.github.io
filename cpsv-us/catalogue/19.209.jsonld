@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-209",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-209",
+      "title": "Student Programs and Fellowships",
+      "description": "Attract and recruit highly talented and qualified candidates who inclusively represent the cultural, social, ethnic, racial, gender, and geographic diversity of the United States and develop a cadre of future diplomats and professionals dedicated to representing America’s interests abroad.",
+      "assistanceListingNumber": "19.209",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-209-applicant-eligibility",
+        "fed:req/state-department/al-19-209-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5085fa6750384c95ab3dc3223a11987b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.209",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-209-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-209-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "See NOFO on grants.gov for more info."
+    },
+    {
+      "id": "fed:req/state-department/al-19-209-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-209-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "See NOFO on grants.gov for more info."
+    }
+  ]
+}

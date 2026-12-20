@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/drug-enforcement-administration/al-16-001",
+      "type": "PublicService",
+      "identifier": "drug-enforcement-administration.al-16-001",
+      "title": "Law Enforcement Assistance Narcotics and Dangerous Drugs Laboratory Analysis",
+      "description": "To provide technical assistance to dully constituted state, county, and municipal law enforcement agencies regarding specialized forensic examinations involving drug evidence.",
+      "assistanceListingNumber": "16.001",
+      "competentAuthority": [
+        "fed:org/drug-enforcement-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/drug-enforcement-administration/al-16-001-applicant-eligibility",
+        "fed:req/drug-enforcement-administration/al-16-001-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c6fde004e19a83b0ae997253d46cbd90/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.001",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/drug-enforcement-administration",
+      "type": "PublicOrganisation",
+      "identifier": "drug-enforcement-administration",
+      "prefLabel": "Drug Enforcement Administration",
+      "title": "Drug Enforcement Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "drug-enforcement-administration"
+    },
+    {
+      "id": "fed:req/drug-enforcement-administration/al-16-001-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "drug-enforcement-administration.al-16-001-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any duly constituted State and local law enforcement agency in the United States or any of its possessions."
+    },
+    {
+      "id": "fed:req/drug-enforcement-administration/al-16-001-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "drug-enforcement-administration.al-16-001-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Any duly constituted State and local law enforcement agency in the United States or any of its possessions."
+    }
+  ]
+}

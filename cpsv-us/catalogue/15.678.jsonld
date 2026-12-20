@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-678",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-678",
+      "title": "Cooperative Ecosystem Studies Units",
+      "description": "The Cooperative Ecosystem Studies Units (CESU) Network is a national, collaborative consortium of federal agencies, tribes, universities, state and local governments, and other partners that provide scientific research, technical assistance, and education on natural and cultural resource issues to federal land management, environmental, and research agencies. There are currently 17 CESUs throughout the country. Each is comprised of a host university, multiple federal agencies, and additional academic and nonfederal partners.",
+      "assistanceListingNumber": "15.678",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-678-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-678-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1210b415ee2b478faaa1bed0c3427c19/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.678",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-678-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-678-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-678-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-678-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Federal, State (includes District of Columbia, public institutions of higher education and hospitals), Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals, Other public institution/organization, State, Native American Organizations (includes Indian groups, cooperatives, corporations, partnerships, associations)."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-678-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-678-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "University faculty; federal employees by accessing increased opportunities for interdisciplinary, multi-agency research projects related to federal resource management issues; any entity which may, will, or can benefit from the contemplated activity; students, researchers, experts, and instructors as members of the general public."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-678-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-678-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Funding opportunity announcements and complete application instructions are posted online at Grants.gov at http://www.grants.gov. All applicants must submit a complete, signed Standard Form 424, Application for Federal Assistance.",
+      "endpointURL": "http://www.fws.gov",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-678-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-678-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-358-1881.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

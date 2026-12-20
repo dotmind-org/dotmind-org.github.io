@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-663",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-663",
+      "title": "NFWF-USFWS Conservation Partnership",
+      "description": "Partnering with individuals, government agencies, nonprofit organizations and corporations, the National Fish and Wildlife Foundation (NFWF) works to protect and restore imperiled species, promote healthy oceans and estuaries, improve working landscapes for wildlife, advance sustainable fisheries and conserve water for wildlife and people. NFWF is an independent 501(c)(3) nonprofit organization, governed by a 30-member Board of Directors approved by the Secretary of the Interior. Conservation programs cover many ecosystems and address challenges in oceans and coasts, forests and grasslands and freshwater environments. This program uses direct funding only from the annual appropriations law for on-the-ground conservation matched at least at a 1:1 basis.",
+      "assistanceListingNumber": "15.663",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-663-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-663-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1473724f0044462a8274bf30cad41cb2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.663",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-663-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-663-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-663-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-663-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "National Fish and Wildlife Foundation is the only eligible applicant for this annual award."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-663-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-663-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries include fish, wildlife and their habitats, the American people and, where applicable, international partners, wildlife and natural resources."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-663-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-663-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.nfwf.org/",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-663-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-663-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 358-2214.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

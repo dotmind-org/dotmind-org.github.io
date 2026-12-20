@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-048",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-048",
+      "title": "Bureau of Indian Affairs Facilities Operations and Maintenance",
+      "description": "To provide funds for basic operating services to Bureau-owned or Bureau-operated non-education facilities and to maintain these facilities in a safe operating condition for the conduct of Bureau programs.",
+      "assistanceListingNumber": "15.048",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-048-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-048-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-114-287",
+        "fed:law/pl-114-318"
+      ],
+      "source": [
+        "https://sam.gov/fal/55c9a6ed929f4ea6a1905ad39c1105bc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.048",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-048-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-048-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-048-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-048-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments who have Bureau-owned or Bureau-operated facilities on their reservation."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-048-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-048-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and occupants and visitors of Bureau-owned or Bureau-operated facilities."
+    },
+    {
+      "id": "fed:law/pl-114-287",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-287",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/287"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-318",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-318",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/318"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-048-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-048-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Initial applications must contain the information specified in 25 CFR Part 900, Subpart C \"Contract Proposal Contents.\" Completed applications should be submitted to the local Bureau agency or regional office listed in Appendix IV of the Catalog.",
+      "endpointURL": "https://www.bia.gov/as-ia/ofpsm/dfmc",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-048-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-048-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 505-563-5234.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

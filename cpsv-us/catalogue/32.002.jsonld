@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-communications-commission/al-32-002",
+      "type": "PublicService",
+      "identifier": "federal-communications-commission.al-32-002",
+      "title": "UNIVERSAL SERVICE FUND - HIGH COST",
+      "description": "Universal service has been defined by Congress as “an evolving level of telecommunications services . . . taking into account advances in telecommunications and information technologies and services.” 47 U.S.C. 254(c). Universal service support generally is distributed only to eligible telecommunications carriers and must be used “only for the provision, maintenance, and upgrading of facilities and services for which the support is intended.” 47 U.S.C. 254(e). In addition, policies for the advancement and preservation of universal service must be based on certain principles established by Congress. See 47 U.S.C. 254(b). Consistent with these statutory provisions, the FCC has established the Universal Service Fund, which disburses support for the provision of telecommunications services, as well as other services and facilities (including broadband) for high-cost areas, schools and libraries, rural health care providers, and low-income consumers.",
+      "assistanceListingNumber": "32.002",
+      "competentAuthority": [
+        "fed:org/federal-communications-commission"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/federal-communications-commission/al-32-002-applicant-eligibility",
+        "fed:req/federal-communications-commission/al-32-002-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/47-usc-254"
+      ],
+      "source": [
+        "https://sam.gov/fal/49415d461ad94fb6a3df291fa40f9a3c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=32.002",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-communications-commission/al-32-002-website",
+        "fed:channel/federal-communications-commission/al-32-002-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-communications-commission",
+      "type": "PublicOrganisation",
+      "identifier": "federal-communications-commission",
+      "prefLabel": "Federal Communications Commission",
+      "title": "Federal Communications Commission",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-communications-commission"
+    },
+    {
+      "id": "fed:req/federal-communications-commission/al-32-002-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-communications-commission.al-32-002-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be an Eligible Telecommunications Carrier (ETC). Wireless and wireline carriers that are ETCs and that comply with requirements established by the FCC for the High Cost Program."
+    },
+    {
+      "id": "fed:req/federal-communications-commission/al-32-002-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-communications-commission.al-32-002-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries are broadband and voice customers located in high cost areas. The USF Administrator maintains the Connect America Fund Map (https://data.usac.org/publicreports/caf-map/) which illustrates whether a location is in an eligible area or not, as well as reported deployed locations."
+    },
+    {
+      "id": "fed:law/47-usc-254",
+      "type": "LegalResource",
+      "uscCitation": "47 U.S.C. 254",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/47/254"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-communications-commission/al-32-002-website",
+      "type": "Channel",
+      "identifier": "federal-communications-commission.al-32-002-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Carriers are required to have an eligible telecommunication carrier designation (ETC) awarded either by the state or, if the carrier is outside of state jurisdiction, the FCC. There are other certifications and forms carriers must submit to receive support from certain mechanisms. In other cases, the FCC authorizes or provides notice of carrier support through High Cost Program funds via public notice. Given the complexity of the High Cost program, carriers provide various forms and certifications to receive the funding for which they “apply”.",
+      "endpointURL": "https://www.fcc.gov/general/universal-service-high-cost-areas-connect-america-fund",
+      "ownedBy": [
+        "fed:org/federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-communications-commission/al-32-002-phone",
+      "type": "Channel",
+      "identifier": "federal-communications-commission.al-32-002-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024187400.",
+      "ownedBy": [
+        "fed:org/federal-communications-commission"
+      ]
+    }
+  ]
+}

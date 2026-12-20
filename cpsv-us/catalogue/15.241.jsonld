@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-land-management/al-15-241",
+      "type": "PublicService",
+      "identifier": "bureau-of-land-management.al-15-241",
+      "title": "Indian Self-Determination Act Contracts, Grants and Cooperative Agreements",
+      "description": "To provide maximum Indian participation in the government and education of the Indian people; to provide the full participation of the Indian tribes in programs and services conducted by the Bureau of Land Management for Indians and to encourage the development of human resources of the Indian people; and to establish program assistance to upgrade Indian education that will support the right of Indian citizens and for other purposes.",
+      "assistanceListingNumber": "15.241",
+      "competentAuthority": [
+        "fed:org/bureau-of-land-management"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-land-management/al-15-241-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d216208e96574128b083bbe32dc42476/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.241",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-land-management/al-15-241-website",
+        "fed:channel/bureau-of-land-management/al-15-241-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-land-management",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-land-management",
+      "prefLabel": "Bureau of Land Management",
+      "title": "Bureau of Land Management",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "land-management-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-land-management/al-15-241-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-land-management.al-15-241-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally recognized Indian tribal governments and any Alaska Native Village, or regional or village corporation."
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-241-website",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-241-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The application and selection process is governed by regulations contained in 25 CFR Part 1000. The regulations contained in 2 CFR 200 do not apply to this program. Applicants first apply for inclusion in an applicant pool. Once an Indian tribe/consortium has established eligibility for admission to the applicant pool, it can be selected to become a Self-Governance Tribe. Application information is available from the office(s) listed below under \"Information Contacts.\"",
+      "endpointURL": "http://www.blm.gov/alaska",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-241-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-241-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (907) 271-4136.",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agency-for-international-development/al-98-008",
+      "type": "PublicService",
+      "identifier": "agency-for-international-development.al-98-008",
+      "title": "Food for Peace Emergency Program (EP)",
+      "description": "To improve access, availability and utilization of food in food insecure environments abroad. The priority for Title II emergency programs is to prevent hunger and malnutrition in food insecure areas or countries.",
+      "assistanceListingNumber": "98.008",
+      "competentAuthority": [
+        "fed:org/agency-for-international-development"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/agency-for-international-development/al-98-008-applicant-eligibility",
+        "fed:req/agency-for-international-development/al-98-008-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0463c36b6fe748af80c3070d2480a9a3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=98.008",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/agency-for-international-development/al-98-008-website",
+        "fed:channel/agency-for-international-development/al-98-008-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/agency-for-international-development",
+      "type": "PublicOrganisation",
+      "identifier": "agency-for-international-development",
+      "prefLabel": "Agency for International Development",
+      "title": "Agency for International Development",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agency-for-international-development"
+    },
+    {
+      "id": "fed:req/agency-for-international-development/al-98-008-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agency-for-international-development.al-98-008-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private non-profit institutions/organizations are eligible for this program. Specifically, an organization must be a Private Voluntary Organization (PVO) or cooperative. If a U.S. based PVO, the organization must be registered with USAID as of the date of its application. In order to be awarded a program the organization must also be registered with the Office of Food for Peace."
+    },
+    {
+      "id": "fed:req/agency-for-international-development/al-98-008-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agency-for-international-development.al-98-008-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Private, non-profit institutions/organizations will benefit from this program along with vulnerable and food insecure populations."
+    },
+    {
+      "id": "fed:channel/agency-for-international-development/al-98-008-website",
+      "type": "Channel",
+      "identifier": "agency-for-international-development.al-98-008-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Submission of Application (including SF 424 and 424a) in line with Emergency Proposal Guidelines.",
+      "endpointURL": "http://www.usaid.gov",
+      "ownedBy": [
+        "fed:org/agency-for-international-development"
+      ]
+    },
+    {
+      "id": "fed:channel/agency-for-international-development/al-98-008-phone",
+      "type": "Channel",
+      "identifier": "agency-for-international-development.al-98-008-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-916-2573.",
+      "ownedBy": [
+        "fed:org/agency-for-international-development"
+      ]
+    }
+  ]
+}

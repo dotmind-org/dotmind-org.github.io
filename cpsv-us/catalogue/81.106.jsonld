@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-106",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-106",
+      "title": "Transport of Transuranic Wastes to the Waste Isolation Pilot Plant: States and Tribal Concerns, Proposed Solutions",
+      "description": "To enlist cooperation among the Tribal and the Southern, Western, and Midwest state governments along the Waste Isolation Pilot Plant (WIPP) shipping corridors in developing plans and procedures for the safe and uneventful transportation of transuranic waste from current temporary storage facilities to the WIPP",
+      "assistanceListingNumber": "81.106",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-106-applicant-eligibility",
+        "fed:req/energy-department/al-81-106-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-104-201"
+      ],
+      "source": [
+        "https://sam.gov/fal/157bbee6de784dc9b786aa930e934ec6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.106",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-106-website",
+        "fed:channel/energy-department/al-81-106-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-106-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-106-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility is restricted by action of the Western Interstate Energy Board, Southern States Energy Board, the State of New Mexico, Council of State Governments (midwest region), and tribal governments along WIPP transportation routes. DOE administers agreements with 10 southern State governments, and two Midwest state governments. The Western Interstate Energy Board is the negotiating body for 11 western states on the WIPP transportation route. Each tribal government on the WIPP transportation route elected to represent themselves. Participation in this program is restricted to the above list of organizations and to the affected tribal governments."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-106-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-106-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Benefits from this program will go to DOE and the State and tribal governments located on the WIPP disposal phase shipping corridor."
+    },
+    {
+      "id": "fed:law/pl-104-201",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 104-201",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/104/public/201"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-106-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-106-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: After informal communication, a formal application by the applicant is submitted to the DOE Carlsbad Field Office. Note: All eligible parties are participating in the program and applications from others will not be accepted",
+      "endpointURL": "http://www.wipp.energy.gov/",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-106-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-106-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2025865382.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

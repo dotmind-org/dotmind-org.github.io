@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/risk-management-agency/al-10-450",
+      "type": "PublicService",
+      "identifier": "risk-management-agency.al-10-450",
+      "title": "Crop Insurance",
+      "description": "Risk Management Agency’s (RMA) mission is serving America’s agricultural producers through effective, market-based risk management tools and solutions to strengthen the economic stability of agricultural producers and rural communities. To carry out this mission, RMA operates and manages the Federal Crop Insurance Corporation (FCIC). FCIC provides crop insurance and risk management strategies to American producers. Private sector insurance providers, approved by FCIC, sell and service the policies. RMA develops and/or approves premium rates, administers the premium and expense subsidies, approves and support products, and reinsures the Approved Insurance Providers (AIPs). In addition, RMA sponsor educational programs on risk management and undertakes compliance activities to ensure program soundness.",
+      "assistanceListingNumber": "10.450",
+      "competentAuthority": [
+        "fed:org/risk-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/insurance",
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/risk-management-agency/al-10-450-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1501-1524"
+      ],
+      "source": [
+        "https://sam.gov/fal/ef4de561fc8944e0b86c292897be01bc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.450",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/risk-management-agency/al-10-450-website",
+        "fed:channel/risk-management-agency/al-10-450-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/risk-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "risk-management-agency",
+      "prefLabel": "Risk Management Agency",
+      "title": "Risk Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "risk-management-agency"
+    },
+    {
+      "id": "fed:req/risk-management-agency/al-10-450-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "risk-management-agency.al-10-450-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Unless otherwise restricted by the insurance policy, owners or operators of farmland, who have an insurable interest in a crop in a county where insurance is offered on that crop, are eligible for insurance."
+    },
+    {
+      "id": "fed:law/7-usc-1501-1524",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1501-1524",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1501"
+      ]
+    },
+    {
+      "id": "fed:channel/risk-management-agency/al-10-450-website",
+      "type": "Channel",
+      "identifier": "risk-management-agency.al-10-450-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rma.usda.gov",
+      "ownedBy": [
+        "fed:org/risk-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/risk-management-agency/al-10-450-phone",
+      "type": "Channel",
+      "identifier": "risk-management-agency.al-10-450-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 816-507-9302.",
+      "ownedBy": [
+        "fed:org/risk-management-agency"
+      ]
+    }
+  ]
+}

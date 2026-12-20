@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-508",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-508",
+      "title": "Senior Environmental Employment Program",
+      "description": "To use the talents of Americans 55 years of age or older to provide technical assistance to Federal, State, and local environmental agencies for projects of pollution prevention, abatement, and control to achieve the Agency's goals. The Environmental Programs Assistance Act of 1984 (Pub. L. 98-313) authorizes the Administrator of the EPA \"to make grants to, or enter into cooperative agreements with private, nonprofit organizations designated by the Secretary of Labor under Title V of the Older Americans Act of 1965.\" In FY 2025, these cooperative agreements will continue to utilize the talents of older Americans in temporary, full time or part time positions \"providing technical assistance to Federal, State, and local environmental agencies for projects of pollution prevention, abatement, and control.\" \"Technical assistance\" may include any activity performed for the EPA in support of its projects ranging from inspections of underground storage tanks, to support for a Headquarters staff office. This allows for the coverage of all types of SEE program positions from professional to clerical. Annual funding priorities are not established at the SEE program level. Rather, Senior Resource Officials from the participating 45 program offices establish priorities requiring SEE program support.",
+      "assistanceListingNumber": "66.508",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-508-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-508-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-4368a"
+      ],
+      "source": [
+        "https://sam.gov/fal/c083df384a7b415f9711e6f8dd7492fd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.508",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-508-website",
+        "fed:channel/environmental-protection-agency/al-66-508-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-508-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-508-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private, nonprofit organizations designated by the Secretary of Labor under Title V of the Older Americans Act of 1965."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-508-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-508-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federal, State, and local environmental agencies and individuals 55 years old or older."
+    },
+    {
+      "id": "fed:law/42-usc-4368a",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 4368a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/4368a"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-508-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-508-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/careers/senior-environmental-employment-see-program",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-508-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-508-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 564-4390.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

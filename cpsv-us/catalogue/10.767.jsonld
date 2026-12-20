@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-767",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-767",
+      "title": "Intermediary Relending Program",
+      "description": "Establish revolving loan funds for the purpose of providing loans to ultimate recipients to promote community development, establish new businesses, establish and support microlending programs, and increase access to capital for start-ups and other small rural businesses and cooperatives in rural areas. Program performance is measured by the number of jobs created/saved and businesses assisted. The Agency tries to maintain a low default rate.",
+      "assistanceListingNumber": "10.767",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-767-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1932"
+      ],
+      "source": [
+        "https://sam.gov/fal/102ba267d966407c9772ec78f783135e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.767",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-767-website",
+        "fed:channel/rural-business-cooperative-service/al-10-767-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-767-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-767-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible intermediaries may include: Private nonprofit organizations, State or local governments, and Federally recognized Indian tribes and cooperatives."
+    },
+    {
+      "id": "fed:law/7-usc-1932",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1932",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1932"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-767-website",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-767-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/intermediary-relending-program",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-767-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-767-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-1400.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

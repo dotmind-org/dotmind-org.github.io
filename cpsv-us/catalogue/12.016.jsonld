@@ -1,0 +1,106 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/washington-headquarters-services-whs/al-12-016",
+      "type": "PublicService",
+      "identifier": "washington-headquarters-services-whs.al-12-016",
+      "title": "Transportation - DASH 102X and WMATA 7M Shuttles",
+      "description": "Objective is to provide Transportation between the Mark Center, the Pentagon, and the City of Alexandria, VA. This will be awarded by the City of Alexandria DASH 102X Shuttle and the Washington Metropolitan Area Transit Authority (WMATA) A90 Shuttle routes.",
+      "assistanceListingNumber": "12.016",
+      "competentAuthority": [
+        "fed:org/washington-headquarters-services-whs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/washington-headquarters-services-whs/al-12-016-applicant-eligibility",
+        "fed:req/washington-headquarters-services-whs/al-12-016-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-2687",
+        "fed:law/pl-110-181"
+      ],
+      "source": [
+        "https://sam.gov/fal/773ff408ebd04f5a9a20258911d7723f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.016",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/washington-headquarters-services-whs/al-12-016-website",
+        "fed:channel/washington-headquarters-services-whs/al-12-016-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/washington-headquarters-services-whs",
+      "type": "PublicOrganisation",
+      "identifier": "washington-headquarters-services-whs",
+      "prefLabel": "WASHINGTON HEADQUARTERS SERVICES (WHS)",
+      "title": "WASHINGTON HEADQUARTERS SERVICES (WHS)",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/washington-headquarters-services-whs/al-12-016-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "washington-headquarters-services-whs.al-12-016-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The City of Alexandria (DASH 102X route) and the Washington Metropolitan Area Transit Authority (A90 route)"
+    },
+    {
+      "id": "fed:req/washington-headquarters-services-whs/al-12-016-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "washington-headquarters-services-whs.al-12-016-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "DoD employees riding the shuttles directly benefit. All other drivers using the roads will benefit from reduced traffic."
+    },
+    {
+      "id": "fed:law/10-usc-2687",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 2687",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/2687"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-181",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-181",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/181"
+      ]
+    },
+    {
+      "id": "fed:channel/washington-headquarters-services-whs/al-12-016-website",
+      "type": "Channel",
+      "identifier": "washington-headquarters-services-whs.al-12-016-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://my.whs.mil/services/transportation-management-program",
+      "ownedBy": [
+        "fed:org/washington-headquarters-services-whs"
+      ]
+    },
+    {
+      "id": "fed:channel/washington-headquarters-services-whs/al-12-016-phone",
+      "type": "Channel",
+      "identifier": "washington-headquarters-services-whs.al-12-016-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 571-372-0904.",
+      "ownedBy": [
+        "fed:org/washington-headquarters-services-whs"
+      ]
+    }
+  ]
+}

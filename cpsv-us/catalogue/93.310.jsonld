@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-310",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-310",
+      "title": "Trans-NIH Research Support",
+      "description": "This listing covers multiple offices in the NIH Office of the Director that offer assistance awards or supplements to assistance awards.",
+      "assistanceListingNumber": "93.310",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-310-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-109-482"
+      ],
+      "source": [
+        "https://sam.gov/fal/d1b3a25daea74350bb3a0a543311aa3c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.310",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-310-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-310-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Awards can be made to domestic, public or private, for-profit or nonprofit organization, university, college, hospital, laboratory, or other institution, including State and local units of government, and individuals. Some initiatives will accept applications from foreign organizations. Additional details on eligibility are specified in each Funding Opportunity Announcement."
+    },
+    {
+      "id": "fed:law/pl-109-482",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-482",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/482"
+      ]
+    }
+  ]
+}

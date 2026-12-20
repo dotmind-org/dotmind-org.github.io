@@ -1,0 +1,135 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-transit-administration/al-20-507",
+      "type": "PublicService",
+      "identifier": "federal-transit-administration.al-20-507",
+      "title": "Federal Transit Formula Grants",
+      "description": "Provide federal formula funding to transit agencies, states, and local/regional governments to plan, develop, improve, maintain, and operate public transportation systems in urbanized areas (as defined by the most recent decennial census as urban areas with populations of 50,000 or more). Eligible uses include capital projects, planning, and operating assistance to support regular, continuing shared‑ride public transportation services that are open to the general public or defined segments of the public (e.g., by age, disability, or low income). The program also includes a ferry set‑aside (49 U.S.C. 5307(h)) to support ferry services and related infrastructure in urbanized areas when those ferries are part of the recipient’s public transportation system. Projects must meet standard 5307 eligibility requirements (i.e., serve public transportation needs, not solely tourism, and benefit residents of the urbanized area). Separate competitive Assistance Listings (20.540, 20.538, and 20.539) cover other federal ferry funding opportunities.",
+      "assistanceListingNumber": "20.507",
+      "competentAuthority": [
+        "fed:org/federal-transit-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-transit-administration/al-20-507-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-5307",
+        "fed:law/49-usc-5340",
+        "fed:law/pl-116-136",
+        "fed:law/pl-116-260",
+        "fed:law/pl-117-2",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/468dfb50784f43f0aeebd3f5cd098c91/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.507",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-transit-administration/al-20-507-website",
+        "fed:channel/federal-transit-administration/al-20-507-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-transit-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-transit-administration",
+      "prefLabel": "FEDERAL TRANSIT ADMINISTRATION",
+      "title": "FEDERAL TRANSIT ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-transit-administration"
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-507-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-507-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Funds will be made available for urbanized areas (as defined by the U.S. Census Bureau and in 49 U.S.C. Chapter 53) through states and designated recipients, which must be public entities and have the legal capacity to receive and dispense federal funds. A state's or territory's Governor, responsible local officials, and publicly owned operators of mass transportation services must jointly select the designated recipient(s) for an urbanized area with a population of 200,000 or more. The Governor or her/his designee acts as the designated recipient for an urbanized area with a population of 50,000 to 199,999. Recipients must submit a program of projects detailing how the funds will be used and by whom to FTA; submit a program application to FTA; enter into formal agreements with FTA; and certify that certain public participation requirements have been met."
+    },
+    {
+      "id": "fed:law/49-usc-5307",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 5307",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/5307"
+      ]
+    },
+    {
+      "id": "fed:law/49-usc-5340",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 5340",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/5340"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-136",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-136",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/136"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/2"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-507-website",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-507-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Instructions for applying to use formula funds are detailed in FTA circulars available at https://www.transit.dot.gov/regulations-and-programs/fta-circulars/circulars",
+      "endpointURL": "https://www.transit.dot.gov/funding/grants/urbanized-area-formula-grants-5307",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-507-phone",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-507-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 366-2053.",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    }
+  ]
+}

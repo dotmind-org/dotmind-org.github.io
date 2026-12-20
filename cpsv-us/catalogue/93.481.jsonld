@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-481",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-481",
+      "title": "Telehealth Technical Assistance",
+      "description": "The Telehealth Resource Centers Program provides expert and customizable telehealth technical assistance across the country. The Telehealth Resource Centers provide training and support, disseminate information and research findings, promote effective collaboration, and foster the use of telehealth technologies to provide health care information and education for providers who serve rural and medically underserved areas and populations.",
+      "assistanceListingNumber": "93.481",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-481-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-481-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-254c-14"
+      ],
+      "source": [
+        "https://sam.gov/fal/2ac8f59e64cf46729b72d4f0f36dfbcf/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.481",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-481-website",
+        "fed:channel/health-resources-and-services-administration/al-93-481-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-481-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-481-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Telehealth Resource Centers Program: Eligible applicants include public, private non-profit and for-profit entities. Faith-based and community-based organizations, Tribes, and tribal organizations are eligible to apply."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-481-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-481-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Health care providers in rural areas and underserved areas; health professionals, scientist/researchers. The entities that will benefit from this program are health care personnel, health research personnel, policy makers, rural and underserved population and the general public."
+    },
+    {
+      "id": "fed:law/42-usc-254c-14",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 254c-14",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/254c-14"
+      ],
+      "description": "42 USC 254c-14"
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-481-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-481-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hrsa.gov/telehealth",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-481-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-481-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-443-5812.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/immed-office-of-the-secretary-of-health-and-human-services/al-93-801",
+      "type": "PublicService",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-801",
+      "title": "Ebola Healthcare Preparedness and Response for Select Cities with Enhanced Airport Entrance Screenings from Affected Countries in West Africa",
+      "description": "To enable select public health departments serving regions where enhanced airport screenings are occurring to procure personal protective equipment and supplies, train staff, retrofit facilities, and carry out other necessary Ebola-specific preparedness, response, and recovery activities.",
+      "assistanceListingNumber": "93.801",
+      "competentAuthority": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-801-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5d37bb43a5684a3cb1e4d2753a3805a2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.801",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-801-website",
+        "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-801-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/immed-office-of-the-secretary-of-health-and-human-services",
+      "type": "PublicOrganisation",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services",
+      "prefLabel": "IMMED OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+      "title": "IMMED OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-801-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-801-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are state or city departments of public health serving the five major airports wherein the Department of Homeland Security (DHS) is conducting enhanced airport entrance screenings for Ebola."
+    },
+    {
+      "id": "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-801-website",
+      "type": "Channel",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-801-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.phe.gov",
+      "ownedBy": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ]
+    },
+    {
+      "id": "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-801-phone",
+      "type": "Channel",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-801-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 245-0740.",
+      "ownedBy": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-558",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-558",
+      "title": "Child and Adult Care Food Program",
+      "description": "The Child and Adult Care Food Program (CACFP) is a federal program that provides reimbursements for nutritious meals and snacks to eligible children and adults who are enrolled for care at participating child care centers, day care homes, and adult day care centers. CACFP also provides reimbursements for meals served to children and youth participating in afterschool care programs, children residing in emergency shelters, and adults over the age of 60 or living with a disability and enrolled in day care facilities. CACFP contributes to the wellness, healthy growth, and development of young children and adults in the United States.",
+      "assistanceListingNumber": "10.558",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-558-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-558-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/891701d6310d47239440e950d4064554/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.558",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-558-website",
+        "fed:channel/food-and-nutrition-service/al-10-558-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-558-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-558-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The State or U.S. Territory agency applies for and signs an agreement with the USDA Food and Nutrition Service to administer the Program and receive Federal funds for disbursement. The State agency enters into an agreement with each institution that has been approved for participation. The agreement is permanent and may be amended as necessary to ensure compliance with all Federal requirements. Institutions must agree to operate a nonprofit food service that is available to all eligible children and adult participants regardless of race, sex, color, national origin, age, or disability. Refer to the USDA Civil Rights page for current information. Currently available at https://www.fns.usda.gov/civil-rights"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-558-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-558-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Approved institutions providing nonresidential day care services may participate in CACFP. Eligible public and nonprofit private organizations may include day care centers, outside-school-hours care centers, family day care homes, and Head Start programs. Private for-profit centers may also participate if at least 25 percent of the children in care (enrolled or licensed capacity, whichever is less) are eligible for free or reduced price school meals or receive benefits under Title XX of the Social Security Act. Also eligible for participation are nonprofit centers which provide nonresidential adult day care, and private for-profit centers if the center receives compensation under Title XIX of the Social Security Act or Title XX, and at least 25 percent of the adults enrolled in the center receive benefits under Title XIX, Title XX, or a combination of both. Emergency shelters which provide shelter and meals to children experiencing homelessness and at-risk after school care programs in low-income areas are also eligible. Any eligible institution may participate in CACFP upon request with State agency approval."
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-558-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-558-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: All participating states and territories do so via a federal state agreement.",
+      "endpointURL": "http://fns.usda.gov",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-558-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-558-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (720) 822-8597.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

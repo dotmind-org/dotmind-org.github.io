@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/executive-office-of-the-president/al-95-007",
+      "type": "PublicService",
+      "identifier": "executive-office-of-the-president.al-95-007",
+      "title": "Research and Data Analysis",
+      "description": "The purpose of research and data analysis is to inform policy formulation and assessment. The work involves research and analysis of data as it pertains to drug policy.",
+      "assistanceListingNumber": "95.007",
+      "competentAuthority": [
+        "fed:org/executive-office-of-the-president"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/executive-office-of-the-president/al-95-007-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/056061ec8efc4476bb1a5dab9a51da5f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=95.007",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/executive-office-of-the-president/al-95-007-website",
+        "fed:channel/executive-office-of-the-president/al-95-007-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/executive-office-of-the-president",
+      "type": "PublicOrganisation",
+      "identifier": "executive-office-of-the-president",
+      "prefLabel": "Executive Office of the President",
+      "title": "Executive Office of the President",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "executive-office-of-the-president"
+    },
+    {
+      "id": "fed:req/executive-office-of-the-president/al-95-007-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "executive-office-of-the-president.al-95-007-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must have expert knowledge and extensive experience in conducting research and analysis to include higher educational institutions and hospitals. Applicants must also ensure compliance with all federal laws, regulations, Executive Orders, and public policies governing financial assistance awards."
+    },
+    {
+      "id": "fed:channel/executive-office-of-the-president/al-95-007-website",
+      "type": "Channel",
+      "identifier": "executive-office-of-the-president.al-95-007-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.whitehouse.gov/ONDCP",
+      "ownedBy": [
+        "fed:org/executive-office-of-the-president"
+      ]
+    },
+    {
+      "id": "fed:channel/executive-office-of-the-president/al-95-007-phone",
+      "type": "Channel",
+      "identifier": "executive-office-of-the-president.al-95-007-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-395-6639.",
+      "ownedBy": [
+        "fed:org/executive-office-of-the-president"
+      ]
+    }
+  ]
+}

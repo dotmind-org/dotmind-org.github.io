@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/institute-of-museum-and-library-services/al-45-032",
+      "type": "PublicService",
+      "identifier": "institute-of-museum-and-library-services.al-45-032",
+      "title": "21st Century Museum Professional Program",
+      "description": "21MP has two program goals and two objectives associated with each goal: GOAL 1, Support the professional development of the museum workforce. Obj 1.1: Develop new or enhanced professional development and training programs for the museum workforce. Obj 1.2: Support assessment and evaluation of training and professional development programs to identify and share effective practices. GOAL 2, Recruit and train future museum professionals. Obj 2.1: Expand pathways into the museum field by adapting higher education programs to be more responsive to the needs of the museum workforce. Obj 2.2: Support assessment and evaluation of recruitment, training, and higher education programs to identify and share effective practices.",
+      "assistanceListingNumber": "45.032",
+      "competentAuthority": [
+        "fed:org/institute-of-museum-and-library-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/institute-of-museum-and-library-services/al-45-032-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d5443b1dd0944e06ade18c1de77a5b00/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=45.032",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/institute-of-museum-and-library-services/al-45-032-website",
+        "fed:channel/institute-of-museum-and-library-services/al-45-032-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/institute-of-museum-and-library-services",
+      "type": "PublicOrganisation",
+      "identifier": "institute-of-museum-and-library-services",
+      "prefLabel": "THE INSTITUTE OF MUSEUM AND LIBRARY SERVICES",
+      "title": "THE INSTITUTE OF MUSEUM AND LIBRARY SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "institute-of-museum-and-library-services"
+    },
+    {
+      "id": "fed:req/institute-of-museum-and-library-services/al-45-032-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "institute-of-museum-and-library-services.al-45-032-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Museums, museum consortia and associations, institutions of higher education (as defined in 20 U.S.C. 9165(b)), and other entities that the IMLS Director determines appropriate."
+    },
+    {
+      "id": "fed:channel/institute-of-museum-and-library-services/al-45-032-website",
+      "type": "Channel",
+      "identifier": "institute-of-museum-and-library-services.al-45-032-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.imls.gov/find-funding/funding-opportunities/grant-programs/21st-century-museum-professionals-program",
+      "ownedBy": [
+        "fed:org/institute-of-museum-and-library-services"
+      ]
+    },
+    {
+      "id": "fed:channel/institute-of-museum-and-library-services/al-45-032-phone",
+      "type": "Channel",
+      "identifier": "institute-of-museum-and-library-services.al-45-032-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-653-4634.",
+      "ownedBy": [
+        "fed:org/institute-of-museum-and-library-services"
+      ]
+    }
+  ]
+}

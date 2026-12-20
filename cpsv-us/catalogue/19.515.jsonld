@@ -1,0 +1,64 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-population-refugees-and-migration/al-19-515",
+      "type": "PublicService",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-515",
+      "title": "Contributions to International Organizations for Overseas Assistance",
+      "description": "Provision of voluntary and assessed contributions to Public International Organizations to carry out humanitarian assistance activities overseas benefitting refugees, victims of conflict, and other persons of concern.",
+      "assistanceListingNumber": "19.515",
+      "competentAuthority": [
+        "fed:org/bureau-of-population-refugees-and-migration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-515-applicant-eligibility",
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-515-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-2601"
+      ],
+      "source": [
+        "https://sam.gov/fal/2893ba4c003a42b18a79a0a7c6ce553e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.515",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-population-refugees-and-migration",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-population-refugees-and-migration",
+      "prefLabel": "Bureau of Population, Refugees, and Migration",
+      "title": "Bureau of Population, Refugees, and Migration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-515-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-515-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: International Organization."
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-515-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-515-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: International Organization, Refugee."
+    },
+    {
+      "id": "fed:law/22-usc-2601",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 2601",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/2601"
+      ]
+    }
+  ]
+}

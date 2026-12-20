@@ -1,0 +1,108 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-382",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-382",
+      "title": "Indian Health Service Community Health Aide Program",
+      "description": "The Indian Health Service (IHS) Community Health Aide Program (CHAP) consists of several funding programs designed to help Tribes and Tribal Organizations (T/TO) improve access to health care in their respective communities. The national CHAP provides a network of health aides training to support licensed health professionals while providing direct health care, health promotion, and disease prevention services. These providers work within a referral relationship under the supervision of licensed clinical providers that includes clinics, service units, and hospitals. The CHAP will increase access to direct health services, including inpatient and outpatient visits. The Tribal Assessment and Planning program is designed to support the assessment and planning of Tribes and Tribal Organizations is determining the feasibility of implementing the CHAP in their respective communities. The Tribal Planning and Implementation program is designed to support the final planning and implementation of Tribes and Tribal Organizations that are positioned to begin operating a CHAP.",
+      "assistanceListingNumber": "93.382",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/indian-health-service/al-93-382-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/25-usc-13",
+        "fed:law/25-usc-1616l",
+        "fed:law/42-usc-2001"
+      ],
+      "source": [
+        "https://sam.gov/fal/7255faab79b142a8b527f351e85a17b1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.382",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/indian-health-service/al-93-382-website",
+        "fed:channel/indian-health-service/al-93-382-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-382-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-382-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally-recognized Indian Tribes as defined by 25 U.S.C. 1603(14), and Tribal organizations as defined by 25 U.S.C. 1603(26) may apply for this program. \"Indian Tribe\" means any Indian Tribe, band, nation, or other organized group or community, including any Alaska Native village or group, or regional or village corporation as defined in or established pursuant to the Alaska Native Claims Settlement Act (43 U.S.C. 1601 et seq). \"Tribal organization\" means the recognized governing body of any Indian Tribe, any legally established organization of Indians which is controlled, sanctioned, or chartered by such governing body or which is democratically elected by the adult members of the Indian community to be served by such organization and which includes the maximum participation of Indians in all phases of its activities: provided that, in any case where a contract is let or grant made to an organization to perform services benefiting more than one Indian Tribe, the approval of each such Indian Tribe shall be a prerequisite to the letting or making of such contract or grant."
+    },
+    {
+      "id": "fed:law/25-usc-13",
+      "type": "LegalResource",
+      "uscCitation": "25 U.S.C. 13",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/25/13"
+      ]
+    },
+    {
+      "id": "fed:law/25-usc-1616l",
+      "type": "LegalResource",
+      "uscCitation": "25 U.S.C. 1616L",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/25/1616L"
+      ]
+    },
+    {
+      "id": "fed:law/42-usc-2001",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 2001",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/2001"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-382-website",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-382-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.ihs.gov/dgm/",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-382-phone",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-382-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 443-5204.",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    }
+  ]
+}

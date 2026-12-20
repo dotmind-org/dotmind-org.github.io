@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-geological-survey/al-15-983",
+      "type": "PublicService",
+      "identifier": "us-geological-survey.al-15-983",
+      "title": "Earth Resources Grant Program (ERGP) Financial Assistance Awards",
+      "description": "Facilitating research and data collection on critical mineral resources in the United States is essential for strengthening national security and accelerating continued economic and technological growth. This request is for a series of awards to multiple university partners to support undergraduate, graduate, and faculty research on the full life cycle and supply chains of critical minerals.",
+      "assistanceListingNumber": "15.983",
+      "competentAuthority": [
+        "fed:org/us-geological-survey"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/us-geological-survey/al-15-983-applicant-eligibility",
+        "fed:req/us-geological-survey/al-15-983-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/43-usc-36d"
+      ],
+      "source": [
+        "https://sam.gov/fal/119c7b59581b4fbba10e917114e07fa3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.983",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/us-geological-survey",
+      "type": "PublicOrganisation",
+      "identifier": "us-geological-survey",
+      "prefLabel": "U. S. Geological Survey",
+      "title": "U. S. Geological Survey",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "geological-survey"
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-983-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-983-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant principal investigators can include any college or university faculty, professor, or dean within programs related to geology, economic geology, geologic engineering, data science, artificial intelligence, policy, environmental remediation, environmental science, geospatial applications, and minerals research capacity."
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-983-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-983-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Research scientists, academic institutions, and the general public will ultimately benefit from the knowledge gained under the program. The academic community including PhD candidates, post-doctoral candidates, professors, and research faculty."
+    },
+    {
+      "id": "fed:law/43-usc-36d",
+      "type": "LegalResource",
+      "uscCitation": "43 U.S.C. 36d",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/43/36d"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-726",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-726",
+      "title": "Opal Creek Wilderness Economic Grant Program",
+      "description": "To provide funding to the State of Oregon to establish an economic development grant program to help rural communities in the North Santiam Canyon.",
+      "assistanceListingNumber": "10.726",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-726-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-545b"
+      ],
+      "source": [
+        "https://sam.gov/fal/5818008676f147e48186845626fcad8e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.726",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-726-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-726-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-726-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Limited to the State of Oregon."
+    },
+    {
+      "id": "fed:law/16-usc-545b",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 545b",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/545b"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-726-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-726-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 971-804-3626.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

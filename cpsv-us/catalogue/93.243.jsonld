@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/substance-abuse-and-mental-health-services-administration/al-93-243",
+      "type": "PublicService",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-243",
+      "title": "Substance Abuse and Mental Health Services Projects of Regional and National Significance",
+      "description": "SAMHSA was given the authority to address priority substance abuse treatment, prevention and mental health needs of regional and national significance through assistance (grants and cooperative agreements) to States, political subdivisions of States, Indian tribes and tribal organizations, and other public or nonprofit private entities. Under these sections, the Center for Substance Abuse Treatment, Center for Mental Health Services and Center for Substance Abuse Prevention (CSAP) seek to expand the availability of effective mental health, substance abuse prevention, treatment and recovery services available to Americans to improve the lives of those affected by alcohol and drug addictions, and to reduce the impact of alcohol and drug abuse on individuals, families, communities and societies and to address priority mental health needs of regional and national significance and assist children in dealing with violence and traumatic events through by funding grant and cooperative agreement projects. Grants and cooperative agreements may be for (1) knowledge and development and application projects for prevention, treatment and rehabilitation and the conduct or support of evaluations of such projects; (2) training, education, and technical assistance; (3) targeted capacity response programs (4) systems change grants including statewide family network grants and client-oriented and consumer run self-help activities; (5) programs to foster health and development of children; and (6) coordination and integration of primary care services into publicly-funded community mental health centers and other community-based behavioral health settings.",
+      "assistanceListingNumber": "93.243",
+      "competentAuthority": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/substance-abuse-and-mental-health-services-administration/al-93-243-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-290bb",
+        "fed:law/pl-106-310"
+      ],
+      "source": [
+        "https://sam.gov/fal/e21edc85cf674efeb4e17ef5b3410560/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.243",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-243-website",
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-243-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/substance-abuse-and-mental-health-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "substance-abuse-and-mental-health-services-administration",
+      "prefLabel": "Substance Abuse and Mental Health Services Administration",
+      "title": "Substance Abuse and Mental Health Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "substance-abuse-and-mental-health-services-administration"
+    },
+    {
+      "id": "fed:req/substance-abuse-and-mental-health-services-administration/al-93-243-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-243-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State (includes District of Columbia, U.S. Territories, and Pacific Jurisdictions, public institutions of higher education and hospitals), Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals, Sponsored organization, Public nonprofit institution/organization (includes institutions of higher education and hospitals), Other public institution/organization, Federally Recognized Indian Tribal Governments, Private nonprofit institution/organization (includes institutions of higher education and hospitals), Quasi-public nonprofit institution/organization, Native American Organizations (includes Indian groups, cooperatives, corporations, partnerships, associations) Public organizations, such as units of State and local governments and to domestic private nonprofit organizations such as community-based organizations, universities, colleges and hospitals. State educational agencies, local educational agencies, Indian Tribes (as defined in section 4 of the Indian Self-Determination and Education Assistance Act) or their tribal educational agencies, a school operated by the Bureau of Indian Education, a Regional Corporation, or a Native Hawaiian educational organization."
+    },
+    {
+      "id": "fed:law/42-usc-290bb",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 290bb",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/290bb"
+      ]
+    },
+    {
+      "id": "fed:law/pl-106-310",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-310",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/310"
+      ]
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-243-website",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-243-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.samhsa.gov",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-243-phone",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-243-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2402761418.",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    }
+  ]
+}

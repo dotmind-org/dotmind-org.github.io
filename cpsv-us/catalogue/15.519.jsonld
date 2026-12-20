@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-519",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-519",
+      "title": "Indian Tribal Water Resources Development, Management, and Protection",
+      "description": "To increase opportunities for federally recognized tribes to develop, manage, and protect their water and water related resources.",
+      "assistanceListingNumber": "15.519",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-519-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-519-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f0af87d0631846249bae5b9014065dcc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.519",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-519-website",
+        "fed:channel/bureau-of-reclamation/al-15-519-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-519-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-519-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally recognized Indian tribes, institutions of higher education, national Indian organizations, and tribal organizations, Native American Organizations pursuant to 25 USC 5304(e), that are located in the 17 western States identified in the Act of June 17, 1902, as amended; specifically, Arizona, California, Colorado, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Texas, Utah, Washington, and Wyoming."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-519-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-519-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally recognized Indian tribes in the 17 western states."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-519-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-519-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Bureau of Reclamation Native American Affairs Specialists in each Region will notify tribes when funds become available. They will also provide application packages and instructions, points of contact, and procedures for submitting applications. A Funding Opportunity Announcement will also be posted on Grants.gov.",
+      "endpointURL": "http://www.usbr.gov/native/",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-519-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-519-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3034084997.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

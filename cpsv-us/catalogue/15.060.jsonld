@@ -1,0 +1,51 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-060",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-060",
+      "title": "Indian Vocational Training United Tribes Technical College",
+      "description": "To provide vocational training to individual American Indians through the United Tribes Technical College, located in Bismarck, North Dakota.",
+      "assistanceListingNumber": "15.060",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-060-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-060-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/53b3a21a853748039ac5a01743030d00/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.060",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-060-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-060-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Application to administer the program is limited to the United Tribes Technical College. Individual American Indian applicants must be a member of a Federally Recognized Indian Tribe, be in need of financial assistance, and reside on or near an Indian reservation under the jurisdiction of the Bureau of Indian Affairs."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-060-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-060-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individual American Indians who are members of a Federally Recognized Indian Tribe and reside on or near an Indian reservation under the jurisdiction of the Bureau of Indian Affairs. Complete information on beneficiary eligibility is found in 25 CFR, Parts 26 and 27."
+    }
+  ]
+}

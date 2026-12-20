@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-156",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-156",
+      "title": "Tribal Climate Resilience",
+      "description": "The Cooperative Landscape Conservation (CLC) program provides funds and technical support to enable tribal governments and trust land managers to better understand potential impacts and vulnerabilities of communities, ecosystems and built systems to climate-related change, to enable them to develop information and tools to support planning and decision making, to implement strategies that improve the preparedness and resilience of communities in the face of a changing climate and address the potential for increased peak weather events. The program also enables tribal participation in ocean and coastal planning.",
+      "assistanceListingNumber": "15.156",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-156-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-156-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/cf600375bbbb4626a67652ea2fa2ade5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.156",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-156-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-156-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-156-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-156-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Direct Support Awards: Federally Recognized Indian Tribal Governments, Native American Organizations authorized by Indian tribal governments and Native American non-profit organizations, federally/tribally chartered tribal colleges and universities. Providers of Training and Technical Support Awards: Native American Organizations authorized by Indian tribal governments, federally/tribally chartered tribal colleges and universities, Native American tribal and non-profit organizations, and public universities. (Contact BIA Central Office for details)"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-156-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-156-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and consortia, tribal and public colleges and universities, and Native American organizations."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-156-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-156-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Initial applications for financial assistance must contain the information specified in 25 CFR, Part 900, Subpart C, \"Contract Proposal Contents.\" Completed applications should be submitted to the BIA Headquarters office. Requests for technical services can be made through the BIA Regional Offices listed in Appendix IV of the Catalog.",
+      "endpointURL": "https://www.bia.gov/bia/ots/descrm/tcr",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-156-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-156-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202)513-0337.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

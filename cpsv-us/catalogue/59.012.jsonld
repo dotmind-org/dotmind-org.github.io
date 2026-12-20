@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-012",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-012",
+      "title": "7(a) Loan Guarantees",
+      "description": "Provides aid and assistance to small businesses by providing SBA guarantees on loans from lenders to eligible for-profit small businesses, which are unable to obtain financing in the private credit marketplace but can demonstrate an ability to repay loans if granted, in a timely manner. The SBA guarantees 7(a) Program Loans through various loan processing methods including: (1) Standard 7(a) Loans; (2) 7(a) Small Loans; (3) SBA Express Loans; (4) CAPLine Loans; (5) the Qualified Employee Trust (ESOP) Loans; (6) International Trade Loans; (7) Export Express Loans; (8) Export Working Capital Program (EWCP) Loans; (9) Manufacturers’ Access to Revolving Credit (MARC) Loans; and (10) Pilot (temporary) Programs.",
+      "assistanceListingNumber": "59.012",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-012-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-012-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/cce48ca5052a4458a3a6d99a7fac2a5d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.012",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-012-website",
+        "fed:channel/small-business-administration/al-59-012-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-012-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-012-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Small Business is based the size standard on either number of employees or annual receipts based on the North American Industry Classification system (NAICS)"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-012-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-012-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Small Business is based the size standard on either number of employees or annual receipts based on the North American Industry Classification system (NAICS)"
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-012-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-012-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov/funding-programs/loans",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-012-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-012-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 800-827-5722.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

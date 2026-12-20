@@ -1,0 +1,83 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-680",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-680",
+      "title": "Mexican Wolf Recovery",
+      "description": "To provide federal financial assistance to secure Mexican Wolf information, undertake actions that will lead to delisting of the Mexican Wolf, and help prevent extinction or aid in the recovery of the Mexican Wolf.",
+      "assistanceListingNumber": "15.680",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/business",
+        "usv:audience/nonprofit",
+        "usv:audience/individual",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-680-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4c9d2451a2c24011bc68badfbc9f7d44/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.680",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-680-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-680-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-680-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-680-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State and local government agencies; Institutions of higher education, including public, private state colleges and universities; nonprofits; Native American tribal organizations; city, county or township governments; individuals; Native American tribal governments (federally-recognized); for-profit organizations; and small businesses."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-680-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-680-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fws.gov/southwest/es/mexicanwolf/",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-680-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-680-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 505-761-4748.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-431",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-431",
+      "title": "Basic Scientific Research",
+      "description": "To support basic research, and enhance fundamental knowledge in the chemical, life, physical, engineering, materials, mechanical, computing, information, network, mathematical, earth, and social sciences, related to long-term national security needs. The insights gained from this research hold significant promise for advancing Army programs and operations.",
+      "assistanceListingNumber": "12.431",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-431-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-4021-and-4022",
+        "fed:law/31-usc-6303"
+      ],
+      "source": [
+        "https://sam.gov/fal/3ea7047bfcd34d2d93047c968b067ef9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.431",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-army/al-12-431-website",
+        "fed:channel/dept-of-the-army/al-12-431-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-431-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-431-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants under this BAA include institutions of higher education, nonprofit organizations, state and local governments, foreign organizations, foreign public entities, and for-profit organizations (i.e. large and small businesses). Awards will not be made to individuals."
+    },
+    {
+      "id": "fed:law/10-usc-4021-and-4022",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 4021 and 4022",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/4021"
+      ]
+    },
+    {
+      "id": "fed:law/31-usc-6303",
+      "type": "LegalResource",
+      "uscCitation": "31 U.S.C. 6303",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/31/6303"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-431-website",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-431-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://arl.devcom.army.mil/opportunities/arl-baa/",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-431-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-431-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 919-549-4266.",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    }
+  ]
+}

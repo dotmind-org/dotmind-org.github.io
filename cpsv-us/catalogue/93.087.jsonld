@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-087",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-087",
+      "title": "Enhance Safety of Children Affected by Substance Abuse",
+      "description": "This program is designed to increase well-being, improve permanency outcomes, and enhance safety of children affected by opioid or other substance abuse. This program specifically focuses on children who are in, or at risk of being in, an out-of-home placement, due to parent’s or caretaker’s substance abuse. Services and activities are provided through interagency collaboration.",
+      "assistanceListingNumber": "93.087",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-087-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-087-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/91e166ac1d444602ad5678c747a76167/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.087",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-087-website",
+        "fed:channel/administration-for-children-and-families/al-93-087-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-087-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-087-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Secretary has the authority to make awards to Regional Partnerships (RPs). Applicants must be: one of the entities below and able to fulfill all the requirements of the Notice of Funding Opportunity. Mandatory Partners: (1) The state child welfare agency unless it is an RP entered into by Indian tribes or tribal consortia; (2) The state agency responsible for administering the substance abuse prevention and treatment block grant; and (3) The appropriate Court. Optional Partners: (1) An Indian tribe or tribal consortium (federally recognized); (2) Child welfare service providers; (3) Community health or mental health service providers; (4) Law enforcement agencies; (5) School personnel (including institutions of higher education); (6) Tribal child welfare agencies (or a consortium); (7) Any others related to the provision of child and family services. Faith-based organizations that meet the eligibility requirements are eligible to receive awards. Applications from individuals (including sole proprietorships) and foreign entities are not eligible and will be disqualified from the merit review and funding under this funding opportunity. Faith-based and community organizations that meet the eligibility requirements are eligible to receive awards under this funding opportunity."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-087-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-087-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Agencies or organizations serving children and families who have experienced or are at risk of experiencing an out of home placement as a result of a parent's or caregiver's opioid or other substance abuse."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-087-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-087-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acf.hhs.gov/cb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-087-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-087-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2022450717.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

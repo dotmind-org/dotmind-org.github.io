@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-599",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-599",
+      "title": "Chafee Education and Training Vouchers Program (ETV)",
+      "description": "This program provides resources to states and eligible Indian tribes to make available vouchers for postsecondary training and education to youth who have experienced foster care at age 14 or older, who have aged out of foster care, or who have been adopted or left for kinship guardianship from the public foster care system after age 16.",
+      "assistanceListingNumber": "93.599",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-599-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-599-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2443750edbbc4f2db1c10ab3e4e878eb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.599",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-599-website",
+        "fed:channel/administration-for-children-and-families/al-93-599-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-599-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-599-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State governments, including the 50 states, the District of Columbia, Puerto Rico, and U.S. Virgin Islands (hereafter \"states\"), and eligible Indian tribes, Indian tribal organizations, or Indian tribal consortia (hereafter \"tribes\") with an approved plan."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-599-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-599-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Youth and young adults (14 - 26) who have experienced foster care at age 14 or older, youth who leave foster care for adoption or kinship guardianship at age 16 or older, and youth who aged out of foster care. Youth otherwise eligible for the John H. Chafee Foster Care Program for Successful Transition to Adulthood (Chafee program) may receive vouchers. Eligible youth may receive vouchers up until their 26th birthday, provided they are making satisfactory progress toward completing their course of study or training, but may receive vouchers for no more than five years."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-599-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-599-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acf.hhs.gov/cb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-599-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-599-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 941-4700.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

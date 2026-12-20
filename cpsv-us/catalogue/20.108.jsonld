@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-aviation-administration/al-20-108",
+      "type": "PublicService",
+      "identifier": "federal-aviation-administration.al-20-108",
+      "title": "Aviation Research Grants",
+      "description": "To encourage and support innovative, advanced, and applied research and development in areas of potential benefit to the long-term growth of civil aviation.",
+      "assistanceListingNumber": "20.108",
+      "competentAuthority": [
+        "fed:org/federal-aviation-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/federal-aviation-administration/al-20-108-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/19ccb48c6bc3411192bcb5b7e8acdf03/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.108",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/federal-aviation-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-aviation-administration",
+      "prefLabel": "FEDERAL AVIATION ADMINISTRATION",
+      "title": "FEDERAL AVIATION ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-aviation-administration"
+    },
+    {
+      "id": "fed:req/federal-aviation-administration/al-20-108-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-aviation-administration.al-20-108-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "(1) Accredited Institutions of Higher Education as defined by 20.U.S.C. 1001(a) including colleges, universities, and other institutions of higher education. (2) Non-profit institutions under Section 501(c)(3) of Title 26 of United States Code that are: (a) Operated primarily for scientific, educational, service, charitable, or similar services in the public interest. (b) Not organized primarily for profit. (c) Utilizes net proceeds to maintain, improve, and/or expand its operations."
+    }
+  ]
+}

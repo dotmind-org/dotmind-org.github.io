@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agency-for-international-development/al-98-010",
+      "type": "PublicService",
+      "identifier": "agency-for-international-development.al-98-010",
+      "title": "Denton Program",
+      "description": "To put the empty space on U.S. Military transport to good use by providing humanitarian relief transportation for nongovernmental organizations or private citizens, at little or no cost to them.",
+      "assistanceListingNumber": "98.010",
+      "competentAuthority": [
+        "fed:org/agency-for-international-development"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/agency-for-international-development/al-98-010-applicant-eligibility",
+        "fed:req/agency-for-international-development/al-98-010-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f9d1828ad9924397babd8723d329af9c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=98.010",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/agency-for-international-development/al-98-010-website",
+        "fed:channel/agency-for-international-development/al-98-010-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/agency-for-international-development",
+      "type": "PublicOrganisation",
+      "identifier": "agency-for-international-development",
+      "prefLabel": "Agency for International Development",
+      "title": "Agency for International Development",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agency-for-international-development"
+    },
+    {
+      "id": "fed:req/agency-for-international-development/al-98-010-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agency-for-international-development.al-98-010-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be an U.S. based private voluntary organization (PVOs), non-governmental organization (NGOs) or small organization."
+    },
+    {
+      "id": "fed:req/agency-for-international-development/al-98-010-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agency-for-international-development.al-98-010-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "PVOs, NGOs and International Organizations (IOs) in eligible countries."
+    },
+    {
+      "id": "fed:channel/agency-for-international-development/al-98-010-website",
+      "type": "Channel",
+      "identifier": "agency-for-international-development.al-98-010-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: All prospective donors are encouraged to apply online for U.S. military space available transportation under the Denton program. Information on the guidelines and the application can be accessed at www.dentonfunded.ida.org. The procedures are specified in the application. These include the applicant name, address, contact information; consignee name, address, contact information; the description of beneficiaries, impact areas, distribution plan; the detailed list of items; the cargo weight, volume and U.S. warehouse location; and the duty-free certification.",
+      "endpointURL": "http://www.usaid.gov",
+      "ownedBy": [
+        "fed:org/agency-for-international-development"
+      ]
+    },
+    {
+      "id": "fed:channel/agency-for-international-development/al-98-010-phone",
+      "type": "Channel",
+      "identifier": "agency-for-international-development.al-98-010-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-916-2573.",
+      "ownedBy": [
+        "fed:org/agency-for-international-development"
+      ]
+    }
+  ]
+}

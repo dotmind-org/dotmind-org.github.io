@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-112",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-112",
+      "title": "Price Loss Coverage",
+      "description": "The Price Loss Coverage program (PLC) is carried over from the 2014 Farm Bill.",
+      "assistanceListingNumber": "10.112",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-112-applicant-eligibility",
+        "fed:req/farm-service-agency/al-10-112-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-9016"
+      ],
+      "source": [
+        "https://sam.gov/fal/e51c1dbb390747ca810b4d0c729b25dc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.112",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-112-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-112-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-112-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-112-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "PLC provides payments to eligible producers on farms enrolled for the 2019 through 2024 crop years."
+    },
+    {
+      "id": "fed:law/7-usc-9016",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 9016",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/9016"
+      ]
+    }
+  ]
+}

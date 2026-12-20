@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-highway-traffic-safety-administration/al-20-607",
+      "type": "PublicService",
+      "identifier": "national-highway-traffic-safety-administration.al-20-607",
+      "title": "Alcohol Open Container Requirements",
+      "description": "To encourage States to enact and enforce a compliant alcohol open container law. Under Section 154, to avoid the transfer of funds, a State must enact and enforce an open container law that prohibits the possession of any open alcoholic beverage container, or the consumption of any alcoholic beverage, in the passenger area of any motor vehicle (including possession or consumption by the driver of the vehicle) located on a public highway, or the right-of-way of a public highway, in the State. 23 U.S.C. 154(b)(1)",
+      "assistanceListingNumber": "20.607",
+      "competentAuthority": [
+        "fed:org/national-highway-traffic-safety-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-highway-traffic-safety-administration/al-20-607-applicant-eligibility",
+        "fed:req/national-highway-traffic-safety-administration/al-20-607-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/23-usc-154"
+      ],
+      "source": [
+        "https://sam.gov/fal/377b754cb1b246e9bfe3506404a9e48e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.607",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-highway-traffic-safety-administration/al-20-607-website",
+        "fed:channel/national-highway-traffic-safety-administration/al-20-607-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-highway-traffic-safety-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-highway-traffic-safety-administration",
+      "prefLabel": "NATIONAL HIGHWAY TRAFFIC SAFETY ADMINISTRATION",
+      "title": "NATIONAL HIGHWAY TRAFFIC SAFETY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-highway-traffic-safety-administration"
+    },
+    {
+      "id": "fed:req/national-highway-traffic-safety-administration/al-20-607-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-highway-traffic-safety-administration.al-20-607-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, the District of Columbia, and Puerto Rico."
+    },
+    {
+      "id": "fed:req/national-highway-traffic-safety-administration/al-20-607-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-highway-traffic-safety-administration.al-20-607-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State Departments of Transportation and State Highway Safety agencies."
+    },
+    {
+      "id": "fed:law/23-usc-154",
+      "type": "LegalResource",
+      "uscCitation": "23 U.S.C. 154",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/23/154"
+      ]
+    },
+    {
+      "id": "fed:channel/national-highway-traffic-safety-administration/al-20-607-website",
+      "type": "Channel",
+      "identifier": "national-highway-traffic-safety-administration.al-20-607-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.nhtsa.gov",
+      "ownedBy": [
+        "fed:org/national-highway-traffic-safety-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-highway-traffic-safety-administration/al-20-607-phone",
+      "type": "Channel",
+      "identifier": "national-highway-traffic-safety-administration.al-20-607-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 366-0144.",
+      "ownedBy": [
+        "fed:org/national-highway-traffic-safety-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-805",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-805",
+      "title": "Leaking Underground Storage Tank Trust Fund Corrective Action Program",
+      "description": "To support state (including territories that are included in the definition of state in the Solid Waste Disposal Act) and tribal corrective action programs that address releases from underground storage tanks (USTs). Funding Priorities - Fiscal Year 2025: Cooperative agreements to states and tribes to support activities in making progress in cleaning up petroleum leaks by initiating and completing cleanups and reducing the backlog of sites not yet cleaned up. In FY 2025, at least 80 percent of LUST corrective action appropriated funds have been provided to states to carry out the LUST corrective action program. The priority in FY 2025 is to provide resources to states to perform core cleanup work, with a focus on cleaning up the highest priority sites.",
+      "assistanceListingNumber": "66.805",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-805-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0da3baf8f1bb406eb40aa5af2acf4771/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.805",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-805-website",
+        "fed:channel/environmental-protection-agency/al-66-805-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-805-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-805-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Cooperative agreements are only available to States and Territories that have UST programs. Additionally, these cooperative agreements are only available to Federally-recognized Tribes and Intertribal Consortia that must meet the requirements, as described in the Federal Register Notice, Vol. 67, No. 213, pp. 67181-67183, \"Update to EPA Policy on Certain Grants to Intertribal Consortia.\""
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-805-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-805-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/ust",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-805-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-805-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-564-0394.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

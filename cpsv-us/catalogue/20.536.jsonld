@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-transit-administration/al-20-536",
+      "type": "PublicService",
+      "identifier": "federal-transit-administration.al-20-536",
+      "title": "Enhanced Mobility of Seniors and Individuals with Disabilities",
+      "description": "The objective of the Enhanced Mobility of Seniors and Individuals with Disabilities Program is to improve mobility for older adults and people with disabilities by providing funding to support transportation services that go beyond traditional fixed-route public transit. This Assistance Listing 20.536 created in August 2025 was included in the previous ALN 20.513, please refer to former ALN 20.513 for FY24 and FY25 financial obligations. The new Assistance Listing 20.536 will be utilized by DOT at the start of FY 2026.",
+      "assistanceListingNumber": "20.536",
+      "competentAuthority": [
+        "fed:org/federal-transit-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/federal-transit-administration/al-20-536-applicant-eligibility",
+        "fed:req/federal-transit-administration/al-20-536-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/ef75738febb14f529f8c9943549c044d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.536",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-transit-administration/al-20-536-website",
+        "fed:channel/federal-transit-administration/al-20-536-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-transit-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-transit-administration",
+      "prefLabel": "FEDERAL TRANSIT ADMINISTRATION",
+      "title": "FEDERAL TRANSIT ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-transit-administration"
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-536-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-536-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Funding is made available to States or designated recipients. For rural and small urbanized areas (small UZAs), the state is the designated recipient. For large urbanized areas (large UZAs), the governor of the state chooses a designated recipient. State or local governmental entities that operate a public transportation service are also eligible direct recipients. Federally recognized Indian Tribes are eligible direct recipients as local government authorities. Subrecipients can include states or local government authorities, private nonprofit organizations, or operators of public transportation."
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-536-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-536-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Primary Beneficiaries include Seniors (age 65 and older), individuals with disabilities, nonprofit organizations, public transit providers and communities. These services help reduce gaps in public transportation services, removes barriers , and expands transportation and mobility options for older adults and people with disabilities."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-536-website",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-536-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.transit.dot.gov/funding/grants/enhanced-mobility-seniors-individuals-disabilities-section-5310",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-536-phone",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-536-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024938018.",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    }
+  ]
+}

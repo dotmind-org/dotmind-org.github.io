@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-671",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-671",
+      "title": "Yukon River Salmon Research and Management Assistance",
+      "description": "The U.S. Fish and Wildlife Service (Service) receives funds for implementation of the Yukon River Salmon Agreement with Canada which was reached in March 2001. The Yukon River Salmon Act of 2000 authorizes funds for implementation of the Agreement including funds for cooperative research and management projects on the Alaska portion of the Yukon River. The Service administers these funds through financial assistance on a competitive basis for projects/studies that advance the scientific community’s understanding and management of Chinook and chum salmon in the Yukon River of Alaska.",
+      "assistanceListingNumber": "15.671",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-671-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-671-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/6d8e1abaa1f646ff8aaf7a46b0aee526/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.671",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-671-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-671-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The intended result of this funding is to improve the understanding of the biology and management of Yukon River salmon species."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-671-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-671-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Projects that are awarded money from this source will ultimately benefit the rural and urban American and Canadian public that subsist off of the salmon resources of the Yukon River."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-on-violence-against-women/al-16-889",
+      "type": "PublicService",
+      "identifier": "office-on-violence-against-women.al-16-889",
+      "title": "Grants for Outreach and Services to Underserved Populations",
+      "description": "To develop and implement outreach strategies targeted at adult or youth victims of domestic violence, dating violence, sexual assault, or stalking in underserved populations and to provide victim services to meet the needs of adult or youth victims of domestic violence, dating violence, sexual assault, or stalking in underserved populations.",
+      "assistanceListingNumber": "16.889",
+      "competentAuthority": [
+        "fed:org/office-on-violence-against-women"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-on-violence-against-women/al-16-889-applicant-eligibility",
+        "fed:req/office-on-violence-against-women/al-16-889-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/34-usc-20123",
+        "fed:law/pl-109-162"
+      ],
+      "source": [
+        "https://sam.gov/fal/778bce6c042d469a85c1c61230ac3c62/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.889",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-on-violence-against-women/al-16-889-website",
+        "fed:channel/office-on-violence-against-women/al-16-889-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-on-violence-against-women",
+      "type": "PublicOrganisation",
+      "identifier": "office-on-violence-against-women",
+      "prefLabel": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "title": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-889-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-889-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are: (1) population specific organizations that have demonstrated experience and expertise in providing population specific services in the relevant underserved communities, or population specific organizations working in partnership with a victim service provider or domestic violence or sexual assault coalition; (2) victim service providers offering population specific services for a specific underserved population; or (3) victim service providers working in partnership with a national, State, tribal, Native Hawaiian, or local organization that has demonstrated experience and expertise in providing population specific services in the relevant underserved population."
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-889-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-889-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Adult and youth victims of domestic violence, dating violence, sexual assault, and stalking in underserved populations."
+    },
+    {
+      "id": "fed:law/34-usc-20123",
+      "type": "LegalResource",
+      "uscCitation": "34 U.S.C. 20123",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/34/20123"
+      ]
+    },
+    {
+      "id": "fed:law/pl-109-162",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-162",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/162"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-889-website",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-889-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicants must apply through the on-line Grants.gov portal and the Department of Justice's JustGrants System.",
+      "endpointURL": "https://www.justice.gov/ovw",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-889-phone",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-889-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023076026.",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    }
+  ]
+}

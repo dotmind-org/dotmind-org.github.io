@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-federal-student-aid/al-84-379",
+      "type": "PublicService",
+      "identifier": "office-of-federal-student-aid.al-84-379",
+      "title": "Teacher Education Assistance for College and Higher Education Grants (TEACH Grants)",
+      "description": "To provide annual grants of up to $4,000 to eligible undergraduate and graduate students who agree to teach specified high-need subjects at schools serving primarily disadvantaged populations for four years within eight years of graduation. For students who do not fulfill their service requirements, grants convert to Direct Unsubsidized Stafford Loans with interest accrued from the date of award.",
+      "assistanceListingNumber": "84.379",
+      "competentAuthority": [
+        "fed:org/office-of-federal-student-aid"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-federal-student-aid/al-84-379-applicant-eligibility",
+        "fed:req/office-of-federal-student-aid/al-84-379-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/945e2bb1ca0042a295747a00f21245f0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.379",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-federal-student-aid/al-84-379-website",
+        "fed:channel/office-of-federal-student-aid/al-84-379-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-federal-student-aid",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-federal-student-aid",
+      "prefLabel": "Office of Federal Student Aid",
+      "title": "Office of Federal Student Aid",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-federal-student-aid/al-84-379-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-federal-student-aid.al-84-379-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Undergraduate and graduate students completing coursework or other requirements necessary to begin a career in teaching. Students must attend an institution of higher education that provides high quality teacher preparation and professional development services, including extensive clinical experience as part of preservice preparation; be financially sound; provide pedagogical coursework, or assistance in the provision of such coursework, including the monitoring of student performance, and formal instruction related to the theory and practice of teaching; and provide supervision and support services to teachers, or assistance in the provision of such services, including mentoring focused on effective teaching skills and strategies."
+    },
+    {
+      "id": "fed:req/office-of-federal-student-aid/al-84-379-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-federal-student-aid.al-84-379-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "To be eligible for a TEACH Grant award, students must meet certain academic achievement requirements, scoring above the 75th percentile on one or more portions of a college admissions test or maintaining a cumulative grade point average of at least 3.25. In addition, teachers, retirees from another occupation with expertise in a field in which there is a shortage of teachers, or current or former teachers using a high-quality alternative route to certification are eligible to receive TEACH awards to obtain a graduate degree. A student applying for a grant to obtain a graduate degree must be a teacher or a retiree from another occupation with expertise in a field in which there is a shortage of teachers; grants for graduate education may also be obtained by a student who is or was a teacher who is pursuing high-quality alternative certification. In addition, students must sign an agreement to serve as a full-time teacher for not less than four years within eight years of completing the course of study for which they received a TEACH Grant. Service must be performed at a school serving a primarily disadvantaged population and must be in one of the following fields: mathematics, science, a foreign language, bilingual education, special education, as a reading specialist, or in another field documented as high-need. Students must also agree to provide evidence of qualifying employment upon completion of each year of service. Failure to complete the service requirements results in the student's TEACH Grants being treated as Federal Direct Unsubsidized Stafford Loans, with interest accrued from the date of award. Students must also sign a statement of educational purpose, not owe a refund on a Title IV grant, and not be in default on a Title IV loan. Eligible males that are at least 18 years old and born after December 31, 1959, can receive aid only if they have registered with the Selective Service."
+    },
+    {
+      "id": "fed:channel/office-of-federal-student-aid/al-84-379-website",
+      "type": "Channel",
+      "identifier": "office-of-federal-student-aid.al-84-379-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Students must complete a FAFSA and complete an agreement to serve and submit it to the Department of Education.",
+      "endpointURL": "https://studentaid.ed.gov/sa/",
+      "ownedBy": [
+        "fed:org/office-of-federal-student-aid"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-federal-student-aid/al-84-379-phone",
+      "type": "Channel",
+      "identifier": "office-of-federal-student-aid.al-84-379-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (800) 433-3243..",
+      "ownedBy": [
+        "fed:org/office-of-federal-student-aid"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-endowment-for-the-humanities/al-45-160",
+      "type": "PublicService",
+      "identifier": "national-endowment-for-the-humanities.al-45-160",
+      "title": "Promotion of the Humanities Fellowships and Stipends",
+      "description": "Fellowships and Other Awards to Individuals provide support for individual scholars to produce humanities scholarship, including books, articles, and digital projects. Fellowships are competitive awards granted to individual scholars pursuing projects that embody exceptional research, rigorous analysis, and clear writing.",
+      "assistanceListingNumber": "45.160",
+      "competentAuthority": [
+        "fed:org/national-endowment-for-the-humanities"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/national-endowment-for-the-humanities/al-45-160-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/20-usc-951"
+      ],
+      "source": [
+        "https://sam.gov/fal/403d42f853874a8abf921bcb6226d8d3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=45.160",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-endowment-for-the-humanities/al-45-160-website",
+        "fed:channel/national-endowment-for-the-humanities/al-45-160-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-endowment-for-the-humanities",
+      "type": "PublicOrganisation",
+      "identifier": "national-endowment-for-the-humanities",
+      "prefLabel": "National Endowment for the Humanities",
+      "title": "National Endowment for the Humanities",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-endowment-for-the-humanities"
+    },
+    {
+      "id": "fed:req/national-endowment-for-the-humanities/al-45-160-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-endowment-for-the-humanities.al-45-160-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be U.S. citizens, native residents of U.S. jurisdictions, or foreign nationals who have been legal residents in the U.S. or its jurisdictions for at least the three years immediately preceding the application deadline. See eligibility information in the Notice of Funding Opportunity for additional program specific eligibility requirements."
+    },
+    {
+      "id": "fed:law/20-usc-951",
+      "type": "LegalResource",
+      "uscCitation": "20 U.S.C. 951",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/20/951"
+      ]
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-humanities/al-45-160-website",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-humanities.al-45-160-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.neh.gov/divisions/research",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-humanities"
+      ]
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-humanities/al-45-160-phone",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-humanities.al-45-160-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 606-8200.",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-humanities"
+      ]
+    }
+  ]
+}

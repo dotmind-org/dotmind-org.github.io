@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/homeland-security-department/al-97-160",
+      "type": "PublicService",
+      "identifier": "homeland-security-department.al-97-160",
+      "title": "Fédération Internationale de Football Association World Cup Grant Program",
+      "description": "FIFA World Cup Grant Program (FWCGP) will provide the 11 U.S. based FIFA World Cup host cities with the resources to implement the necessary security measures for and strengthen capabilities around this series of 78 high-risk events. FWCGP funds will enhance the ability of local law enforcement, emergency responders, and public safety officials to prepare for, protect against, and respond to threats and emergencies during the World Cup matches.",
+      "assistanceListingNumber": "97.160",
+      "competentAuthority": [
+        "fed:org/homeland-security-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/homeland-security-department/al-97-160-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e19783ecba224c298629dc18986a3f1f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.160",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/homeland-security-department/al-97-160-website",
+        "fed:channel/homeland-security-department/al-97-160-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/homeland-security-department",
+      "type": "PublicOrganisation",
+      "identifier": "homeland-security-department",
+      "prefLabel": "Department of Homeland Security",
+      "title": "Department of Homeland Security",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "homeland-security-department"
+    },
+    {
+      "id": "fed:req/homeland-security-department/al-97-160-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "homeland-security-department.al-97-160-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Non-federal entities as defined in 2 C.F.R. § 200.1"
+    },
+    {
+      "id": "fed:channel/homeland-security-department/al-97-160-website",
+      "type": "Channel",
+      "identifier": "homeland-security-department.al-97-160-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Eligible applicants will apply for assistance using FEMA Grants Outcomes (FEMA GO). 2 C.F.R. Part 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards apply to this program.",
+      "endpointURL": "https://www.fema.gov/",
+      "ownedBy": [
+        "fed:org/homeland-security-department"
+      ]
+    },
+    {
+      "id": "fed:channel/homeland-security-department/al-97-160-phone",
+      "type": "Channel",
+      "identifier": "homeland-security-department.al-97-160-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (800) 368-6498.",
+      "ownedBy": [
+        "fed:org/homeland-security-department"
+      ]
+    }
+  ]
+}

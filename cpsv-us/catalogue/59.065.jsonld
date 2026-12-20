@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-065",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-065",
+      "title": "Growth Accelerator Fund Competition",
+      "description": "Entrepreneur Support Organizations (ESOs) funded through the Growth Accelerator Fund Competition provide focused assistance to STEM/R&D entrepreneurs to start and scale their businesses. Often run by experienced entrepreneurs, ESOs help small businesses access seed capital, mentors, counseling, overhead services and networking opportunities. These organizations help accelerate a startup company’s path towards success with targeted advice on revenue growth, job growth and sourcing outside funding. Accelerators also work to ensure entrepreneurs and startups outside of established startup hubs can access needed resources.",
+      "assistanceListingNumber": "59.065",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-065-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ee9747ec77784223bec6899cd3729ff8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.065",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-065-website",
+        "fed:channel/small-business-administration/al-59-065-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-065-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-065-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This competition is open to citizens or permanent residents of the United States who are at least eighteen (18) years of age at the time of their submission of an entry (or teams of such individuals); and private entities, such as corporations or other organizations, both for profit and nonprofit, that are incorporated or organized in and maintain a primary place of business in the United States. Individuals submitting on behalf of corporations, nonprofits, or other organizations or groups of individuals (such as an academic class or other team) must meet the eligibility requirements for individual Contestants. Consult www.sba.gov/accelerators and www.sbir.gov/accelerators for further information."
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-065-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-065-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sbir.gov/accelerators",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-065-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-065-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-856-7386.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

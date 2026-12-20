@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-620",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-620",
+      "title": "African Elephant Conservation Fund",
+      "description": "Provide financial and technical assistance to support projects that will perpetuate healthy populations of African elephants. The African Elephant Conservation Fund supports projects that promote conservation and sustainable natural resource management through: Applied research on elephant populations and their habitat, including surveys and monitoring; Development and execution of elephant conservation management plans; Compliance with applicable treaties and laws that prohibit or regulate the taking or trade of elephants or regulate the use and management of elephant habitat; Conservation education and community outreach; Protection of elephant population strongholds and unique and at-risk elephant populations; Efforts to decrease human-elephant conflict; Habitat conservation and management; Protected and conserved area management in important elephant range; Strengthening local capacity to implement conservation programs; Transfrontier elephant conservation; and Wildlife inspection, law enforcement, and forensics skills.",
+      "assistanceListingNumber": "15.620",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-620-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-620-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/def333b14cc44941977ce7c223110511/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.620",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-620-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-620-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-620-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-620-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applications may be submitted by any African government agency responsible for African elephant conservation and protection and any other organization or individual with demonstrated experience in African elephant conservation."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-620-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-620-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Any African government agency responsible for African elephant conservation and protection and any other organization or individual with demonstrated experience in African elephant conservation."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-620-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-620-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The program announcement and application instructions for this program can be found at the GrantSolutions.gov website: https://home.grantsolutions.gov/home/ and the Grants.gov website: http://www.grants.gov. The Notice of Funding Availability and Application Instructions are also located on this program's website at https://www.fws.gov/program/african-elephant-conservation-fund. If you are unable to access the Internet, hard copies are available upon request from the Branch of Near East, South Asia and Africa, Division of International Conservation, U.S. Fish and Wildlife Service, 5275 Leesburg Pike, Falls Church, VA 22041. A proposal will not be considered complete if all required elements are not submitted as instructed. U.S. applicants must submit (among other elements) a complete, signed Standard Form 424 \"Application for Federal Assistance.\"",
+      "endpointURL": "https://www.fws.gov/program/african-elephant-conservation-fund",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-620-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-620-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 358-1754.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

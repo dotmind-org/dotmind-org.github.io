@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-758",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-758",
+      "title": "New Empowering Rural America (New ERA) Program",
+      "description": "RUS will utilize the New ERA funds to assist eligible entities to achieve the greatest reduction in greenhouse gas emissions while advancing the long-term resiliency, reliability, and affordability of rural electric systems.",
+      "assistanceListingNumber": "10.758",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant",
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-758-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/40ffedd1d1f84a0abf1cb7ffee1dac7f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.758",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-utilities-service/al-10-758-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-758-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-758-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An electric cooperative described in section 501(c)(12) or 1381(a)(2) of the Internal Revenue Code of 1986 and is or has been a RUS or Rural Electrification Administration (REA) electric loan borrower pursuant to the Rural Electrification Act of 1936 (RE Act) or is serving a predominantly rural area (or a wholly or jointly owned subsidiary of any the preceding listed such electric cooperatives)."
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-758-phone",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-758-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027209545.",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    }
+  ]
+}

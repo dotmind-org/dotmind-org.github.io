@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/uniformed-services-university-of-the-health-sciences-usuhs/al-12-750",
+      "type": "PublicService",
+      "identifier": "uniformed-services-university-of-the-health-sciences-usuhs.al-12-750",
+      "title": "Uniformed Services University Medical Research Projects",
+      "description": "The mission of the Uniformed Services University of Health Sciences is to educate, train, and comprehensively prepare uniformed services health professionals, scientists, and leaders to support the Military and Public Health Systems, the National Security and National Defense Strategies of the United States, and the readiness of our Uniformed Services. The Research Support Division is responsible for grant and cooperative agreement execution as codified in 10 USC 2358 and 10 USC 2113(g). The Division proactively leads the grants/cooperative agreements process - announcing, awarding, and administering grants/cooperative agreements - advancing the Agency’s mission to serve the University’s students, faculty, and staff.",
+      "assistanceListingNumber": "12.750",
+      "competentAuthority": [
+        "fed:org/uniformed-services-university-of-the-health-sciences-usuhs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/uniformed-services-university-of-the-health-sciences-usuhs/al-12-750-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-4001"
+      ],
+      "source": [
+        "https://sam.gov/fal/f2618705b38e477ebc4c3cb077da033c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.750",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/uniformed-services-university-of-the-health-sciences-usuhs/al-12-750-website",
+        "fed:channel/uniformed-services-university-of-the-health-sciences-usuhs/al-12-750-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/uniformed-services-university-of-the-health-sciences-usuhs",
+      "type": "PublicOrganisation",
+      "identifier": "uniformed-services-university-of-the-health-sciences-usuhs",
+      "prefLabel": "UNIFORMED SERVICES UNIVERSITY OF THE HEALTH SCIENCES (USUHS)",
+      "title": "UNIFORMED SERVICES UNIVERSITY OF THE HEALTH SCIENCES (USUHS)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "uniformed-services-university-of-the-health-sciences"
+    },
+    {
+      "id": "fed:req/uniformed-services-university-of-the-health-sciences-usuhs/al-12-750-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "uniformed-services-university-of-the-health-sciences-usuhs.al-12-750-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Medical education, research, health professional, education professional, scientists/researchers"
+    },
+    {
+      "id": "fed:law/10-usc-4001",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 4001",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/4001"
+      ]
+    },
+    {
+      "id": "fed:channel/uniformed-services-university-of-the-health-sciences-usuhs/al-12-750-website",
+      "type": "Channel",
+      "identifier": "uniformed-services-university-of-the-health-sciences-usuhs.al-12-750-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.usuhs.edu",
+      "ownedBy": [
+        "fed:org/uniformed-services-university-of-the-health-sciences-usuhs"
+      ]
+    },
+    {
+      "id": "fed:channel/uniformed-services-university-of-the-health-sciences-usuhs/al-12-750-phone",
+      "type": "Channel",
+      "identifier": "uniformed-services-university-of-the-health-sciences-usuhs.al-12-750-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-219-4172.",
+      "ownedBy": [
+        "fed:org/uniformed-services-university-of-the-health-sciences-usuhs"
+      ]
+    }
+  ]
+}

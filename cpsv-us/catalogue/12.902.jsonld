@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/washington-headquarters-services-whs/al-12-902",
+      "type": "PublicService",
+      "identifier": "washington-headquarters-services-whs.al-12-902",
+      "title": "Information Security Grants",
+      "description": "The Department of War Cyber Service Academy was established in accordance with provisions of Chapter 112, \"Cyber Scholarship Program,\" of title 10, United States Code, added by Public Law 106-398, The National Defense Authorization Act for fiscal year 2001. The purpose of the program is to recruit and retain qualified cyber talent within the DoW by offering merit-based scholarships to students in exchange for a period of obligated service upon graduation. Academic institutions may nominate current undergraduate or graduate students who are pursuing a cyber-related degree for scholarship consideration. Current DoW Components/Agencies may nominate their permanent civilians or active-duty military members to pursue a cyber-related degree at partnering institutions. These institutions may also apply for modest support for building their capacity for the expansion of cyber education.",
+      "assistanceListingNumber": "12.902",
+      "competentAuthority": [
+        "fed:org/washington-headquarters-services-whs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/washington-headquarters-services-whs/al-12-902-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-2200-2200f",
+        "fed:law/pl-106-398"
+      ],
+      "source": [
+        "https://sam.gov/fal/7b8788d2ea9449d0ad660e1ee63b95ae/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.902",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/washington-headquarters-services-whs/al-12-902-website",
+        "fed:channel/washington-headquarters-services-whs/al-12-902-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/washington-headquarters-services-whs",
+      "type": "PublicOrganisation",
+      "identifier": "washington-headquarters-services-whs",
+      "prefLabel": "WASHINGTON HEADQUARTERS SERVICES (WHS)",
+      "title": "WASHINGTON HEADQUARTERS SERVICES (WHS)",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/washington-headquarters-services-whs/al-12-902-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "washington-headquarters-services-whs.al-12-902-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This assistance listing is for designated partner institutions seeking funding to support scholars who have been selected for the Department of War (DoW) Cyber Service Academy. To be eligible to apply for and receive an award, institutions must be in good standing, be current on all reporting requirements, and demonstrate a history of successfully executing such grants. The scholars supported by this funding are selected through separate application channels and consist of two main groups: 1. Prospective Students (Recruitment Pathway): Students at designated institutions of higher education apply using the recruitment application. To be eligible, students must: Be 18 years of age or older and a U.S. citizen or permanent resident. Be enrolled in a qualified cyber-related degree program. Maintain a minimum GPA of 3.0 for a community college program, 3.2 for an undergraduate program, or 3.5 for a graduate program. 2. Current DoW Personnel (Retention Pathway): Current DoW civilians and active-duty military members apply using the retention application. To be eligible, applicants must: Be a U.S. citizen or permanent resident. Be in good standing with their parent organization. Be nominated by their parent organization to pursue a cyber-related degree. Additional eligibility requirements for both institutions and scholar applicants will be provided in the official program solicitation and application materials."
+    },
+    {
+      "id": "fed:law/10-usc-2200-2200f",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 2200-2200f",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/2200-2200f"
+      ]
+    },
+    {
+      "id": "fed:law/pl-106-398",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-398",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/398"
+      ]
+    },
+    {
+      "id": "fed:channel/washington-headquarters-services-whs/al-12-902-website",
+      "type": "Channel",
+      "identifier": "washington-headquarters-services-whs.al-12-902-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.cyberworkforce.mil/DoW-Cyber-Service-Academy/",
+      "ownedBy": [
+        "fed:org/washington-headquarters-services-whs"
+      ]
+    },
+    {
+      "id": "fed:channel/washington-headquarters-services-whs/al-12-902-phone",
+      "type": "Channel",
+      "identifier": "washington-headquarters-services-whs.al-12-902-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-326-9824.",
+      "ownedBy": [
+        "fed:org/washington-headquarters-services-whs"
+      ]
+    }
+  ]
+}

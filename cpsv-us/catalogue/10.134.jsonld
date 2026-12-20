@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-134",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-134",
+      "title": "Oriental Fruit Fly Program",
+      "description": "Due to an outbreak of Oriental Fruit Flies that damaged fruits and vegetables in Miami-Dade County, the Oriental Fruit Fly (OFF) program provides direct payments assistance to eligible agriculture producers who suffered a revenue loss in 2015 and/or 2016, due to an APHIS imposed quarantine.",
+      "assistanceListingNumber": "10.134",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-134-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-6"
+      ],
+      "source": [
+        "https://sam.gov/fal/330e3420526846f4949dbfb4e69733cc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.134",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-134-website",
+        "fed:channel/farm-service-agency/al-10-134-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-134-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-134-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be a citizen of the United States; resident alien; partnership of citizens of the United States; corporation, limited liability company, or other organizational structure organized under State law, Indian Tribe or Tribal organization. A producer must be in compliance with Highly Erodible Land conservation and Wetland Conservation provisions, commonly referred to as the conservation compliance provisions. A producer’s average Adjusted Gross Income may not exceed $900,000, unless at least 75% of income is derived from farming, ranching or forestry operations."
+    },
+    {
+      "id": "fed:law/pl-116-6",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-6",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/6"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-134-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-134-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.farmers.gov/",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-134-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-134-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-1919.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

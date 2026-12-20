@@ -1,0 +1,142 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-public-and-indian-housing/al-14-872",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-872",
+      "title": "Public Housing Capital Fund",
+      "description": "The Public Housing Capital Fund provides funds annually to Public Housing Agencies (PHAs) for capital and management activities, including modernization and development of public housing. The Public Housing Capital fund also permits PHAs to use Capital Funds for financing activities, including payments of debt service and customary financing costs, in standard PHA developments and in mixed-finance developments which include Public Housing. The Public Housing Capital Funds are intended to serve low-income residents.",
+      "assistanceListingNumber": "14.872",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-872-applicant-eligibility",
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-872-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-94",
+        "fed:law/pl-117-103",
+        "fed:law/pl-117-328",
+        "fed:law/pl-118-42",
+        "fed:law/pl-119-4",
+        "fed:law/pl-119-75"
+      ],
+      "source": [
+        "https://sam.gov/fal/98c0fa99e0e84890bad1fcc431051f67/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.872",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-872-website",
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-872-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-public-and-indian-housing",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-public-and-indian-housing",
+      "prefLabel": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "title": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-872-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-872-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The PHA must demonstrate that it has the legal authority to develop, own, modernize and operate a public housing development in accordance with United States Housing Act of 1937."
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-872-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-872-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Low-income public housing residents."
+    },
+    {
+      "id": "fed:law/pl-116-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/94"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-103",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-103",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/103"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    },
+    {
+      "id": "fed:law/pl-119-4",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 119-4",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/119/public/4"
+      ]
+    },
+    {
+      "id": "fed:law/pl-119-75",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 119-75",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/119/public/75"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-872-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-872-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. There is no application for this program because it is based on a formula based largely on the characteristics of the public housing inventory. PHAs maintain accurate information about their public housing inventory in the Information Management System (IMS)/Public Housing Information Center (PIC) system. PHAs submit an annual IMS/PIC Capital Fund certification to certify to the information in IMS/PIC.",
+      "endpointURL": "https://www.hud.gov/program_offices/public_indian_housing/programs/ph/capfund",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-872-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-872-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202.402.2071.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    }
+  ]
+}

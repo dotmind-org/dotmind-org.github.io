@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-370",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-370",
+      "title": "DC Opportunity Scholarship Program",
+      "description": "To provide low-income parents residing in the District of Columbia with expanded options for the education of their children. This program is part of a broader school improvement effort in the District of Columbia.",
+      "assistanceListingNumber": "84.370",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-370-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-370-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0d79291fdb384a478b9256a48e5fc0ea/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.370",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-370-website",
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-370-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-370-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-370-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An educational entity of the District of Columbia Government; a nonprofit organization; or a consortium of nonprofit organizations."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-370-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-370-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "To receive an award under this program, an applicant must ensure that a majority of the members of its voting board or governing organization are residents of the District of Columbia. As required by the program statute, the Secretary gives priority to applications from eligible entities that will most effectively (1) in awarding scholarships under section 3007(a), give priority to—(A) eligible students who, in the school year preceding the school year for which the eligible students are seeking a scholarship, attended an elementary school or secondary school identified as one of the lowest-performing schools under the District of Columbia’s accountability system; and (B) students whose household includes a sibling or other child who is already participating in the program of the eligible entity under this division, regardless of whether such students have, in the past, been assigned as members of a control study group for the purposes of an evaluation under section 3009(a); or whether such students have, in the past, attended a private school; (2) target resources to students and families that lack the financial resources to take advantage of available educational options; and (3) provide students and families with the widest range of educational options."
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-370-website",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-370-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicants must submit the following by the designated deadline: (1) The applicant must provide a written narrative, which addresses the selection criteria (and the required application content) that reviewers use in evaluating their applications. (2) Required forms to be submitted with the application include SF424; Sections A, B, and C of ED Form 524; Assurance - Non Construction Programs; Certifications Regarding Lobbying, Debarment, Suspension and Other Responsibility Matters; Drug-Free Workplace Requirements; Disclosure of Lobbying Activity; Certification Regarding Debarment, Suspension, Ineligibility and Voluntary Exclusion - Lower Tier Covered Transactions. (3) Applicants for grants under this program are required to submit applications electronically using the Electronic Grant Application System (e-Application) available through the Department's e-GRANTS system. Specific instructions for submitting applications electronically are included in the application notice.",
+      "endpointURL": "https://oese.ed.gov/offices/office-of-discretionary-grants-support-services/school-choice-improvement-programs/district-of-columbia-opportunity-scholarship-program/",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-370-phone",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-370-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 205-5798.",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    }
+  ]
+}

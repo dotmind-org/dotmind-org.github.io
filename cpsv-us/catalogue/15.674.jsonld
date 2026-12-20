@@ -1,0 +1,82 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-674",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-674",
+      "title": "National Fire Plan-Wildland Urban Interface Community Fire Assistance",
+      "description": "To implement the National Cohesive Wildland Fire Management Strategy and assist communities at risk from catastrophic wildland fires by providing assistance in the following areas: Implementation of community programs that develop and enhance local capability in the areas of risk assessment and planning, training, mitigation activities, and community and homeowner education and action; Planning and implementation of fuels management reduction activities aimed at mitigating the threat of catastrophic wildfire to communities and natural resources in high risk areas, including associated monitoring or maintenance, on federal land and/or on adjacent nonfederal land; Enhancement of local and small business employment opportunities for rural communities; and providing education and training focused on increasing knowledge and fire protection capability of rural fire districts. Projects that include a cost-share or service in-kind contribution will have priority for selection.",
+      "assistanceListingNumber": "15.674",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-674-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/37529271327542c283ef679bbde52fd0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.674",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-674-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-674-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-674-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-674-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State and local governments and communities at risk and communities of interest, as published in the Federal Register/Vol. 66, No. 160 / Friday, August 17, 2001 or updated Governor-signed list, Indian Tribes, private land owners, public and private education institutions, and nonprofit organizations that manage lands. All selectees must be identified as significant to FWS, deemed by a cooperative agreement, memorandum of understanding, and/or part of an interagency agreement that serves as a clearinghouse for HFR assistance monies. For mitigation activities (projects that are removing hazardous fuels) all work funded must be identified from a signed CWPP or CWPP/E or will be signed by expected funding date."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-674-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-674-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicants must provide a detailed proposal including a completed and signed SF424 Application for Federal Assistance, a completed SF424A Budget Information (Non-construction) form, and a signed SF424B Assurances form. Detailed instructions for submitting a proposal will be posted on Grants.gov.",
+      "endpointURL": "https://www.fws.gov/program/fire-management",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-674-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-674-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (208) 387-5491.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

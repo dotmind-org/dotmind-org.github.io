@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-067",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-067",
+      "title": "Global AIDS",
+      "description": "The U.S. President's Emergency Plan for AIDS Relief (PEPFAR) is the U.S. Government initiative to help save the lives of those suffering from HIV/AIDS around the world. This historic commitment is the largest by any nation to combat a single disease internationally, and PEPFAR investments also help alleviate suffering from other diseases across the global health spectrum. PEPFAR is the cornerstone and largest component of the U.S. President’s Global Health Initiative. With a special focus on improving the health of women, newborns and children, the Global Health Initiative’s goal is to save the greatest number of lives by increasing and building upon what works and, then, supporting countries as they work to improve the health of their own people.",
+      "assistanceListingNumber": "93.067",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-067-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-7601",
+        "fed:law/pl-108-25"
+      ],
+      "source": [
+        "https://sam.gov/fal/5e52b7cbda9f4f94894249027c0df9c4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.067",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-067-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-067-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Competition is open, limited, or single eligibility by authorizing legislation."
+    },
+    {
+      "id": "fed:law/22-usc-7601",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 7601",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/7601"
+      ]
+    },
+    {
+      "id": "fed:law/pl-108-25",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 108-25",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/108/public/25"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-988",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-988",
+      "title": "Cooperative Agreements for Diabetes Control Programs",
+      "description": "Diabetes Prevention and Control Programs (DPCPs) are funded by the CDC's Division of Diabetes Translation to address the following national level goals: 1) Prevent diabetes. 2) Prevent the complications, disabilities, and burden associated with diabetes. 3) Eliminate diabetes-related health inconsistencies. 4) Maximize organizational capacity to achieve the National Diabetes Program goals. DPCPs aim to achieve system and population-level change and, ultimately, to improve health outcomes by coordinating and leveraging the efforts of the statewide diabetes community. They are responsible for establishing partnerships with key organizations in support of the national goals stated above, and for implementing and evaluating evidence-based interventions in three main areas: 1. Intervention #1: Improve quality of clinical care for populations with greatest diabetes burden and risk to improve control of A1c, blood pressure, and cholesterol, and to promote tobacco cessation. 2. Intervention #2: Increase access to sustainable self-management education and support services for populations with greatest diabetes burden and risk to improve control of A1c, blood pressure, and cholesterol, and to promote tobacco cessation. 3. Intervention #3: Increase use of lifestyle change programs that have achieved CDC recognition (or pending recognition) to prevent or delay onset of type 2 diabetes among people at high risk. Assist State and local health authorities and other health related organizations in controlling communicable diseases, chronic diseases and disorders and other preventable health conditions. Provide specific health surveillance using telephone and multi-mode survey methodologies for the behaviors of the general population that contribute to the occurrences and prevention of chronic diseases, injuries and other public health threats. The collection, analysis and dissemination of Behavioral Risk Factor Surveillance System (BRFSS) data to state and territorial health department categorical programs is used for assessing trends, directing program planning, evaluating program priorities, developing policies and targeting relevant population groups.",
+      "assistanceListingNumber": "93.988",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-988-applicant-eligibility",
+        "fed:req/centers-for-disease-control-and-prevention/al-93-988-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ce091e3856af4ba5974f01c9b5fb47bb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.988",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-988-website",
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-988-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-988-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-988-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are the official State and territorial health agencies of the United States, the District of Columbia, the Commonwealth of Puerto Rico, the Virgin Islands, Guam, the Northern Mariana Islands, the Federated States of Micronesia, the Republic of the Marshall Islands, the Republic of Palau, and American Samoa."
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-988-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-988-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State health agencies will benefit."
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-988-website",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-988-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.cdc.gov",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-988-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-988-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7704882766.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

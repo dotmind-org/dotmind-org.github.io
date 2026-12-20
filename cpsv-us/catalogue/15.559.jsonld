@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-559",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-559",
+      "title": "New Mexico Rio Grande Basin Pueblos Irrigation Infrastructure",
+      "description": "Rehabilitate and repair irrigation infrastructure of the Rio Grande Pueblos to conserve water and help address potential conflicts over water in the Rio Grande Basin.",
+      "assistanceListingNumber": "15.559",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-559-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-559-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ba9bb2d8aadf47d383912eda44c6e929/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.559",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-559-website",
+        "fed:channel/bureau-of-reclamation/al-15-559-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-559-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-559-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Government—18 New Mexico Rio Grande Pueblos only: Taos, Picuris, Ohkay Owingeh, Santa Clara, San Ildefonso, Tesuque, Pojoaque, Nambe, Cochiti, Santo Domingo, San Felipe, Santa Ana, Sandia, Isleta, Acoma, Laguna, Jemez, Zia."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-559-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-559-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Indian Tribal Government—18 New Mexico Rio Grande Pueblos only: Taos, Picuris, Ohkay Owingeh, Santa Clara, San Ildefonso, Tesuque, Pojoaque, Nambe, Cochiti, Santo Domingo, San Felipe, Santa Ana, Sandia, Isleta, Acoma, Laguna, Jemez, Zia."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-559-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-559-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Each pueblo has submitted a form consenting to participate in the project, as required by the authorizing legislation.",
+      "endpointURL": "http://www.usbr.gov/uc/albuq/progact/NMPueblos/index.html",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-559-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-559-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 505-462-3667.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

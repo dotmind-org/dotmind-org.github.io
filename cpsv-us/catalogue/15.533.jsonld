@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-533",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-533",
+      "title": "California Water Security and Environmental Enhancement",
+      "description": "The purpose of the CALFED Bay-Delta Authorization Act authorizes the Secretary of the Interior and the heads of the other Federal implementing agencies to carry out specific activities identified in the Act in furtherance of the CALFED Bay-Delta Program as set forth in the CALFED Bay-Delta Program Record of Decision dated August 28, 2000. The primary objectives of the program are to expand water supplies to ensure efficient use through an array of projects and approaches, improve water quality from source to tap, improve the health of the Bay-Delta system through restoring and protecting habitats and native species, and improve the Bay-Delta levees to provide flood protection, ecosystem benefits, and protect water supplies.",
+      "assistanceListingNumber": "15.533",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-533-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-533-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/7485869e58df4e8291be541c8f05815a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.533",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-533-website",
+        "fed:channel/bureau-of-reclamation/al-15-533-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-533-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-533-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Agencies of the state of California."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-533-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-533-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State agencies within the CALFED solution area as defined in the CALFED Bay-Delta Program Record of Decision."
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-533-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-533-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicant must submit all applicable SF-424 forms; and a statement of work separating the work into major tasks, level of cooperation with parties involved, and how the subject proposal will provide the outcome sought.",
+      "endpointURL": "https://www.usbr.gov/mp/",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-533-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-533-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 916-693-7146.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

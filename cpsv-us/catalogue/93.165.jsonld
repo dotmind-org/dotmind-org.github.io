@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-165",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-165",
+      "title": "Grants to States for Loan Repayment",
+      "description": "To increase the availability of primary health care clinicians in Health Professional Shortage Areas (HPSAs) by assisting States in operating programs for the repayment of educational loans of health professionals in return for their practice in HPSAs.",
+      "assistanceListingNumber": "93.165",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-165-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-165-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-254-q-1-h"
+      ],
+      "source": [
+        "https://sam.gov/fal/d367a80dd8244a76ba755f378326cfbd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.165",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-165-website",
+        "fed:channel/health-resources-and-services-administration/al-93-165-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-165-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-165-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible entities include the 50 States, the District of Columbia, Guam, the Commonwealth of Puerto Rico, the Northern Mariana Islands, the U.S. Virgin Islands, American Samoa, the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-165-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-165-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Applicants for State programs must have completed a course of study required to practice independently without supervision as one of the following health care professionals: Doctor of Allopathic Medicine or Osteopathic Medicine, General Practice Dentist (D.D.S. or D.M.D.), Pediatric Dentist, Primary Care Certified Nurse Practitioner, Certified Nurse-Midwife, Primary Care Registered Nurse, Pharmacist, Primary Care Physician Assistant, Registered Clinical Dental Hygienist, Dental Therapist, Health Service Psychologist (formerly Clinical or Counseling Psychologist (Ph.D. or equivalent), Licensed Clinical Social Worker (master’s or doctoral degree in social work), Psychiatric Nurse Specialist, Substance Abuse Counselor, Mental Health Counselor, Licensed Professional Counselor (master’s or doctoral degree with a major study in counseling), Marriage and Family Therapist (master’s or doctoral degree with a major study in marriage and family therapy),Registered Nurse, Pharmacist, and Registered Dietician/Nutritionist. The primary care specialties approvable for physicians are: family medicine (and osteopathic general practice), internal medicine, including geriatricians, pediatrics, obstetrics/gynecology, and general psychiatry. General practitioners (physicians who have not completed residency training programs) are not eligible for funding under the SLRP. The primary care specialties approval for registered nurses, nurse practitioners and physician assistants are: adult, family, pediatrics, psychiatry/mental health, geriatrics, or women’s health. Participants must provide full-time clinical service for a minimum of two years in a public or non-profit entity located in a federally designated HPSA. Refer to the NHSC SLRP Notice of Funding Opportunity for specific requirements."
+    },
+    {
+      "id": "fed:law/42-usc-254-q-1-h",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 254 q-1(h)",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/254"
+      ],
+      "description": "as amended; Grants to States for loan repayment programs"
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-165-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-165-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://nhsc.hrsa.gov",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-165-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-165-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 443-1882.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

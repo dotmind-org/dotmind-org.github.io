@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/social-security-administration/al-96-009",
+      "type": "PublicService",
+      "identifier": "social-security-administration.al-96-009",
+      "title": "Social Security State Grants for Work Incentives Assistance to Disabled Beneficiaries",
+      "description": "Support State designated Protection and Advocacy (P&A) systems. The Protection and Advocacy for Beneficiaries of Social Security (PABSS) provides legal support, advocacy and information to help you resolve barriers to work for Social Security beneficiaries receiving benefits based on disability.",
+      "assistanceListingNumber": "96.009",
+      "competentAuthority": [
+        "fed:org/social-security-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/social-security-administration/al-96-009-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-106-170"
+      ],
+      "source": [
+        "https://sam.gov/fal/e7af3521be964a83bd2d8c125366a769/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=96.009",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/social-security-administration/al-96-009-website",
+        "fed:channel/social-security-administration/al-96-009-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/social-security-administration",
+      "type": "PublicOrganisation",
+      "identifier": "social-security-administration",
+      "prefLabel": "Social Security Administration",
+      "title": "Social Security Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "social-security-administration"
+    },
+    {
+      "id": "fed:req/social-security-administration/al-96-009-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "social-security-administration.al-96-009-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants applying for grant funds are limited to State protection and advocacy systems established pursuant to Part C of Title I of the Developmental Disabilities Assistance and Bill of Rights Act."
+    },
+    {
+      "id": "fed:law/pl-106-170",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-170",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/170"
+      ]
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-009-website",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-009-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.ssa.gov/oag/grants/ssagrant_current.htm",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-009-phone",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-009-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 4109659469.",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    }
+  ]
+}

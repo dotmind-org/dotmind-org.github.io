@@ -1,0 +1,64 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/united-states-agency-for-global-media-bbg/al-90-500",
+      "type": "PublicService",
+      "identifier": "united-states-agency-for-global-media-bbg.al-90-500",
+      "title": "International Broadcasting Independent Grantee Organizations",
+      "description": "To promote freedom and democracy and enhance understanding through multimedia communication of accurate, objective, and balanced news, information, and other programming about America and the world to audiences overseas.",
+      "assistanceListingNumber": "90.500",
+      "competentAuthority": [
+        "fed:org/united-states-agency-for-global-media-bbg"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/united-states-agency-for-global-media-bbg/al-90-500-applicant-eligibility",
+        "fed:req/united-states-agency-for-global-media-bbg/al-90-500-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-6201"
+      ],
+      "source": [
+        "https://sam.gov/fal/46b38a625672cfb146b2f420c2ecafed/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=90.500",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/united-states-agency-for-global-media-bbg",
+      "type": "PublicOrganisation",
+      "identifier": "united-states-agency-for-global-media-bbg",
+      "prefLabel": "UNITED STATES AGENCY FOR GLOBAL MEDIA, BBG",
+      "title": "UNITED STATES AGENCY FOR GLOBAL MEDIA, BBG",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/united-states-agency-for-global-media-bbg/al-90-500-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "united-states-agency-for-global-media-bbg.al-90-500-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Grants are currently only available to three existing nonprofit organizations, Radio Free Europe/Radio Liberty, Radio Free Asia, and Middle East Broadcasting Networks as identified in authorizing or appropriations language. Grants are not available to State or local governments or the general public."
+    },
+    {
+      "id": "fed:req/united-states-agency-for-global-media-bbg/al-90-500-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "united-states-agency-for-global-media-bbg.al-90-500-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Direct beneficiaries of these grants are three nonprofit entities based and incorporated in the United States. The grants allow these three United States-based entities to provide an objective and balanced alternative source of news, opinion, and information related to the U.S. and U.S. policy to overseas populations. Secondary beneficiaries of these grants are overseas listeners who benefit from an alternative news source that provides objective information."
+    },
+    {
+      "id": "fed:law/22-usc-6201",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 6201",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/6201"
+      ]
+    }
+  ]
+}

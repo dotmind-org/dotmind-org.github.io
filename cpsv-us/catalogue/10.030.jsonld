@@ -1,0 +1,75 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/animal-and-plant-health-inspection-service/al-10-030",
+      "type": "PublicService",
+      "identifier": "animal-and-plant-health-inspection-service.al-10-030",
+      "title": "Indemnity Program",
+      "description": "Animal and Plant Health Inspection Service administers regulations at 9 CFR parts 50 to 56 that authorizes payment for indemnities. This authority covers a wide variety of indemnity situations ranging from large livestock depopulations to small fowl depopulations, and there are various indemnity calculations and processes for determining the indemnity value for each specific species. The Secretary of Agriculture offers an opinion that constitutes an emergency and threatens the U.S. animal population. Payment for the destroyed animals is based on fair market value. Also, under Section 415 (e) of the Plant Protection Act (Title IV of Public Law 106-224), under a declaration of extraordinary emergency because of the presence of a plant pest or noxious weed that is new to or not known to be widely prevalent in the United States, the Secretary may pay compensation for economic losses incurred by as a result of actions taken under the authorities in this section (415).",
+      "assistanceListingNumber": "10.030",
+      "competentAuthority": [
+        "fed:org/animal-and-plant-health-inspection-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/insurance"
+      ],
+      "requirements": [
+        "fed:req/animal-and-plant-health-inspection-service/al-10-030-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-7771",
+        "fed:law/7-usc-8301-8317",
+        "fed:law/pl-106-224"
+      ],
+      "source": [
+        "https://sam.gov/fal/5aeeea20eb8e4011b557eb3014d846a3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.030",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/animal-and-plant-health-inspection-service",
+      "type": "PublicOrganisation",
+      "identifier": "animal-and-plant-health-inspection-service",
+      "prefLabel": "Animal and Plant Health Inspection Service",
+      "title": "Animal and Plant Health Inspection Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "animal-and-plant-health-inspection-service"
+    },
+    {
+      "id": "fed:req/animal-and-plant-health-inspection-service/al-10-030-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "animal-and-plant-health-inspection-service.al-10-030-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "APHIS provides indemnity and compensation to producers to remove animals we classify as affected, suspect, or exposed to diseases of concern and to eliminate dangerous viruses from the environment."
+    },
+    {
+      "id": "fed:law/7-usc-7771",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 7771",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/7771"
+      ]
+    },
+    {
+      "id": "fed:law/7-usc-8301-8317",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 8301-8317",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/8301"
+      ]
+    },
+    {
+      "id": "fed:law/pl-106-224",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-224",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/224"
+      ]
+    }
+  ]
+}

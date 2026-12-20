@@ -1,0 +1,83 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-east-asian-and-pacific-affairs/al-19-124",
+      "type": "PublicService",
+      "identifier": "bureau-of-east-asian-and-pacific-affairs.al-19-124",
+      "title": "East Asia and Pacific Grants Program",
+      "description": "Support the foreign assistance goals and objectives of the Department of State, Bureau of East Asian Affairs, as delineated in the FY Bureau Strategic and Resource Plan. This program is for all grant awards for the entire fiscal year funded through State/EAP.",
+      "assistanceListingNumber": "19.124",
+      "competentAuthority": [
+        "fed:org/bureau-of-east-asian-and-pacific-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-east-asian-and-pacific-affairs/al-19-124-applicant-eligibility",
+        "fed:req/bureau-of-east-asian-and-pacific-affairs/al-19-124-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-110-161"
+      ],
+      "source": [
+        "https://sam.gov/fal/7e380c0cc66f409484e7b082a3bfa563/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.124",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-east-asian-and-pacific-affairs/al-19-124-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-east-asian-and-pacific-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-east-asian-and-pacific-affairs",
+      "prefLabel": "Bureau of East Asian and Pacific Affairs",
+      "title": "Bureau of East Asian and Pacific Affairs",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-east-asian-and-pacific-affairs/al-19-124-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-east-asian-and-pacific-affairs.al-19-124-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Department of State, EAP Bureau does not issue domestic grants. Any and all grants will go to entities that operate overseas in support of our international foreign assistance goals and objectives. See www.grants.gov for specific announcement."
+    },
+    {
+      "id": "fed:req/bureau-of-east-asian-and-pacific-affairs/al-19-124-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-east-asian-and-pacific-affairs.al-19-124-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "U.S. Department of State, EAP Bureau does not issue domestic grants. Any and all grants will go to entities that operate overseas in support of our international foreign assistance goals and objectives."
+    },
+    {
+      "id": "fed:law/pl-110-161",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-161",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/161"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-east-asian-and-pacific-affairs/al-19-124-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-east-asian-and-pacific-affairs.al-19-124-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 647-8359. How to apply, as stated in SAM.gov: See www.grants.gov for specific announcement.",
+      "ownedBy": [
+        "fed:org/bureau-of-east-asian-and-pacific-affairs"
+      ]
+    }
+  ]
+}

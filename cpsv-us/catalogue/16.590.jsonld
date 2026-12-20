@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-on-violence-against-women/al-16-590",
+      "type": "PublicService",
+      "identifier": "office-on-violence-against-women.al-16-590",
+      "title": "Grants to Encourage Arrest Policies and Enforcement of Protection Orders Program",
+      "description": "To assist States, Indian Tribal governments, State and local courts (including juvenile courts), Tribal courts, and units of local government to improve the criminal justice response to domestic violence, dating violence, sexual assault, and stalking as serious violations of criminal law, and to seek safety and autonomy for victims.",
+      "assistanceListingNumber": "16.590",
+      "competentAuthority": [
+        "fed:org/office-on-violence-against-women"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-on-violence-against-women/al-16-590-applicant-eligibility",
+        "fed:req/office-on-violence-against-women/al-16-590-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/34-usc-10461-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/7b38ab118ab441f688a79e24d3652d2d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.590",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-on-violence-against-women/al-16-590-website",
+        "fed:channel/office-on-violence-against-women/al-16-590-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-on-violence-against-women",
+      "type": "PublicOrganisation",
+      "identifier": "office-on-violence-against-women",
+      "prefLabel": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "title": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-590-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-590-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Grants are available to States, Indian tribal governments, units of local government, and State, tribal, territorial, and local courts. State, tribal, and territorial domestic violence and sexual assault coalitions and victim service providers are also eligible if they partner with a state, tribal government, or unit of local government."
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-590-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-590-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries include criminal and tribal justice practitioners, domestic violence, dating violence, sexual assault and stalking victim advocates, and other service providers who respond to victims of domestic violence, dating violence, sexual assault, and stalking."
+    },
+    {
+      "id": "fed:law/34-usc-10461-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "34 U.S.C. 10461 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/34/10461"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-590-website",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-590-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicants must apply through the on-line Grants.gov portal and the Department of Justice's JustGrants System.",
+      "endpointURL": "https://www.justice.gov/ovw",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-590-phone",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-590-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023076026.",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    }
+  ]
+}

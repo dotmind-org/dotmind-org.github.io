@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/corporation-for-national-and-community-service/al-94-021",
+      "type": "PublicService",
+      "identifier": "corporation-for-national-and-community-service.al-94-021",
+      "title": "AmeriCorps Volunteer Generation Fund 94.021",
+      "description": "The Volunteer Generation Fund focuses on investments in volunteer management practices that strengthens nonprofit organizations and other entity’s ability to increase recruitment and retention of volunteers to meet critical community needs through service. AmeriCorps seeks to fund effective approaches that expand volunteering, strengthen the capacity of volunteer connector organizations to recruit and retain skill-based volunteers, and develop strategies to use volunteers effectively to solve community problems and enhance civic engagement and increase workforce development.",
+      "assistanceListingNumber": "94.021",
+      "competentAuthority": [
+        "fed:org/corporation-for-national-and-community-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/corporation-for-national-and-community-service/al-94-021-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-13"
+      ],
+      "source": [
+        "https://sam.gov/fal/1f4b956f81414219822099ad8ab26ee8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=94.021",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/corporation-for-national-and-community-service",
+      "type": "PublicOrganisation",
+      "identifier": "corporation-for-national-and-community-service",
+      "prefLabel": "Corporation for National and Community Service",
+      "title": "Corporation for National and Community Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "corporation-for-national-and-community-service"
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-021-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-021-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Use of assistance must be consistent with the funded, approved grant application."
+    },
+    {
+      "id": "fed:law/pl-111-13",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-13",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/13"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-678",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-678",
+      "title": "Forest Stewardship Program",
+      "description": "The Forest Stewardship Program works in partnership with state forestry agencies to connect private landowners with the information and tools they need to manage their forests and woodlands. Actively managed forests provide timber, fuel wood, wildlife habitat, watershed protection, recreational opportunities, and many other benefits.",
+      "assistanceListingNumber": "10.678",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-678-applicant-eligibility",
+        "fed:req/forest-service/al-10-678-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-2103a"
+      ],
+      "source": [
+        "https://sam.gov/fal/1e0a6656ad764b1395438a57457eab72/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.678",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-678-website",
+        "fed:channel/forest-service/al-10-678-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-678-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-678-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State forestry or equivalent State agencies are eligible. All States, Puerto Rico, the United States Virgin Islands, the Commonwealth of the Northern Mariana Islands, American Samoa, Guam, the Trust Territory of the Pacific Islands, and territories and possessions of the United States may be eligible. Non-profit and Institutions of Higher Learning may be eligible on a limited/situational basis."
+    },
+    {
+      "id": "fed:req/forest-service/al-10-678-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-678-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Landowners of nonindustrial private forest lands, non-profit organizations, and other State, local, and private agencies acting through State Foresters, equivalent State officials, or other official representatives are eligible. Landowners seeking assistance through the Forest Stewardship Program should contact their state forest agency directly. Program guidelines differ from state to state."
+    },
+    {
+      "id": "fed:law/16-usc-2103a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2103a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2103a"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-678-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-678-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/managing-land/private-land/forest-stewardship",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-678-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-678-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 414-267-7030.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

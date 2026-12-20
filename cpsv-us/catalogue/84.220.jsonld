@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-postsecondary-education/al-84-220",
+      "type": "PublicService",
+      "identifier": "office-of-postsecondary-education.al-84-220",
+      "title": "Centers for International Business Education",
+      "description": "To provide a comprehensive university approach to improve the teaching of international business by bringing together faculty from numerous disciplines and to engage in research to promote the international competitiveness of U.S. business.",
+      "assistanceListingNumber": "84.220",
+      "competentAuthority": [
+        "fed:org/office-of-postsecondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-postsecondary-education/al-84-220-applicant-eligibility",
+        "fed:req/office-of-postsecondary-education/al-84-220-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1f664ff46bcd4fd3b5fa099f4fc907d1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.220",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-postsecondary-education/al-84-220-website",
+        "fed:channel/office-of-postsecondary-education/al-84-220-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-postsecondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-postsecondary-education",
+      "prefLabel": "Office of Postsecondary Education",
+      "title": "Office of Postsecondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-220-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-220-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Accredited public and nonprofit private institutions of higher education, or consortia of such institutions, that establish a center advisory council before the date Federal assistance is received may apply. This council will conduct extensive planning concerning the scope of the center's activities and the design of its program prior to establishing the center."
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-220-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-220-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Students and faculty of accredited institutions of higher education will benefit."
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-220-website",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-220-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Eligible institutions may submit proposals for funding of projects when the announcement of a new competition appears in the Federal Register. Application forms and guidelines are available from the Office of International and Foreign Language Education within the Office of Postsecondary Education at the Department of Education.",
+      "endpointURL": "http://www.ed.gov/programs/iegpscibe/",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-220-phone",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-220-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202)453-7521.",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    }
+  ]
+}

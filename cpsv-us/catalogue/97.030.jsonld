@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-030",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-030",
+      "title": "Community Disaster Loans",
+      "description": "To provide loans subject to congressional loan authority to any local government that has suffered substantial loss of revenues in an area designated in a Stafford Act major disaster declaration in order to assist communities affected by an incident to perform its governmental functions. The local government must demonstrate a need for financial assistance and the funds can only be used to maintain existing functions of a municipal operating character or expand functions to meet disaster-related needs.",
+      "assistanceListingNumber": "97.030",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-030-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-030-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5702da57da324eeeae94e4621e48ceb0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.030",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-030-website",
+        "fed:channel/federal-emergency-management-agency/al-97-030-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-030-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-030-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Local (includes state-designated Indian tribes and U.S. territories, excludes institutions of higher education and some hospitals) government applicants must be in a designated major disaster area and must demonstrate that they meet the specific conditions of 44 C.F.R. Part 206, Subpart K, Community Disaster Loans. To be eligible, the applicant must demonstrate: 1) a substantial loss of revenues as a result of a major disaster; 2) a need for financial assistance to perform its governmental functions. During the 2017 hurricane season, a supplemental provided funding and new guidance specific to Hurricanes Harvey, Irma, and Maria. Public Law 115-72 and Public Law 115-123 provide additional supplemental appropriations and eligibility criteria for disaster relief requirements for the fiscal year ending September 30, 2018. Further, P.L. 116-260 removed the loan cap, provided alternate eligibility criteria, and extended the deadline for FEMA to issue a loan only for those disasters that were declared in calendar year 2018. P.L. 117-43, signed on September 30, 2021, cancelled the repayment of balances outstanding on all loans as of September 30, 2021."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-030-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-030-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Local governments in a designated disaster area."
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-030-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-030-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Upon declaration of a major disaster, an application for a Community Disaster Loan is made through the Governor's Authorized Representative to the FEMA Regional Administrator in accordance with 44 C.F.R. §206.364. The Assistant Administrator for the Recovery Directorate or designee approves or disapproves the loan. The Designated Loan Officer will execute a Promissory Note with the applicant. The Promissory Note must be co-signed by the state, or if the state cannot legally co-sign the note, the local government must pledge collateral security.",
+      "endpointURL": "https://www.fema.gov/media-library/assets/documents/176527",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-030-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-030-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 701-4023.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

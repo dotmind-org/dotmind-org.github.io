@@ -1,0 +1,68 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-043",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-043",
+      "title": "National Weather Service Office of Science and Technology Integration Modeling Program",
+      "description": "The Office of Science and Technology Integration (OSTI) Modeling Program Team is responsible for supporting a variety of National Weather Service (NWS) modeling and research initiatives to improve weather forecasts. This is accomplished by funding research projects to accelerate and advance the development of new models, and foster collaboration among National Oceanic and Atmospheric Administration (NOAA) research scientists, federal labs, operational forecasters and the academic community.",
+      "assistanceListingNumber": "11.043",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-043-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/013e22ba2ecb4e40b6f0daf85de65e60/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.043",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-043-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-043-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-043-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are U.S. institutions of higher education; U.S.-based commercial organizations; state, local and Indian tribal governments in the U.S.; and other U.S. non-profit organizations."
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-043-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-043-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3013048892.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

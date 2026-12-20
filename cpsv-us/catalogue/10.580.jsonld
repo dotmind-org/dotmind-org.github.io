@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-580",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-580",
+      "title": "Supplemental Nutrition Assistance Program, Process and Technology Improvement Grants",
+      "description": "The purpose of these grants is to support efforts by State agencies and their community-based and faith-based partners to develop and and implement projects that use technology to improve the quality and efficiency of SNAP application and eligibility determination systems. FY2024 grantees focus on one or more of the following priority areas: 1) Modernize SNAP customer service and client communication; 2) Improve administrative infrastructure and day-to-day SNAP operations; or 3) Invest in technology and systems to encourage cross collaboration and cross enrollment.",
+      "assistanceListingNumber": "10.580",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-580-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-580-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4671732935ab4b57a4204aa936a6e483/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.580",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-580-website",
+        "fed:channel/food-and-nutrition-service/al-10-580-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-580-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-580-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State agencies that administer the SNAP, State or local governments; agencies that provide health or welfare services; public health or educational entities and private nonprofit entities such as community-based or faith-based organizations, food banks, or other emergency feeding organizations. Note: An eligible entity that received a Process and Technology Improvement Grant award in the prior two fiscal years is ineligible to apply in the current fiscal year. This only applies to the lead entity on the award (i.e. the recipient whose name appears in block 9 of the awarded project’s FNS-529) and not to partner organizations or government agencies on a particular project"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-580-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-580-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The entities eligible to receive grants under this competition are: - The 53 State agencies that administer the SNAP; - State or local governments, including tribal governments; - Agencies providing health or welfare services; -Indian Tribal Organizations; - Public health or educational entities; and - Private non-profit entities such as community-based or faith-based organizations, food banks, or other emergency feeding organizations. State agencies and State and local governments should have the necessary approvals of state officials (such as councils or legislatures) of funding prior to submitting the application. Applicants should also acknowledge in their application that all necessary approvals for funding have been obtained. Non-profit organizations are required to submit a copy of the IRS Determination Letter, form 501(c)(3) or proof of application for exempt status under section 501(c)(3) of the Internal Revenue Code, a list of their Board of Directors if applicable, and their most recent audited financial statements signed by the Treasurer or the Treasurer of the board. Educational entities are also required to submit their most recent financial statements signed by the Treasurer or Treasurer of the board. Applications submitted without these will be considered non-responsive and eliminated from consideration. All corporations, including non-profit corporations are required to complete the attached representation regarding felony convictions and tax delinquency."
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-580-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-580-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fns.usda.gov/snap/ptig",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-580-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-580-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7033054397.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

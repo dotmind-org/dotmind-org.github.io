@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-401",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-401",
+      "title": "National Guard Military Operations and Maintenance (O&M) Projects",
+      "description": "This is a non-discretionary program. The National Guard Bureau (NGB) enters into cooperative agreements (CA) with the 50 states, District of Columbia, Commonwealth of Puerto Rico, the Virgin Islands, and Guam (recipients) to provide support to the Army and Air National Guard (ARNG/ANG) in (1)minor construction, (2)maintenance, (3)repair, or (4)operation of facilities, and (5)mission operational support to be performed by recipients as authorized by NGB through operations and maintenance (O&M) appropriated funding.",
+      "assistanceListingNumber": "12.401",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-401-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/31-usc-63",
+        "fed:law/32-usc-106-107"
+      ],
+      "source": [
+        "https://sam.gov/fal/e279b97849f2492499eefdd449805eba/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.401",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-army/al-12-401-website",
+        "fed:channel/dept-of-the-army/al-12-401-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-401-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-401-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This is a non-discretionary program. The executive branch of 50 States, District of Columbia, Commonwealth of Puerto Rico, Virgin Islands, and Guam. The State National Guard unit must be federally recognized."
+    },
+    {
+      "id": "fed:law/31-usc-63",
+      "type": "LegalResource",
+      "uscCitation": "31 U.S.C. 63",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/31/63"
+      ]
+    },
+    {
+      "id": "fed:law/32-usc-106-107",
+      "type": "LegalResource",
+      "uscCitation": "32 U.S.C. 106-107",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/32/106"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-401-website",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-401-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ngb.army.mil",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-401-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-401-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 520-671-7380.",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    }
+  ]
+}

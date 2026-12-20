@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/minority-business-development-agency/al-11-805",
+      "type": "PublicService",
+      "identifier": "minority-business-development-agency.al-11-805",
+      "title": "MBDA Business Center Program",
+      "description": "The Minority Business Development Agency (MBDA), a bureau of the U.S. Department of Commerce, will provide Federal assistance to support innovative projects seeking to promote and ensure the growth of minority enterprises. The MBDA Business Center Program provides technical assistance and business development services to minority business enterprises (MBEs).",
+      "assistanceListingNumber": "11.805",
+      "competentAuthority": [
+        "fed:org/minority-business-development-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business",
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/minority-business-development-agency/al-11-805-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/1c8de6bbf2d34ac4a5dbe275d9e9aa15/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.805",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/minority-business-development-agency/al-11-805-website",
+        "fed:channel/minority-business-development-agency/al-11-805-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/minority-business-development-agency",
+      "type": "PublicOrganisation",
+      "identifier": "minority-business-development-agency",
+      "prefLabel": "Minority Business Development Agency",
+      "title": "Minority Business Development Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "minority-business-development-agency"
+    },
+    {
+      "id": "fed:req/minority-business-development-agency/al-11-805-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "minority-business-development-agency.al-11-805-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include: For-profit entities (including but not limited to sole proprietorships, partnerships, limited liability companies, and corporations), non-profit organizations, institutions of higher education, commercial organizations, state and local government entities, Tribal governmental entities, and quasi-government entities."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/minority-business-development-agency/al-11-805-website",
+      "type": "Channel",
+      "identifier": "minority-business-development-agency.al-11-805-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.mbda.gov",
+      "ownedBy": [
+        "fed:org/minority-business-development-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/minority-business-development-agency/al-11-805-phone",
+      "type": "Channel",
+      "identifier": "minority-business-development-agency.al-11-805-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202)738-6362.",
+      "ownedBy": [
+        "fed:org/minority-business-development-agency"
+      ]
+    }
+  ]
+}

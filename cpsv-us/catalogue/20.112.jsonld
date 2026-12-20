@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-aviation-administration/al-20-112",
+      "type": "PublicService",
+      "identifier": "federal-aviation-administration.al-20-112",
+      "title": "Aviation Maintenance Technical Workforce Grant Program",
+      "description": "The goal of the Aviation Maintenance Technical Workforce Grant Program is to support education, recruitment, and development of the aviation maintenance workforce in accordance with the FAA Reauthorization Act of 2018.",
+      "assistanceListingNumber": "20.112",
+      "competentAuthority": [
+        "fed:org/federal-aviation-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/federal-aviation-administration/al-20-112-applicant-eligibility",
+        "fed:req/federal-aviation-administration/al-20-112-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-115-254"
+      ],
+      "source": [
+        "https://sam.gov/fal/d24613c679e44772bcf20647cf35b531/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.112",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-aviation-administration/al-20-112-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-aviation-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-aviation-administration",
+      "prefLabel": "FEDERAL AVIATION ADMINISTRATION",
+      "title": "FEDERAL AVIATION ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-aviation-administration"
+    },
+    {
+      "id": "fed:req/federal-aviation-administration/al-20-112-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-aviation-administration.al-20-112-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "1) Accredited Higher Education Institution (20 U.S.C. 1001), Secondary school or high school (20 U.S.C. 7801) 2) State or local governmental entity 3) A holder of a certificate issued under part 21, 121, 135, or 145 of title 14, Code of Federal Regulations or a labor organization representing aviation maintenance workers"
+    },
+    {
+      "id": "fed:req/federal-aviation-administration/al-20-112-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-aviation-administration.al-20-112-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: State, Territorial, Local, Tribal, Not-for-Profit Organization, For-Profit Organization."
+    },
+    {
+      "id": "fed:law/pl-115-254",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-254",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/254"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-aviation-administration/al-20-112-phone",
+      "type": "Channel",
+      "identifier": "federal-aviation-administration.al-20-112-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2022677540.",
+      "ownedBy": [
+        "fed:org/federal-aviation-administration"
+      ]
+    }
+  ]
+}

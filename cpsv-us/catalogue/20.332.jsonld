@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-railroad-administration/al-20-332",
+      "type": "PublicService",
+      "identifier": "federal-railroad-administration.al-20-332",
+      "title": "Railroad Research and Development",
+      "description": "To foster long-range enhancement of the Federal Railroad Administration's program of research in support of rail safety by developing cooperative research relationships between the Administration and university and industry organizations.",
+      "assistanceListingNumber": "20.332",
+      "competentAuthority": [
+        "fed:org/federal-railroad-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/federal-railroad-administration/al-20-332-applicant-eligibility",
+        "fed:req/federal-railroad-administration/al-20-332-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/86ff40d9b6914bc08ea6679777bae672/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.332",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-railroad-administration/al-20-332-website",
+        "fed:channel/federal-railroad-administration/al-20-332-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-railroad-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-railroad-administration",
+      "prefLabel": "FEDERAL RAILROAD ADMINISTRATION",
+      "title": "FEDERAL RAILROAD ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-railroad-administration"
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-332-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-332-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Other public institution/organization, Private nonprofit institution/organization (includes institutions of higher education and hospitals), Quasi-public nonprofit institution/organization, Other private institutions/organizations Applicants can be major academic and industry research institutions with backgrounds in the rail transportation arena. A minimum of 5 years of railroad or railroad related research experience is typically required."
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-332-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-332-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federal, Profit organization, Anyone/general public, State, Public nonprofit institution/organization, Other public institution/organization"
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-332-website",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-332-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://railroads.dot.gov/",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-332-phone",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-332-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-308-9789.",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    }
+  ]
+}

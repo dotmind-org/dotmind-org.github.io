@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-986",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-986",
+      "title": "Emergency Livestock Relief Program 2023 and 2024",
+      "description": "The Emergency Livestock Relief Program (ELRP) 2023 and 2024 provides direct financial assistance to livestock producers for losses incurred because of eligible drought or wildfire occurring in calendar years 2023 and 2024. ELRP 2023 and 2024 will provide assistance to eligible livestock producers who suffered losses resulting from the loss of forage quality and quantity.",
+      "assistanceListingNumber": "10.986",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-986-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/9054c48de5d7466a94b9f4b050f41178/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.986",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-986-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-986-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be a citizen of the United States; resident alien; partnership of U.S. citizens of or resident aliens; corporation, limited liability company, or other organizational structure organized under State law solely owned by U.S. citizens or resident aliens; or Indian Tribe or Tribal organization. Applicants are not subject to an average adjusted gross income limit of $900,000."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-860",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-860",
+      "title": "Rural Business Investment Program",
+      "description": "To promote economic development and create wealth and job opportunities among individuals living in rural areas and help to meet the equity capital investment needs primarily of smaller enterprises located in such areas.",
+      "assistanceListingNumber": "10.860",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-860-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-2009cc-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/f04bac2faac14e4b84859fa415ef99a5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.860",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-860-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-860-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An applicant is eligible to apply for an RBIC license if it meets the criteria in Subpart C of 7 CFR part 4290, which include but are not limited to: (1) the company is a newly formed for-profit entity or a newly formed for-profit subsidiary of such an entity; (2) the company has a qualified management team with experience in community development financing or relevant venture capital financing; and (3) the company will invest in enterprises that will create wealth and job opportunities in rural areas, with an emphasis on smaller enterprises."
+    },
+    {
+      "id": "fed:law/7-usc-2009cc-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 2009cc et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/2009cc"
+      ]
+    }
+  ]
+}

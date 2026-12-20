@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-674",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-674",
+      "title": "John H. Chafee Foster Care Program for Successful Transition to Adulthood",
+      "description": "This program assists States and eligible Indian Tribes in implementing programs that assist youth who have experienced foster care to make successful transitions into adulthood and self-sufficiency. The program is focused on youth who experienced foster care at age 14 or older, youth who leave foster care for adoption or kinship guardianship after attaining age 16, youth likely to remain in foster care until age 18, and former foster care recipients between 18 and 21 years",
+      "assistanceListingNumber": "93.674",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-674-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-674-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b74571df25bb4f30a18e48c506db4247/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.674",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-674-website",
+        "fed:channel/administration-for-children-and-families/al-93-674-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-674-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-674-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State governments, including the 50 states, the District of Columbia, Puerto Rico, and the U.S. Virgin Islands (hereafter \"states\"), and eligible Indian tribes, Indian tribal organizations, or Indian tribal consortia (hereafter \"tribes\") with an approved plan."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-674-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-674-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Youth who experienced foster care at 14 or older, youth who left foster care for adoption or kinship guardianship after attaining age 16, and former foster care recipients between 18 and 21 years may receive services under the Chafee program. States or tribes that operate an extended foster care program for youth up to age 21 have the option to extend services under the Chafee program to youth up to their 23rd birthday."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-674-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-674-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acf.dhhs.gov/cb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-674-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-674-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 690-7888.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

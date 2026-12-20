@@ -1,0 +1,134 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-288",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-288",
+      "title": "National Health Service Corps Scholarship Program",
+      "description": "The purpose of the NHSC SP is to enter into contracts with students who are in medical dental, or nursing school to provide scholarship assistance in return for a commitment to provide primary health services in eligible communities of need designated as Health Professional Shortage Areas (HPSAs).",
+      "assistanceListingNumber": "93.288",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-288-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-288-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-254d",
+        "fed:law/42-usc-254l",
+        "fed:law/42-usc-254m-q",
+        "fed:law/pl-114-10",
+        "fed:law/pl-117-2"
+      ],
+      "source": [
+        "https://sam.gov/fal/eddb294a56ba47b9a1cac89b7247f205/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.288",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-288-website",
+        "fed:channel/health-resources-and-services-administration/al-93-288-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-288-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-288-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "At the time of application, the applicant must be a U.S. citizen or national. The applicant must be enrolled and/or accepted for enrollment and in good academic standing in an accredited school in a State, the District of Columbia, or a U.S. Territory as a full-time student in a course of study leading to a health professional degree. The applicant must be eligible for Federal employment, be free of any Federal judgment liens, not be excluded, debarred, suspended or disqualified by a federal agency, and have no conflicting service obligation. The applicant must submit an application and a signed contract to the NHSC agreeing to accept payment of scholarship and provide full-time primary health services in a HPSA."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-288-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-288-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The participant must maintain full-time enrollment, with good academic standing in an accredited school in a State, the District of Columbia, or a U.S. Territory as a full-time student in a course of study leading to a health professional degree. The participant must maintain eligibility for Federal employment, be free of any Federal judgment liens, not be excluded, debarred, suspended or disqualified by a federal agency, and have no conflicting service obligation."
+    },
+    {
+      "id": "fed:law/42-usc-254d",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 254d",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/254d"
+      ]
+    },
+    {
+      "id": "fed:law/42-usc-254l",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 254L",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/254L"
+      ]
+    },
+    {
+      "id": "fed:law/42-usc-254m-q",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 254m-q",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/254m-q"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-10",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-10",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/10"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/2"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-288-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-288-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://nhsc.hrsa.gov/scholarships/index.html",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-288-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-288-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 594-4400.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

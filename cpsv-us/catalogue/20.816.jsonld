@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/maritime-administration/al-20-816",
+      "type": "PublicService",
+      "identifier": "maritime-administration.al-20-816",
+      "title": "United States Marine Highway Grants",
+      "description": "Mitigate landside congestion, expand transportation options, and realize public benefit and external cost savings by awarding Marine Highway grants to qualified applicants to implement designated Marine Highway projects.",
+      "assistanceListingNumber": "20.816",
+      "competentAuthority": [
+        "fed:org/maritime-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/maritime-administration/al-20-816-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-84",
+        "fed:law/pl-114-113"
+      ],
+      "source": [
+        "https://sam.gov/fal/9c48932746be4fb39596343840bac381/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.816",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/maritime-administration/al-20-816-website",
+        "fed:channel/maritime-administration/al-20-816-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/maritime-administration",
+      "type": "PublicOrganisation",
+      "identifier": "maritime-administration",
+      "prefLabel": "MARITIME ADMINISTRATION",
+      "title": "MARITIME ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "maritime-administration"
+    },
+    {
+      "id": "fed:req/maritime-administration/al-20-816-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "maritime-administration.al-20-816-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include states, Political subdivision of a State or a local government, United States metropolitan planning organization, United States Port Authority, Tribal government, United States private sector operators of marine highway projects or private sector owners of facilities, including an Alaska Native Corporation. Private applicants require an endorsement letter from the current marine highway route sponsor."
+    },
+    {
+      "id": "fed:law/pl-111-84",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-84",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/84"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-113",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-113",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/113"
+      ]
+    },
+    {
+      "id": "fed:channel/maritime-administration/al-20-816-website",
+      "type": "Channel",
+      "identifier": "maritime-administration.al-20-816-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://maritime.dot.gov/grants/marine-highways/marine-highway",
+      "ownedBy": [
+        "fed:org/maritime-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/maritime-administration/al-20-816-phone",
+      "type": "Channel",
+      "identifier": "maritime-administration.al-20-816-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-366-0704.",
+      "ownedBy": [
+        "fed:org/maritime-administration"
+      ]
+    }
+  ]
+}

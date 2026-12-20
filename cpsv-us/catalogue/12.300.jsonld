@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/onr/al-12-300",
+      "type": "PublicService",
+      "identifier": "onr.al-12-300",
+      "title": "Basic and Applied Scientific Research",
+      "description": "To support and stimulate basic and applied research and technology at educational institutions, non-profits and other research organizations, which have potential for superiority in the improvement of naval operations, and to train and motivate future researchers in science and engineering disciplines.",
+      "assistanceListingNumber": "12.300",
+      "competentAuthority": [
+        "fed:org/onr"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/onr/al-12-300-applicant-eligibility",
+        "fed:req/onr/al-12-300-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b57721609faf46e6bb59f75369c327ba/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.300",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/onr/al-12-300-website",
+        "fed:channel/onr/al-12-300-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/onr",
+      "type": "PublicOrganisation",
+      "identifier": "onr",
+      "prefLabel": "ONR",
+      "title": "ONR",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/onr/al-12-300-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "onr.al-12-300-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Office of Naval Research (ONR) headquarters Grants and Agreements cannot be awarded to individuals or families. ONR Global Grants and Agreements can be awarded to individuals."
+    },
+    {
+      "id": "fed:req/onr/al-12-300-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "onr.al-12-300-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "See above."
+    },
+    {
+      "id": "fed:channel/onr/al-12-300-website",
+      "type": "Channel",
+      "identifier": "onr.al-12-300-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.onr.navy.mil",
+      "ownedBy": [
+        "fed:org/onr"
+      ]
+    },
+    {
+      "id": "fed:channel/onr/al-12-300-phone",
+      "type": "Channel",
+      "identifier": "onr.al-12-300-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 948-215-0220.",
+      "ownedBy": [
+        "fed:org/onr"
+      ]
+    }
+  ]
+}

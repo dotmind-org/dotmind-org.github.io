@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-motor-carrier-safety-administration/al-20-218",
+      "type": "PublicService",
+      "identifier": "federal-motor-carrier-safety-administration.al-20-218",
+      "title": "Motor Carrier Safety Assistance",
+      "description": "The Motor Carrier Safety Assistance Program (MCSAP) is a Federal formula grant program that provides financial assistance to States to reduce the number and severity of crashes and hazardous materials incidents involving commercial motor vehicles (CMV). The goal of the MCSAP is to reduce CMV-involved crashes, fatalities, and injuries through consistent, uniform, and effective CMV safety programs. Investing grant monies in appropriate safety programs will increase the likelihood that safety defects, driver deficiencies, and unsafe motor carrier practices will be detected and corrected before they become contributing factors to crashes.",
+      "assistanceListingNumber": "20.218",
+      "competentAuthority": [
+        "fed:org/federal-motor-carrier-safety-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-motor-carrier-safety-administration/al-20-218-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f7edab35e05e4f928752cfff7807d8be/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.218",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-motor-carrier-safety-administration/al-20-218-website",
+        "fed:channel/federal-motor-carrier-safety-administration/al-20-218-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-motor-carrier-safety-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-motor-carrier-safety-administration",
+      "prefLabel": "FEDERAL MOTOR CARRIER SAFETY ADMINISTRATION",
+      "title": "FEDERAL MOTOR CARRIER SAFETY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-motor-carrier-safety-administration"
+    },
+    {
+      "id": "fed:req/federal-motor-carrier-safety-administration/al-20-218-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-motor-carrier-safety-administration.al-20-218-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All States, the District of Columbia, the Commonwealth of Puerto Rico, the Commonwealth of the Northern Mariana Islands, American Samoa, Guam, and the U.S. Virgin Islands, are eligible for MCSAP. The MCSAP grants are provided annually to the State’s MCSAP lead agency. A MCSAP lead agency is designated by the Governor as the State motor vehicle safety agency responsible for administering the Commercial Vehicle Safety Plan (CVSP) within the State. The CVSP is also known in statute and regulation as the “Plan” and serves as the MCSAP grant program application, project plan, and budget."
+    },
+    {
+      "id": "fed:channel/federal-motor-carrier-safety-administration/al-20-218-website",
+      "type": "Channel",
+      "identifier": "federal-motor-carrier-safety-administration.al-20-218-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fmcsa.dot.gov/mission/grants",
+      "ownedBy": [
+        "fed:org/federal-motor-carrier-safety-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-motor-carrier-safety-administration/al-20-218-phone",
+      "type": "Channel",
+      "identifier": "federal-motor-carrier-safety-administration.al-20-218-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 366-0621.",
+      "ownedBy": [
+        "fed:org/federal-motor-carrier-safety-administration"
+      ]
+    }
+  ]
+}

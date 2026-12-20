@@ -1,0 +1,137 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/employment-and-training-administration/al-17-225",
+      "type": "PublicService",
+      "identifier": "employment-and-training-administration.al-17-225",
+      "title": "Unemployment Insurance",
+      "description": "Increasing the ability of individuals to maintain consistent financial security to meet current and future financial obligations.",
+      "assistanceListingNumber": "17.225",
+      "competentAuthority": [
+        "fed:org/employment-and-training-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit",
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/employment-and-training-administration/al-17-225-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/26-usc-3301-et-seq",
+        "fed:law/42-usc-501-504",
+        "fed:law/42-usc-5177",
+        "fed:law/5-usc-8501-et-seq",
+        "fed:law/5-usc-8521-et-seq",
+        "fed:law/pl-113-128"
+      ],
+      "source": [
+        "https://sam.gov/fal/00d7b354e64548578e9027ecfc0f3086/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.225",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/employment-and-training-administration/al-17-225-website",
+        "fed:channel/employment-and-training-administration/al-17-225-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/employment-and-training-administration",
+      "type": "PublicOrganisation",
+      "identifier": "employment-and-training-administration",
+      "prefLabel": "EMPLOYMENT AND TRAINING ADMINISTRATION",
+      "title": "EMPLOYMENT AND TRAINING ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "employment-and-training-administration"
+    },
+    {
+      "id": "fed:req/employment-and-training-administration/al-17-225-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "employment-and-training-administration.al-17-225-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "U.S. Territories and possessions, state workforce agencies, including those in the District of Columbia, Puerto Rico and Virgin Islands. The Workforce Innovation and Opportunity Act (WIOA) (Pub. L. 113-128) was passed on July 22, 2014. It supersedes titles I and II of the Workforce Investment Act of 1998, and amends the Wagner-Peyser Act and the Rehabilitation Act of 1973. The law went into effect on July 1, 2015. Also, unless otherwise stipulated, recipients are subject to Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards; Final Rule on December 26, 2013, and found at 2 CFR Part 200 along with the OMB approved exceptions for DOL at 2 CFR Part 2900 published on December 19, 2014, in the Federal Register."
+    },
+    {
+      "id": "fed:law/26-usc-3301-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "26 U.S.C. 3301 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/26/3301"
+      ]
+    },
+    {
+      "id": "fed:law/42-usc-501-504",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 501-504",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/501"
+      ]
+    },
+    {
+      "id": "fed:law/42-usc-5177",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 5177",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/5177"
+      ]
+    },
+    {
+      "id": "fed:law/5-usc-8501-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "5 U.S.C. 8501 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/5/8501"
+      ]
+    },
+    {
+      "id": "fed:law/5-usc-8521-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "5 U.S.C. 8521 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/5/8521"
+      ]
+    },
+    {
+      "id": "fed:law/pl-113-128",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 113-128",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/113/public/128"
+      ]
+    },
+    {
+      "id": "fed:channel/employment-and-training-administration/al-17-225-website",
+      "type": "Channel",
+      "identifier": "employment-and-training-administration.al-17-225-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The Employment and Training Administration (ETA) requires states to submit a State Quality Service Plan (SQSP) to the appropriate ETA regional office in order to apply for grants. Grants are based on target performance levels, pursuant to nationally-developed workload estimates. The SQSP should be constructed in terms of selected workloads to be undertaken, and the resources and numbers of employees needed to accomplish them.",
+      "endpointURL": "https://oui.doleta.gov/unemploy/",
+      "ownedBy": [
+        "fed:org/employment-and-training-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/employment-and-training-administration/al-17-225-phone",
+      "type": "Channel",
+      "identifier": "employment-and-training-administration.al-17-225-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-693-3029.",
+      "ownedBy": [
+        "fed:org/employment-and-training-administration"
+      ]
+    }
+  ]
+}

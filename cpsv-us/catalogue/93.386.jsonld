@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/aspr-administration-for-strategic-preparedness-and-response/al-93-386",
+      "type": "PublicService",
+      "identifier": "aspr-administration-for-strategic-preparedness-and-response.al-93-386",
+      "title": "Medical Reserve Corps Small Grant Program",
+      "description": "To support the development of Medical Reserve Corps (MRC) units in communities throughout the United States to: (1) increase capacity at the community level to respond during emergencies which have medical consequences, and (2) improve public health in communities through volunteerism on an ongoing basis.",
+      "assistanceListingNumber": "93.386",
+      "competentAuthority": [
+        "fed:org/aspr-administration-for-strategic-preparedness-and-response"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/aspr-administration-for-strategic-preparedness-and-response/al-93-386-applicant-eligibility",
+        "fed:req/aspr-administration-for-strategic-preparedness-and-response/al-93-386-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b4659574f26f431ebed702500e4a6305/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.386",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/aspr-administration-for-strategic-preparedness-and-response/al-93-386-website",
+        "fed:channel/aspr-administration-for-strategic-preparedness-and-response/al-93-386-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/aspr-administration-for-strategic-preparedness-and-response",
+      "type": "PublicOrganisation",
+      "identifier": "aspr-administration-for-strategic-preparedness-and-response",
+      "prefLabel": "ASPR ADMINISTRATION FOR STRATEGIC PREPAREDNESS AND RESPONSE",
+      "title": "ASPR ADMINISTRATION FOR STRATEGIC PREPAREDNESS AND RESPONSE",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/aspr-administration-for-strategic-preparedness-and-response/al-93-386-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "aspr-administration-for-strategic-preparedness-and-response.al-93-386-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Project A- Public and Private Community Health programs. Project B- State, Territory, freely associated state, and the District of Columbia. Reference Funding Opportunity Announcement"
+    },
+    {
+      "id": "fed:req/aspr-administration-for-strategic-preparedness-and-response/al-93-386-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "aspr-administration-for-strategic-preparedness-and-response.al-93-386-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public."
+    },
+    {
+      "id": "fed:channel/aspr-administration-for-strategic-preparedness-and-response/al-93-386-website",
+      "type": "Channel",
+      "identifier": "aspr-administration-for-strategic-preparedness-and-response.al-93-386-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Notice of Funding Opportunities (NOFO) for this listing will be posted on Grants.gov (opens in new window)(opens in new window).",
+      "endpointURL": "https://www.medicalreservecorps.gov/HomePage",
+      "ownedBy": [
+        "fed:org/aspr-administration-for-strategic-preparedness-and-response"
+      ]
+    },
+    {
+      "id": "fed:channel/aspr-administration-for-strategic-preparedness-and-response/al-93-386-phone",
+      "type": "Channel",
+      "identifier": "aspr-administration-for-strategic-preparedness-and-response.al-93-386-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-260-0400.",
+      "ownedBy": [
+        "fed:org/aspr-administration-for-strategic-preparedness-and-response"
+      ]
+    }
+  ]
+}

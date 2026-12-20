@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-785",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-785",
+      "title": "Nicodemus National Historic Site",
+      "description": "The town of Nicodemus, in Kansas, has national significance as the only remaining western town established by African-Americans during the Reconstruction period following the Civil War. The town of Nicodemus is symbolic of the pioneer spirit of African-Americans who dared to leave the only region they had been familiar with to seek personal freedom and the opportunity to develop their talents and capabilities. The purposes of this program is to preserve, protect, and interpret for the benefit and enjoyment of present and future generations, the remaining structures and locations that represent the history (including the settlement and growth) of the town of Nicodemus, Kansas; and to interpret the historical role of the town of Nicodemus in the Reconstruction period in the context of the experience of westward expansion in the United States.",
+      "assistanceListingNumber": "15.785",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-785-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-104-333"
+      ],
+      "source": [
+        "https://sam.gov/fal/06fb87da90fc4adf8443c4017e437990/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.785",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-785-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-785-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any interested individual, public or private agency, organization, or institution."
+    },
+    {
+      "id": "fed:law/pl-104-333",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 104-333",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/104/public/333"
+      ]
+    }
+  ]
+}

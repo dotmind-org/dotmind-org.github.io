@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-594",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-594",
+      "title": "Tribal Work Grants",
+      "description": "The Native Employment Works (NEW) award enables eligible Indian tribes and Alaska Native organizations to administer programs that provide work activities and supportive services to enhance job readiness, job placement, and job retention for Native Americans. NEW funding supports recipients in serving their designated service populations through these work activities and supportive services.",
+      "assistanceListingNumber": "93.594",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-594-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-594-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1bea2c1fee044251a795ecb237223448/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.594",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-594-website",
+        "fed:channel/administration-for-children-and-families/al-93-594-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-594-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-594-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An Indian tribe or Alaska Native organization that operated a Tribal JOBS (Job Opportunities and Basic Skills Training) Program in fiscal year 1995."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-594-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-594-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Each eligible Indian tribe or Alaska Native organization designates its service area and population to receive services."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-594-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-594-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acf.hhs.gov/programs/ofa/programs/tribal/new",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-594-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-594-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-401-5457.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

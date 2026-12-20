@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-530",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-530",
+      "title": "Teaching Health Center Graduate Medical Education Payment",
+      "description": "The objective of the THCGME program is to expand primary care medical and dental residency training programs in community-based ambulatory care settings. The objective of the THCPD program is to establish or expand sustainable primary care residency training programs in community-based residency settings. The objective of the THCPD-TA cooperative agreement is to provide technical assistance to THCPD Program award recipients to support the expansion and establishment of accredited and sustainable community-based residency programs.",
+      "assistanceListingNumber": "93.530",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/business",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-530-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-530-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-256h"
+      ],
+      "source": [
+        "https://sam.gov/fal/4851d1b3c35d47038cc8515f9b64d3f4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.530",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-530-website",
+        "fed:channel/health-resources-and-services-administration/al-93-530-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-530-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-530-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible entities include community-based ambulatory patient care centers that operate a primary care residency program. Specific examples of eligible entities include, but are not limited to: • Federally qualified health centers, as defined in section 1905(l)(2)(B) of the Social Security Act • Community mental health centers, as defined in section 1861(ff)(3)(B) of the Social Security Act • Rural health clinics, as defined in section 1861(aa) of the Social Security Act • Health centers operated by the Indian Health service, an Indian tribe, or tribal organization, or an urban Indian organization, as defined in section 4 of the Indian Health Care Improvement Act • An entity receiving funds under Title X of the Public Health Service Act. In addition, the eligible entity must be listed as the institutional sponsor by the relevant accrediting body, including the Accreditation Council for Graduate Medical Education (ACGME) or the Council on Dental Accreditation (CODA). Federally Recognized Indian Tribal Government and Native American Organizations may apply if they are otherwise eligible."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-530-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-530-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Community-based ambulatory patient care centers that operate a primary care residency programs. (THCGME) Community-based ambulatory patient care centers that are establishing newly accredited primary care residency programs. (THCPD)"
+    },
+    {
+      "id": "fed:law/42-usc-256h",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 256h",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/256h"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-530-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-530-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hrsa.gov",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-530-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-530-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-287-0050.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

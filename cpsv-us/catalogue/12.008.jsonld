@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-008",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-008",
+      "title": "Dredged Material Containment Area",
+      "description": "Inspect, ditch and drain dredged material containment areas related to dredging operations performed by U.S. Army Corps of Engineers (USACE), Savannah District in the Savannah Harbor",
+      "assistanceListingNumber": "12.008",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-008-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/33-usc-419a"
+      ],
+      "source": [
+        "https://sam.gov/fal/41e068fdc7cb47b6af05b47afbe2160e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.008",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-army/al-12-008-website",
+        "fed:channel/dept-of-the-army/al-12-008-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-008-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-008-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Single Source Utilized - Chatham County is the only reasonable source to perform the requirements. The County already has a well-established and comprehensive program in place and operating in the location of the disposal area. The comprehensive program operated by Chatham County, with the necessary specialized equipment including long reach pontoon excavators, already undertakes ditching and draining of surface waters as part of their protection of the public health and welfare against the breeding of mosquitoes and other pest in the same locale as the disposal sites."
+    },
+    {
+      "id": "fed:law/33-usc-419a",
+      "type": "LegalResource",
+      "uscCitation": "33 U.S.C. 419a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/33/419a"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-008-website",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-008-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.sas.usace.army.mil/About/Divisions-and-Offices/Operations-Division/Savannah-Harbor-Maintenance/",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-008-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-008-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023160638.",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    }
+  ]
+}

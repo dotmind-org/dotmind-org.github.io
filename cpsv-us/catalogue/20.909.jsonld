@@ -1,0 +1,56 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-the-secretary/al-20-909",
+      "type": "PublicService",
+      "identifier": "office-of-the-secretary.al-20-909",
+      "title": "Transportation Research and Technology Advancement",
+      "description": "The USDOT seeks competitively selected cooperative agreements or grant recipients from research institutions or other consortiums as defined by the NOFO to conduct research and development on innovative transportation systems and related applied technologies.",
+      "assistanceListingNumber": "20.909",
+      "competentAuthority": [
+        "fed:org/office-of-the-secretary"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/office-of-the-secretary/al-20-909-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/3f7f759ceb554942a72f4405ac1af0e6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.909",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/office-of-the-secretary",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-the-secretary",
+      "prefLabel": "OFFICE OF THE SECRETARY",
+      "title": "OFFICE OF THE SECRETARY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-the-secretary/al-20-909-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-the-secretary.al-20-909-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This procurement may be University Transportation Centers (UTCs) or other consortiums of non-profit organizations such as Public Non-Profit Institutions/Organizations; Sponsored Organizations; State; Local; Other Public Institutions; Federal Recognized Indian Tribal Government; US Territory or Possession; Private Non-Profit Institutions/Organizations; Quasi-Public Non-Profit Institutions/Organizations; Native American Organizations."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-763",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-763",
+      "title": "Alzheimer’s Disease Initiative: Specialized Supportive Services Project (ADI-SSS) thru Prevention and Public Health Funds (PPHF)",
+      "description": "The purpose of the Alzheimer’s Disease Initiative: Specialized Supportive Services (ADI-SSS) project is to fill gaps in long term services and supports (LTSS) for persons living with Alzheimer’s disease and related dementias (ADRD) and their caregivers by expanding the availability of specialized services and supports. The grants are intended to fill existing service gaps in the following areas: 1) Provision of effective supportive services to persons living alone with ADRD in the community. 2) Development of dementia capable systems designed to improve the quality and effectiveness of programs and services dedicated to individuals aging with intellectual and developmental disabilities and at high risk of developing ADRD. 3) Provision of effective care/supportive services for persons living with moderate to severe impairment from ADRD and their caregivers. 4) Behavioral symptom management training and expert consultation for family caregivers.",
+      "assistanceListingNumber": "93.763",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-763-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/642f8f45284948439a95fa13bada1df3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.763",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-763-website",
+        "fed:channel/administration-for-community-living-acl/al-93-763-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-763-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-763-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Funding eligibility is limited to public and/or private entities that are able to 1) demonstrate the existence of a dementia capable system dedicated to the population that they serve, and 2) articulate opportunities and additional services that would enhance and strengthen the existing system. Organizations that have not received previous awards through this program, individuals, foreign entities and sole proprietorship organizations are not eligible to compete for, or receive awards under this announcement."
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-763-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-763-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acl.gov",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-763-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-763-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-795-7389.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

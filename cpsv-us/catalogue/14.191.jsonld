@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/asst-secretary-for-housing-federal-housing-commissioner/al-14-191",
+      "type": "PublicService",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-191",
+      "title": "Multifamily Housing Service Coordinators",
+      "description": "To link elderly, especially frail and disabled, or disabled non-elderly assisted housing and neighborhood residents to supportive services in the general community; to prevent premature and unnecessary institutionalization; and, to assess individual service needs, determine eligibility for public services and make resource allocation decisions which enable residents to stay in the community longer.",
+      "assistanceListingNumber": "14.191",
+      "competentAuthority": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-191-applicant-eligibility",
+        "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-191-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f820a1636c7a4a70b3454edf9dcc8883/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.191",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-191-website",
+        "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-191-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/asst-secretary-for-housing-federal-housing-commissioner",
+      "type": "PublicOrganisation",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner",
+      "prefLabel": "ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER",
+      "title": "ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-191-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-191-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are owners of Section 8 developments with project-based subsidy (including Rural Housing Service Section 515/8 developments); Section 202 developments as defined under 24 CFR Sections 277 and 885, and 221(d)(3) below-market interest rate and 236 developments which are insured or assisted (funded under Sections 24 CFR 221 Subpart C, 236, 277, 880, 881, 883, 885 and 886). To be eligible, developments must also be current in mortgage payments. Service coordinators for Congregate Housing Service Programs (CHSP), Section 202 developments with a Project Rental Assistance Contract (PRAC), and Section 811 developments are not eligible for funding. Owners of Section 202 PRAC developments may request an increase in their PRAC to hire a Service Coordinator by following procedures in the Office of Housing's Management Agent Handbook 4381.5, Revision-2, Change-2, Chapter 8."
+    },
+    {
+      "id": "fed:req/asst-secretary-for-housing-federal-housing-commissioner/al-14-191-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-191-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiaries are residents of eligible housing or community residents who live in the vicinity of such housing. Service Coordination may be provided to elderly or disabled families. In particular, priority is given to residents who are frail (unable to perform at least three activities of daily living (ADLs)) or \"at risk\" elderly persons who are unable to perform 1- 2 ADLs, or non-elderly disabled or temporarily disabled residents. At least twenty-five percent of the residents of a development must be frail, at risk, or non-elderly people with disabilities for that development to be eligible for funding."
+    },
+    {
+      "id": "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-191-website",
+      "type": "Channel",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-191-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hud.gov/program_offices/housing/mfh/scp/scphome",
+      "ownedBy": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ]
+    },
+    {
+      "id": "fed:channel/asst-secretary-for-housing-federal-housing-commissioner/al-14-191-phone",
+      "type": "Channel",
+      "identifier": "asst-secretary-for-housing-federal-housing-commissioner.al-14-191-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-402-2881.",
+      "ownedBy": [
+        "fed:org/asst-secretary-for-housing-federal-housing-commissioner"
+      ]
+    }
+  ]
+}

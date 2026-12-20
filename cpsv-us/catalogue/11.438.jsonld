@@ -1,0 +1,109 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-438",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-438",
+      "title": "Pacific Salmon Treaty Program",
+      "description": "This is a cooperative program that assists the States in salmon restoration and in fulfilling responsibilities under the Pacific Salmon Treaty by providing administrative management. Support is provided to treaty Indian tribes for salmon recovery and to meet the needs of the Pacific Salmon Commission and U.S. international commitments under the treaty.",
+      "assistanceListingNumber": "11.438",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-438-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-3634",
+        "fed:law/16-usc-3641",
+        "fed:law/pl-106-113"
+      ],
+      "source": [
+        "https://sam.gov/fal/33c6a1bb874c49c78d8da21ce9c073f6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.438",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-438-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-438-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-438-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-438-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State government agencies and treaty Indian tribes."
+    },
+    {
+      "id": "fed:law/16-usc-3634",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 3634",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/3634"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-3641",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 3641",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/3641"
+      ]
+    },
+    {
+      "id": "fed:law/pl-106-113",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-113",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/113"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-438-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-438-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.psc.org/about-us/history-purpose/pacific-salmon-treaty/",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-438-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-438-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-427-8771.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

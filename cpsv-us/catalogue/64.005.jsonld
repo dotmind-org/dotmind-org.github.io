@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/va-health-administration-center/al-64-005",
+      "type": "PublicService",
+      "identifier": "va-health-administration-center.al-64-005",
+      "title": "Grants to States for Construction of State Home Facilities",
+      "description": "To assist States to acquire or construct State home facilities for furnishing domiciliary or nursing home care to veterans, and to expand, remodel, or alter existing buildings for furnishing domiciliary, nursing home, or hospital care to veterans in State homes.",
+      "assistanceListingNumber": "64.005",
+      "competentAuthority": [
+        "fed:org/va-health-administration-center"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/va-health-administration-center/al-64-005-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-5"
+      ],
+      "source": [
+        "https://sam.gov/fal/769a9ca0e1ed4cccb3849801d4ffc895/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.005",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/va-health-administration-center/al-64-005-website",
+        "fed:channel/va-health-administration-center/al-64-005-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/va-health-administration-center",
+      "type": "PublicOrganisation",
+      "identifier": "va-health-administration-center",
+      "prefLabel": "VA Health Administration Center",
+      "title": "VA Health Administration Center",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/va-health-administration-center/al-64-005-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "va-health-administration-center.al-64-005-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any State may apply after assuring that the assisted facility will be owned by the State; and will be used primarily for veterans."
+    },
+    {
+      "id": "fed:law/pl-111-5",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-5",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/5"
+      ]
+    },
+    {
+      "id": "fed:channel/va-health-administration-center/al-64-005-website",
+      "type": "Channel",
+      "identifier": "va-health-administration-center.al-64-005-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.va.gov",
+      "ownedBy": [
+        "fed:org/va-health-administration-center"
+      ]
+    },
+    {
+      "id": "fed:channel/va-health-administration-center/al-64-005-phone",
+      "type": "Channel",
+      "identifier": "va-health-administration-center.al-64-005-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024616750.",
+      "ownedBy": [
+        "fed:org/va-health-administration-center"
+      ]
+    }
+  ]
+}

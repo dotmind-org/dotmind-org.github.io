@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-geological-survey/al-15-980",
+      "type": "PublicService",
+      "identifier": "us-geological-survey.al-15-980",
+      "title": "National Ground-Water Monitoring Network",
+      "description": "To support data providers for the National Ground-Water Monitoring Network. The National Ground-Water Monitoring Network (NGWMN) is a cooperative, integrated system of data collection, management, and reporting that will provide data needed to address groundwater management questions. Assistance is provided to new and existing data providers of the National Ground-Water Monitoring Network. The program will provide support to state or local Water-Resource agencies which collect groundwater data to serve as data providers for the National Ground-Water Monitoring Network. Support will allow the data providers to perform tasks to get their data into the Network such as: selecting and categorizing their wells within NGWMN specifications, adding sites to the network, establishing and maintaining connections between their databases and the NGWMN Portal. Support will also allow agencies to maintain their connections to the NGWMN Portal and to enhance their networks to provide better data to the NGWMN.",
+      "assistanceListingNumber": "15.980",
+      "competentAuthority": [
+        "fed:org/us-geological-survey"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/us-geological-survey/al-15-980-applicant-eligibility",
+        "fed:req/us-geological-survey/al-15-980-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c10b184f5a0741bfb1d1869ff0716ea6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.980",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-geological-survey/al-15-980-website",
+        "fed:channel/us-geological-survey/al-15-980-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-geological-survey",
+      "type": "PublicOrganisation",
+      "identifier": "us-geological-survey",
+      "prefLabel": "U. S. Geological Survey",
+      "title": "U. S. Geological Survey",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "geological-survey"
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-980-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-980-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Proposals will be accepted from interstate, State, U.S. territory or possession, local, public nonprofit water-resource agencies/organizations which collect and maintain groundwater-level or groundwater-quality data. Various elements of the data which are required for the National Ground-Water Monitoring Network are often available from different agencies within a state. Each agency within a state which wishes to participate in the Network can submit a proposal for their part of the work. States may also submit a single proposal that covers the work of multiple state agencies. Coordination of agencies within a state is strongly encouraged."
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-980-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-980-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federal, State, Federally recognized Indian Tribal, and local governments, public nonprofit institutions/organizations, private nonprofit institutions/organizations, profit organizations, industry and public decision makers, research scientists, engineers, and the general public will ultimately benefit from data made available through the program."
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-980-website",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-980-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: program is subject to the provisions of 2 CFR Part 200 and Department of the Interior regulations 2 CFR Part 1402. Application form Standard Form (SF) 424 must be used. The application requirements as contained in the announcement package and the above regulations must be used for this program. Applications may be made only through the internet site http://www.grants.gov.",
+      "endpointURL": "https://www.usgs.gov/water-resources/groundwater-and-streamflow-information/groundwater-monitoring?qt-science_support_page_related_con=0#qt-science_support_page_related_con",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-980-phone",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-980-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 406-461-6931.",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-383",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-383",
+      "title": "Fertilizer Product Expansion Program",
+      "description": "The purpose of FPEP is to expand capacity, improve competition, and increase supply chain resilience within the agricultural fertilizer and nutrient management sector, in connection with the production of agricultural commodities. To meet its purpose, FPEP will support the production of agricultural commodities through the manufacturing and processing of fertilizer and nutrient alternatives that are: Independent and outside the dominant fertilizer suppliers. The goal is to increase competition. Consequently, entities that hold a market share (in either manufacturing, processing, or distribution) that is greater than or equal to the entity that holds the fourth largest share of the market for nitrogen, phosphate, or potash, as applicable, will not be considered for funding; Made in America - Produced in the U.S. by companies located in the U.S. and territories, creating good-paying jobs at home, and reducing the reliance on potentially unstable or inconsistent foreign supplies; Innovative – To improve upon fertilizer production methods and efficient-use technologies to jump start the next generation of fertilizers and nutrient alternatives; Sustainable - Reduces the greenhouse gas impact of transportation, production, and use through renewable energy sources, feedstocks, formulations, and incentivizing greater precision in fertilizer use; and Farmer-focused - a driving factor will be making sure the additional capacity supported by USDA is dedicated to U.S. agricultural commodity production.",
+      "assistanceListingNumber": "10.383",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-383-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/dfea050975ed47c8a4bd2299989e9a21/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.383",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-383-website",
+        "fed:channel/rural-business-cooperative-service/al-10-383-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-383-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-383-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Nonprofit Organization, For-Profit Organization, Small Business Person."
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-383-website",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-383-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rd.usda.gov/programs-services/business-programs/fertilizer-production-expansion-program",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-383-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-383-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-205-9322.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

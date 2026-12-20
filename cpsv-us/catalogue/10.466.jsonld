@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/usda-office-of-partnerships-and-public-engagement/al-10-466",
+      "type": "PublicService",
+      "identifier": "usda-office-of-partnerships-and-public-engagement.al-10-466",
+      "title": "Minority-Serving Institutions Partnership",
+      "description": "The objective of this program is to strengthen the partnership between the United States Department of Agriculture’s Office of Partnerships and Public Engagement and universities that will help USDA connect communities to the education, tools, and resources available to them through USDA’s programs and initiatives.",
+      "assistanceListingNumber": "10.466",
+      "competentAuthority": [
+        "fed:org/usda-office-of-partnerships-and-public-engagement"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/usda-office-of-partnerships-and-public-engagement/al-10-466-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ff0d63cf892a49409ea4089594efc9c4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.466",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/usda-office-of-partnerships-and-public-engagement/al-10-466-website",
+        "fed:channel/usda-office-of-partnerships-and-public-engagement/al-10-466-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/usda-office-of-partnerships-and-public-engagement",
+      "type": "PublicOrganisation",
+      "identifier": "usda-office-of-partnerships-and-public-engagement",
+      "prefLabel": "USDA, Office of Partnerships and Public Engagement",
+      "title": "USDA, Office of Partnerships and Public Engagement",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/usda-office-of-partnerships-and-public-engagement/al-10-466-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "usda-office-of-partnerships-and-public-engagement.al-10-466-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Minority-serving state agricultural experiment stations, state cooperative extension services, all colleges and universities, other research or education institutions and organizations, Federal and private agencies and organizations, individuals, and any other contractor or recipient, either foreign or domestic, to further research, extension, or teaching programs in the food and agricultural sciences of the Department of Agriculture."
+    },
+    {
+      "id": "fed:channel/usda-office-of-partnerships-and-public-engagement/al-10-466-website",
+      "type": "Channel",
+      "identifier": "usda-office-of-partnerships-and-public-engagement.al-10-466-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.usda.gov/partnerships/",
+      "ownedBy": [
+        "fed:org/usda-office-of-partnerships-and-public-engagement"
+      ]
+    },
+    {
+      "id": "fed:channel/usda-office-of-partnerships-and-public-engagement/al-10-466-phone",
+      "type": "Channel",
+      "identifier": "usda-office-of-partnerships-and-public-engagement.al-10-466-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 771-221-0605.",
+      "ownedBy": [
+        "fed:org/usda-office-of-partnerships-and-public-engagement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-transit-administration/al-20-526",
+      "type": "PublicService",
+      "identifier": "federal-transit-administration.al-20-526",
+      "title": "Buses and Bus Facilities Formula, Competitive, and Low or No Emissions Programs",
+      "description": "Provides capital funding to replace, rehabilitate, purchase, or lease buses and bus related equipment and to rehabilitate, purchase, construct, or lease bus-related facilities. Provides capital funding for low or no emissions bus projects.",
+      "assistanceListingNumber": "20.526",
+      "competentAuthority": [
+        "fed:org/federal-transit-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/federal-transit-administration/al-20-526-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-5339"
+      ],
+      "source": [
+        "https://sam.gov/fal/a4188c8286a242d8b77dda37d95a58b7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.526",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-transit-administration/al-20-526-website",
+        "fed:channel/federal-transit-administration/al-20-526-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-transit-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-transit-administration",
+      "prefLabel": "FEDERAL TRANSIT ADMINISTRATION",
+      "title": "FEDERAL TRANSIT ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-transit-administration"
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-526-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-526-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible recipients are designated recipients, States (including territories and Washington, DC), local governmental authorities, and Indian tribes. For the Bus Formula and Competitive Programs, eligible recipients must also allocate funds to or operate fixed-route bus service. For the Bus Formula and Competitive Programs, eligible subrecipients also include public agencies and private nonprofit organizations engaged in public transportation."
+    },
+    {
+      "id": "fed:law/49-usc-5339",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 5339",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/5339"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-526-website",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-526-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.transit.dot.gov",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-526-phone",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-526-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-366-2053.",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    }
+  ]
+}

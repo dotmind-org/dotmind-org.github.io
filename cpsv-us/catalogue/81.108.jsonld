@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-108",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-108",
+      "title": "Epidemiology and Other Health Studies Financial Assistance Program",
+      "description": "To provide financial support for research, education, conferences, communication, and other activities relating to the health of Department of Energy workers, as well as other populations potentially exposed to health hazards associated with energy production, transmission, and use.",
+      "assistanceListingNumber": "81.108",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-108-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/118a3c7436e04d1b90b1b5025d7d9d01/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.108",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-108-website",
+        "fed:channel/energy-department/al-81-108-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-108-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-108-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Colleges and universities, businesses, nonprofit institutions may apply, Private nonprofit institutions/organizations, universities, research organizations, and state and local governments. All information regarding eligibility requirements will be included in the specific funding opportunity announcement."
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-108-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-108-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. A formal application by the principal investigator interested in doing the work is required. If submitted on behalf of an institution, the application should be sent through the appropriate administrative official. In the case of any competitive solicitations issued under this program, the application forms must be downloaded from the specific funding opportunity announcement posted on the Grants.gov web-site at http://www.grants.gov/.",
+      "endpointURL": "http://energy.gov/ehss/environment-health-safety-security",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-108-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-108-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 209-3813.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

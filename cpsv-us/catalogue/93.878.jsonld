@@ -1,0 +1,53 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/immed-office-of-the-secretary-of-health-and-human-services/al-93-878",
+      "type": "PublicService",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-878",
+      "title": "Enhance the Ability of Emergency Medical Services (EMS) to transport patients with highly infectious diseases (HID)",
+      "description": "Enhance state and local level emergency medical services operational plans for the management of confirmed or suspected high consequence infection disease, such as Ebola.",
+      "assistanceListingNumber": "93.878",
+      "competentAuthority": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-878-applicant-eligibility",
+        "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-878-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/bad5e2c7fc594138af2110643369ec90/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.878",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/immed-office-of-the-secretary-of-health-and-human-services",
+      "type": "PublicOrganisation",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services",
+      "prefLabel": "IMMED OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+      "title": "IMMED OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-878-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-878-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The applicant must be a nonprofit organization representing all of the 50 state emergency medical services officials."
+    },
+    {
+      "id": "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-878-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-878-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "EMS officials and operators at the state and local levels"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-443",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-443",
+      "title": "Reducing Lead in Drinking Water (SDWA 1459B)",
+      "description": "The grant program funds activities to reduce lead in drinking water in disadvantaged communities through infrastructure and/or treatment improvements or facility remediation in schools and child care facilities. The goal of the program is to address conditions that contribute to increased concentrations of lead in drinking water. Priority is given to projects that focus on reducing lead exposure in disadvantaged communities served by drinking water systems with at least one lead action level exceedance within the last three years, in schools, daycares, and/or other facilities that primarily serve children or other populations vulnerable to environmental health risks.",
+      "assistanceListingNumber": "66.443",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-443-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-443-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b17142e2325044739f92059c9d32c0fc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.443",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-443-website",
+        "fed:channel/environmental-protection-agency/al-66-443-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-443-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-443-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include community water systems; water systems located in an area governed by an Indian Tribe; non-transient non-community water systems; qualified nonprofit organizations servicing a public water system; municipalities; and state, interstate, or inter-municipal agencies. Individuals and for-profit organizations are not eligible to apply. The EPA may ask applicants to demonstrate that they are eligible for funding under this announcement. For certain competitive funding opportunities under this assistance listing, the Agency may limit eligibility to compete to a number or subset of eligible applicants consistent with the Agency's Assistance Agreement Competition Policy."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-443-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-443-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The priority is to benefit disadvantaged communities, which are defined as “the service area of a public water system that meets affordability criteria as established by each State under section 1452(d)(3) of the SDWA.\""
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-443-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-443-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/dwcapacity/wiin-grant-reducing-lead-drinking-water",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-443-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-443-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-564-3671.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

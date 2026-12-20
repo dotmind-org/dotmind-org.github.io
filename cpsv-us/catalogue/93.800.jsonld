@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-800",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-800",
+      "title": "Organized Approaches to Increase Colorectal Cancer Screening",
+      "description": "The purpose of the program is to increase colorectal cancer (CRC) screening rates among an applicant-defined target population of persons 50-75 years of age within partner health system(s), defined geographical areas, or disparate populations.",
+      "assistanceListingNumber": "93.800",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-800-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/09b0f0daaa2946ab9b8e04a369aad27e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.800",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-800-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-800-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-800-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are the official State/Territorial health agencies of the United States or their bona fide agents; Tribes/Tribal Organizations and Private/Public Colleges and Universities."
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-800-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-800-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7704882766.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

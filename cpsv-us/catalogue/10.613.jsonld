@@ -1,0 +1,62 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-613",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-613",
+      "title": "Faculty Exchange Program",
+      "description": "The Faculty Exchange Program is intended to improve the teaching and pedagogical capacities of targeted sectors (currently veterinary science and animal health) in targeted countries, with the objective of improving long-term scientific capacity and use of scientifically-based policy decisions in current and potential trading partners.",
+      "assistanceListingNumber": "10.613",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-613-applicant-eligibility",
+        "fed:req/foreign-agricultural-service/al-10-613-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-3291"
+      ],
+      "source": [
+        "https://sam.gov/fal/01e749ba93954cba828d8d88eeab7f87/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.613",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-613-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-613-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State cooperative institutions or other colleges and universities in the United States, as defined by 7 USC 3103"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-613-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-613-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Faculty of agricultural colleges and universities in designated beneficiary countries"
+    },
+    {
+      "id": "fed:law/7-usc-3291",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3291",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3291"
+      ]
+    }
+  ]
+}

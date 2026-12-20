@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-578",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-578",
+      "title": "WIC Grants To States (WGS)",
+      "description": "To assist WIC State agencies, through grants and cooperative agreements, in making improvements and/or enhancements to the delivery of program benefits and services to participants. These grants and cooperative agreements include the following: 1. WIC Breastfeeding Peer Counseling Grants (discretionary) are provided to WIC State agencies to implement or maintain effective breastfeeding peer counselor programs. Combining peer counseling with the on-going breastfeeding promotion and support efforts in WIC agencies has the potential to significantly impact breastfeeding rates among WIC participants. The Food and Nutrition Service’s long-range vision is to institutionalize peer counseling as a core service in WIC. A portion of these funds may be used to award breastfeeding performance bonuses. These incentives build upon WIC’s longstanding efforts to promote and support breastfeeding and are intended to recognize and award State agencies that have demonstrated successful breastfeeding promotion and support efforts. 2. WIC Infrastructure Grants (discretionary) are provided to WIC State agencies for infrastructure projects that support national and regional priorities to improve the delivery of program benefits and services to participants. 3. WIC Technology Grants which include WIC Electronic Benefit Transfer (EBT) and Management Information System (MIS) Grants were provided to WIC State agencies for the implementation of WIC EBT systems and/or to transfer a viable MIS. These grants included: (1) WIC EBT Implementation (non-competitive) Grants to support EBT planning or implementation projects through the Advanced Planning Document (APD) process; (2) WIC State Agency Model (SAM) Amendments (non-competitive) Grants to support WIC State agencies in the SAM Users Group; (3) WIC SAM Transfers Grants (non-competitive) to complete planning activities and have an approved Alternatives Analysis document justifying a SAM as their choice of system transfer; (4) WIC Management Information Systems (MIS) Implementation (non-competitive) Grants to implement a transfer MIS or are upgrading or enhancing their current MIS; (5) WIC SAM Product Management Office (PMO) (non-competitive) and SAM Maintenance and Enhancement (M&E) Grants for the support and management of the SAM change control process, including prioritization of enhancements, User Group governance, and maintenance and operation of the State agency MIS core code.",
+      "assistanceListingNumber": "10.578",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-578-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1786",
+        "fed:law/pl-111-296"
+      ],
+      "source": [
+        "https://sam.gov/fal/6d0e614f126d4dc8a8ac443c262aaa28/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.578",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-578-website",
+        "fed:channel/food-and-nutrition-service/al-10-578-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-578-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-578-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State agencies that administer the WIC Program are eligible to apply for WIC Grant to States funds. States may apply individually or as a coalition of States for WIC EBT and MIS technology funds. States may apply individually for WIC Breastfeeding Peer Counseling, Special Project, Innovation, and Infrastructure grants."
+    },
+    {
+      "id": "fed:law/42-usc-1786",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1786",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1786"
+      ]
+    },
+    {
+      "id": "fed:law/pl-111-296",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-296",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/296"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-578-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-578-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fns.usda.gov/wic/women-infants-and-children-wic",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-578-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-578-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7033052746.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

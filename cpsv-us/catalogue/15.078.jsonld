@@ -1,0 +1,94 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-078",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-078",
+      "title": "Snow Water Supply Forecasting",
+      "description": "To fund activities to improve the skill of water supply forecasts via enhancing snow monitoring through the deployment of emerging technologies to complement existing monitoring techniques and networks.",
+      "assistanceListingNumber": "15.078",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/business",
+        "usv:audience/tribal-government",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-078-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-260"
+      ],
+      "source": [
+        "https://sam.gov/fal/cc5d6f812c724f3c987c6685d6893775/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.078",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-078-website",
+        "fed:channel/bureau-of-reclamation/al-15-078-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-078-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-078-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "In accordance with P.L. 116-260, Section 1111(e), paragraph (4), Program partners with whom the Secretary enters into cooperative agreements pursuant to paragraph (5) may include water districts, irrigation districts, water associations, universities, State agencies, other Federal agencies, private sector entities, non-governmental organizations, and other entities, as determined by the Secretary."
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-078-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-078-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: See Application Review information section of the Notice of Funding Opportunity listing.",
+      "endpointURL": "https://www.usbr.gov/research/snow.html",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-078-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-078-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 720-967-9793.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

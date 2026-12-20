@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-368",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-368",
+      "title": "Competitive Grants for State Assessments",
+      "description": "The purpose of the program is to support efforts to: (1) improve the quality, validity, and reliability of State academic assessments; (2) measure student academic achievement through the use of multiple measures from multiple sources; (3) develop or improve models to measure and assess student progress or growth; (4) develop or improve assessments for English learners, including assessments of English language proficiency or assessments of academic content in languages other than English; (5) develop or improve assessments for children with disabilities, including alternate assessments aligned to alternate academic achievement standards; and (6) develop and use comprehensive assessment instruments, such as performance- and technology-based assessments, computer adaptive assessments, or extended performance task assessments that improve assessment ability to measure critical thinking, writing and problem solving skills.",
+      "assistanceListingNumber": "84.368",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-368-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-368-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/06d0e9df6cb842ae98397f999acff5a2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.368",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-368-website",
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-368-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-368-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-368-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State educational agencies (SEAs) and/or consortia of SEAs are eligible to receive grants."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-368-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-368-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State educational agencies (SEAs) and/or consortia of SEAs, local educational agencies and local schools will benefit."
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-368-website",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-368-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The applicant may work in collaboration with institutions of higher education, other research institutions or other organizations. An application from a consortium of SEAs must designate one SEA as the fiscal agent. The designated SEA submits the application. The application package includes instructions and guidance on submitting an applications as well as a list of required documents and forms.",
+      "endpointURL": "http://www.2.ed.gov/programs/eag/index.html",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-368-phone",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-368-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-7982.",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    }
+  ]
+}

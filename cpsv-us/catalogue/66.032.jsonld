@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-032",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-032",
+      "title": "State and Tribal Indoor Radon Grants",
+      "description": "The EPA assists states and federally recognized Tribes to provide radon risk reduction through activities that will result in increased radon testing, mitigation, and radon resistant new construction through the authorizing statute: Title III of the Toxic Substances Control Act (TSCA), the Indoor Radon Abatement Act (IRAA), Section 306. States and Tribes are encouraged to implement projects focused on assisting state radon programs, expanding radon testing of existing homes, increasing mitigation of homes with high radon levels, and promoting radon-resistant new construction. Funding Priorities - Fiscal Year 2025: Recipients will focus on adopting, or seeking to adopt, radon building codes for single family homes, promoting radon awareness through the medical community, state cancer control plans, childcare providers and real estate transactions, providing training and technical support on voluntary consensus standards for radon testing and mitigation, identifying and spreading best practices for building homes radon resistant and adopting radon in building codes, providing radon awareness building and/or education activities that target homebuyers, informing local school systems about radon exposure risk in schools and providing sample school testing and mitigation plans, developing or implementing processes to ensure appropriate, certification or credentialing of radon testing and mitigation service providers, collecting available radon test result data to develop locality-specific classifications of radon risks and to support the CDC Environmental Public Health Tracking Network radon site. The EPA will encourage state and Tribal grant recipients to work collaboratively with additional government agencies, non-profit organizations and private sector partners participating in the National Radon Action Plan (NRAP). (Please see The National Radon Action Plan - A Strategy for Saving Lives for the current plan and more information. https://www.epa.gov/radon/national-radon-action-plan-strategy-saving-lives)",
+      "assistanceListingNumber": "66.032",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-032-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-032-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/03bfdf69ef09429b9732836607d2b55f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.032",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-032-website",
+        "fed:channel/environmental-protection-agency/al-66-032-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-032-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-032-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible entities include states (including District of Columbia (DC)), Puerto Rico, the Virgin Islands, Guam, American Samoa, the Northern Mariana Islands, federally recognized Indian Tribes and Tribal consortia, or any other U.S. Territory or possession."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-032-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-032-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: U.S. State Government (including the District of Columbia), Municipality or Township government (inclusive of cities, towns, boroughs (except in Alaska), and villages), Not-for-Profit Organization, Federally Recognized Indian/Native American/Alaska Native Tribal Government."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-032-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-032-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Issuing office will provide location of application procedure details as appropriate.",
+      "endpointURL": "https://www.epa.gov/radon/state-and-tribal-indoor-radon-grants-sirg-program-and-resources",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-032-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-032-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-564-2984.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

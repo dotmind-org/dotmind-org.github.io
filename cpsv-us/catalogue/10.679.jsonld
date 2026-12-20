@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-679",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-679",
+      "title": "Collaborative Forest Restoration",
+      "description": "The purposes of the grants are: to promote healthy watersheds and reduce the threat of large, high intensity wildfires, insect infestation, and disease in the forests in New Mexico; to improve the functioning of forest ecosystems and enhance plant and wildlife biodiversity by reducing the unnaturally high number and density of small diameter trees on Federal, Tribal, State, County, and Municipal forest lands; to improve communication and joint problem solving among individuals and groups who are interested in restoring the diversity and productivity of forested watersheds in New Mexico; to improve the use of, or add value to, small diameter trees; to encourage sustainable communities and sustainable forests through collaborative partnerships, whose objectives are forest restoration; and to develop, demonstrate, and evaluate ecologically sound forest restoration techniques.",
+      "assistanceListingNumber": "10.679",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-679-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-106-393"
+      ],
+      "source": [
+        "https://sam.gov/fal/021028b293594eb69d37734b3ff6c1dd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.679",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-679-website",
+        "fed:channel/forest-service/al-10-679-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-679-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-679-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Local and tribal governments, educational institutions, landowners, conservation organizations, and other interested public and private entities. Grant proponents must include a diverse and balanced group of stakeholders as well as appropriate Federal, Tribal, State, County, and Municipal government representatives in the design and implementation of the project."
+    },
+    {
+      "id": "fed:law/pl-106-393",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-393",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/393"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-679-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-679-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fs.usda.gov/goto/r3/cfrp",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-679-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-679-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 505-382-9982.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-431",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-431",
+      "title": "Climate and Atmospheric Research",
+      "description": "To advance understanding of hazards, such as heat, drought, flooding, and fires, and provide timely information and services to states and communities, supporting preparedness and resilience. The Climate Program Office fulfills NOAA’s mandated responsibilities under the National Climate Program Act and the National Integrated Drought Information System Act.",
+      "assistanceListingNumber": "11.431",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-431-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-2904",
+        "fed:law/15-usc-2931-2934",
+        "fed:law/33-usc-883d",
+        "fed:law/49-usc-4720"
+      ],
+      "source": [
+        "https://sam.gov/fal/0eb012114ec440f59d0b7f53b8c36a37/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.431",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-431-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-431-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-431-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-431-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Institutions of higher education, other nonprofits, commercial organizations, international organizations, state, local and Indian tribal governments."
+    },
+    {
+      "id": "fed:law/15-usc-2904",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 2904",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/2904"
+      ]
+    },
+    {
+      "id": "fed:law/15-usc-2931-2934",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 2931-2934",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/2931"
+      ]
+    },
+    {
+      "id": "fed:law/33-usc-883d",
+      "type": "LegalResource",
+      "uscCitation": "33 U.S.C. 883d",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/33/883d"
+      ]
+    },
+    {
+      "id": "fed:law/49-usc-4720",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 4720",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/4720"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-431-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-431-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://cpo.noaa.gov/",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-431-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-431-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2403933469.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

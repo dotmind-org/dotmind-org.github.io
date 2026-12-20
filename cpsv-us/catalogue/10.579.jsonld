@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-579",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-579",
+      "title": "Child Nutrition Discretionary Grants Limited Availability",
+      "description": "National School Lunch Program (NSLP) Equipment Assistance Grants are competitively awarded subgrants to local educational agencies and schools to purchase equipment, with a value of greater than $1,000, needed to serve healthier meals, improve food safety, and to help support the establishment, maintenance, or expansion of the School Breakfast Program. Direct Certification Improvement Grants are awarded to assist States agencies in improving their direct certification processes and rates. Summer Electronic Benefits Transfer for Children demonstrations develop and test innovative methods of providing access to food for children during the summer months when schools are not in regular session to reduce or eliminate the food insecurity and hunger of children, and improve the nutritional status of children. Participating States and Tribal Nations provide Summer EBT food benefits on debit cards to eligible low-income families with school-age children during the summer months, giving them more resources to use at retail food stores. Healthy Meals Incentives Recognition Awards and Sub-Grants for School Food Authorities is a cooperative agreement between USDA and Action for Healthy Kids to improve the nutritional quality of school meals. Healthy Meals Incentives Initiative Supplemental Marketing and Communications is a cooperative agreement between USDA and Action for Healthy Kids to implement marketing and communications efforts to foster the sharing of best practices among School Food Authorities across the country as they implement the school meal standards in the Final Rule titled, “Child Nutrition Programs: Meal Patterns Consistent With the 202-2025 Dietary Guidelines for Americans.” Healthy Meals Incentives Initiative Spring 2024 Healthy Meals Summit was a cooperative agreement between USDA and Action for Healthy Kids to convene Healthy Meals Incentives small and rural grantees to discuss grant projects and share innovative ideas for improving the nutritional quality of school meals.",
+      "assistanceListingNumber": "10.579",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-579-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1751-1758-1759a-1761-1765-1766-1769-1772-1773-1779"
+      ],
+      "source": [
+        "https://sam.gov/fal/fd973f1c94b148d999cb3fc7d939e898/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.579",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-579-website",
+        "fed:channel/food-and-nutrition-service/al-10-579-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-579-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-579-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Agencies participating in the school meals programs, 501c3 organizations."
+    },
+    {
+      "id": "fed:law/42-usc-1751-1758-1759a-1761-1765-1766-1769-1772-1773-1779",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1751, 1758, 1759a,1761, 1765, 1766, 1769, 1772, 1773, 1779",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1751"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-579-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-579-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fns.usda.gov",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-579-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-579-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-346-4484.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

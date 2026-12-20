@@ -1,0 +1,76 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-125",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-125",
+      "title": "Hazardous Waste Management",
+      "description": "The objective of this assistance is to facilitate the investigation, characterization, remediation, and regulatory oversight relating to carbon tetrachloride and its associated degradation products, at certain former CCC grain bin storage facilities in accordance with Memorandum of Agreements established with the states of Nebraska, Kansas, Missouri, and Iowa in compliance with CERCLA and State remediation laws.",
+      "assistanceListingNumber": "10.125",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-125-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-80"
+      ],
+      "source": [
+        "https://sam.gov/fal/c90d0ba39f1a4be0a765d555284391c8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.125",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-125-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-125-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-125-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Memorandums of Understandings specify the award requirements, with the states of Kansas, Nebraska, Iowa, and Missouri."
+    },
+    {
+      "id": "fed:law/pl-111-80",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-80",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/80"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-125-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-125-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 8163999107.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-147",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-147",
+      "title": "Outreach Education and Technical Assistance",
+      "description": "EOTA provides financial assistance to eligible recipients to perform outreach and technical assistance to improve the coordination and effectiveness of Federal programs, services, and actions affecting rural areas. The main goals are to (1) increase access and participation in FSA programs and services and (2) improve technical assistance to producers for FSA farm and farm loan programs with an emphasis on reaching socially disadvantaged, historically- underserved, beginning, and veteran producers .",
+      "assistanceListingNumber": "10.147",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-147-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0181620b8b1e4e509559700a70e1e10b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.147",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-147-website",
+        "fed:channel/farm-service-agency/al-10-147-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-147-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-147-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility for this opportunity is limited to the following entity types: a. Native American tribal governments (Federally recognized) b. Native American tribal organizations (other than Federally recognized tribal governments) c. Nonprofits having a 501(c)(3) status with the IRS (other than institutions of higher education) d. Public and State-controlled institutions of higher education Additional eligibility restrictions may apply depending on the applicable Notice of Funding Opportunity."
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-147-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-147-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/outreach",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-147-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-147-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-510-6739.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

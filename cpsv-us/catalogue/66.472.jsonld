@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-472",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-472",
+      "title": "Beach Monitoring and Notification Program Implementation Grants",
+      "description": "To assist Coastal and Great Lakes States, Territories, and Tribes eligible under Section 518(e) of the Clean Water Act, as amended, in developing and implementing programs that monitor bacterial water quality and notify the public for coastal recreation waters adjacent to beaches or similar points of access that are used by the public. EPA's funding priority is to award grants to (1) applicants whose proposals clearly demonstrate a state's, tribe's, territory's, or local government's ability to monitor coastal and Great Lakes recreational waters; notify the public of risks; manage programs; and communicate among environmental and public health agencies and the public and (2) applicants eligible to develop a program to do these actions.",
+      "assistanceListingNumber": "66.472",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-472-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f7e37531d434480f85cc0b67ff69fd04/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.472",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-472-website",
+        "fed:channel/environmental-protection-agency/al-66-472-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-472-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-472-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. State Government (including the District of Columbia), U.S. Territory (or Possession) Government (including freely-associated states), Federally Recognized Indian/Native American/Alaska Native Tribal Government, Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized), Municipality or Township government (inclusive of cities, towns, boroughs (except in Alaska), and villages), County Government (inclusive of boroughs in Alaska, parishes and other governmental entities with geographic regional control and authority), Other Local Government Consortium, Regional Organization (Intrastate), or Other Local Government Combination, Other."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-472-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-472-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Issuing office will provide location of application procedure details as appropriate.",
+      "endpointURL": "https://www.epa.gov/beaches",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-472-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-472-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-566-1017.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

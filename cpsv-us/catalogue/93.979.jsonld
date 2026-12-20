@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-979",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-979",
+      "title": "Behavioral Health Integration Initiative",
+      "description": "The objective of the Behavioral Health Integration Initiative (BH2I) program is to improve the physical and mental health status of people with behavioral health issues by developing an integrative, coordinated system of care. Awardees of this program will increase capacity among Tribal and Urban Indian organization (UIO) health facilities to implement an integrative approach in the delivery of behavioral health services, including trauma-informed care, nutrition, exercise, social, spiritual, cultural, and primary care services to improve morbidity and mortality outcomes among the AI/AN population. In addition, this effort will support activities that address improving the quality of life for individuals suffering from mental illness, substance use disorders, and adverse childhood experiences",
+      "assistanceListingNumber": "93.979",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/indian-health-service/al-93-979-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/25-usc-1601"
+      ],
+      "source": [
+        "https://sam.gov/fal/8f73dcd850a846d5b9a1dd578bf068a1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.979",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/indian-health-service/al-93-979-website",
+        "fed:channel/indian-health-service/al-93-979-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-979-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-979-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally recognized Indian tribes; tribal organizations; nonprofit inter-tribal organizations; nonprofit urban Indian organizations contracting with the Indian Health Service under Title V of the Indian Health Care Improvement Act; public or private nonprofit health and education entities; and State and local government health agencies."
+    },
+    {
+      "id": "fed:law/25-usc-1601",
+      "type": "LegalResource",
+      "uscCitation": "25 U.S.C. 1601",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/25/1601"
+      ],
+      "description": "All of the Indian Health Service (IHS) Behavioral Health programs are authorized by the Snyder Act, 25 U.S.C. 13, and the Indian Health Care Improvement Act (IHCIA), 25 U.S.C. 1601-1683."
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-979-website",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-979-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Notice of Funding Opportunities (NOFO) for this listing will be posted on Grants.gov. All applications must be received by the established deadline. These programs are subject to the provisions of 45 CFR part 75. The application package may be found in Grants.gov. You may not e-mail an electronic copy of a grant application to IHS.",
+      "endpointURL": "http://www.ihs.gov/dgm",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-979-phone",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-979-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3014435204.",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    }
+  ]
+}

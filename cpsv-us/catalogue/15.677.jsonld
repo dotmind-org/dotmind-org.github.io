@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-677",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-677",
+      "title": "Hurricane Sandy Disaster Relief Activities-FWS",
+      "description": "To provide technical and financial assistance to identify, protect, conserve, manage, enhance or restore habitat and structures on both public and private lands that have been negatively impacted by Hurricane Sandy.",
+      "assistanceListingNumber": "15.677",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-677-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-677-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a8cbdcf6245b4fe98ee4f4ee2ef5077e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.677",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-677-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-677-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-677-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-677-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Awards may be made to State/Local Governments, Indian Tribal Governments, Non-Profits, Institutes of Higher Education, Hospitals and For-Profit companies."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-677-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-677-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "These projects will directly benefit the public as a whole."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-677-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-677-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The standard SF-424 application forms must be used as part of an application.",
+      "endpointURL": "https://www.fws.gov/project/hurricane-sandy-remapping-project",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-677-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-677-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 612-403-8088.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

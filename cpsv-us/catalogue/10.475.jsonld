@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-safety-and-inspection-service/al-10-475",
+      "type": "PublicService",
+      "identifier": "food-safety-and-inspection-service.al-10-475",
+      "title": "Cooperative Agreements with States for Intrastate Meat and Poultry Inspection",
+      "description": "To supply Federal assistance to states desiring to operate a meat and poultry inspection program in order to assure the consumer an adequate supply of safe, wholesome, and properly labeled meat and poultry products. The goal is to ensure consumers have a safe, wholesome, and properly labeled supply of meat and poultry products. By partnering with states, FSIS helps maintain food safety while allowing states to manage local inspection programs.",
+      "assistanceListingNumber": "10.475",
+      "competentAuthority": [
+        "fed:org/food-safety-and-inspection-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/food-safety-and-inspection-service/al-10-475-applicant-eligibility",
+        "fed:req/food-safety-and-inspection-service/al-10-475-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/21-usc-454"
+      ],
+      "source": [
+        "https://sam.gov/fal/3de25350dcb84fd7bba4fe40d0e7c287/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.475",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-safety-and-inspection-service/al-10-475-website",
+        "fed:channel/food-safety-and-inspection-service/al-10-475-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-safety-and-inspection-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-safety-and-inspection-service",
+      "prefLabel": "Food Safety and Inspection Service",
+      "title": "Food Safety and Inspection Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-safety-and-inspection-service"
+    },
+    {
+      "id": "fed:req/food-safety-and-inspection-service/al-10-475-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-safety-and-inspection-service.al-10-475-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An appropriate State or U.S. Territory agency administering State or Territorial meat or poultry inspection programs under laws equal to the Federal Meat and Poultry Products Inspection Acts."
+    },
+    {
+      "id": "fed:req/food-safety-and-inspection-service/al-10-475-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-safety-and-inspection-service.al-10-475-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "It serves state governments, local meat and poultry processors, and ultimately consumers within the state. By supporting state-run inspection programs, it helps small and mid-sized processors operate locally without needing federal inspection, while still ensuring food safety for the public."
+    },
+    {
+      "id": "fed:law/21-usc-454",
+      "type": "LegalResource",
+      "uscCitation": "21 U.S.C. 454",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/21/454"
+      ]
+    },
+    {
+      "id": "fed:channel/food-safety-and-inspection-service/al-10-475-website",
+      "type": "Channel",
+      "identifier": "food-safety-and-inspection-service.al-10-475-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Interested States are to contact StateMPIProgramSubmissions@usda.gov for more information.",
+      "endpointURL": "http://www.fsis.usda.gov",
+      "ownedBy": [
+        "fed:org/food-safety-and-inspection-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-safety-and-inspection-service/al-10-475-phone",
+      "type": "Channel",
+      "identifier": "food-safety-and-inspection-service.al-10-475-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 837-7765.",
+      "ownedBy": [
+        "fed:org/food-safety-and-inspection-service"
+      ]
+    }
+  ]
+}

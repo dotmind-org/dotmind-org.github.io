@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-802",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-802",
+      "title": "Superfund State, Political Subdivision, and Indian Tribe Site-Specific Cooperative Agreements",
+      "description": "The goals of this assistance listing are to (1) conduct site characterization activities at potential or confirmed hazardous waste sites; (2) undertake response planning and implementation actions at sites on the National Priorities List (NPL) to clean up the hazardous waste sites that are found to pose hazards to human health; and (3) effectively implement the statutory requirements of CERCLA 121(f) which mandates substantial and meaningful State involvement. Funding Priorities - Fiscal Year 2026: Funding must be used at specific hazardous waste sites to: (1) conduct non-time critical removal actions; (2) perform site characterization activities such as preliminary assessments, site inspections, remedial investigations, feasibility studies, and remedial design activities at potential or confirmed hazardous waste sites; (3) conduct remedial actions (i.e., cleanup) at uncontrolled hazardous waste sites as listed on the National Priorities List (NPL); (4) support CERCLA implementation activities; (5) identify Potentially Responsible Parties (PRPs); (6) conduct settlement negotiations; (7) take enforcement actions against PRPs; and (8) oversee PRP cleanups.",
+      "assistanceListingNumber": "66.802",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-802-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/82933c7cf4c9477e8e2f13cfb0a95826/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.802",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-802-website",
+        "fed:channel/environmental-protection-agency/al-66-802-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-802-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-802-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States (and political subdivisions thereof), Commonwealths, U.S. Territories and Possessions, and Federally Recognized Indian Tribal Governments, including intertribal consortia and political subdivisions."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-802-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-802-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Issuing office will provide location of application procedure details as appropriate.",
+      "endpointURL": "https://www.epa.gov/superfund",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-802-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-802-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-566-1013.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

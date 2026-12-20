@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-005",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-005",
+      "title": "Conservation and Rehabilitation of Natural Resources on Military Installations",
+      "description": "The Sikes Act attempts to ensure that fish, wildlife and other natural resources that exist on and are associated with military lands in the United States are protected and enhanced. The Sikes Act is written such that conservation activities are promoted while allowing military lands to continue to meet the needs of military operations.",
+      "assistanceListingNumber": "12.005",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-005-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-670a-670o-74-stat-1052-as-amended-public-law-86-797"
+      ],
+      "source": [
+        "https://sam.gov/fal/bc0ed2e5810b49da89d13de03256e87b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.005",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-005-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-005-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federal and State agencies having responsibility for the conservation or management of fish and wildlife. Centers for natural lands management, universities, etc."
+    },
+    {
+      "id": "fed:law/16-usc-670a-670o-74-stat-1052-as-amended-public-law-86-797",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 670a-670o, 74 Stat. 1052, as amended, Public Law 86-797",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/670a-670o"
+      ]
+    }
+  ]
+}

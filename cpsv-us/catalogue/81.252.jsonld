@@ -1,0 +1,75 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-252",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-252",
+      "title": "Legally-directed Academic Programs, Workforce Development and Community Support",
+      "description": "Academic Programs receives direction from Congress to send funds to universities and other academic institutions to conduct basic and fundamental research in areas relevant to the NNSA mission.",
+      "assistanceListingNumber": "81.252",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-252-applicant-eligibility",
+        "fed:req/energy-department/al-81-252-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0cf48d0a74634f3187d8e5d62666edec/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.252",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-252-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-252-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-252-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility requirements depend on the individual mandate."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-252-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-252-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Depending upon the eligibility requirements of the individual mandate, U.S. public and private institutions of higher education and/or nonprofit organizations and for profit commercial organizations will benefit. The Federal government will also benefit from the research of these grants."
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-252-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-252-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3019037423.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

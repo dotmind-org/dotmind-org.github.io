@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-968",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-968",
+      "title": "Increasing Land, Capital, and Market Access Program",
+      "description": "USDA launched the Increasing Land, Capital, and Market Access (Increasing Land Access or ILA) Program to help underserved producers by increasing land, capital, and market access. Grants and cooperative agreements with organizations will develop and run programs that are designed to align with and respond to land, capital, and market access needs of the target audience while concurrently providing wraparound technical assistance to ensure that program participants have the information, training, and customized support they need.",
+      "assistanceListingNumber": "10.968",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-968-applicant-eligibility",
+        "fed:req/farm-service-agency/al-10-968-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/da35d31ededb4ca4862a6414acef8688/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.968",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-968-website",
+        "fed:channel/farm-service-agency/al-10-968-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-968-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-968-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Individuals and non-domestic entities are not eligible. Subrecipients need not meet the eligibility requirements listed above. However, individuals who are non-domestic entities are not eligible for subawards."
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-968-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-968-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "This program will benefit farmers, ranchers, and forest landowners and operators."
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-968-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-968-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/programs-and-services/increasing-land-access/index",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-968-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-968-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 0000000000.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

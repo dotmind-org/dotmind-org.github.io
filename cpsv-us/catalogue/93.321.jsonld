@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-321",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-321",
+      "title": "Dietary Supplement Research Program",
+      "description": "The NIH Office of Dietary Supplements will identify projects that should be conducted or supported by national research institutes; identify multi-disciplinary research related to dietary supplements that should be conducted or supported; and promote coordination and collaboration among entities conduction research.",
+      "assistanceListingNumber": "93.321",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-321-applicant-eligibility",
+        "fed:req/national-institutes-of-health/al-93-321-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/39bf70f5917a4d15b4162215eeb20e79/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.321",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-321-website",
+        "fed:channel/national-institutes-of-health/al-93-321-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-321-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-321-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Awards can be made to domestic, public or private, non-profit or profit organization, institution of higher learning, university, hospital, laboratory, or other institution including state and local units of government and tribal entities. Some initiatives will accept applications from foreign organizations. Additional details on eligibility will be specified in the funding opportunity announcement"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-321-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-321-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Institutions as described above."
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-321-website",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-321-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://ods.od.nih.gov/",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-321-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-321-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-529-4884.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

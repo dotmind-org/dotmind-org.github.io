@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-546",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-546",
+      "title": "Youth Conservation",
+      "description": "Promote and stimulate public purposes such as education, job training, development of responsible citizenship, productive community involvement, and furthering the understanding and appreciation of natural and cultural resources through the involvement of local youth and young adults in the care and enhancement of public resources.",
+      "assistanceListingNumber": "15.546",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-546-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-546-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/19d57579ca9f4513ba8bc70cf562098b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.546",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-546-website",
+        "fed:channel/bureau-of-reclamation/al-15-546-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-546-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-546-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility for conservation activities is limited to qualified youth or conservation corps that are able to involve youth ages 15-25 in the 17 states west of the Mississippi river. Eligibility for the Intern Program is limited to non-profit organizations other than institutions of higher education that are capable of recruiting qualified youth interns for positions located at Reclamation offices and facilities. A qualified service and conservation corps means any program established by a State, or local government, by the governing body of any Indian tribe, or by a nonprofit organization that 1) is capable of offering meaningful, full-time, productive work for individuals between the ages of 16 and 30, inclusive, in a natural or cultural resource setting; 2) gives participants a mix of work experience, basic and life skills, education, training and support services; and 3) provides participants with the opportunity to develop citizenship values and skills through service to their community and the United States."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-546-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-546-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Youth and local communities that benefit from conservation improvements and involvement in youth programs activities on Reclamation-owned lands and facilities."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-546-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-546-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Funding opportunity announcements for this program, along with registration procedures, application packages and instructions, SF-424 forms and any other forms to be used to submit application information, points of contact, and procedures for submitting applications will be available on www.grants.gov.",
+      "endpointURL": "http://www.usbr.gov/youth",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-546-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-546-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 702-293-8171.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

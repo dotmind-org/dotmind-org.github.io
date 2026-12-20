@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-697",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-697",
+      "title": "State & Private Forestry Hazardous Fuel Reduction Program",
+      "description": "Mitigation to the risk of catastrophic wildfire to communities and the environment through the reduction of hazardous fuels within forests, woodlands, shrublands and grasslands. Restore fire-adapted landscapes so fire can be reintroduced in its natural role to provide both ecological benefits and wildfire protection to communities and the environment. Reduce the impacts of prolonged, damaging wildfire smoke to communities.",
+      "assistanceListingNumber": "10.697",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-697-applicant-eligibility",
+        "fed:req/forest-service/al-10-697-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-6513"
+      ],
+      "source": [
+        "https://sam.gov/fal/6753717c93bb4918ba49843298afe430/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.697",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-697-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-697-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-697-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "U.S. nonprofit organizations, U.S. Territory Governmental Organizations, State Governments, and Federally Recognized Tribal entities."
+    },
+    {
+      "id": "fed:req/forest-service/al-10-697-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-697-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Land/Property Owner, U.S. State Government (including the District of Columbia), U.S. Territory (or Possession) Government (including freely-associated states), Department or Agency of a U.S. State Government, County Government (inclusive of boroughs in Alaska, parishes and other governmental entities with geographic regional control and authority), Municipality or Township government (inclusive of cities, towns, boroughs (except in Alaska), and villages), Federally Recognized Indian/Native American/Alaska Native Tribal Government, State, Nonprofit Organization."
+    },
+    {
+      "id": "fed:law/16-usc-6513",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 6513",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/6513"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-697-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-697-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 6033128326.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

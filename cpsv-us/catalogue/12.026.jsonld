@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-army-corps-of-engineers/al-12-026",
+      "type": "PublicService",
+      "identifier": "us-army-corps-of-engineers.al-12-026",
+      "title": "Corps Water Infrastructure Financing Program (CWIFP)",
+      "description": "CWIFP enables local investment in critical non-Federal dam safety projects that enhance community resilience to flooding, promote economic prosperity, and improve environmental quality by providing long-term low-cost credit assistance to non-Federal borrowers. Funding priorities are announced with the release of each Notice of Funding Availability.",
+      "assistanceListingNumber": "12.026",
+      "competentAuthority": [
+        "fed:org/us-army-corps-of-engineers"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/us-army-corps-of-engineers/al-12-026-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/cf361c0196b041b7afa31dadea8d8c33/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.026",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-army-corps-of-engineers/al-12-026-website",
+        "fed:channel/us-army-corps-of-engineers/al-12-026-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-army-corps-of-engineers",
+      "type": "PublicOrganisation",
+      "identifier": "us-army-corps-of-engineers",
+      "prefLabel": "US ARMY CORPS OF ENGINEERS",
+      "title": "US ARMY CORPS OF ENGINEERS",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/us-army-corps-of-engineers/al-12-026-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-army-corps-of-engineers.al-12-026-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible for CWIFP credit assistance, a prospective borrower must be at least one of the following: A corporation A partnership A joint venture A trust A State or local governmental entity, agency, or instrumentality A tribal government or consortium of tribal governments A State infrastructure financing authority"
+    },
+    {
+      "id": "fed:channel/us-army-corps-of-engineers/al-12-026-website",
+      "type": "Channel",
+      "identifier": "us-army-corps-of-engineers.al-12-026-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.usace.army.mil/cwifp",
+      "ownedBy": [
+        "fed:org/us-army-corps-of-engineers"
+      ]
+    },
+    {
+      "id": "fed:channel/us-army-corps-of-engineers/al-12-026-phone",
+      "type": "Channel",
+      "identifier": "us-army-corps-of-engineers.al-12-026-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-316-0638.",
+      "ownedBy": [
+        "fed:org/us-army-corps-of-engineers"
+      ]
+    }
+  ]
+}

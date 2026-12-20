@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-railroad-administration/al-20-326",
+      "type": "PublicService",
+      "identifier": "federal-railroad-administration.al-20-326",
+      "title": "Federal-State Partnership for Intercity Passenger Rail",
+      "description": "To fund capital projects that repair, replace, or rehabilitate publicly-owned or controlled railroad assets and improve intercity passenger rail performance.",
+      "assistanceListingNumber": "20.326",
+      "competentAuthority": [
+        "fed:org/federal-railroad-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/federal-railroad-administration/al-20-326-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-24911",
+        "fed:law/pl-114-94"
+      ],
+      "source": [
+        "https://sam.gov/fal/bcd29e84730249b1893be0d7b0e75e24/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.326",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-railroad-administration/al-20-326-website",
+        "fed:channel/federal-railroad-administration/al-20-326-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-railroad-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-railroad-administration",
+      "prefLabel": "FEDERAL RAILROAD ADMINISTRATION",
+      "title": "FEDERAL RAILROAD ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-railroad-administration"
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-326-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-326-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "(A) a State (including the District of Columbia); (B) a group of States; (C) an Interstate Compact; (D) a public agency or publicly chartered authority established by 1 or more States; (E) a political subdivision of a State; (F) Amtrak, acting on its own behalf or under a cooperative agreement with 1 or more States; or (G) any combination of the entities described in (A) through (F)."
+    },
+    {
+      "id": "fed:law/49-usc-24911",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 24911",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/24911"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/94"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-326-website",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-326-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://railroads.dot.gov/",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-326-phone",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-326-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023089789.",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    }
+  ]
+}

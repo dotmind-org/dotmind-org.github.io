@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/occupational-safety-and-health-administration/al-17-504",
+      "type": "PublicService",
+      "identifier": "occupational-safety-and-health-administration.al-17-504",
+      "title": "Consultation Agreements",
+      "description": "To fund consultative workplace safety and health services, targeting smaller employers with high hazardous operations.",
+      "assistanceListingNumber": "17.504",
+      "competentAuthority": [
+        "fed:org/occupational-safety-and-health-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/occupational-safety-and-health-administration/al-17-504-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/29-usc-651",
+        "fed:law/pl-105-197"
+      ],
+      "source": [
+        "https://sam.gov/fal/a41fe40195de495289dbea5924eb0516/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.504",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/occupational-safety-and-health-administration/al-17-504-website",
+        "fed:channel/occupational-safety-and-health-administration/al-17-504-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/occupational-safety-and-health-administration",
+      "type": "PublicOrganisation",
+      "identifier": "occupational-safety-and-health-administration",
+      "prefLabel": "Occupational Safety and Health Administration",
+      "title": "Occupational Safety and Health Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "occupational-safety-and-health-administration"
+    },
+    {
+      "id": "fed:req/occupational-safety-and-health-administration/al-17-504-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "occupational-safety-and-health-administration.al-17-504-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Designated State agencies which have been authorized by the Governor to enter into a Cooperative Agreement with full power to perform the obligations funded therein and to expend Federal funds as well as State funds as required."
+    },
+    {
+      "id": "fed:law/29-usc-651",
+      "type": "LegalResource",
+      "uscCitation": "29 U.S.C. 651",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/29/651"
+      ]
+    },
+    {
+      "id": "fed:law/pl-105-197",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 105-197",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/105/public/197"
+      ]
+    },
+    {
+      "id": "fed:channel/occupational-safety-and-health-administration/al-17-504-website",
+      "type": "Channel",
+      "identifier": "occupational-safety-and-health-administration.al-17-504-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.osha.gov/consultation",
+      "ownedBy": [
+        "fed:org/occupational-safety-and-health-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/occupational-safety-and-health-administration/al-17-504-phone",
+      "type": "Channel",
+      "identifier": "occupational-safety-and-health-administration.al-17-504-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-693-2423.",
+      "ownedBy": [
+        "fed:org/occupational-safety-and-health-administration"
+      ]
+    }
+  ]
+}

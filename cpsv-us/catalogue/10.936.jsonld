@@ -1,0 +1,109 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-936",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-936",
+      "title": "Gulf Coast Ecosystem Restoration",
+      "description": "The primary objective of this program is to contribute technical assistance and financial resources to private landowners to restore, conserve, and protect natural resources in the Gulf Coast Region. Technical assistance is provided for conservation planning, design and implementation of restoration practices for eligible participants. Payments may be made to implement one or more eligible structural, vegetative, and land management restoration practices. The USDA program has focused on decreasing nutrient and sediment runoff on private agricultural and forested lands as a strategy for improving water quality in the Gulf. The expected return on investments are improved water quality, wildlife habitat, and recreational opportunities.",
+      "assistanceListingNumber": "10.936",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit",
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-936-applicant-eligibility",
+        "fed:req/natural-resources-conservation-service/al-10-936-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/33-usc-2701-et-seq",
+        "fed:law/33-usc-301-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/0dcd5f80c385486fae5aa8ddc2c68c1a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.936",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-936-website",
+        "fed:channel/natural-resources-conservation-service/al-10-936-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-936-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-936-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private landowners addressing natural resources concerns in the Gulf Coast Region in response to the Deepwater Horizon Oil Spill. A participant may be an owner, landlord, operator, or tenant of eligible agricultural lands or non-industrial forestlands."
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-936-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-936-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries are the people, wildlife, and natural resources of the Gulf Coast region."
+    },
+    {
+      "id": "fed:law/33-usc-2701-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "33 U.S.C. 2701 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/33/2701"
+      ]
+    },
+    {
+      "id": "fed:law/33-usc-301-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "33 U.S.C. 301 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/33/301"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-936-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-936-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Program participation is voluntary. The applicant applies at the local USDA Service Center on Form NRCS-CPA-1200. Applications may be filed at any time during the year.",
+      "endpointURL": "https://www.nrcs.usda.gov/wps/portal/nrcs/detail/national/contact/associatechief/?cid=nrcseprd330209",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-936-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-936-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 601-812-9449.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

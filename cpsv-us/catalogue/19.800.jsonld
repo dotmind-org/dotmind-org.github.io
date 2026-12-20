@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/political-military-affairs-weapons-removal-and-abatement/al-19-800",
+      "type": "PublicService",
+      "identifier": "political-military-affairs-weapons-removal-and-abatement.al-19-800",
+      "title": "Weapons Removal and Abatement",
+      "description": "To reduce the threats posed to civilian security by at-risk, illicitly proliferated, and indiscriminately used conventional weapons.",
+      "assistanceListingNumber": "19.800",
+      "competentAuthority": [
+        "fed:org/political-military-affairs-weapons-removal-and-abatement"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/individual",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/political-military-affairs-weapons-removal-and-abatement/al-19-800-applicant-eligibility",
+        "fed:req/political-military-affairs-weapons-removal-and-abatement/al-19-800-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/98a9685c6e954b5e8809352be3217925/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.800",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/political-military-affairs-weapons-removal-and-abatement/al-19-800-website",
+        "fed:channel/political-military-affairs-weapons-removal-and-abatement/al-19-800-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/political-military-affairs-weapons-removal-and-abatement",
+      "type": "PublicOrganisation",
+      "identifier": "political-military-affairs-weapons-removal-and-abatement",
+      "prefLabel": "Political Military Affairs/ Weapons Removal and Abatement",
+      "title": "Political Military Affairs/ Weapons Removal and Abatement",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/political-military-affairs-weapons-removal-and-abatement/al-19-800-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "political-military-affairs-weapons-removal-and-abatement.al-19-800-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All projects must have a clear focus on CWD program goals and objectives."
+    },
+    {
+      "id": "fed:req/political-military-affairs-weapons-removal-and-abatement/al-19-800-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "political-military-affairs-weapons-removal-and-abatement.al-19-800-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "N/A"
+    },
+    {
+      "id": "fed:channel/political-military-affairs-weapons-removal-and-abatement/al-19-800-website",
+      "type": "Channel",
+      "identifier": "political-military-affairs-weapons-removal-and-abatement.al-19-800-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.state.gov",
+      "ownedBy": [
+        "fed:org/political-military-affairs-weapons-removal-and-abatement"
+      ]
+    },
+    {
+      "id": "fed:channel/political-military-affairs-weapons-removal-and-abatement/al-19-800-phone",
+      "type": "Channel",
+      "identifier": "political-military-affairs-weapons-removal-and-abatement.al-19-800-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-8321.",
+      "ownedBy": [
+        "fed:org/political-military-affairs-weapons-removal-and-abatement"
+      ]
+    }
+  ]
+}

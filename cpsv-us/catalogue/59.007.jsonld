@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-007",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-007",
+      "title": "7(j) Technical Assistance",
+      "description": "The purpose of the program is to provide Business Development Assistance for Small Disadvantaged Businesses. SBA performs this mission by entering into grants, cooperative agreements and contracts with qualified service providers who have the capability to provide business development assistance to eligible businesses and individuals under Sections 7(a)(11), 7(j)(10) and 8(a) of the Small Business Act.",
+      "assistanceListingNumber": "59.007",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-007-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-007-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/feac47f13b5b4dffb7b38ee630251dba/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.007",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-007-website",
+        "fed:channel/small-business-administration/al-59-007-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-007-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-007-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Educational institutions, public or private organizations and businesses, individuals, State and local governments, Indian tribes and lending and financial institutions and sureties that have the capability to provide the required business development assistance."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-007-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-007-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "8(a) program certified firms, HUBZone small businesses, businesses operating in areas of low-income or high-unemployment, and firms owned by low-income individuals like Economically Disadvantaged Women Owned Businesses."
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-007-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-007-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-007-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-007-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-205-6879.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

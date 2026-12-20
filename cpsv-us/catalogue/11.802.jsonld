@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/minority-business-development-agency/al-11-802",
+      "type": "PublicService",
+      "identifier": "minority-business-development-agency.al-11-802",
+      "title": "MBDA Specialty Center Program",
+      "description": "These awards will be used to identify, screen, promote, and refer minority business enterprises (MBEs) to specialized advanced manufacturing programs (e.g., the NIST Manufacturing Extension Program (MEP)), and to provide technical and business development services. The technical assistance and business development services will generate increased financing and contract opportunities for MBEs and will assist MBEs in creating and retaining jobs. The AMP awardees also will assess regulatory changes pertaining to manufacturing in domestic and global markets, economic impact, and need for minority manufacturers. AMP awardees will educate federal, state, local government, and private sector entities on ways to expand resources and to use minority manufacturers.",
+      "assistanceListingNumber": "11.802",
+      "competentAuthority": [
+        "fed:org/minority-business-development-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business",
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/minority-business-development-agency/al-11-802-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/702653ef38a144c0a8e0b4b0eb9c0238/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.802",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/minority-business-development-agency/al-11-802-website",
+        "fed:channel/minority-business-development-agency/al-11-802-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/minority-business-development-agency",
+      "type": "PublicOrganisation",
+      "identifier": "minority-business-development-agency",
+      "prefLabel": "Minority Business Development Agency",
+      "title": "Minority Business Development Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "minority-business-development-agency"
+    },
+    {
+      "id": "fed:req/minority-business-development-agency/al-11-802-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "minority-business-development-agency.al-11-802-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include: For-profit entities (including but not limited to sole-proprietorships, partnerships, limited liability companies, and corporations), non-profit organizations, institutions of higher education, commercial organizations, state and local government entities, Tribal governmental entities, and quasi-government entities."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/minority-business-development-agency/al-11-802-website",
+      "type": "Channel",
+      "identifier": "minority-business-development-agency.al-11-802-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.mbda.gov",
+      "ownedBy": [
+        "fed:org/minority-business-development-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/minority-business-development-agency/al-11-802-phone",
+      "type": "Channel",
+      "identifier": "minority-business-development-agency.al-11-802-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-738-6362.",
+      "ownedBy": [
+        "fed:org/minority-business-development-agency"
+      ]
+    }
+  ]
+}

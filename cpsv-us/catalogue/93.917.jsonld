@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-917",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-917",
+      "title": "HIV Care Formula Grants",
+      "description": "The purpose of this program is to assist states and territories in developing and/or enhancing access to a comprehensive continuum of high-quality HIV care and treatment for low-income people with HIV.",
+      "assistanceListingNumber": "93.917",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-917-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-917-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-42-u-s-c-300ff-21-32-300ff-121-and-42-u-s-c-243-c-sections-2611-2623-2693-and-311-c-of-the-public-health-service-act"
+      ],
+      "source": [
+        "https://sam.gov/fal/7403c0e4b550421f8cf48b2758b4655c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.917",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-917-website",
+        "fed:channel/health-resources-and-services-administration/al-93-917-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-917-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-917-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are: The 50 States, the District of Columbia, the Commonwealth of Puerto Rico, the Northern Mariana Islands, American Samoa, Guam, the U.S. Virgin Islands, the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-917-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-917-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals with HIV."
+    },
+    {
+      "id": "fed:law/42-usc-42-u-s-c-300ff-21-32-300ff-121-and-42-u-s-c-243-c-sections-2611-2623-2693-and-311-c-of-the-public-health-service-act",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 42 U.S.C. §§ 300ff-21 – 32, 300ff-121, and 42 U.S.C. § 243(c)(sections 2611-2623, 2693, and 311(c) of the Public Health Service Act).",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/42"
+      ],
+      "description": "42 U.S.C. §§ 300ff-21 – 32, 300ff-121, and 42 U.S.C. § 243(c)(sections 2611-2623, 2693, and 311(c) of the Public Health Service Act)."
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-917-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-917-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://ryanwhite.hrsa.gov/",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-917-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-917-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 443-6554.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

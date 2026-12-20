@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-046",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-046",
+      "title": "Fire Management Assistance Grant",
+      "description": "The Fire Management Assistance Grant (FMAG) Program is authorized by the Stafford Act. The objective and purpose of the FMAG Program is to provide supplemental assistance to State, Tribal, and local governmental entities for the mitigation, management, and control of any fire on public or private forest land or grassland that threatens such destruction as would constitute a major disaster. The funds are primarily used for fire suppression services (response) but also for essential assistance (emergency protective measures) as described in Section 403 (42 U.S.C. 5170b) of the Stafford Act. This includes but is not limited to evacuation, sheltering, police barricading, equipment and supplies, and other costs related to fire suppression operations and administration in support of these operations. Performance Measures: • Number of SLTT partners who receive FMAG assistance • Number of dollars SLTT partners receive to mitigate, manage, and control FMAG-Declared fires • Number of field camps established • Number of tools repaired or replaced • Number of mobilization activities conducted • Number of dollars used to offset administrative costs",
+      "assistanceListingNumber": "97.046",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-046-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-046-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/686bb280a09a44a9a7057f95505c0c99/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.046",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-046-website",
+        "fed:channel/federal-emergency-management-agency/al-97-046-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-046-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-046-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The state (includes District of Columbia, U.S. territories and possessions, and state governments) and Indian tribal governments are eligible for fire management assistance grants. The state or Indian tribal government may be the recipient. The recipient is the government entity that receives the award and is accountable for the use of funds provided. A state, local, or Indian tribal government may apply as a subrecipient under the recipient’s award."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-046-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-046-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible Applicants are entities legally responsible for the firefighting activities for which reimbursement is being requested. The following Applicants are eligible to apply through Recipients: • State agencies; • Local governments; and • Tribal governments. Ineligible Applicants are governmental entities that do not have legal responsibility for the firefighting activities, privately owned entities, and volunteer firefighting organizations. However, ineligible Applicants may receive payment through a compact, mutual aid agreement, or contract with an eligible Applicant for eligible costs associated with the declared fire or fire complex."
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-046-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-046-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: After an FMAG declaration is approved, a State Governor, Governor's Authorized Representative, or Tribal executive may request a fire management assistance grant as a recipient or subrecipient in accordance with IAW the procedures in the immediate preceding paragraph above.",
+      "endpointURL": "http://fema.dhs.gov",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-046-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-046-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 18003686498.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-land-management/al-15-222",
+      "type": "PublicService",
+      "identifier": "bureau-of-land-management.al-15-222",
+      "title": "Cooperative Inspection Agreements with States and Tribes",
+      "description": "To provide for the Bureau of Land Management (BLM) to enter into cooperative agreements with Tribes so that authorized Tribal inspectors can carry out inspection activities on Indian oil and gas leases within Tribal jurisdiction.",
+      "assistanceListingNumber": "15.222",
+      "competentAuthority": [
+        "fed:org/bureau-of-land-management"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-land-management/al-15-222-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/588b5261a93a4ae796690557b14c2dcd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.222",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-land-management/al-15-222-website",
+        "fed:channel/bureau-of-land-management/al-15-222-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-land-management",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-land-management",
+      "prefLabel": "Bureau of Land Management",
+      "title": "Bureau of Land Management",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "land-management-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-land-management/al-15-222-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-land-management.al-15-222-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Indian tribes with producing tribal oil and gas leases for which with Federal government has trust responsibility. State may enter into a cooperative agreement for inspection of tribal oil and gas leases with the permission of the Tribe."
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-222-website",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-222-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Standard Form 424, Application for Federal Assistance, Standard Form 424A, Budget Information for Non-Construction Programs, Standard Form 424B, Assurances for Non-Construction Programs, and a written proposal must include a description of the type and extent of inspection activities proposed under the agreement, the number of proposed inspectors, the proposed period of time the agreement will be in effect; and the name, address and telephone number of the State or Tribal contact, budget spreadsheet, a budget narrative/breakdown, and any other requirements specified in the funding opportunity notice and must be submitted through www.grants.gov.",
+      "endpointURL": "http://www.blm.gov/nhp/index.htm",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-222-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-222-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 505-506-8903.",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    }
+  ]
+}

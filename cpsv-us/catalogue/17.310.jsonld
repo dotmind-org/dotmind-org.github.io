@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-workers-compensation-program/al-17-310",
+      "type": "PublicService",
+      "identifier": "office-of-workers-compensation-program.al-17-310",
+      "title": "Energy Employees Occupational Illness Compensation",
+      "description": "Part B provides lump-sum monetary payments and medical benefits to covered employees and, where applicable, to survivors of such employees, of the Department of Energy (DOE), its predecessor agencies and certain of its vendors, contractors and subcontractors. Part B also provides lump-sum payments and medical benefits to individuals found eligible by the Department of Justice (DOJ) under section 5 of the Radiation Exposure Compensation Act (RECA) and, where applicable, to their survivors. Part E of the Act provides variable lump-sum payments (based on a worker's permanent impairment and/or calendar years of qualifying wage-loss) and medical benefits for covered DOE contractor employees and, where applicable, provides variable lump-sum payments to survivors of such employees (based on a worker's death due to a covered illness and percentage of wages lost in a given year. Part E also provides these same payments and benefits to uranium miners, millers and ore transporters covered by section 5 of RECA and, where applicable, to survivors of such employees.",
+      "assistanceListingNumber": "17.310",
+      "competentAuthority": [
+        "fed:org/office-of-workers-compensation-program"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/office-of-workers-compensation-program/al-17-310-applicant-eligibility",
+        "fed:req/office-of-workers-compensation-program/al-17-310-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-7384-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/48b7f1ac700349dfa2bfc929668ca517/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.310",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-workers-compensation-program/al-17-310-website",
+        "fed:channel/office-of-workers-compensation-program/al-17-310-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-workers-compensation-program",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-workers-compensation-program",
+      "prefLabel": "OFFICE OF WORKERS COMPENSATION PROGRAM",
+      "title": "OFFICE OF WORKERS COMPENSATION PROGRAM",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-workers-compensation-program/al-17-310-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-workers-compensation-program.al-17-310-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Employees and, where applicable, to survivors of such employees, of the Department of Energy (DOE), its predecessor agencies, certain of its vendors, contractors and subcontractors, and uranium miners, millers and ore transporters covered by section 5 of RECA, who are or were engaged in covered employment related to the testing or production of nuclear weapons."
+    },
+    {
+      "id": "fed:req/office-of-workers-compensation-program/al-17-310-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-workers-compensation-program.al-17-310-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Employees and, where applicable, to survivors of such employees, of the Department of Energy (DOE), its predecessor agencies, certain of its vendors, contractors and subcontractors, and uranium miners, millers and ore transporters covered by Section 5 of RECA, who are or were engaged in covered employment related to the testing or production of nuclear weapons."
+    },
+    {
+      "id": "fed:law/42-usc-7384-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 7384 et seq",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/7384"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-workers-compensation-program/al-17-310-website",
+      "type": "Channel",
+      "identifier": "office-of-workers-compensation-program.al-17-310-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.dol.gov/agencies/owcp/energy",
+      "ownedBy": [
+        "fed:org/office-of-workers-compensation-program"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-workers-compensation-program/al-17-310-phone",
+      "type": "Channel",
+      "identifier": "office-of-workers-compensation-program.al-17-310-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 693-0081..",
+      "ownedBy": [
+        "fed:org/office-of-workers-compensation-program"
+      ]
+    }
+  ]
+}

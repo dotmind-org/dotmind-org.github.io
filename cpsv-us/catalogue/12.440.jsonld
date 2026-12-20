@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-440",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-440",
+      "title": "Dissertation Year Fellowship",
+      "description": "The U.S. Army Center of Military History Dissertation Year Fellowship program is designed to support scholarly research and writing among qualified civilian graduate students preparing dissertations in the history of land warfare. The area of study is broadly defined, and includes military campaigns, biography, military organization and administration, policy, strategy, tactics, weaponry, technology, training, logistics, and the evolution of civil-military relations. Topics focusing on the history of the U.S. Army are preferred but not required.",
+      "assistanceListingNumber": "12.440",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-440-applicant-eligibility",
+        "fed:req/dept-of-the-army/al-12-440-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-4317"
+      ],
+      "source": [
+        "https://sam.gov/fal/7d3a26230fc74e3ea5ba2e04d0a8233a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.440",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-440-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-440-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be civilian U.S. citizens pursuing a doctoral degree in history. They must be unaffiliated with the federal government. Military personnel, civilian federal service employees, and contractors with the U.S. government are ineligible. Awards will be issued to individual (natural person) recipients vice to institutions that an individual is attending for their doctoral degree."
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-440-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-440-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "N/A"
+    },
+    {
+      "id": "fed:law/10-usc-4317",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 4317",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/4317"
+      ]
+    }
+  ]
+}

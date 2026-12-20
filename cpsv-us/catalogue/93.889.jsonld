@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/immed-office-of-the-secretary-of-health-and-human-services/al-93-889",
+      "type": "PublicService",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-889",
+      "title": "National Bioterrorism Hospital Preparedness Program",
+      "description": "To ready hospitals and other healthcare systems, in collaboration with other partners, to deliver coordinated and effective care to victims of terrorism and other public health emergencies.",
+      "assistanceListingNumber": "93.889",
+      "competentAuthority": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-889-applicant-eligibility",
+        "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-889-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/54a30b7322da4eacb16671e7b470fe5e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.889",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-889-website",
+        "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-889-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/immed-office-of-the-secretary-of-health-and-human-services",
+      "type": "PublicOrganisation",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services",
+      "prefLabel": "IMMED OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+      "title": "IMMED OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-889-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-889-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State health departments of all 50 States, the District of Columbia, the nation's three largest municipalities (New York City, Chicago and Los Angeles County), the Commonwealths of Puerto Rico and the Northern Mariana Islands, the territories of American Samoa, Guam and the United States Virgin Islands, the Federated States of Micronesia, and the Republics of Palau and the Marshall Islands."
+    },
+    {
+      "id": "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-889-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-889-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All State health departments listed above, hospitals and supporting health care systems."
+    },
+    {
+      "id": "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-889-website",
+      "type": "Channel",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-889-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.phe.gov",
+      "ownedBy": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ]
+    },
+    {
+      "id": "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-889-phone",
+      "type": "Channel",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-889-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 245-0732.",
+      "ownedBy": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ]
+    }
+  ]
+}

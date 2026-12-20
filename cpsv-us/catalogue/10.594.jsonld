@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-594",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-594",
+      "title": "Food Distribution Program on Indian Reservations Nutrition Education Grants",
+      "description": "The Food Distribution Program Nutrition Education grant offered funding totaling approximately $1 million annually to eligible applicants to support nutrition education opportunities in FDPIR. Awards were made on a competitive or noncompetitive basis. The goal of nutrition education in FDPIR is to enhance the nutrition knowledge of FDPIR participants or FDPIR eligible participants.",
+      "assistanceListingNumber": "10.594",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-594-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-594-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-328"
+      ],
+      "source": [
+        "https://sam.gov/fal/6958bf5a3f4f43d29e4187ec9472f651/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.594",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-594-website",
+        "fed:channel/food-and-nutrition-service/al-10-594-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-594-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-594-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any nonprofit or private organization, including community-based organizations, networks, or coalition of community-based organizations as well as Tribal Organizations and State agencies, that could demonstrate experience working with, and on behalf of Indian Tribal Organizations (ITOs), Federally recognized Tribes, and their members during the three-year period preceding the submission of a proposal under this program within their application were eligible to apply for this grant."
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-594-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-594-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Applicant ITO/SDA administrators must have provided services to FDPIR participants or FDPIR-eligible participants."
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-594-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-594-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fns.usda.gov/fdpir/fdpir-nutrition-education-grant-awards",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-594-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-594-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7034577762.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

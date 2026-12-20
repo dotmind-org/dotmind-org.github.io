@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-933",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-933",
+      "title": "Demonstration Projects for Indian Health",
+      "description": "To promote improved health care among American Indians and Alaska Natives through research studies and demonstration projects, addressing such issues as, but not limited to Women's Health Care, National Indian Health Outreach and Education I, II & III, Tribal Dental Clinical and Preventive Support Centers, National HIV Program, Healthy Lifestyles in Youth, and Native Public Health Resilience.",
+      "assistanceListingNumber": "93.933",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/indian-health-service/al-93-933-applicant-eligibility",
+        "fed:req/indian-health-service/al-93-933-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/25-usc-13"
+      ],
+      "source": [
+        "https://sam.gov/fal/c52d7e2b2f1f476f95b5e3567c7a89a4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.933",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/indian-health-service/al-93-933-website",
+        "fed:channel/indian-health-service/al-93-933-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-933-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-933-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally recognized Indian tribes; tribal organizations; nonprofit inter-tribal organizations; nonprofit urban Indian organizations contracting with the Indian Health Service under Title V of the Indian Health Care Improvement Act; public or private nonprofit health and education entities; and State and local government health agencies."
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-933-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-933-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "American Indians/Alaska Natives will be the ultimate beneficiaries of the funded projects either directly or indirectly depending upon the nature of the project. For example, those individuals who participate in research studies and receive services will be direct beneficiaries while those impacted by policy changes resulting from analyses of Indian health care issues will be indirect beneficiaries."
+    },
+    {
+      "id": "fed:law/25-usc-13",
+      "type": "LegalResource",
+      "uscCitation": "25 U.S.C. 13",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/25/13"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-933-website",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-933-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: This program is subject to the provisions of 45 CFR 75. The application package may be found in Grants.gov. You may not e-mail an electronic copy of a grant application to IHS.",
+      "endpointURL": "http://www.ihs.gov/dgm",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-933-phone",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-933-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-443-5204..",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    }
+  ]
+}

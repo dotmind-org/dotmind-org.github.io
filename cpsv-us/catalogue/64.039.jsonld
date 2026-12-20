@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-affairs-department/al-64-039",
+      "type": "PublicService",
+      "identifier": "veterans-affairs-department.al-64-039",
+      "title": "CHAMPVA",
+      "description": "CHAMPVA is health care program that shares the cost of health care services provided to the beneficiaries of deceased or disabled Veterans.",
+      "assistanceListingNumber": "64.039",
+      "competentAuthority": [
+        "fed:org/veterans-affairs-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/veterans-affairs-department/al-64-039-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/38-usc-1781"
+      ],
+      "source": [
+        "https://sam.gov/fal/27391897852d4dc2a06ef8ab4f1e7766/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.039",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/veterans-affairs-department/al-64-039-website",
+        "fed:channel/veterans-affairs-department/al-64-039-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/veterans-affairs-department",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-affairs-department",
+      "prefLabel": "Department of Veterans Affairs",
+      "title": "Department of Veterans Affairs",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "veterans-affairs-department"
+    },
+    {
+      "id": "fed:req/veterans-affairs-department/al-64-039-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-affairs-department.al-64-039-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Dependents of Veterans are eligible for services under Title 38 USC 1781"
+    },
+    {
+      "id": "fed:law/38-usc-1781",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 1781",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/1781"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-affairs-department/al-64-039-website",
+      "type": "Channel",
+      "identifier": "veterans-affairs-department.al-64-039-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.va.gov",
+      "ownedBy": [
+        "fed:org/veterans-affairs-department"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-affairs-department/al-64-039-phone",
+      "type": "Channel",
+      "identifier": "veterans-affairs-department.al-64-039-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 781-348-0124.",
+      "ownedBy": [
+        "fed:org/veterans-affairs-department"
+      ]
+    }
+  ]
+}

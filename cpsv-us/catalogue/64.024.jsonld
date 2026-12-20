@@ -1,0 +1,75 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/va-health-administration-center/al-64-024",
+      "type": "PublicService",
+      "identifier": "va-health-administration-center.al-64-024",
+      "title": "VA Homeless Providers Grant and Per Diem Program",
+      "description": "The VA Homeless Providers Grant and Per Diem (GPD) Program is VA’s largest transitional housing program for Veterans experiencing homelessness. Since 1994, the GPD Program has awarded grants to community-based organizations to provide transitional housing with wraparound supportive services to assist vulnerable Veterans move into permanent housing. The grants are designed to meet Veterans at various stages as they move to stable housing. Community-based organizations receiving GPD grants offer focused transitional housing services through a variety of housing models targeted to different populations and needs of Veterans. The GPD program plays a vital role in the continuum of homeless services by providing supportive services to those Veterans who would otherwise be among the unsheltered homeless population. The result of GPD programs is that Veterans achieve residential stability, increase their skill levels and/or income, and obtain greater self-determination.",
+      "assistanceListingNumber": "64.024",
+      "competentAuthority": [
+        "fed:org/va-health-administration-center"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/va-health-administration-center/al-64-024-applicant-eligibility",
+        "fed:req/va-health-administration-center/al-64-024-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/67c19ad95c0c4931a08599a40c67d609/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.024",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/va-health-administration-center/al-64-024-website"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/va-health-administration-center",
+      "type": "PublicOrganisation",
+      "identifier": "va-health-administration-center",
+      "prefLabel": "VA Health Administration Center",
+      "title": "VA Health Administration Center",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/va-health-administration-center/al-64-024-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "va-health-administration-center.al-64-024-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants eligible for grants include public and nonprofit private entities with the capacity to effectively administer a grant; which demonstrate that adequate financial support will be available to carry out the project; and which agree to and demonstrate capacity to meet the applicable criteria and requirements of the grant program."
+    },
+    {
+      "id": "fed:req/va-health-administration-center/al-64-024-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "va-health-administration-center.al-64-024-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Veterans, meaning a person who served in the Armed Forces, meaning the active military, naval, air service, or space service, regardless of length of service, and who was discharged or released therefrom excluding anyone who received a dishonorable discharge from the Armed Forces or was discharged or dismissed from the Armed Forces by reason of the sentence of a general court-martial (38 U.S.C. § 2002(b))."
+    },
+    {
+      "id": "fed:channel/va-health-administration-center/al-64-024-website",
+      "type": "Channel",
+      "identifier": "va-health-administration-center.al-64-024-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.va.gov/homeless/GPD.asp",
+      "ownedBy": [
+        "fed:org/va-health-administration-center"
+      ]
+    }
+  ]
+}

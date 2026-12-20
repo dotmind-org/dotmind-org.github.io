@@ -1,0 +1,108 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-251",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-251",
+      "title": "Early Hearing Detection and Intervention",
+      "description": "The Early Hearing Detection and Intervention (EHDI) program supports comprehensive and coordinated state and territory EHDI systems, so families with newborns, infants, and young children up to three years of age who are deaf or hard of hearing (DHH) receive appropriate and timely services that include hearing screening, diagnosis, and early intervention. This program supports state/territory efforts to build systems of care focusing on increasing health professionals’ engagement in and knowledge of the EHDI system; improving access to early intervention services and language acquisition; and improving family engagement, partnership, and leadership. The EHDI program also provides support to two organizations that assist the states/territories with technical assistance. The Early Hearing Detection and Intervention (EHDI) program supports comprehensive and coordinated state and territory EHDI systems, so families with newborns, infants, and young children up to three years of age who are deaf or hard of hearing (DHH) receive appropriate and timely services that include hearing screening, diagnosis, and early intervention. This program supports state/territory efforts to build systems of care focusing on increasing health professionals’ engagement in and knowledge of the EHDI system; improving access to early intervention services and language acquisition; and improving family engagement, partnership, and leadership. The EHDI program also provides support to two organizations that assist the states/territories with technical assistance.",
+      "assistanceListingNumber": "93.251",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-251-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-251-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-280g-1",
+        "fed:law/pl-106-310"
+      ],
+      "source": [
+        "https://sam.gov/fal/ec7a220cc40f45e9be14cccfdc7d4694/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.251",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-251-website",
+        "fed:channel/health-resources-and-services-administration/al-93-251-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-251-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-251-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Grants to states/territories and cooperative agreements to two organizations that will provide technical assistance."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-251-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-251-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Infants and newborns who are deaf or hard of hearing and their families/caretakers."
+    },
+    {
+      "id": "fed:law/42-usc-280g-1",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 280g-1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/280g-1"
+      ]
+    },
+    {
+      "id": "fed:law/pl-106-310",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-310",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/310"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-251-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-251-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://mchb.hrsa.gov/programs-impact/early-hearing-detection-intervention-ehdi",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-251-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-251-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 4432170.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

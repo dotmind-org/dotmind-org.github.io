@@ -1,0 +1,73 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-040",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-040",
+      "title": "Real Estate Programs Indian Lands",
+      "description": "To provide real property management, counseling, and land use planning services to individual Indian allottees and Indian tribal and Alaska Native entities who own an interest in almost 56 million acres of trust land; to provide real estate appraisal services required in processing land transactions, and to protect and enhance the Indian leasehold estate by providing individual Indian landowners and Indian tribes with lease compliance activities.",
+      "assistanceListingNumber": "15.040",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-040-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-040-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b45755d934aa487fa4b39362658e6f6c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.040",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-040-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-040-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-040-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments, Native American Organizations authorized by tribes, and individual American Indians."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-040-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-040-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and their members."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-040-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-040-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2022083559. How to apply, as stated in SAM.gov: Initial applications for real estate services and lease compliance must contain the information specified in 25 CFR, Part 900, Subpart C, \"Contract Proposal Contents.\" Completed applications should be submitted to the local Bureau of Indian Affairs agency office listed in Appendix IV of the Catalog.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-revenue-00024/al-15-427",
+      "type": "PublicService",
+      "identifier": "natural-resources-revenue-00024.al-15-427",
+      "title": "Federal Oil and Gas Royalty Management State and Tribal Coordination",
+      "description": "To ensure that all oil, gas, and solid minerals originated on the public lands and on the Outer Continental Shelf are properly accounted for under the direction of the Secretary of the Interior, and for other purposes.",
+      "assistanceListingNumber": "15.427",
+      "competentAuthority": [
+        "fed:org/natural-resources-revenue-00024"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-revenue-00024/al-15-427-applicant-eligibility",
+        "fed:req/natural-resources-revenue-00024/al-15-427-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0dc97e81f63a4df5b50623424e2466fc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.427",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-revenue-00024/al-15-427-website",
+        "fed:channel/natural-resources-revenue-00024/al-15-427-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-revenue-00024",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-revenue-00024",
+      "prefLabel": "NATURAL RESOURCES REVENUE (00024)",
+      "title": "NATURAL RESOURCES REVENUE (00024)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-revenue-office"
+    },
+    {
+      "id": "fed:req/natural-resources-revenue-00024/al-15-427-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-revenue-00024.al-15-427-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State and Tribal Governments as specified in Title II of the Federal Oil and Gas Royalty Management Act of 1982, as amended."
+    },
+    {
+      "id": "fed:req/natural-resources-revenue-00024/al-15-427-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-revenue-00024.al-15-427-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States and Federally recognized Tribal Governments that receive funds collected as a result of the compliance activities on Federal and Indian mineral leases."
+    },
+    {
+      "id": "fed:channel/natural-resources-revenue-00024/al-15-427-website",
+      "type": "Channel",
+      "identifier": "natural-resources-revenue-00024.al-15-427-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 30 CFR § 1228.100 requires a State or Tribe’s Cooperative Agreement proposal to include: • A letter from the Tribal Chairman or other appropriate official • Type of eligible activities to be undertaken • Evidence that the tribe meets the standards, e.g., GAS, Audit and Compliance Review Manuals, Annual Work Plan • Agree to safeguard proprietary data • 1-year Cost Proposal Estimate for cost of: -Personnel including salary, benefits, travel and training. -Facilities -Equipment -If renewal, use current annual budget format -Annual work plan will be developed in conjunction with ONRR.",
+      "endpointURL": "http://www.onrr.gov",
+      "ownedBy": [
+        "fed:org/natural-resources-revenue-00024"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-revenue-00024/al-15-427-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-revenue-00024.al-15-427-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3032313457.",
+      "ownedBy": [
+        "fed:org/natural-resources-revenue-00024"
+      ]
+    }
+  ]
+}

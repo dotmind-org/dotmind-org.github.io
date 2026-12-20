@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-439",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-439",
+      "title": "State Physical Activity and Nutrition (SPAN",
+      "description": "State Physical Activity and Nutrition (SPAN) Program supports recipients to implement state and local nutrition and physical activity interventions that support healthy nutrition, safe and accessible physical activity, and breastfeeding within states and/or the District of Columbia.",
+      "assistanceListingNumber": "93.439",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-439-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7f9dfebb889441088d91c7b2945b0932/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.439",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-439-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-439-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must provide evidence of the authority to direct work on government public health systems at the state and local levels to readily implement this state based program."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/oash-immediate-office-of-the-assistant-secretary-for-health/al-93-343",
+      "type": "PublicService",
+      "identifier": "oash-immediate-office-of-the-assistant-secretary-for-health.al-93-343",
+      "title": "Public Health Service Evaluation Funds",
+      "description": "To evaluate programs and services administered by public and private entities when the information will directly aid in determining the impact, need, and /or design of programs authorized under the PHS Act.",
+      "assistanceListingNumber": "93.343",
+      "competentAuthority": [
+        "fed:org/oash-immediate-office-of-the-assistant-secretary-for-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/oash-immediate-office-of-the-assistant-secretary-for-health/al-93-343-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-238j"
+      ],
+      "source": [
+        "https://sam.gov/fal/f1fb9342e12a4fc1b01f697234930583/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.343",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/oash-immediate-office-of-the-assistant-secretary-for-health/al-93-343-website",
+        "fed:channel/oash-immediate-office-of-the-assistant-secretary-for-health/al-93-343-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/oash-immediate-office-of-the-assistant-secretary-for-health",
+      "type": "PublicOrganisation",
+      "identifier": "oash-immediate-office-of-the-assistant-secretary-for-health",
+      "prefLabel": "OASH IMMEDIATE OFFICE OF THE ASSISTANT SECRETARY FOR HEALTH",
+      "title": "OASH IMMEDIATE OFFICE OF THE ASSISTANT SECRETARY FOR HEALTH",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/oash-immediate-office-of-the-assistant-secretary-for-health/al-93-343-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "oash-immediate-office-of-the-assistant-secretary-for-health.al-93-343-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any private (either profit or nonprofit) or public entity located in a State is eligible to apply for an award under this NOFO. “State” includes any state of the United States, the District of Columbia, the Commonwealth of Puerto Rico, the U.S. Virgin Islands, Guam, American Samoa, the Commonwealth of the Northern Mariana Islands, and any agency or instrumentality thereof exclusive of local governments (45 C.F.R. §75.2). Eligible entities include private (either profit or nonprofit) or public faith-based organizations, community-based organizations, and American Indian, Alaska Native, Native Hawaiian, and Pacific Islander organizations."
+    },
+    {
+      "id": "fed:law/42-usc-238j",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 238j",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/238j"
+      ]
+    },
+    {
+      "id": "fed:channel/oash-immediate-office-of-the-assistant-secretary-for-health/al-93-343-website",
+      "type": "Channel",
+      "identifier": "oash-immediate-office-of-the-assistant-secretary-for-health.al-93-343-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://health.gov",
+      "ownedBy": [
+        "fed:org/oash-immediate-office-of-the-assistant-secretary-for-health"
+      ]
+    },
+    {
+      "id": "fed:channel/oash-immediate-office-of-the-assistant-secretary-for-health/al-93-343-phone",
+      "type": "Channel",
+      "identifier": "oash-immediate-office-of-the-assistant-secretary-for-health.al-93-343-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2404538822.",
+      "ownedBy": [
+        "fed:org/oash-immediate-office-of-the-assistant-secretary-for-health"
+      ]
+    }
+  ]
+}

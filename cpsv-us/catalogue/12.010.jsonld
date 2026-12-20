@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-010",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-010",
+      "title": "Youth Conservation Services",
+      "description": "To further training and educational opportunities at water resources development projects under the jurisdiction of the Secretary, the Secretary may enter into cooperative agreements with non-Federal public and nonprofit entities for services relating to natural resources conservation or recreation management.",
+      "assistanceListingNumber": "12.010",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-010-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/33-usc-2339"
+      ],
+      "source": [
+        "https://sam.gov/fal/323e93db17bd4c20a06e9d25beb4883f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.010",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-army/al-12-010-website",
+        "fed:channel/dept-of-the-army/al-12-010-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-010-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-010-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "N/A."
+    },
+    {
+      "id": "fed:law/33-usc-2339",
+      "type": "LegalResource",
+      "uscCitation": "33 U.S.C. 2339",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/33/2339"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-010-website",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-010-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.usace.army.mil",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-010-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-010-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-316-0638.",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    }
+  ]
+}

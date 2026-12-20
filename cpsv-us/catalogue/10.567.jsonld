@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-567",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-567",
+      "title": "Food Distribution Program on Indian Reservations",
+      "description": "The Food Distribution Program on Indian Reservations (FDPIR) is a nutrition assistance program that may be operated at the request of a Tribe or Indian Tribal Organization (ITO) on an Indian reservation, approved areas near a reservation, or approved service areas in Oklahoma. Income-eligible households receive a supplemental monthly food package and nutrition education. Households may not participate in FDPIR and the Supplemental Nutrition Assistance Program (SNAP) simultaneously in the same month. In FY 2024, 107 ITOs and three State agencies (SAs) administered the program on approximately 280 Indian reservations, pueblos, rancherias, and Alaska Native Villages. All participating ITOs and SAs receive administrative funding for costs incurred in the operation of the program. Beginning in FY 2022, $4 million of the administrative funds line item is dedicated to be disseminated to FDPIR ITOs for nutrition related activities that promote healthy choices through the use of USDA Foods and physical activity among FDPIR participants Nutrition assistance and food packages were provided to an average of 49.6 thousand persons per month (FY 2023).",
+      "assistanceListingNumber": "10.567",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-567-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-567-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-2011-2036",
+        "fed:law/pl-110-246"
+      ],
+      "source": [
+        "https://sam.gov/fal/129a92af3f724e32a4980d3b202fc9e3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.567",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-567-website",
+        "fed:channel/food-and-nutrition-service/al-10-567-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-567-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-567-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The administration of FDPIR is limited to ITOs or to SAs that assume administration on behalf of/at the request of a Tribe(s)."
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-567-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-567-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "FDPIR eligibility is limited to income-eligible households residing on participating reservations or income-eligible Indian Tribal Households (see definition at 7 CFR 253.2) residing in approved areas near a reservation or in approved service areas in Oklahoma. ITOs/SAs are responsible for certifying households based on national eligibility criteria. The income standards vary by household size and are based on the applicable SNAP net monthly income eligibility standards for the appropriate area, increased by the amount of the applicable SNAP standard deduction for that area."
+    },
+    {
+      "id": "fed:law/7-usc-2011-2036",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 2011-2036",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/2011"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-246",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-246",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/246"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-567-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-567-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: All participating tribes do so via a federal/state agreement",
+      "endpointURL": "http://www.fns.usda.gov/fdpir/food-distribution-program-indian-reservations-fdpir",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-567-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-567-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-305-4386.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

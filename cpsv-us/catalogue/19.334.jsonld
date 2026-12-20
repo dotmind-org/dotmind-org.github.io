@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-334",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-334",
+      "title": "Office of the Biological Policy Staff",
+      "description": "The Office of Chemical and Biological Convention Affairs (CBC) is responsible for overseeing U.S. implementation of the Biological Weapons Convention (BWC) and Chemical Weapons Convention (CWC); assessing international compliance with the BWC and the CWC; and developing policies to address non-compliance with these treaties and impede state and non-state actors from developing, producing, acquiring, possessing, stockpiling, retaining, transferring, and using chemical and biological weapons and related equipment and technologies. CBC also serves as the lead policy office for promoting international biosafety and biosecurity, strengthening tools and mechanisms like the United Nations Secretary-General’s Mechanism to investigate and attribute chemical and biological weapons attacks, and implementing programs relevant to the office’s mission.",
+      "assistanceListingNumber": "19.334",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-334-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1fbf781282fa40e0b0f43b891006f6b3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.334",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/state-department/al-19-334-website",
+        "fed:channel/state-department/al-19-334-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-334-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-334-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Not-for-profit organizations, including think tanks and civil society/non-governmental organizations Public and private educational institutions For-profit organizations (only if allowed by appropriation - not for PD funds) Applications submitted by for-profit entities may be subject to additional review following the panel selection process. Additionally, the Department of State prohibits profit to for-profit or commercial organizations under its assistance awards. Profit is defined as any amount in excess of allowable direct and indirect costs. The allowability of costs incurred by commercial organizations is determined in accordance with the provisions of the Federal Acquisition Regulation (FAR) at 48 CFR 30, Cost Accounting Standards Administration, and 48 CFR 31 Contract Cost Principles and Procedures. Please see 2 CFR 200.307 for regulations regarding program income. For-profit recipients who do not have a formally established overhead or G&A rate should allocate indirect costs into the appropriate direct cost categories. Public International Organizations and Governmental institutions. Please see specific announcement in grants.gov."
+    },
+    {
+      "id": "fed:channel/state-department/al-19-334-website",
+      "type": "Channel",
+      "identifier": "state-department.al-19-334-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.state.gov/bureaus-offices/under-secretary-for-arms-control-and-international-security-affairs/bureau-of-arms-control-and-nonproliferation/chemical-and-biological-convention-affairs/",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    },
+    {
+      "id": "fed:channel/state-department/al-19-334-phone",
+      "type": "Channel",
+      "identifier": "state-department.al-19-334-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (771) 204 5312.",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    }
+  ]
+}

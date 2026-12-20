@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-369",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-369",
+      "title": "Grants for State Assessments and Related Activities",
+      "description": "The purpose of this program is: to pay the costs of developing the standards and high-quality assessments required by Title I of the ESEA. Once a State has put in place those standards and assessments, it may use program funds to pay for the administration of the assessments and for other activities related to ensuring that the State’s schools and LEAs are held accountable for results and helping students attain challenging academic standards linked to college- and career-readiness. Such activities may include, among other things, developing standards and assessments in subjects other than those required by Title I, refining State assessments to ensure continued alignment with standards, expanding the range of testing accommodations for students with disabilities and for English Learner students, developing multiple measures to ensure the validity and reliability of State assessments, and using academic assessment instruments such as performance and technology-based assessments or computer adaptive assessments to better reflect the kind of complex work students do in an effective classroom and the real world.",
+      "assistanceListingNumber": "84.369",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-369-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-369-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/23a71e7c051e4486a92b3b1195742614/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.369",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-369-website",
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-369-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-369-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-369-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State educational agencies."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-369-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-369-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States and local educational agencies."
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-369-website",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-369-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www2.ed.gov/admins/lead/account/saa.html",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-369-phone",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-369-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202)453-5514.",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    }
+  ]
+}

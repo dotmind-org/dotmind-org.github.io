@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-727",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-727",
+      "title": "Inflation Reduction Act Urban & Community Forestry Program",
+      "description": "For providing multiyear programmatic competitive grants for tree planting and related activities.",
+      "assistanceListingNumber": "10.727",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-727-applicant-eligibility",
+        "fed:req/forest-service/al-10-727-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-2105"
+      ],
+      "source": [
+        "https://sam.gov/fal/96f67bdce7cd4237a1499a22b3d90de8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.727",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-727-website",
+        "fed:channel/forest-service/al-10-727-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-727-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-727-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Priority will be given to projects whose primary focus is in disadvantaged communities. Refer to the Notice of Funding Opportunity for additional information."
+    },
+    {
+      "id": "fed:req/forest-service/al-10-727-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-727-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Inflation Reduction Act Urban and Community Forestry results are to primarily benefit, local disadvantaged communities, Tribal organizations; applicable non-profit organizations, and applicable faith-based organizations. Secondary beneficiaries would include local, regional communities, State, non- profit organizations, and other equivalent State agencies or other official representatives."
+    },
+    {
+      "id": "fed:law/16-usc-2105",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2105",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2105"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-727-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-727-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/managing-land/urban-forests/ucf",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-727-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-727-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-594-7554.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

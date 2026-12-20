@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-063",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-063",
+      "title": "Improvement and Repair of Indian Detention Facilities",
+      "description": "To provide safe, functional, code and standards compliant, economical, and energy-efficient adult and/or juvenile detention facilities. Additional objectives include having a demonstrated or potential ability to deliver programmatic results, optimizing economic activity and the number of jobs created or saved, achieving long-term public benefits from improved detention facilities, infrastructure, fostering energy independence.",
+      "assistanceListingNumber": "15.063",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-063-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-063-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2202f9d689cd4e75b7189ed09f1583a0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.063",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-063-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-063-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-063-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-063-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments or Tribal Organizations who have a prioritized Facilities Improvement and Repair and for which funds have been specifically approved through the appropriation process."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-063-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-063-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Indian Tribal Governments in Bureau owned or funded Law Enforcement/Detention Facilities."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-063-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-063-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: For a Self-Determination Contract (or Grant), applications are filed in accordance with 25 CFR Part 900 “Contracts under the Indian Self-Determination and Education Assistance Act.”",
+      "endpointURL": "https://www.bia.gov/as-ia/ofpsm/dfmc",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-063-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-063-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 505-563-5199.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

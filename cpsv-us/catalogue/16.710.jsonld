@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/community-oriented-policing-service/al-16-710",
+      "type": "PublicService",
+      "identifier": "community-oriented-policing-service.al-16-710",
+      "title": "Public Safety Partnership and Community Policing Grants",
+      "description": "The COPS Office was established in 1994 to assist state, local and tribal law enforcement agencies in enhancing effectiveness and building the capacity to advance public safety through the implementation of community policing strategies. Community policing entails developing partnerships between law enforcement agencies and the communities they serve so they can work collaboratively to resolve problems and build community trust. It is a philosophy that promotes organizational strategies that support the systematic use of partnerships and problem solving techniques, in order to proactively address the immediate conditions that give rise to public safety issues such as crime, social disorder, fear of crime, and satisfaction with police services. Community policing is comprised of three key components: Community Partnerships Collaborative partnerships between the law enforcement agency and the individuals and organizations they serve to develop solutions to problems and increase trust in police: • Other government agencies • Community members/groups • Nonprofits/service providers • Private businesses • Media Organizational Transformation The alignment of organizational management, structure, personnel, and information systems to support community partnerships and proactive problem solving: • Agency management • Climate and culture • Leadership • Labor relations • Decision-making • Strategic planning • Policies • Organizational evaluations • Transparency • Organizational structure • Geographic assignment of officers • Despecialization • Resources and finances • Personnel • Recruitment, hiring, and selection • Personnel supervision/evaluations • Training • Information systems (Technology) • Communication/access to data • Quality and accuracy of data Problem Solving The process of engaging in the proactive and systematic examination of identified problems to develop and rigorously evaluate effective responses: • Scan: Identify and prioritize problems • Analysis: Research what is known about the problem • Response: Develop solutions to bring about lasting reductions in the number and extent of problems • Assessment: Evaluate the success of the responses • Use the crime triangle to focus on immediate conditions (victim/offender/location)",
+      "assistanceListingNumber": "16.710",
+      "competentAuthority": [
+        "fed:org/community-oriented-policing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/community-oriented-policing-service/al-16-710-applicant-eligibility",
+        "fed:req/community-oriented-policing-service/al-16-710-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/bcfe86d58c1085223a127cee3d5d25ad/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.710",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/community-oriented-policing-service/al-16-710-website",
+        "fed:channel/community-oriented-policing-service/al-16-710-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/community-oriented-policing-service",
+      "type": "PublicOrganisation",
+      "identifier": "community-oriented-policing-service",
+      "prefLabel": "COMMUNITY ORIENTED POLICING SERVICE",
+      "title": "COMMUNITY ORIENTED POLICING SERVICE",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/community-oriented-policing-service/al-16-710-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "community-oriented-policing-service.al-16-710-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, units of local government, Federally Recognized Indian tribal governments, U.S. territories or possessions (including the Commonwealth of Puerto Rico, the Virgin Islands, Guam, American Samoa, and the Mariana Islands), other public and private entities, and multi-jurisdictional or regional consortia thereof."
+    },
+    {
+      "id": "fed:req/community-oriented-policing-service/al-16-710-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "community-oriented-policing-service.al-16-710-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States, units of local government, Federally Recognized Indian tribal governments, U.S. territories or possessions (including the Commonwealth of Puerto Rico, the Virgin Islands, Guam, American Samoa, and the Mariana Islands), other public and private entities, and multi-jurisdictional or regional consortia thereof."
+    },
+    {
+      "id": "fed:channel/community-oriented-policing-service/al-16-710-website",
+      "type": "Channel",
+      "identifier": "community-oriented-policing-service.al-16-710-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicant submits application and budget forms as well as other required documentation (including required assurances, certifications, retention information, lobbying, etc.) prescribed by the grantor agency and approved by OMB, as outlined in the Application Guide. Application Guides are available from the grantor agency. At the time of submission, original or certified electronic signatures of duly authorized representatives (usually the Law Enforcement and Government Executive). The COPS Office offers the option of applying for COPS Grants online through the COPS website and using the collaborative, multiple-agency E-government initiative Grants.gov. If applicants apply online, the agency is required to complete the mandatory online forms and submit the application through their Authorized Organizational Representative.",
+      "endpointURL": "http://www.cops.usdoj.gov/",
+      "ownedBy": [
+        "fed:org/community-oriented-policing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/community-oriented-policing-service/al-16-710-phone",
+      "type": "Channel",
+      "identifier": "community-oriented-policing-service.al-16-710-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2025148553.",
+      "ownedBy": [
+        "fed:org/community-oriented-policing-service"
+      ]
+    }
+  ]
+}

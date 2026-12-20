@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-153",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-153",
+      "title": "National Earthquake Hazards Reduction Program Individual State Earthquake Assistance",
+      "description": "The National Earthquake Hazards Reduction Program (NEHRP) Individual State Earthquake Assistance (ISEA) grant program makes funds available to states and U.S. territories to increase and enhance the effective implementation of earthquake risk reduction at the state and local level. FEMA recognizes that earthquakes cannot be prevented, but their impacts on life, property, and the economy can be managed. The ISEA grant program prioritizes reducing the risks to life and property from future earthquakes in the U.S. through the establishment and maintenance of an effective earthquake hazards reduction program. All activities funded by the ISEA grant program must be consistent with the National Earthquake Hazard Reduction Program (NEHRP) vision, mission, and strategic goals.",
+      "assistanceListingNumber": "97.153",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-153-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/48dee5fbb3fa4375b314c2f83ebf4d6c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.153",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-153-website",
+        "fed:channel/federal-emergency-management-agency/al-97-153-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-153-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-153-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This funding opportunity is provided to those states and territories that have been determined to be at a high or very high risk of earthquakes. This determination is made and published annually by FEMA as the State Assistance Target Allocation Plan. The FY 2024 plan determination is based on the Seismic Design Category (SDC) per the 2020 NEHRP Recommended Seismic Provisions for New Buildings and Other Structures FEMA P-2082, American Society of Civil Engineers and Structural Engineering Institute ASCE/SEI 7-22 Minimum Design Loads and Associated Criteria for Buildings and Other Structures, as shown in the International Code Council (ICC) approved 2024 IBC SDC map and at-risk population in a state. A state of high earthquake risk (with areas in the state boundary designated as SDC D or above per the 2024 IBC SDC map and at-risk population more than 50,000 based on 2020 US Census population), OR more than 1000 square miles of high seismic area (SDC D or above per 2024 IBC SDC map) will be eligible for a baseline amount plus an additional risk-based award amount. Applicants should be aware that changes in areas of earthquake hazard within the state and changes in population size affect the determination. The additional amount is in proportion to the state’s Annualized Earthquake Loss, which is documented in FEMA P-366 HAZUS Estimated Annualized Earthquake Losses for the United States. Participation in this funding opportunity is further limited to those states and territories that can provide the statutory 25% non-federal cost share. The cost share requirement does not apply to those territories that are considered \"Insular Areas\" (U.S. Virgin Islands), and otherwise eligible for program participation."
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-153-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-153-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Refer to the Notice of Funding Opportunity",
+      "endpointURL": "https://www.fema.gov/disaster",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-153-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-153-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027171601.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/ssa/retirement-insurance",
+      "type": "PublicService",
+      "identifier": "ssa.retirement-insurance",
+      "title": "Apply for Social Security retirement benefits",
+      "description": "A monthly payment that replaces part of a worker's earnings after they reduce their hours or stop working. Workers who have earned enough Social Security credits can start benefits from age 62; starting before full retirement age permanently reduces the benefit.",
+      "keyword": ["social security", "retirement", "OASDI", "benefits"],
+      "assistanceListingNumber": "96.002",
+      "competentAuthority": ["fed:org/ssa"],
+      "serviceKind": ["usv:service-kind/benefit", "usv:service-kind/insurance"],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "providedByHISP": true,
+      "audience": ["usv:audience/individual"],
+      "spatial": ["country:USA"],
+      "language": ["lang:ENG", "lang:SPA"],
+      "events": ["fed:event/approaching-retirement"],
+      "requirements": ["fed:req/ssa/age-62", "fed:req/ssa/insured-status"],
+      "rules": ["fed:rule/ssa/old-age-insurance-entitlement"],
+      "outputs": ["fed:output/ssa/monthly-retirement-benefit"],
+      "costs": ["fed:cost/ssa/no-fee"],
+      "channels": ["fed:channel/ssa/retirement-online", "fed:channel/ssa/retirement-phone", "fed:channel/ssa/retirement-in-person"],
+      "representation": ["fed:representation/ssa/appointed-representative", "fed:representation/ssa/representative-payee"],
+      "legalResources": ["fed:law/42-usc-402", "fed:law/20-cfr-404-d"],
+      "source": [
+        "https://www.ssa.gov/retirement",
+        "https://www.ssa.gov/pubs/EN-05-10523.pdf",
+        "https://www.ssa.gov/myaccount/"
+      ],
+      "lastVerified": "2026-12-19"
+    },
+
+    {
+      "id": "fed:org/ssa",
+      "type": "PublicOrganisation",
+      "identifier": "ssa",
+      "prefLabel": "Social Security Administration",
+      "title": "Social Security Administration",
+      "spatial": ["country:USA"],
+      "federalRegisterAgency": "social-security-administration",
+      "page": ["https://www.ssa.gov/"]
+    },
+
+    {
+      "id": "fed:event/approaching-retirement",
+      "type": "LifeEvent",
+      "identifier": "approaching-retirement",
+      "title": "Approaching retirement",
+      "category": ["usv:life-event/approaching-retirement"]
+    },
+
+    {
+      "id": "fed:req/ssa/age-62",
+      "type": "Constraint",
+      "identifier": "ssa.age-62",
+      "title": "Age 62 or older",
+      "constrains": ["fed:concept/ssa/age"],
+      "operator": "usv:comparison-operator/ge",
+      "threshold": 62,
+      "fulfils": ["fed:rule/ssa/old-age-insurance-entitlement"]
+    },
+    {
+      "id": "fed:concept/ssa/age",
+      "type": "InformationConcept",
+      "identifier": "ssa.age",
+      "prefLabel": "Claimant's age",
+      "category": ["usv:eligibility-variable/age"],
+      "expectedValue": "age >= 62"
+    },
+    {
+      "id": "fed:req/ssa/insured-status",
+      "type": "Requirement",
+      "identifier": "ssa.insured-status",
+      "title": "Fully insured: enough Social Security credits earned through covered work",
+      "fulfils": ["fed:rule/ssa/old-age-insurance-entitlement"]
+    },
+    {
+      "id": "fed:rule/ssa/old-age-insurance-entitlement",
+      "type": "Rule",
+      "identifier": "ssa.old-age-insurance-entitlement",
+      "title": "Entitlement to old-age insurance benefits",
+      "description": "A person is entitled to old-age insurance benefits if they are fully insured, have reached age 62 and have applied. Benefits started before full retirement age are permanently reduced. An application can be filed up to four months before the month benefits should begin.",
+      "implements": ["fed:law/42-usc-402", "fed:law/20-cfr-404-d"]
+    },
+
+    {
+      "id": "fed:output/ssa/monthly-retirement-benefit",
+      "type": "Output",
+      "identifier": "ssa.monthly-retirement-benefit",
+      "title": "Monthly retirement benefit and award notice"
+    },
+
+    {
+      "id": "fed:cost/ssa/no-fee",
+      "type": "Cost",
+      "identifier": "ssa.no-fee",
+      "description": "There is no fee to apply.",
+      "value": 0,
+      "currency": "cur:USD",
+      "definedBy": "fed:org/ssa"
+    },
+
+    {
+      "id": "fed:channel/ssa/retirement-online",
+      "type": "Channel",
+      "identifier": "ssa.retirement-online",
+      "category": ["usv:channel-type/online"],
+      "description": "Online retirement application. Requires a personal my Social Security account, created with Login.gov or ID.me.",
+      "endpointURL": "https://www.ssa.gov/retirement",
+      "identityProvider": ["usv:identity-provider/login-gov", "usv:identity-provider/id-me"],
+      "ownedBy": ["fed:org/ssa"]
+    },
+    {
+      "id": "fed:channel/ssa/retirement-phone",
+      "type": "Channel",
+      "identifier": "ssa.retirement-phone",
+      "category": ["usv:channel-type/phone"],
+      "description": "National toll-free number, 1-800-772-1213.",
+      "ownedBy": ["fed:org/ssa"]
+    },
+    {
+      "id": "fed:channel/ssa/retirement-in-person",
+      "type": "Channel",
+      "identifier": "ssa.retirement-in-person",
+      "category": ["usv:channel-type/in-person"],
+      "description": "Apply at a local Social Security office.",
+      "ownedBy": ["fed:org/ssa"]
+    },
+
+    {
+      "id": "fed:representation/ssa/appointed-representative",
+      "type": "Representation",
+      "representativeType": "usv:representative-type/appointed-representative",
+      "description": "A claimant can appoint an attorney or a qualified non-attorney to represent them in dealings with SSA.",
+      "authorizationForm": ["fed:evidence/ssa/ssa-1696"]
+    },
+    {
+      "id": "fed:representation/ssa/representative-payee",
+      "type": "Representation",
+      "representativeType": "usv:representative-type/representative-payee",
+      "description": "SSA can appoint a representative payee to receive and manage benefits for a beneficiary who cannot manage them."
+    },
+    {
+      "id": "fed:evidence/ssa/ssa-1696",
+      "type": "Evidence",
+      "identifier": "ssa.ssa-1696",
+      "title": "Form SSA-1696, Claimant's Appointment of a Representative",
+      "formNumber": "SSA-1696"
+    },
+
+    {
+      "id": "fed:law/42-usc-402",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 402",
+      "page": ["https://www.govinfo.gov/link/uscode/42/402"]
+    },
+    {
+      "id": "fed:law/20-cfr-404-d",
+      "type": "LegalResource",
+      "cfrCitation": "20 CFR Part 404, Subpart D",
+      "page": ["https://www.ecfr.gov/current/title-20/part-404/subpart-D"]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-benefits-administration/al-64-114",
+      "type": "PublicService",
+      "identifier": "veterans-benefits-administration.al-64-114",
+      "title": "Veterans Housing Guaranteed and Insured Loans",
+      "description": "To assist veterans, certain service personnel, and certain unmarried surviving spouses of veterans, in obtaining credit for the purchase, construction or improvement of homes on more liberal terms than are generally available to non-veterans.",
+      "assistanceListingNumber": "64.114",
+      "competentAuthority": [
+        "fed:org/veterans-benefits-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/veterans-benefits-administration/al-64-114-applicant-eligibility",
+        "fed:req/veterans-benefits-administration/al-64-114-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/38-usc-3710"
+      ],
+      "source": [
+        "https://sam.gov/fal/d9ee2035ccb54ff1adf25335cbecb299/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.114",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/veterans-benefits-administration/al-64-114-website",
+        "fed:channel/veterans-benefits-administration/al-64-114-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/veterans-benefits-administration",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-benefits-administration",
+      "prefLabel": "Veterans Benefits Administration",
+      "title": "Veterans Benefits Administration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/veterans-benefits-administration/al-64-114-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-benefits-administration.al-64-114-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "(a) Veterans who served on active duty on or after September 16, 1940, and were discharged or released under conditions other than dishonorable. Veterans who served any time during World War II, the Korean Conflict, the Vietnam-era, or the Persian Gulf War (ending date for the Persian Gulf War has not been set) must have served on active duty 90 days or more; veterans with peacetime service must have served a minimum of 181 days continuous active duty. All veterans separated from enlisted service which began after September 7, 1980, or service as an officer which began after October 16, 1981, must also have served at least 24 months of continuous active duty or the full period for which the person was called or ordered to active duty. Veterans of such recent service may qualify with less service time if they have a compensable service-connected disability or were discharged after at least 181 days (90 days during Persian Gulf War), under the authority of 10 U.S.C. 1171 or 1173; or (b) any veteran in the above classes with less service but discharged with a service-connected disability; (c) individuals may also be eligible if they were released from active duty due to an involuntary reduction in force, certain medical conditions, or in some instances, for the convenience of the Government; (d) unmarried surviving spouses of otherwise eligible veterans who died in service or whose deaths were attributable to service-connected disabilities Note: A surviving spouse who remarries on or after attaining age 57, may be eligible for the home loan benefit; (e)spouses of members of the Armed Forces serving on active duty, who are listed as missing in action, or as prisoners of war and who have been so listed 90 days or more; (f) individuals who performed full-time National Guard duty (as defined in section 101 of title 10) for a period of not less than 90 cumulative days, including a period of at least 30 consecutive days; (g) members of the Selected Reserve who are not otherwise eligible for home loan benefits and who have completed a total of six (6) years in the Selected Reserves, followed by an honorable discharge, placement on the retired list, or continued service. Individuals who completed less than 6 years may be eligible if discharged for a service-connected disability. Applicants must have sufficient present and prospective income to meet loan repayment terms and have a satisfactory credit record."
+    },
+    {
+      "id": "fed:req/veterans-benefits-administration/al-64-114-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-benefits-administration.al-64-114-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Veterans, service personnel, and certain unmarried surviving spouses of veterans."
+    },
+    {
+      "id": "fed:law/38-usc-3710",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 3710",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/3710"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-114-website",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-114-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.va.gov",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-114-phone",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-114-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 877-827-3702.",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-630",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-630",
+      "title": "Coastal",
+      "description": "To provide technical and financial assistance to partners to implement voluntary coastal habitat protection, restoration, and improvement projects that benefit federal trust species, including species listed as threatened or endangered, migratory birds, interjurisdictional fish, and certain marine mammals. Coastal habitats include, coastal wetlands, estuaries, watersheds, and shorelines, and near shore habitats like seagrass beds and coral reefs. Our conservation investments benefit coastal-dependent species, coastal communities and their economies, and provide recreational communities.",
+      "assistanceListingNumber": "15.630",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/individual",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-630-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-630-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c8959b10aa9a4e1499450d5421341f84/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.630",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-630-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-630-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-630-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-630-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federal, State, interstate and intrastate agencies; local and tribal governments; public nonprofit institutes and organizations (such as conservation organizations, watershed councils, land trusts, schools and institutions of higher learning); U.S. territories and possessions; private landowners including individuals and businesses."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-630-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-630-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federal, state, interstate and intrastate agencies, tribes, local governments; public nongovernmental organizations (such as conservation organizations, watershed councils, land trusts, schools and universities); U.S. territories and possessions; private landowners, including individuals and businesses."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-630-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-630-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: After a project has been designed and the cost calculated, the local Coastal Program coordinator will be able to inform the respective cooperator(s) whether or not the Service will provide technical or financial assistance. When the cooperator has signed a cooperative agreement work can begin on the project. The Service reimburses the landowner after the project is completed.",
+      "endpointURL": "https://www.fws.gov/program/coastal",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-630-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-630-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-358-1836.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

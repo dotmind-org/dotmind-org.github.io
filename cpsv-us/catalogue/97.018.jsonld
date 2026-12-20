@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-018",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-018",
+      "title": "National Fire Academy Training Assistance",
+      "description": "To provide travel stipends (up to 75 percent of the expense of attendance) to fire service, emergency medical services, and emergency managers attending National Fire Academy (NFA) courses at the National Emergency Training Center (NETC) in Emmitsburg, Maryland. This assistance is provided by Public Law 93-498, Federal Fire Prevention and Control Act of 1974. NFA curricula and programs are designed to support State and local response agencies to prevent, mitigate, prepare for, and respond to local, regional and national emergencies. Cost sharing for student attendance at NETC supports Goal 5 of the DHS Strategic Plan for Fiscal Years (FY) 20-24, Strengthen Preparedness and Resilience; and Goal 3 of the FEMA Strategic Plan for FY 2022-2026, Promote and Sustain a Ready FEMA and Prepared Nation. NFA has a performance measure in place to measure the percentage of supervisors of students trained who believe their staff are better prepared as a result of NFA training. For FY 2022, 93.3% of supervisors reported their staff was better prepared for natural and man-made emergencies.",
+      "assistanceListingNumber": "97.018",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-018-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-018-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-107-296"
+      ],
+      "source": [
+        "https://sam.gov/fal/ebb63bebb02642d98893402b20777809/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.018",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-018-website",
+        "fed:channel/federal-emergency-management-agency/al-97-018-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-018-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-018-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Sponsored organization, Public nonprofit institution/organization (includes institutions of higher education and hospitals), Specialized group (e.g. health professionals, students, veterans), Private nonprofit institution/organization (includes institutions of higher education and hospitals). Any student who is a member of a fire department or has significant responsibility for fire prevention and control and has been accepted into an eligible course at NFA may apply for stipend reimbursement. Federal or private industry employees or foreign students may be accepted into NFA courses but are not eligible for stipend reimbursement."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-018-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-018-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Student or sponsoring organization."
+    },
+    {
+      "id": "fed:law/pl-107-296",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 107-296",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/107/public/296"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-018-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-018-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Preapplication coordination is not applicable. Environmental impact information is not required for this program. This program is excluded from coverage under E.O. 12372. This program is excluded from coverage under 2 C.F.R. Part-200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards. Application is made to the National Emergency Training Center Admission's Office using the General Admissions Application (FEMA Form 119-25-1) and Student Stipend Agreement (Amendment) (FEMA Form 119-25-2) after acceptance into the course. The Student Stipend Agreement must be accompanied by the required supporting documentation. The completed agreement package will be processed immediately.",
+      "endpointURL": "http://www.usfa.fema.gov",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-018-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-018-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (800) 238-3828.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

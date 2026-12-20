@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-postsecondary-education/al-84-116",
+      "type": "PublicService",
+      "identifier": "office-of-postsecondary-education.al-84-116",
+      "title": "Fund for the Improvement of Postsecondary Education",
+      "description": "To provide assistance to support institutional reforms and innovative strategies designed to improve postsecondary instruction, quality, and to expand postsecondary opportunities. For community project funding, to provide direct funding for activities selected by Congress.",
+      "assistanceListingNumber": "84.116",
+      "competentAuthority": [
+        "fed:org/office-of-postsecondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-postsecondary-education/al-84-116-applicant-eligibility",
+        "fed:req/office-of-postsecondary-education/al-84-116-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/826b57c36c8d44d786237a9e6c6c05af/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.116",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-postsecondary-education/al-84-116-website",
+        "fed:channel/office-of-postsecondary-education/al-84-116-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-postsecondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-postsecondary-education",
+      "prefLabel": "Office of Postsecondary Education",
+      "title": "Office of Postsecondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-116-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-116-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants for FIPSE project grants include institutions of higher education, other public and private non-profit institutions and agencies and combinations of these institutions and agencies. Entities identified for Congressionally directed spending or community project funding under FIPSE are eligible."
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-116-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-116-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Postsecondary educational institutions and their students will benefit."
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-116-website",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-116-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: In any fiscal year in which funds are available for new awards, the Department of Education publishes a notice in the Federal Register inviting applications and establishing a deadline date.",
+      "endpointURL": "https://www2.ed.gov/about/offices/list/ope/fipse/index.html",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-116-phone",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-116-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-6150.",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    }
+  ]
+}

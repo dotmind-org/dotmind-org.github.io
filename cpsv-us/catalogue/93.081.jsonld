@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/immed-office-of-the-secretary-of-health-and-human-services/al-93-081",
+      "type": "PublicService",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-081",
+      "title": "ASPR Science Preparedness and Response Grants",
+      "description": "To conduct preparedness and response research that will inform the ongoing response to, and recovery from disasters",
+      "assistanceListingNumber": "93.081",
+      "competentAuthority": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-081-applicant-eligibility",
+        "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-081-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/086f2503f64f4cc0862ab88795b59095/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.081",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-081-website",
+        "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-081-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/immed-office-of-the-secretary-of-health-and-human-services",
+      "type": "PublicOrganisation",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services",
+      "prefLabel": "IMMED OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+      "title": "IMMED OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-081-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-081-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Research on environmental exposure: such as health risk from mold, toxic exposure, flooding of hospitals. Research on resilience factors Surveys regarding decision making during response and recovery. How can social media be or is being used for response and recovery activities for preparedness and response activities?"
+    },
+    {
+      "id": "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-081-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-081-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Domestic, foreign and international public or private non-profit entities including state and local government Indian tribal governments and organizations (American Indian/Alaskan Native/Native American) Faith-based organizations Community-based organizations, hospitals, and institutions of higher education Specialized group (e.g. health professionals, students, veterans) Profit organization Private nonprofit institution/organization Sponsored organization Public nonprofit institution/organization Other public institution/organization"
+    },
+    {
+      "id": "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-081-website",
+      "type": "Channel",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-081-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.phe.gov",
+      "ownedBy": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ]
+    },
+    {
+      "id": "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-081-phone",
+      "type": "Channel",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-081-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-573-2147.",
+      "ownedBy": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ]
+    }
+  ]
+}

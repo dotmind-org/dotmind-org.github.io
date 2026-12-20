@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-472",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-472",
+      "title": "Title IV-E Prevention Program",
+      "description": "The Title IV-E Prevention Program provides funding for time-limited prevention services, including mental health, substance abuse, and in-home parent skill-based services for children or youth who are candidates for foster care, pregnant or parenting youth in foster care, and the parents or kin caregivers of those children and youth. These services are available when the needs of the child, a parent, or a caregiver are directly related to the safety, permanence, or well-being of the child or to preventing the child from entering foster care. These services are to be provided to children and families without regard to children’s eligibility for title IV-E foster care maintenance payments.",
+      "assistanceListingNumber": "93.472",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-472-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-472-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/8daeb6a18965403ead50f827463ad3c9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.472",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-472-website",
+        "fed:channel/administration-for-children-and-families/al-93-472-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-472-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-472-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State and Tribal agencies directly administering approved title IV-E plans may participate in the prevention services program. State and tribal title IV-E agencies electing to provide the title IV-E prevention program must submit a five-year title IV-E prevention program plan (five-year plan) that meets the statutory requirements."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-472-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-472-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Children designated as candidates for foster care and those who are pregnant/parenting in foster care along with the parents or kin caregivers of these children."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-472-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-472-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acf.hhs.gov/cb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-472-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-472-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2022058024.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

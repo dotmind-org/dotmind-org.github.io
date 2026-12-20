@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-569",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-569",
+      "title": "Educational Outreach",
+      "description": "The Water Education Foundation has developed several programs and publications that educate various audiences on the importance of water resources in California, including the Sacramento-San Joaquin Delta.",
+      "assistanceListingNumber": "15.569",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-569-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-88"
+      ],
+      "source": [
+        "https://sam.gov/fal/8fb55b1cfab145fc8772df3278596812/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.569",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-569-website",
+        "fed:channel/bureau-of-reclamation/al-15-569-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-569-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-569-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Per P.L. 111-88, Section 112: State or political subdivision or any not-for-profit organization"
+    },
+    {
+      "id": "fed:law/pl-111-88",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-88",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/88"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-569-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-569-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Single source award per requirements under PL 111-88, Section 112",
+      "endpointURL": "http://www.usbr.gov/",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-569-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-569-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 916 693 7146.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

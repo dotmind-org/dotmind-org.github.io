@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-979",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-979",
+      "title": "Emergency Relief Program 2022",
+      "description": "ERP 2022 provides financial assistance to producers for losses to crops and trees due to wildfires, hurricanes, floods, derechos, tornadoes, excessive heat, winter storms, freeze (including a polar vortex), smoke exposure, excessive moisture, qualifying drought, and related conditions occurring in calendar year 2022.",
+      "assistanceListingNumber": "10.979",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-979-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-328"
+      ],
+      "source": [
+        "https://sam.gov/fal/544980fec02b428197784311de589d44/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.979",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-979-website",
+        "fed:channel/farm-service-agency/al-10-979-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-979-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-979-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Nonprofit Organization, For-Profit Organization, Small Business Person, Land/Property Owner."
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-979-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-979-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/programs-and-services/emergency-relief/index",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-979-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-979-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027209882.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-human-resources-and-administration/al-84-145",
+      "type": "PublicService",
+      "identifier": "office-of-human-resources-and-administration.al-84-145",
+      "title": "Federal Real Property Assistance Program",
+      "description": "To convey surplus Federal Real Property for educational purposes at fair market value.",
+      "assistanceListingNumber": "84.145",
+      "competentAuthority": [
+        "fed:org/office-of-human-resources-and-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-human-resources-and-administration/al-84-145-applicant-eligibility",
+        "fed:req/office-of-human-resources-and-administration/al-84-145-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/bef734d778ea4932b2ca2c1ac4af49fc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.145",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/office-of-human-resources-and-administration",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-human-resources-and-administration",
+      "prefLabel": "Office of Human Resources and Administration",
+      "title": "Office of Human Resources and Administration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-human-resources-and-administration/al-84-145-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-human-resources-and-administration.al-84-145-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Those groups, organizations, entities, or institutions providing educational programs including: States; their political subdivisions and instrumentalities; and tax supported organizations or private nonprofit institutions held exempt from taxation under Section 501(C)(3) of the Internal Revenue Code of 1954 may apply."
+    },
+    {
+      "id": "fed:req/office-of-human-resources-and-administration/al-84-145-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-human-resources-and-administration.al-84-145-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Program participants receiving educational opportunities will benefit."
+    }
+  ]
+}

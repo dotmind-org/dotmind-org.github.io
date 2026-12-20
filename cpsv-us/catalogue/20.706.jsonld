@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/pipeline-and-hazardous-materials-safety-administration/al-20-706",
+      "type": "PublicService",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-706",
+      "title": "Pipeline Emergency Response Grant (PERG)",
+      "description": "Advance and promote training and community involvement in pipeline emergency preparedness and response, particularly in high-consequence areas.",
+      "assistanceListingNumber": "20.706",
+      "competentAuthority": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/pipeline-and-hazardous-materials-safety-administration/al-20-706-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-260"
+      ],
+      "source": [
+        "https://sam.gov/fal/d55dfbf676834c6cbb2e99c7b353f064/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.706",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-706-website",
+        "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-706-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/pipeline-and-hazardous-materials-safety-administration",
+      "type": "PublicOrganisation",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration",
+      "prefLabel": "Pipeline and Hazardous Materials Safety Administration",
+      "title": "Pipeline and Hazardous Materials Safety Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "pipeline-and-hazardous-materials-safety-administration"
+    },
+    {
+      "id": "fed:req/pipeline-and-hazardous-materials-safety-administration/al-20-706-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-706-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State, county, and local governments in high consequence areas."
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-706-website",
+      "type": "Channel",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-706-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://phmsa.dot.gov",
+      "ownedBy": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-706-phone",
+      "type": "Channel",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-706-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027137913.",
+      "ownedBy": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ]
+    }
+  ]
+}

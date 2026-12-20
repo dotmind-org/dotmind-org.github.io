@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/corporation-for-national-and-community-service/al-94-020",
+      "type": "PublicService",
+      "identifier": "corporation-for-national-and-community-service.al-94-020",
+      "title": "AmeriCorps CNCS Disaster Response Cooperative Agreement 94.020",
+      "description": "The AmeriCorps Disaster Response Cooperative Agreement (DRCA) is an initiative through which national service programs provide support to communities affected by disaster and are reimbursed for expenses in times of disasters. Programs that hold a DRCA are part of the AmeriCorps Disaster Response Team (A-DRT) Program, a national service disaster focused program. Only programs with an executed Disaster Response Cooperative Agreement will be eligible for deployment and reimbursement of expenses. Through the A-DRT Program, AmeriCorps establishes cooperative agreements with eligible organizations that can provide national service participants to support disaster response. Organizations that want to be part of the A-DRT Program must be AmeriCorps grantees and sub-grantees, to include AmeriCorps State, AmeriCorps Seniors, State Service Commissions, and AmeriCorps National Direct. Only programs with an executed Disaster Response Cooperative Agreement will be eligible for deployment and reimbursement of expenses.",
+      "assistanceListingNumber": "94.020",
+      "competentAuthority": [
+        "fed:org/corporation-for-national-and-community-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/corporation-for-national-and-community-service/al-94-020-applicant-eligibility",
+        "fed:req/corporation-for-national-and-community-service/al-94-020-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-5121-5208"
+      ],
+      "source": [
+        "https://sam.gov/fal/0fcf977d86c948678e927b03743de420/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=94.020",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/corporation-for-national-and-community-service/al-94-020-website",
+        "fed:channel/corporation-for-national-and-community-service/al-94-020-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/corporation-for-national-and-community-service",
+      "type": "PublicOrganisation",
+      "identifier": "corporation-for-national-and-community-service",
+      "prefLabel": "Corporation for National and Community Service",
+      "title": "Corporation for National and Community Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "corporation-for-national-and-community-service"
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-020-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-020-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "See application instructions."
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-020-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-020-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "See application instructions."
+    },
+    {
+      "id": "fed:law/42-usc-5121-5208",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 5121-5208",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/5121"
+      ]
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-020-website",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-020-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: As outlined in the application.",
+      "endpointURL": "https://americorps.gov",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-020-phone",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-020-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-815-5719.",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    }
+  ]
+}

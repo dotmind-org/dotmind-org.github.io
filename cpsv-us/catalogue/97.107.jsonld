@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-107",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-107",
+      "title": "National Incident Management System (NIMS)",
+      "description": "The purpose of the Fiscal Year (FY) 2023 National incident Management System (NIMS) cooperative agreement is to support Emergency Management Assistance Compact (EMAC), which is a Congressionally ratified mutual aid compact. (Pub. L. No. 104-321). The “purpose of the compact is to provide for mutual assistance between the states entering into the compact in managing any emergency disaster that is duly declared by the Governor of the affected state, whether arising from natural disaster, technological hazard, man-made disaster, civil emergency aspects of resources shortages, community disorders, insurgency or enemy attack.” See id., Section 1 Congressional Intent, Article 1, Purpose and Authorities. EMAC signatories include all 50 states, the District of Columbia, Puerto Rico, Guam, Commonwealth of Northern Mariana Islands, and the U.S. Virgin Islands. Id. The federal government doctrinally and financially supports EMAC but does not manage it. EMAC’s unique relationships with states, regions, territories, and Federal organizations, such as FEMA and the National Guard Bureau, enable it to move a wide variety of resources to stabilize community lifelines immediately after an incident. Among other things, EMAC assists states in sending personnel, equipment, and commodities to support disaster relief efforts in other states. The FY 2023 NIMS cooperative agreement aids EMAC’s development and maintenance of a consistent system for the request, dispatch, use, and return of resources necessary to support local capabilities during incident response and recovery operations. The development of a multi-jurisdictional, interstate regional mechanism for coordinating incident management and obtaining assistance to stabilize community lifelines immediately during large-scale, complex, or catastrophic incidents will help to build, sustain, and deliver the core capabilities essential to achieving the National Preparedness Goal of a secure and resilient nation.",
+      "assistanceListingNumber": "97.107",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-107-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/8840f19d0d5d4bfb908574dc2b4516e9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.107",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-107-website",
+        "fed:channel/federal-emergency-management-agency/al-97-107-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-107-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-107-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Specific information on applicant eligibility is identified in the funding opportunity announcement and program guidance. www.grants.gov"
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-107-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-107-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Application deadline and other information are contained in the application/program guidance. www.grants.gov.",
+      "endpointURL": "https://www.fema.gov/national-incident-management-system",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-107-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-107-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023845008.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

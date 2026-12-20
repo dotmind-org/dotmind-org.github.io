@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/minority-business-development-agency/al-11-034",
+      "type": "PublicService",
+      "identifier": "minority-business-development-agency.al-11-034",
+      "title": "MBDA Capital Readiness Program",
+      "description": "The Minority Business Development Agency’s (MBDA) Capital Readiness Program (Program) was designed to help close the entrepreneurship gap between socially and economically disadvantaged individuals (SEDI) and non-SEDI. This program funded qualified organizations that had the expertise to provide technical assistance for entrepreneurs starting or scaling their businesses who was seeking various forms of capital.",
+      "assistanceListingNumber": "11.034",
+      "competentAuthority": [
+        "fed:org/minority-business-development-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/minority-business-development-agency/al-11-034-applicant-eligibility",
+        "fed:req/minority-business-development-agency/al-11-034-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0b3acc9e36b54f58932de2bbf6a4ccde/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.034",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/minority-business-development-agency/al-11-034-website",
+        "fed:channel/minority-business-development-agency/al-11-034-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/minority-business-development-agency",
+      "type": "PublicOrganisation",
+      "identifier": "minority-business-development-agency",
+      "prefLabel": "Minority Business Development Agency",
+      "title": "Minority Business Development Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "minority-business-development-agency"
+    },
+    {
+      "id": "fed:req/minority-business-development-agency/al-11-034-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "minority-business-development-agency.al-11-034-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are limited to: • Non-profit organizations, • Institutions of higher education, and • Private sector entities (defined as entities that are not public sector entities). This includes, for example, for-profit entities of any type, including sole-proprietorships, partnerships, limited liability companies, and corporations, but does not include public sector entities, such as Federal, State, Local, or Tribal Governments, agencies, or any of their instrumentalities, • A consortium of two or more of any of the above-mentioned eligible applicants. In a consortium application, there must be a designated lead applicant; the lead applicant would enter into the award agreement with MBDA and assume primary operational and financial responsibility for completing the project should an award be made."
+    },
+    {
+      "id": "fed:req/minority-business-development-agency/al-11-034-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "minority-business-development-agency.al-11-034-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "a) a business that is owned and controlled by individuals or whose current majority founders are individuals who have had their access to credit on reasonable terms diminished compared to others in comparable economic circumstances, due to their: (1) membership in a group that has been subjected to racial or ethnic prejudice or cultural bias within American society; (2) gender; (3) veteran status; (4) limited English proficiency; (5) disability; (6) long-term residence in an environment isolated from the mainstream of American society; (7) membership in a federally or state-recognized Indian Tribe; (8) long-term residence in a rural community; (9) residence in a U.S. territory; (10) residence in a community undergoing economic transitions (including communities impacted by the shift towards a net-zero economy or deindustrialization); or (11) membership in an underserved community. b) a business enterprise that certifies that it is owned and controlled by individuals whose residences are in Community Development Financial Institution (CDFI) Investment Areas, as defined in 12 C.F.R. § 1805.201(b)(3)(ii); c) a business enterprise that certifies that it will build, open, or operate a location in a CDFI Investment Area, as defined in 12 C.F.R. § 1805.201(b)(3)(ii); or d) a business enterprise that certifies that it is located in a CDFI Investment Area, as defined in 12 C.F.R. § 1805.201(b)(3)(ii)."
+    },
+    {
+      "id": "fed:channel/minority-business-development-agency/al-11-034-website",
+      "type": "Channel",
+      "identifier": "minority-business-development-agency.al-11-034-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.mbda.gov/",
+      "ownedBy": [
+        "fed:org/minority-business-development-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/minority-business-development-agency/al-11-034-phone",
+      "type": "Channel",
+      "identifier": "minority-business-development-agency.al-11-034-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2025789802.",
+      "ownedBy": [
+        "fed:org/minority-business-development-agency"
+      ]
+    }
+  ]
+}

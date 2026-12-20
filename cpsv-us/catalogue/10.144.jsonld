@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-144",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-144",
+      "title": "Spot Market Hog Pandemic Program",
+      "description": "SMHPP provides assistance to producers that sold hogs through a spot market sale from April 16, 2020, through September 1, 2020, the period in which these producers faced the greatest reduction in market prices due to the COVID-19 pandemic.",
+      "assistanceListingNumber": "10.144",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-144-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-136",
+        "fed:law/pl-116-260"
+      ],
+      "source": [
+        "https://sam.gov/fal/a78e79cf6ded45a9a08eab80eeb1693f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.144",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-144-website",
+        "fed:channel/farm-service-agency/al-10-144-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-144-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-144-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments, Individual/Family, Profit organization Federally Recognized Indian Tribal Governments, Individual/Family, Profit organization. An eligible producer is a person or legal entity who has ownership of eligible hogs and whose production and facilities are located in the United States. Eligible producers must have sold the hogs through negotiated sale contract during the time frame of April 16, 2020, through September 1, 2020. Applicants must be a citizen of the United States; resident alien; partnership of U.S. citizens of or resident aliens; corporation, limited liability company, or other organizational structure organized under State law solely owned by U.S. citizens or resident aliens; or Indian Tribe or Tribal organization. A person or legal entity, other than a joint venture or general partnership, is ineligible if the person’s or legal entity’s average adjusted gross income exceeds $900,000 unless they qualify for an exception."
+    },
+    {
+      "id": "fed:law/pl-116-136",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-136",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/136"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-144-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-144-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.farmers.gov/",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-144-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-144-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 260-9303.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

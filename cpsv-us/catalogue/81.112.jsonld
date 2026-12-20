@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-112",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-112",
+      "title": "Stewardship Science Grant Program",
+      "description": "(1) To grow the U.S. scientific community through university involvement in areas of fundamental science and technology relevant to stockpile stewardship; (2) to promote and sustain scientific interactions between the academic community and scientists at the NNSA laboratories; (3) to train scientists in specific areas of long-term research relevant to stockpile stewardship; (4) to increase the availability of unique experimental facilities sited at NNSA's laboratories to the academic community, particularly for collaborations in areas of relevance to stockpile stewardship; and (5) to develop and maintain a long-term recruiting pipeline to NNSA's laboratories by increasing the visibility of NNSA's Defense Program's scientific activities to the U.S. faculty and student communities.",
+      "assistanceListingNumber": "81.112",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-112-applicant-eligibility",
+        "fed:req/energy-department/al-81-112-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/02b5035c04b24635aa04f1411bb093df/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.112",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-112-website",
+        "fed:channel/energy-department/al-81-112-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-112-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-112-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Some solicitations are open to institutions of higher education only and others include nonprofit organizations and for profit commercial organizations. See individual funding opportunity announcements for details on eligibility."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-112-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-112-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Depending upon the eligibility requirements of the individual solicitation, U.S. public and private institutions of higher education and/or nonprofit organizations and for profit commercial organizations will benefit. The Federal government will also benefit from the research of these grants."
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-112-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-112-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Proposals should be submitted as specified in the funding opportunity announcement posted at http://www.grants.gov/.",
+      "endpointURL": "http://www.nnsa.energy.gov",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-112-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-112-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3019037423.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

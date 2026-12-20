@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-926",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-926",
+      "title": "American Battlefield Protection",
+      "description": "To provide Federal financial assistance to State, local and tribal governments, other public entities, educational institutions, and private nonprofit organizations to identify, evaluate, interpret, and protect historic battlefields and sites associated with armed conflicts on American soil through non-acquisition projects and activities.",
+      "assistanceListingNumber": "15.926",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-926-applicant-eligibility",
+        "fed:req/national-park-service/al-15-926-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/34ea1d85ec9f4b2aa2112e303962a638/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.926",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-park-service/al-15-926-website",
+        "fed:channel/national-park-service/al-15-926-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-926-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-926-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Interstate, Intrastate, State (includes District of Columbia, public institutions of higher education and hospitals), Local (includes State-designated Indian Tribes: excludes institutions of higher education and hospitals), Public nonprofit institution/organizations (includes institutions of higher education and hospitals), Federally Recognized Indian Tribal Governments, U.S. Territories and possessions (includes institutions of higher education and hospitals), Private nonprofit institution/organization (includes institutions of higher education and hospitals), Native American Organizations (includes Indian groups, cooperatives, corporations, partnerships, associations) State and local governments and agencies; public and State controlled institutions of higher education, private institutions of higher education; nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education; Federally recognized Native American tribal governments; Native American tribal organizations (other than Federally recognized tribal governments); and Native Hawaiian organizations including any organization that serves and represents the interests of Native Hawaiians, has as a primary and stated purpose the provision of services to Native Hawaiians, and has expertise in Native Hawaiian affairs. Multi-organizational applications are encouraged."
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-926-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-926-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federal, U.S. Territories, Private nonprofit institution/organization, Interstate, Native American Organizations, Intrastate, State, Local, Public nonprofit institution/organization, Federally Recognized Indian Tribal Governments State and local governments and agencies; public and State controlled institutions of higher education, private institutions of higher education; nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education; Federally recognized Native American tribal governments; Native American tribal organizations (other than Federally recognized tribal governments); and Native Hawaiian organizations including any organization that serves and represents the interests of Native Hawaiians, has as a primary and stated purpose the provision of services to Native Hawaiians, and has expertise in Native Hawaiian affairs."
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-926-website",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-926-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Funding announcements for this program, along with registration procedures, application packages and instructions, points of contact, and procedures for submitting applications will be available on www.grants.gov.",
+      "endpointURL": "https://www.nps.gov/abpp",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-926-phone",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-926-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-354-2037.",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    }
+  ]
+}

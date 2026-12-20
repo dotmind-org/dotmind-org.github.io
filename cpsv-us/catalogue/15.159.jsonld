@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-159",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-159",
+      "title": "Cultural Resources Management",
+      "description": "To ensure the proper management, protection, and preservation of cultural resources over which the Bureau of Indian Affairs (BIA) maintains responsibility; furnish secure, short-term housing and care for cultural resources recovered during investigations; provide for the curation, stewardship, and public access to the BIA museum collections and other cultural resources, including the increase of public awareness, appreciation, and knowledge of these resources.",
+      "assistanceListingNumber": "15.159",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-159-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-159-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ca3d9487a0bf477e88eb6cbfffc8d177/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.159",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-159-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-159-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-159-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-159-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State and local agencies, sponsored organizations, public nonprofit institutions/organizations, other public institutions/organizations, Federally-recognized Indian Tribal governments, specialized groups, small businesses, profit organizations, private nonprofit institutions/organizations, quasi-public nonprofit institutions/organizations, other private institutions/organizations, and Native American Organizations, educational or scientific organization, or any institution, corporation, association, or individual that possesses the requisite professional expertise. Applicant eligibility will be specified in the Funding Opportunity Announcement, if applicable."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-159-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-159-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and local governments, Federally recognized Indian Tribal governments, nonprofit organizations, educational or scientific institutions, universities, associations, and entities that have an education mission or mission-component, and museums and/or repositories that meet the standards of the Department of the Interior, Department Manual, Part 411."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-159-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-159-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: A detailed proposal which includes a statement of work, timeline, and budget, must be submitted to the program office.",
+      "endpointURL": "https://www.bia.gov/bia/ots.descdrcrm/bcr",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-159-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-159-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 505-879-9711.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

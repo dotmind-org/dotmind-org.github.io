@@ -1,0 +1,116 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-073",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-073",
+      "title": "Paycheck Protection Loan Program (PPP)",
+      "description": "The Paycheck Protection Program established by the CARES Act is implemented by the Small Business Administration with support from the Department of the Treasury. The effective period began March 27, 2020 through August 8, 2020. The Economic Aid to Hard-Hit Small Businesses, Nonprofits and Venues Act (Economic Aid Act) enacted on December 27, 2020, provided appropriations through May 31, 2021 or until funds are expended, for the PPP loan program. SBA reopened the Paycheck Protection Program (PPP) for First Draw Loans the week of January 11, 2021. First Draw PPP Loans can be used to help fund payroll costs, including benefits. Funds can also be used to pay for mortgage interest, rent, utilities, worker protection costs related to COVID-19, uninsured property damage costs caused by looting or vandalism during 2020, and certain supplier costs and expenses for operations. Additionally, The Paycheck Protection Program (PPP) now allows certain eligible borrowers that previously received a PPP loan to apply for a Second Draw PPP Loan with the same general loan terms as their First Draw PPP Loan. Second Draw PPP Loans can be used to help fund payroll costs, including benefits. Funds can also be used to pay for mortgage interest, rent, utilities, worker protection costs related to COVID-19, uninsured property damage costs caused by looting or vandalism during 2020, and certain supplier costs and expenses for operations Business Entities (partnerships, corporations, LLC), Sole Proprietors, independent Contractors, 501(c)(3) nonprofit organizations, 501(c)(6)Organization, 501(C) 19Veterans organizations, and Tribal businesses described in the Small Business Act, maybe eligible if they also meet program size standards and certain limitations.",
+      "assistanceListingNumber": "59.073",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-073-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-073-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-136",
+        "fed:law/pl-116-139",
+        "fed:law/pl-116-260"
+      ],
+      "source": [
+        "https://sam.gov/fal/475072686fee4adb9a67e8a9c06af5be/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.073",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-073-website",
+        "fed:channel/small-business-administration/al-59-073-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-073-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-073-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Additional information is available on SBA's website at www.sba.gov"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-073-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-073-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Not for Profit Entities and Small businesses that meet the size and eligibility standards www.treasury.gov"
+    },
+    {
+      "id": "fed:law/pl-116-136",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-136",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/136"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-139",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-139",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/139"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-073-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-073-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-073-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-073-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 205-3645.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-benefits-administration/al-64-032",
+      "type": "PublicService",
+      "identifier": "veterans-benefits-administration.al-64-032",
+      "title": "Montgomery GI Bill Selected Reserve",
+      "description": "To encourage membership in units of the Selected Reserve of the Ready Reserve and to provide educational assistance to members of the reserve components called or ordered to active service in response to a war or national emergency declared by the President or Congress.",
+      "assistanceListingNumber": "64.032",
+      "competentAuthority": [
+        "fed:org/veterans-benefits-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/veterans-benefits-administration/al-64-032-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-1606-1607",
+        "fed:law/pl-114-92"
+      ],
+      "source": [
+        "https://sam.gov/fal/702d2011315049729cfa9535d07a3798/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.032",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/veterans-benefits-administration/al-64-032-website",
+        "fed:channel/veterans-benefits-administration/al-64-032-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/veterans-benefits-administration",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-benefits-administration",
+      "prefLabel": "Veterans Benefits Administration",
+      "title": "Veterans Benefits Administration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/veterans-benefits-administration/al-64-032-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-benefits-administration.al-64-032-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "What follows is not a complete list of eligibility requirements. For more information on MGIB-SR visit https://www.va.gov/education. Generally, to qualify for benefits under MGIB-SR you must (1) Have a six-year obligation to serve in the Selected Reserve signed after June 30, 1985. If you are an officer, you must have agreed to serve six years in addition to your original obligation. For some types of training, it is necessary to have a six-year commitment that begins after September 30, 1990; (2) Complete your initial active duty for training (IADT); (3) Meet the requirement to receive a high school diploma or equivalency certificate before completing IADT. You may not use 12 hours toward a college degree to meet this requirement; and (4) Remain in good standing while serving in an active Selected Reserve unit."
+    },
+    {
+      "id": "fed:law/10-usc-1606-1607",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 1606-1607",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/1606"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-92",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-92",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/92"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-032-website",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-032-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.va.gov/education",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-032-phone",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-032-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 461-9800.",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    }
+  ]
+}

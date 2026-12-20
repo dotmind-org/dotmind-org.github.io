@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-defense-education-activity-dodea/al-12-558",
+      "type": "PublicService",
+      "identifier": "dept-of-defense-education-activity-dodea.al-12-558",
+      "title": "Department of Defense Impact Aid (Supplement, CWSD, BRAC)",
+      "description": "To provide financial assistance to local educational agencies (LEAs) for education related costs for military dependent children enrolled in the LEA during the specified school year.",
+      "assistanceListingNumber": "12.558",
+      "competentAuthority": [
+        "fed:org/dept-of-defense-education-activity-dodea"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/dept-of-defense-education-activity-dodea/al-12-558-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/20-usc-7703a-7703b",
+        "fed:law/pl-106-398"
+      ],
+      "source": [
+        "https://sam.gov/fal/1e4cc79b24f844c2833df8bcfc4d7a98/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.558",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-defense-education-activity-dodea/al-12-558-website",
+        "fed:channel/dept-of-defense-education-activity-dodea/al-12-558-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-defense-education-activity-dodea",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-defense-education-activity-dodea",
+      "prefLabel": "DEPT OF DEFENSE EDUCATION ACTIVITY (DODEA)",
+      "title": "DEPT OF DEFENSE EDUCATION ACTIVITY (DODEA)",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/dept-of-defense-education-activity-dodea/al-12-558-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-defense-education-activity-dodea.al-12-558-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Only LEAs eligible for Federal Impact Aid pursuant to Section 7703 of Title 20, U.S. Code may be eligible for one or more of the three independent DoD Impact Aid Programs."
+    },
+    {
+      "id": "fed:law/20-usc-7703a-7703b",
+      "type": "LegalResource",
+      "uscCitation": "20 U.S.C. 7703a-7703b",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/20/7703a-7703b"
+      ]
+    },
+    {
+      "id": "fed:law/pl-106-398",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-398",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/398"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-defense-education-activity-dodea/al-12-558-website",
+      "type": "Channel",
+      "identifier": "dept-of-defense-education-activity-dodea.al-12-558-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.dodea.edu/partnership/impact.cfm",
+      "ownedBy": [
+        "fed:org/dept-of-defense-education-activity-dodea"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-defense-education-activity-dodea/al-12-558-phone",
+      "type": "Channel",
+      "identifier": "dept-of-defense-education-activity-dodea.al-12-558-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 571-372-5870.",
+      "ownedBy": [
+        "fed:org/dept-of-defense-education-activity-dodea"
+      ]
+    }
+  ]
+}

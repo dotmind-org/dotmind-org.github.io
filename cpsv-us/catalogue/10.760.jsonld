@@ -1,0 +1,120 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-760",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-760",
+      "title": "Water and Waste Disposal Systems for Rural Communities",
+      "description": "Provide loan and grant funds for water and waste projects serving the most financially needy communities. Financial assistance should result in reasonable user costs for rural residents, rural businesses, and other rural users.",
+      "assistanceListingNumber": "10.760",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan",
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-760-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1005",
+        "fed:law/7-usc-1981",
+        "fed:law/7-usc-1989",
+        "fed:law/7-usc-8107"
+      ],
+      "source": [
+        "https://sam.gov/fal/72860161a2a94155b855fac30f5f8f6e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.760",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-utilities-service/al-10-760-website",
+        "fed:channel/rural-utilities-service/al-10-760-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-760-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-760-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For Water & Waste Disposal loans and grants: Municipalities, counties, other political subdivisions of a State such as districts and authorities, associations, cooperatives, corporations operated on a not-for-profit basis, Indian tribes on Federal and State reservations and other Federally recognized Indian tribes. The applicant must: (1) be unable to finance the proposed project from its own resources or through commercial credit at reasonable rates and terms; and (2) have the legal authority necessary for constructing, operating, and maintaining the proposed facility or service, and for obtaining, giving security for, and repaying the proposed loan. Assistance is authorized for eligible applicants in rural areas of the United States, Puerto Rico, the Virgin Islands, Guam, Commonwealth of Northern Mariana Islands, and American Samoa. For Water & Waste Disposal loan guarantees: Federally regulated lending institution with the legal authority, financial strength and sufficient experience to operate a successful lending program. Other non-regulated lending institutions may also be approved by the Agency."
+    },
+    {
+      "id": "fed:law/16-usc-1005",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1005",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1005"
+      ]
+    },
+    {
+      "id": "fed:law/7-usc-1981",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1981",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1981"
+      ]
+    },
+    {
+      "id": "fed:law/7-usc-1989",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1989",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1989"
+      ]
+    },
+    {
+      "id": "fed:law/7-usc-8107",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 8107",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/8107"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-760-website",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-760-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/all-programs/water-environmental-programs",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-760-phone",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-760-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 690-1078.",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    }
+  ]
+}

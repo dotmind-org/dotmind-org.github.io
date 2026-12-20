@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-on-violence-against-women/al-16-063",
+      "type": "PublicService",
+      "identifier": "office-on-violence-against-women.al-16-063",
+      "title": "Financial Assistance to Victims of Domestic Violence, Dating Violence, Sexual Assault, and Stalking",
+      "description": "The objective of the program is to provide financial assistance to victims of domestic violence, dating violence, sexual assault, and stalking and evaluate the effectiveness of the funded projects.",
+      "assistanceListingNumber": "16.063",
+      "competentAuthority": [
+        "fed:org/office-on-violence-against-women"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-on-violence-against-women/al-16-063-applicant-eligibility",
+        "fed:req/office-on-violence-against-women/al-16-063-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-328"
+      ],
+      "source": [
+        "https://sam.gov/fal/87aedb2e802644e287ef39421f3e3058/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.063",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-on-violence-against-women/al-16-063-website",
+        "fed:channel/office-on-violence-against-women/al-16-063-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-on-violence-against-women",
+      "type": "PublicOrganisation",
+      "identifier": "office-on-violence-against-women",
+      "prefLabel": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "title": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-063-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-063-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Specific eligibility criteria will be specified in the program notice of funding opportunity (NOFO)."
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-063-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-063-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Victims of domestic violence, dating violence, sexual assault, and stalking"
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-063-website",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-063-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicants must apply through the on-line Grants.gov portal and the Department of Justice's JustGrants System.",
+      "endpointURL": "https://www.justice.gov/ovw",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-063-phone",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-063-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023076026.",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    }
+  ]
+}

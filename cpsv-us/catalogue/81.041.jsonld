@@ -1,0 +1,125 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-041",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-041",
+      "title": "State Energy Program",
+      "description": "The purpose of this program is to increase market transformation of energy efficiency and renewable energy technologies through policies, strategies, and public-private partnerships that facilitate their adoption and implementation. It also facilitates state-based activities, such as: financing mechanisms for institutional retrofit programs; loan program and management; energy savings performance contracting; comprehensive residential programs for homeowners; transportation programs that accelerate use of alternative fuels; and renewable programs that remove barriers and support supply side and distributed renewable energy. The program provides financial and technical assistance to State governments to create and implement a variety of energy efficiency and conservation projects in order to provide leadership to maximize the benefits of energy efficiency and renewable energy through communications and outreach activities, technology deployment, and accessing new partnerships and resources across the geographic panorama of the United States and its territories. The program’s objectives are: * To reduce fossil fuel emissions created as a result of activities within the jurisdictions of eligible entities; * To reduce the total energy use of the eligible entities; and * To improve energy efficiency in the transportation, building, and other sectors.",
+      "assistanceListingNumber": "81.041",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-041-applicant-eligibility",
+        "fed:req/energy-department/al-81-041-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-109-58",
+        "fed:law/pl-110-140",
+        "fed:law/pl-117-167",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/6d1c8ee0563b448e944e6af257c73010/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.041",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-041-website",
+        "fed:channel/energy-department/al-81-041-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-041-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-041-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All States plus the District of Columbia, the U.S. Virgin Islands, Puerto Rico, Guam, Samoa, and the Commonwealth of the Northern Mariana Islands."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-041-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-041-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The ultimate potential beneficiaries will be the people affected by the plan that each State develops. This is anticipated to be the State's population."
+    },
+    {
+      "id": "fed:law/pl-109-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/58"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-140",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-140",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/140"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-167",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-167",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/167"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-041-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-041-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.energy.gov/cmei/office-critical-minerals-and-energy-innovation",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-041-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-041-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 720-672-1445.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

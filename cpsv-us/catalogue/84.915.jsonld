@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/education-department/al-84-915",
+      "type": "PublicService",
+      "identifier": "education-department.al-84-915",
+      "title": "Howard University - Direct Appropriation",
+      "description": "Academic Programs -- academic programs, research, and construction for the university, including a wide range of administrative, library, computer, and technology resources for the university. Endowment Program -- matching support to Howard University's endowment, which assists the University in increasing its financial strength and independence by stimulating private contributions. Howard University Hospital -- a major acute and ambulatory care center as well as a teaching and training hospital for Washington, D.C.",
+      "assistanceListingNumber": "84.915",
+      "competentAuthority": [
+        "fed:org/education-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/education-department/al-84-915-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4b02e7399a434da698585a9adb84bea7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.915",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/education-department",
+      "type": "PublicOrganisation",
+      "identifier": "education-department",
+      "prefLabel": "Department of Education",
+      "title": "Department of Education",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "education-department"
+    },
+    {
+      "id": "fed:req/education-department/al-84-915-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-915-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Howard University"
+    }
+  ]
+}

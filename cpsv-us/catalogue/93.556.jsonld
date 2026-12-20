@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-556",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-556",
+      "title": "MaryLee Allen Promoting Safe and Stable Families Program",
+      "description": "The objectives of the MaryLee Allen Promoting Safe and Stable Families Program (PSSF) are: 1) to prevent child maltreatment among families at risk through the provision of supportive family services; 2) to assure children's safety within the home and preserve intact families in which children have been maltreated, when the family's problems can be addressed effectively; 3) to address the problems of families whose children have been placed in foster care so that reunification may occur in a safe and stable manner; 4) to support adoptive families by providing support services as necessary so that they can make a lifetime commitment to their children.",
+      "assistanceListingNumber": "93.556",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-556-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-556-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7d3b9ecd63a4463281e2a45adb222c54/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.556",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-556-website",
+        "fed:channel/administration-for-children-and-families/al-93-556-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-556-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-556-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "(1) Formula Awards: States, the District of Columbia, Puerto Rico, the U. S. Virgin Islands, the Northern Marianas, Guam, American Samoa, and Federally recognized Indian tribes are eligible applicants. For caseworker visit funds, only states and territories are eligible applicants. (2) Discretionary Awards: Please see the Notice of Funding Opportunity (NOFO) for applicant eligibility for research, evaluation, and technical assistance funds."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-556-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-556-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Families and children who need services to assist them to stabilize their lives, strengthen family functioning, prevent out-of-home placement of children, enhance child development, and increase competence in parenting abilities, facilitate timely reunification of the child, and promote appropriate adoptions."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-556-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-556-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.hhs.gov/cb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-556-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-556-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2022055783.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

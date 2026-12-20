@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-030",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-030",
+      "title": "National Guard Morale, Welfare, and Recreation Program",
+      "description": "This is a non-discretionary program only available to the 50 States, 4 Territories and the District of Columbia National Guard (S/T/D). The National Guard Morale, Welfare, and Recreation (NG MWR) Program: a) Supports combat readiness and effectiveness. b) Supports recruitment and retention of quality personnel. c) Provides leisure time activities, which support a quality of life commensurate with generally accepted American values. d) Promotes and maintains the mental and physical well-being of authorized personnel. e) Fosters community pride, Service Member morale, Family wellness and promotes unit esprit de corps. f) Eases the impact of unique aspects of military life, such as frequent relocations and deployment.",
+      "assistanceListingNumber": "12.030",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-030-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/62b8ac72a0bb45cc837f2426827508fd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.030",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-army/al-12-030-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-030-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-030-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This is a non-discretionary program only available to the 50 States, 4 Territories and the District of Columbia National Guard (S/T/D)."
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-030-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-030-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 520-671-7267.",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    }
+  ]
+}

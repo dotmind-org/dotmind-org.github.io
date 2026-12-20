@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-130",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-130",
+      "title": "Geographic Programs - Gulf Coast Ecosystem Restoration Council Comprehensive Plan Component",
+      "description": "The primary objective of this program is to disburse funds to eligible entities according to the funded priorities list approved by the Gulf Coast Ecosystem Restoration Council. The Council enters into Interagency Agreements with EPA to expend funds to carry out those Comprehensive Plan projects and programs that have been assigned to EPA. Projects funded through this component achieve one or more of the seven objectives listed in the Gulf Coast Ecosystem Restoration Council Initial Comprehensive Plan: (1) Restore, Enhance and Protect Habitats, (2) Restore, Improve, and Protect Water Resources, (3) Protect and Restore Living Coastal and Marine Resources, (4) Restore and Enhance Natural Processes and Shorelines, (5) Promote Community Resilience, (6) Promote Natural Resource Stewardship and Environmental Education, and (7) Improve Science-Based Decision-Making Processes. Projects funded through this component also achieve one or more of the four EPA Gulf of America Division priorities: 1) Restore, protect and enhance habitat, 2) Improve water quality, 3) Enhance community resilience, and 4) Further environmental education: https://www.restorethegulf.gov/comprehensive-plan.",
+      "assistanceListingNumber": "66.130",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-130-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-130-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ab4934c91c5d417b89bee1dc5d8b1e51/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.130",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-130-website",
+        "fed:channel/environmental-protection-agency/al-66-130-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-130-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-130-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Funds are available to State and local governments, Tribes, colleges and universities, and other public or nonprofit organizations. For certain competitive funding opportunities under this assistance listing, the Agency may limit eligibility to compete to a number or subset of eligible applicants consistent with the Funded Priorities List and Agency policy."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-130-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-130-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and local governments, interstate agencies, Tribes, colleges and universities, and other public or nonprofit organizations."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-130-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-130-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://restorethegulf.gov/",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-130-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-130-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 228-679-5878.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

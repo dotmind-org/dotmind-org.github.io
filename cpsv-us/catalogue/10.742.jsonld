@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-742",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-742",
+      "title": "Landscape-Scale Restoration",
+      "description": "The Landscape Scale Restoration Program is a competitive grant program that promotes collaborative, science-based restoration of priority forest landscapes and furthers priorities identified in State Forest Action Plans or equivalent restoration strategies. Desired outcomes of the program include reduced wildfire risk; improved fish and wildlife habitats, including for threatened and endangered species; maintained or improved water quality and watershed function; mitigated invasive species, insect infestation, and disease; improved important forest ecosystems; and improved measures of ecological and economic benefits, including air quality, soil quality and productivity.",
+      "assistanceListingNumber": "10.742",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-742-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-2109a"
+      ],
+      "source": [
+        "https://sam.gov/fal/a8f9fdc4661f4dd59bc20c045cf34543/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.742",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-742-website",
+        "fed:channel/forest-service/al-10-742-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-742-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-742-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. State Government (including the District of Columbia), Other Local Government Consortium, Regional Organization (Intrastate), or Other Local Government Combination, Federally Recognized Indian/Native American/Alaska Native Tribal Government, Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized), State, Tribal, Nonprofit Organization, Other."
+    },
+    {
+      "id": "fed:law/16-usc-2109a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2109a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2109a"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-742-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-742-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/managing-land/private-land/landscape-scale-restoration",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-742-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-742-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023847192.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

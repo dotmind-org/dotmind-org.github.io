@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-science-foundation/al-47-078",
+      "type": "PublicService",
+      "identifier": "national-science-foundation.al-47-078",
+      "title": "Polar Programs",
+      "description": "To strengthen and enhance the national scientific enterprise through the expansion of fundamental knowledge and increased understanding of the polar regions. To encourage and support basic research that is best conducted in or can only be conducted in the Arctic and Antarctic.",
+      "assistanceListingNumber": "47.078",
+      "competentAuthority": [
+        "fed:org/national-science-foundation"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-science-foundation/al-47-078-applicant-eligibility",
+        "fed:req/national-science-foundation/al-47-078-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1862"
+      ],
+      "source": [
+        "https://sam.gov/fal/4a9fd5cbccf5458789be8e2041f39e82/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=47.078",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-science-foundation",
+      "type": "PublicOrganisation",
+      "identifier": "national-science-foundation",
+      "prefLabel": "National Science Foundation",
+      "title": "National Science Foundation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-science-foundation"
+    },
+    {
+      "id": "fed:req/national-science-foundation/al-47-078-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-science-foundation.al-47-078-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/national-science-foundation/al-47-078-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-science-foundation.al-47-078-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Specific Restrictions Determined at NOFO Level."
+    },
+    {
+      "id": "fed:law/42-usc-1862",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1862",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1862"
+      ]
+    }
+  ]
+}

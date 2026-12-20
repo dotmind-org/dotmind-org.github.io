@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/immediate-office-of-the-secretary-of-defense/al-12-631",
+      "type": "PublicService",
+      "identifier": "immediate-office-of-the-secretary-of-defense.al-12-631",
+      "title": "Science, Technology, Engineering and Mathematics (STEM) Educational Program: Science, Mathematics And Research for Transformation (SMART)",
+      "description": "To partner with like-minded organizations in managing the Department's merit-based SMART scholarship program and in awarding scholarships to students pursuing undergraduate and graduate degrees in any of the 22 STEM disciplines of critical importance to the national security mission. The SMART Scholarship Program also offers internships to all scholars and guaranteed placement into a civilian STEM position after completion of a post-secondary academic degree.",
+      "assistanceListingNumber": "12.631",
+      "competentAuthority": [
+        "fed:org/immediate-office-of-the-secretary-of-defense"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/immediate-office-of-the-secretary-of-defense/al-12-631-applicant-eligibility",
+        "fed:req/immediate-office-of-the-secretary-of-defense/al-12-631-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-4093",
+        "fed:law/pl-109-163"
+      ],
+      "source": [
+        "https://sam.gov/fal/14d5d27bd1724686921d24d5fc48ed0d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.631",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/immediate-office-of-the-secretary-of-defense/al-12-631-website",
+        "fed:channel/immediate-office-of-the-secretary-of-defense/al-12-631-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/immediate-office-of-the-secretary-of-defense",
+      "type": "PublicOrganisation",
+      "identifier": "immediate-office-of-the-secretary-of-defense",
+      "prefLabel": "IMMEDIATE OFFICE OF THE SECRETARY OF DEFENSE",
+      "title": "IMMEDIATE OFFICE OF THE SECRETARY OF DEFENSE",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/immediate-office-of-the-secretary-of-defense/al-12-631-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "immediate-office-of-the-secretary-of-defense.al-12-631-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Subject Public nonprofit institution/organization (includes institutions of higher education and hospitals), Other public institution/organization, Small business (less than 500 employees), Profit organization, Private nonprofit institution/organization (includes institutions of higher education and hospitals), Quasi-public nonprofit institution/organization, Other private institutions/organizations Subject to language in funding opportunity announcement."
+    },
+    {
+      "id": "fed:req/immediate-office-of-the-secretary-of-defense/al-12-631-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "immediate-office-of-the-secretary-of-defense.al-12-631-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All applicants for scholarships must be at least 18 years of age by January 1 following an awarded scholarship and U.S. citizens. Applicants must be pursuing an undergraduate or graduate degree majoring in a DoD-relevant STEM field. Participants will be required to obtain and/or maintain a security clearance and complete summer internships at a DoD lab or facility. Upon completion of their degree, applicants are expected to work full-time for the DoD to complete a one for one service commitment."
+    },
+    {
+      "id": "fed:law/10-usc-4093",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 4093",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/4093"
+      ]
+    },
+    {
+      "id": "fed:law/pl-109-163",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-163",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/163"
+      ]
+    },
+    {
+      "id": "fed:channel/immediate-office-of-the-secretary-of-defense/al-12-631-website",
+      "type": "Channel",
+      "identifier": "immediate-office-of-the-secretary-of-defense.al-12-631-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.grants.gov/web/grants/search-grants.html?keywords=12.631",
+      "ownedBy": [
+        "fed:org/immediate-office-of-the-secretary-of-defense"
+      ]
+    },
+    {
+      "id": "fed:channel/immediate-office-of-the-secretary-of-defense/al-12-631-phone",
+      "type": "Channel",
+      "identifier": "immediate-office-of-the-secretary-of-defense.al-12-631-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 5713726715.",
+      "ownedBy": [
+        "fed:org/immediate-office-of-the-secretary-of-defense"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-medicare-and-medicaid-services/al-93-771",
+      "type": "PublicService",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-771",
+      "title": "State Grants for the Implementation, Enhancement, and Expansion of Medicaid and CHIP School-Based Services",
+      "description": "The Bipartisan Safer Communities Act (BSCA) provided $50,000,000 to States for the purpose of implementing, enhancing, or expanding the provision of assistance through school-based entities under Medicaid or CHIP.",
+      "assistanceListingNumber": "93.771",
+      "competentAuthority": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-medicare-and-medicaid-services/al-93-771-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7e848f4a328840629d0d4278691a68b2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.771",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-771-website",
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-771-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-medicare-and-medicaid-services",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-medicare-and-medicaid-services",
+      "prefLabel": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "title": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-medicare-medicaid-services"
+    },
+    {
+      "id": "fed:req/centers-for-medicare-and-medicaid-services/al-93-771-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-771-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State governments, specifically State Medicaid Agencies."
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-771-website",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-771-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.medicaid.gov/resources-for-States/medicaid-State-technical-assistance/medicaid-and-school-based-services/index.html",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-771-phone",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-771-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 667-290-8765.",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    }
+  ]
+}

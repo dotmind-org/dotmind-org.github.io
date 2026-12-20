@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-053",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-053",
+      "title": "Nutrition Services Incentive Program",
+      "description": "To reward effective performance by States and Tribes in the efficient delivery of nutritious meals to older adults through the use of cash or USDA Foods.",
+      "assistanceListingNumber": "93.053",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-053-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/71c3f68e1ef445189e5c0fb321380b1d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.053",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-053-website",
+        "fed:channel/administration-for-community-living-acl/al-93-053-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-053-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-053-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State Units on Aging (SUA) and Indian Tribal Organizations (ITO) that receive funding through Titles III and VI of the OAA may receive grants of cash from the Administration for Community Living, and/or USDA Foods."
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-053-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-053-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acl.gov",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-053-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-053-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-795-7342.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

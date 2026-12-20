@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-housing-service/al-10-438",
+      "type": "PublicService",
+      "identifier": "rural-housing-service.al-10-438",
+      "title": "Section 538 Rural Rental Housing Guaranteed Loans",
+      "description": "This program has been designed to increase the supply of affordable multifamily housing in rural areas through partnerships between Rural Development and major lending sources, as well as State and local housing finance agencies and bond insurers. The program provides Federal credit enhancement to encourage private and public lenders to make new loans for affordable rental properties that meet program standards.",
+      "assistanceListingNumber": "10.438",
+      "competentAuthority": [
+        "fed:org/rural-housing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/rural-housing-service/al-10-438-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1490p-2"
+      ],
+      "source": [
+        "https://sam.gov/fal/de46d9d6c7694ba6a83af6a07ea88e79/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.438",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-housing-service/al-10-438-website",
+        "fed:channel/rural-housing-service/al-10-438-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-housing-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-housing-service",
+      "prefLabel": "RURAL HOUSING SERVICE",
+      "title": "RURAL HOUSING SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-housing-service"
+    },
+    {
+      "id": "fed:req/rural-housing-service/al-10-438-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-housing-service.al-10-438-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The applicant in this program is the lender. The lender must be approved and currently active with Fannie Mae, Freddie Mac, HUD/FHA insurance programs, Ginnie Mae or be a State or local Housing Finance Agency. A member of the Federal Home Loan Bank System or other lender may be able to participate if they can demonstrate satisfactory experience with multifamily lending."
+    },
+    {
+      "id": "fed:law/42-usc-1490p-2",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1490p-2",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1490p-2"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-438-website",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-438-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rd.usda.gov/programs-services/multi-family-housing-loan-guarantees",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-438-phone",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-438-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 400-0127.",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    }
+  ]
+}

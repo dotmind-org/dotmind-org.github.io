@@ -1,0 +1,74 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-air-force/al-12-777",
+      "type": "PublicService",
+      "identifier": "dept-of-the-air-force.al-12-777",
+      "title": "Defense Production Act Title III (DPA Title III)",
+      "description": "To create, maintain, protect, expand, or restore domestic industrial base capabilities essential for the national defense.",
+      "assistanceListingNumber": "12.777",
+      "competentAuthority": [
+        "fed:org/dept-of-the-air-force"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-air-force/al-12-777-applicant-eligibility",
+        "fed:req/dept-of-the-air-force/al-12-777-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/50-usc-4531-4534",
+        "fed:law/pl-111-67"
+      ],
+      "source": [
+        "https://sam.gov/fal/036e85e0f6654b3daa671b3d76bbf0e5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.777",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/dept-of-the-air-force",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-air-force",
+      "prefLabel": "DEPT OF THE AIR FORCE",
+      "title": "DEPT OF THE AIR FORCE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "air-force-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-air-force/al-12-777-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-air-force.al-12-777-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Title III Office makes the determination of applicant eligibility and assistance types based on the criticality of the national defense need and availability of funds."
+    },
+    {
+      "id": "fed:req/dept-of-the-air-force/al-12-777-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-air-force.al-12-777-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The Title III Office makes the determination for beneficiary eligibility based on the criticality of need and availability of funds."
+    },
+    {
+      "id": "fed:law/50-usc-4531-4534",
+      "type": "LegalResource",
+      "uscCitation": "50 U.S.C. 4531 - 4534",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/50/4531"
+      ]
+    },
+    {
+      "id": "fed:law/pl-111-67",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-67",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/67"
+      ]
+    }
+  ]
+}

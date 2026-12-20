@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-005",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-005",
+      "title": "Environmental Monitoring, Independent Research, Technical Analysis",
+      "description": "Provides technical and financial assistance to State of New Mexico Environment Department and the Regents of New Mexico State University/Carlsbad Environmental Monitoring and Research Center (NMSU/CEMRC) for the conduct of projects/activities to support DOE's and the Waste Isolation Pilot Plant (WIPP) mission and to provide the public assurances that implemented DOE programs are protective of human health and the environment. The purpose of the WIPP Environmental Monitoring Project is to establish and maintain independent environmental research and monitoring in the vicinity of the WIPP and to make the results easily accessible to all interested parties. This project began implementation during the WIPP pre-disposal phase, and is continuing during the operational (disposal) phase. The environmental monitoring projects are organized and carried out independent of direct oversight by Department Of Energy (DOE). Analytical results and interpretations from the monitoring are published by NMSU/CEMRC to inform the public and particularly the environmental science community. The State of New Mexico holds the permit for disposal of Resource Conservation and Recovery Act (RCRA) waste at WIPP and the independent monitoring provides assurance to the State that WIPP is operating in accordance with its RCRA Permit.",
+      "assistanceListingNumber": "81.005",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-005-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c8cd7cee11524212bfca83d77dcd2d4c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.005",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-005-website",
+        "fed:channel/energy-department/al-81-005-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-005-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-005-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility for this program is restricted to the following: The Board of Regents New Mexico State University - Carlsbad Environmental Monitoring and Research Center and the State of New Mexico"
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-005-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-005-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: After informal communication, eligible applicants submit a formal application package to the DOE Carlsbad Field Office.",
+      "endpointURL": "http://energy.gov",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-005-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-005-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-586-5382.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

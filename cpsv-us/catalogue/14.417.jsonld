@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-fair-housing-and-equal-opportunity/al-14-417",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-fair-housing-and-equal-opportunity.al-14-417",
+      "title": "Fair Housing Organization Initiatives",
+      "description": "To assist organizations that are regional and local, community based, and National, that develop, implement, carry out, or coordinate programs and/or activities to prevent or eliminate discriminatory housing practices as prohibited by the Fair Housing Act (42 U.S.C. 3601-3619), or State or local laws that provide substantially equivalent rights and remedies for alleged discriminatory housing practices.",
+      "assistanceListingNumber": "14.417",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-fair-housing-and-equal-opportunity"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-fair-housing-and-equal-opportunity/al-14-417-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/99eb8ae9d4f242c79b76ee022cecc24a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.417",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-fair-housing-and-equal-opportunity/al-14-417-website",
+        "fed:channel/assistant-secretary-for-fair-housing-and-equal-opportunity/al-14-417-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-fair-housing-and-equal-opportunity",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-fair-housing-and-equal-opportunity",
+      "prefLabel": "ASSISTANT SECRETARY FOR FAIR HOUSING AND EQUAL OPPORTUNITY",
+      "title": "ASSISTANT SECRETARY FOR FAIR HOUSING AND EQUAL OPPORTUNITY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-fair-housing-and-equal-opportunity/al-14-417-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-fair-housing-and-equal-opportunity.al-14-417-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The non profit organization eligible applicants are: Qualified fair housing enforcement organizations, other private nonprofit fair housing enforcement organizations, and nonprofit groups organizing to build their capacity to provide fair housing enforcement, for the purpose of supporting the continued development or implementation of initiatives which enforce the rights granted under title VIII of the Civil Rights Act of 1968 [42 U.S.C. 3601 et seq.], as amended."
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-fair-housing-and-equal-opportunity/al-14-417-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-fair-housing-and-equal-opportunity.al-14-417-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hud.gov/stat/fheo/initiatives-program",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-fair-housing-and-equal-opportunity"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-fair-housing-and-equal-opportunity/al-14-417-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-fair-housing-and-equal-opportunity.al-14-417-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-402-8701.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-fair-housing-and-equal-opportunity"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-587",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-587",
+      "title": "National Food Service Management Institute Administration and Staffing Grant",
+      "description": "The Institute of Child Nutrition (ICN), formerly known as the National Food Service Management Institute (NFMSI) is part of the School of Applied Science at The University of Mississippi and is the only federally funded national center dedicated to applied research, education and training, and technical assistance for Child Nutrition Programs. The Institute was established and authorized by Congress, in 1989, and funded at The University of Mississippi in 1991 by a grant administered through the United States Department of Agriculture (USDA), Food and Nutrition Service (FNS). In 1994, the Institute was permanently authorized. The specific duties (described below) of the Institute can be found in section 21 of the Richard B. Russell National School Lunch Act, 42 U.S.C. 1769b-1. The Institute's mission is to provide relevant research-based information and services that promote the continuous improvement of Child Nutrition Programs. The vision is to lead the nation in providing education, research, and resources to promote excellence in Child Nutrition Programs. The Institute serves anyone connected with the Child Nutrition Programs: National School Lunch, School Breakfast, Summer Food Service, and Child and Adult Care Food Programs. As a national center, and to fulfill its mission, the Institute develops educational resources and offers training and technical assistance using appropriate technology for child nutrition professionals across the nation and conducts applied research. It is the training and technical assistance arm of the Child Nutrition Programs.",
+      "assistanceListingNumber": "10.587",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-587-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-587-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1769b-1"
+      ],
+      "source": [
+        "https://sam.gov/fal/71b337fbb242423aae80024221565029/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.587",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-587-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-587-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Non-competitive. Appropriated by Congress to provide financial and other assistance to the University of Mississippi, in cooperation with the University of Southern Mississippi, to establish and maintain a food service management institute."
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-587-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-587-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "FNS nutrition assistance program decision makers, FNS nutrition assistance program providers, and children and teachers."
+    },
+    {
+      "id": "fed:law/42-usc-1769b-1",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1769b-1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1769b-1"
+      ]
+    }
+  ]
+}

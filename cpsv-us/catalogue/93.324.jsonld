@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-324",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-324",
+      "title": "State Health Insurance Assistance Program",
+      "description": "To provide information, counseling, and assistance relating to obtaining adequate and appropriate health insurance coverage to individuals eligible to receive benefits under the Medicare program.",
+      "assistanceListingNumber": "93.324",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-324-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-113-76"
+      ],
+      "source": [
+        "https://sam.gov/fal/7f33b1aa9d71401b8a504f31097f8063/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.324",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-324-website",
+        "fed:channel/administration-for-community-living-acl/al-93-324-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-324-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-324-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Grants or cooperative agreements may be made to States and U.S. Territories with approved State regulatory programs under section 1882 of the Social Security Act."
+    },
+    {
+      "id": "fed:law/pl-113-76",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 113-76",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/113/public/76"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-324-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-324-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acl.hhs.gov",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-324-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-324-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-795-7315.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

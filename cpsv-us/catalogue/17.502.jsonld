@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/occupational-safety-and-health-administration/al-17-502",
+      "type": "PublicService",
+      "identifier": "occupational-safety-and-health-administration.al-17-502",
+      "title": "Occupational Safety and Health Susan Harwood Training Grants",
+      "description": "To provide occupational safety and health training and education to employees and employers, particularly in the recognition, avoidance and abatement of workplace hazards.",
+      "assistanceListingNumber": "17.502",
+      "competentAuthority": [
+        "fed:org/occupational-safety-and-health-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/occupational-safety-and-health-administration/al-17-502-applicant-eligibility",
+        "fed:req/occupational-safety-and-health-administration/al-17-502-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0159901cd6b3462cadff1adb02d85706/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.502",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/occupational-safety-and-health-administration/al-17-502-website",
+        "fed:channel/occupational-safety-and-health-administration/al-17-502-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/occupational-safety-and-health-administration",
+      "type": "PublicOrganisation",
+      "identifier": "occupational-safety-and-health-administration",
+      "prefLabel": "Occupational Safety and Health Administration",
+      "title": "Occupational Safety and Health Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "occupational-safety-and-health-administration"
+    },
+    {
+      "id": "fed:req/occupational-safety-and-health-administration/al-17-502-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "occupational-safety-and-health-administration.al-17-502-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public nonprofit institution/organization (includes institutions of higher education and hospitals) Quasi-public nonprofit institution/organization Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals."
+    },
+    {
+      "id": "fed:req/occupational-safety-and-health-administration/al-17-502-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "occupational-safety-and-health-administration.al-17-502-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals employed in workplaces that receive training and/or educational services under grants."
+    },
+    {
+      "id": "fed:channel/occupational-safety-and-health-administration/al-17-502-website",
+      "type": "Channel",
+      "identifier": "occupational-safety-and-health-administration.al-17-502-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.osha.gov/harwoodgrants",
+      "ownedBy": [
+        "fed:org/occupational-safety-and-health-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/occupational-safety-and-health-administration/al-17-502-phone",
+      "type": "Channel",
+      "identifier": "occupational-safety-and-health-administration.al-17-502-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 847-725-7805.",
+      "ownedBy": [
+        "fed:org/occupational-safety-and-health-administration"
+      ]
+    }
+  ]
+}

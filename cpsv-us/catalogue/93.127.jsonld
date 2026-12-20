@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-127",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-127",
+      "title": "Emergency Medical Services for Children",
+      "description": "To support demonstration projects for the expansion and improvement of emergency medical services for children who need treatment for trauma or critical care.",
+      "assistanceListingNumber": "93.127",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-127-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-127-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-300w-9"
+      ],
+      "source": [
+        "https://sam.gov/fal/dcaf10bf581d4810bb527769d484d976/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.127",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-127-website",
+        "fed:channel/health-resources-and-services-administration/al-93-127-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-127-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-127-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State Governments and Accredited Schools of Medicine"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-127-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-127-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All children will benefit from the project grants administered by this program, including children from minority groups."
+    },
+    {
+      "id": "fed:law/42-usc-300w-9",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 300w-9",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/300w-9"
+      ],
+      "description": "Public Health Service Act, Title XIX, Section 1910, (42 U.S.C. 300w-9); as amended"
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-127-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-127-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hrsa.gov",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-127-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-127-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 443-2170.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

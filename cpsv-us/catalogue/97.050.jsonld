@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-050",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-050",
+      "title": "Presidential Declared Disaster Assistance to Individuals and Households - Other Needs",
+      "description": "This type of assistance supports disaster recovery by providing financial assistance for Other Needs Assistance to disaster survivors who, as a direct result of a major disaster or emergency, have necessary expenses and serious needs that are unmet through insurance or other means. This assistance is administered by the state, territorial, or tribal government or jointly between the state, territory, or tribe. Performance metrics for this program are established in accordance with the Government Performance and Results Act (GPRA) of 1993, as amended by the GPRA Modernization Act of 2010, to include: • Goal of 90% applicants satisfied with the simplicity of the Individuals and Households Program • Goal of an average of less than seven days for the timeliness of providing Individuals and Households Program awards, excluding Critical Needs Assistance and Clean and Sanitize Assistance • Goal of 68% applicants confident in FEMA Individuals and Households Assistance • Goal of 70% applicants satisfied with FEMA’s Individuals and Households Program application process Data gathering methodology for measuring performance and results is conducted through quarterly surveys with disaster survivors.",
+      "assistanceListingNumber": "97.050",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-050-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-050-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-5174",
+        "fed:law/pl-106-390"
+      ],
+      "source": [
+        "https://sam.gov/fal/e2cb7841d8cf4c1a94ac12cdd16111cd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.050",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-050-website",
+        "fed:channel/federal-emergency-management-agency/al-97-050-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-050-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-050-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Individuals and households, in areas designated in an emergency or major disaster declaration under the Stafford Act for Individual Assistance, who have necessary expenses and serious needs they are unable to meet through insurance or other means, may be eligible for Other Needs Assistance. Basic conditions of eligibility include: the individual or a member of the household must be a citizen of the United States, a non-citizen national, or a qualified alien; FEMA must be able to verify the applicant’s identity; the applicant’s insurance, or other forms of disaster assistance received cannot meet their disaster-caused needs; and the applicant’s necessary expenses and serious needs are directly caused by the major disaster or emergency. In addition to this general eligibility criteria, each type of Other Needs Assistance has additional eligibility requirements, like verifiable documentation of the disaster-caused expense. FEMA collaborates with the Small Business Administration (SBA) to determine eligibility for Personal Property, Transportation, and a Group Flood Insurance Policy. Applicants who are referred to the SBA for a disaster loan to cover these types of assistance must complete an application and be denied by the SBA or only receive a partial loan, in order to be considered for these types of assistance from FEMA."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-050-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-050-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals and households, in areas declared an emergency or major disaster by the President that includes Individual Assistance, who have necessary expenses and serious needs caused by the major disaster or emergency that they are unable to meet through insurance or other means, are eligible for Other Needs Assistance."
+    },
+    {
+      "id": "fed:law/42-usc-5174",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 5174",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/5174"
+      ]
+    },
+    {
+      "id": "fed:law/pl-106-390",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-390",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/390"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-050-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-050-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Based on damage assessments and an agreement to commit state funds and resources to the long-term recovery, the state or territorial Governor or Indian Tribal Chief Executive makes a request (through the FEMA Regional Administrator) for a Stafford Act declaration for an emergency or major disaster. Requests for assistance must be made in accordance with 44 C.F.R. Part 206, except as provided in § 206.35(d) for emergency declarations involving primarily federal responsibility. A Stafford Act major disaster or emergency declaration must through first be issued. To receive a grant, the state, territory, or tribe must make an annual submission of its State, Territory, or Tribe Administrative Plan (SAP) through FEMA Form 010-0-11 and other documents as required by 44 C.F.R Part 206, Subpart D.",
+      "endpointURL": "http://www.fema.dhs.gov",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-050-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-050-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 212-1000.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

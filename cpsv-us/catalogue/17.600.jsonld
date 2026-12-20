@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/mine-safety-and-health-administration/al-17-600",
+      "type": "PublicService",
+      "identifier": "mine-safety-and-health-administration.al-17-600",
+      "title": "Mine Health and Safety Grants",
+      "description": "To assist States in providing safety and health training and develop programs to improve mine health and safety conditions.",
+      "assistanceListingNumber": "17.600",
+      "competentAuthority": [
+        "fed:org/mine-safety-and-health-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/mine-safety-and-health-administration/al-17-600-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/fc5f45a50d7c4bbfb61344bb18c7605e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.600",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/mine-safety-and-health-administration/al-17-600-website",
+        "fed:channel/mine-safety-and-health-administration/al-17-600-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/mine-safety-and-health-administration",
+      "type": "PublicOrganisation",
+      "identifier": "mine-safety-and-health-administration",
+      "prefLabel": "Mine Safety and Health Administration",
+      "title": "Mine Safety and Health Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "mine-safety-and-health-administration"
+    },
+    {
+      "id": "fed:req/mine-safety-and-health-administration/al-17-600-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "mine-safety-and-health-administration.al-17-600-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any mining State of the United States."
+    },
+    {
+      "id": "fed:channel/mine-safety-and-health-administration/al-17-600-website",
+      "type": "Channel",
+      "identifier": "mine-safety-and-health-administration.al-17-600-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.msha.gov",
+      "ownedBy": [
+        "fed:org/mine-safety-and-health-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/mine-safety-and-health-administration/al-17-600-phone",
+      "type": "Channel",
+      "identifier": "mine-safety-and-health-administration.al-17-600-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2026939358.",
+      "ownedBy": [
+        "fed:org/mine-safety-and-health-administration"
+      ]
+    }
+  ]
+}

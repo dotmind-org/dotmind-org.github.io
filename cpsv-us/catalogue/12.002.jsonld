@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/washington-headquarters-services-whs/al-12-002",
+      "type": "PublicService",
+      "identifier": "washington-headquarters-services-whs.al-12-002",
+      "title": "Procurement Technical Assistance For Business Firms",
+      "description": "Building a strong and sustainable U.S. supply chain and supporting a wide range of diverse businesses by providing procurement assistance to businesses, fostering successful participation in federal, state, and local government contracts.",
+      "assistanceListingNumber": "12.002",
+      "competentAuthority": [
+        "fed:org/washington-headquarters-services-whs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/washington-headquarters-services-whs/al-12-002-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-2411-2420"
+      ],
+      "source": [
+        "https://sam.gov/fal/8d745b5ad52a421dbf9483c7451adec1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.002",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/washington-headquarters-services-whs/al-12-002-website",
+        "fed:channel/washington-headquarters-services-whs/al-12-002-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/washington-headquarters-services-whs",
+      "type": "PublicOrganisation",
+      "identifier": "washington-headquarters-services-whs",
+      "prefLabel": "WASHINGTON HEADQUARTERS SERVICES (WHS)",
+      "title": "WASHINGTON HEADQUARTERS SERVICES (WHS)",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/washington-headquarters-services-whs/al-12-002-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "washington-headquarters-services-whs.al-12-002-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants. Only those entities listed in this section are eligible to apply. a. States. State means a State of the United States, the District of Columbia, a territory or possession of the United States, an agency or instrumentality of a State, and a multi-State, regional, or interstate entity having governmental duties and powers (refer to 10 U.S.C. 2411(1)(A)). b. Local governments. Local government, means a unit of government in a State, a local public authority, a special district, an intrastate district, a council of governments, a sponsor group representative organization, an interstate entity, or another instrumentality of a local government (refer to 10 U.S.C. 2411(1)(B)). c. Private nonprofit organizations. Private nonprofit organization means an entity which is exempt from federal income taxation under Section 501 of the Internal Revenue Code, and no part of its earnings inure to the benefit of any private shareholder or individual, and no substantial part of its activities is carrying on propaganda or otherwise attempting to influence legislation or participating in any political campaign on behalf of any candidate for public office (refer to 10 U.S.C. 2411(1)(C)). d. Economic enterprises. Economic enterprise means any Indian-owned (as defined by the Secretary of the Interior) commercial, industrial, or business activity established or organized for profit purposes or for nonprofit purposes. Provided, that such Indian ownership constitutes not less than 51 percent of the enterprise (refer to 10 U.S.C. 2411(1)(D)). e. Tribal organizations. Tribal organization means the recognized governing body of any Indian tribe; any legally established organization of Indians which is controlled, sanctioned, or chartered by such governing body, or which is democratically elected by the adult members of the Indian community to be served by such organization and which includes the maximum participation of Indians in all phases of its activities. Provided, that in any case where a cooperative agreement is made to an organization to perform services benefiting more than one Indian tribe, the approval of each such Indian tribe shall be a prerequisite to the making of such cooperative agreement (refer to 10 U.S.C. 2411(1)(D))."
+    },
+    {
+      "id": "fed:law/10-usc-2411-2420",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 2411-2420",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/2411"
+      ]
+    },
+    {
+      "id": "fed:channel/washington-headquarters-services-whs/al-12-002-website",
+      "type": "Channel",
+      "identifier": "washington-headquarters-services-whs.al-12-002-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.apexaccelerators.us/#/",
+      "ownedBy": [
+        "fed:org/washington-headquarters-services-whs"
+      ]
+    },
+    {
+      "id": "fed:channel/washington-headquarters-services-whs/al-12-002-phone",
+      "type": "Channel",
+      "identifier": "washington-headquarters-services-whs.al-12-002-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 5713726332.",
+      "ownedBy": [
+        "fed:org/washington-headquarters-services-whs"
+      ]
+    }
+  ]
+}

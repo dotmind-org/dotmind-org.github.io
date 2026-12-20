@@ -1,0 +1,43 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/general-services-administration/al-39-007",
+      "type": "PublicService",
+      "identifier": "general-services-administration.al-39-007",
+      "title": "Sale of Federal Surplus Personal Property",
+      "description": "To sell personal property no longer needed by the Government in an expeditious, economical and efficient manner and to obtain the maximum net return from sales. The General Services Administration's GSA Auctions conducts the sale of personal property for most of the civilian agencies; the Department of Defense handles the sale of its own surplus property.",
+      "assistanceListingNumber": "39.007",
+      "competentAuthority": [
+        "fed:org/general-services-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/general-services-administration/al-39-007-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/eb4bfbcfd9be47bc94a5e732350dc5f7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=39.007",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/general-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "general-services-administration",
+      "prefLabel": "General Services Administration",
+      "title": "General Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "general-services-administration"
+    },
+    {
+      "id": "fed:req/general-services-administration/al-39-007-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "general-services-administration.al-39-007-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Competitive bid sales are open to the general public, however bidders must be at least 18 years of age. Individuals cannot successfully register to bid on items without providing a Taxpayer Identification Number (TIN). A TIN is defined as an individual's Social Security Number (SSN) or business entity's Employer Identification Number (EIN)."
+    }
+  ]
+}

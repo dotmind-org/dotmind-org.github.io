@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/immed-office-of-the-secretary-of-health-and-human-services/al-93-089",
+      "type": "PublicService",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-089",
+      "title": "Emergency System for Advance Registration of Volunteer Health Professionals",
+      "description": "To establish and maintain a national interoperable network of state systems. Each system is maintained by a State or group of States for the purpose of verifying the credentials, certifications, licenses, relevant training, and hospital privileges of health care professionals who volunteer to provide health services during a public health emergency.",
+      "assistanceListingNumber": "93.089",
+      "competentAuthority": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-089-applicant-eligibility",
+        "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-089-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/62ee816f8b5f45ec897a5dddb80297a5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.089",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-089-website",
+        "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-089-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/immed-office-of-the-secretary-of-health-and-human-services",
+      "type": "PublicOrganisation",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services",
+      "prefLabel": "IMMED OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+      "title": "IMMED OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-089-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-089-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State health departments of all 50 States, the District of Columbia, the nation's three largest municipalities (New York City, Chicago and Los Angeles County), the Commonwealths of Puerto Rico and the Northern Mariana Islands, the territories of American Samoa, Guam and the United States Virgin Islands, the Federated States of Micronesia, and the Republics of Palau and the Marshall Islands."
+    },
+    {
+      "id": "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-089-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-089-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All State health departments listed above, hospitals and supporting health care systems. Private nonprofit institution/organization Major Metropolis (over 250,000) Public nonprofit institution/organization Other public institution/organization"
+    },
+    {
+      "id": "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-089-website",
+      "type": "Channel",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-089-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.phe.gov/esarvhp",
+      "ownedBy": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ]
+    },
+    {
+      "id": "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-089-phone",
+      "type": "Channel",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-089-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 245-0722..",
+      "ownedBy": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ]
+    }
+  ]
+}

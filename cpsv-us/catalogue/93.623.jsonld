@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-623",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-623",
+      "title": "Basic Center Grant",
+      "description": "The objectives of the Basic Center Program are to: 1) provide outreach, shelter, crisis intervention and aftercare; 2) reunite youth with their families , if deemed safe, and encourage the resolution of intra-family problems through counseling and other services; 3) strengthen family relationships and encourage stable living conditions for youth; and 4) help youth decide on constructive courses of action",
+      "assistanceListingNumber": "93.623",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-623-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-623-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/34-usc-11211"
+      ],
+      "source": [
+        "https://sam.gov/fal/996a0db891864b6c89021aca8e83ae24/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.623",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-623-website",
+        "fed:channel/administration-for-children-and-families/al-93-623-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-623-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-623-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public and nonprofit entities and combinations of such entities are eligible to apply unless they are part of the juvenile justice system. For profit organizations are not eligible. Private institutions of higher education must be non-profit entities. In selecting applications for award, ACF shall give priority to eligible applicants who have demonstrated experience in providing services to runaway and homeless youth. Applications from individuals (including sole proprietorships) and foreign entities are not eligible. Faith-based and community organizations that meet the eligibility requirements are eligible to receive awards."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-623-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-623-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Runaway and homeless youth and their families are the beneficiaries. Services can be provided to youth under the age of 18."
+    },
+    {
+      "id": "fed:law/34-usc-11211",
+      "type": "LegalResource",
+      "uscCitation": "34 U.S.C. 11211",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/34/11211"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-623-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-623-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.gov/fysb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-623-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-623-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 205-9560.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

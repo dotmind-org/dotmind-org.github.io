@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-990",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-990",
+      "title": "Farmer Bridge Assistance Program",
+      "description": "FBA provides a one-time bridge payment to eligible producers that planted eligible commodities in 2025 in response to temporary market disruptions and increased production costs.",
+      "assistanceListingNumber": "10.990",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-990-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a7c139ee82224db8909f1e511ab2189c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.990",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-990-website",
+        "fed:channel/farm-service-agency/al-10-990-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-990-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-990-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The applicant must have produced an eligible commodity in 2025, reported eligible commodities to FSA by the earlier of deadlines established in 7CFR Part 718 or December 19, 2025, be actively engaged in farming, and meet average adjusted gross income limits."
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-990-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-990-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/fba",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-990-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-990-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 816-491-6934.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

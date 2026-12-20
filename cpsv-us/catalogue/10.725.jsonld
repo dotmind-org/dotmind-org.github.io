@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-725",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-725",
+      "title": "Infrastructure and Investment Jobs Act Financial Assistance to Facilities that Purchase and Process Byproducts for Ecosystem Restoration",
+      "description": "Provide financial assistance to facilities that purchase and process byproducts from ecosystem restoration projects for wood products infrastructure.",
+      "assistanceListingNumber": "10.725",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-725-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-6592a",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/d3887ecfd5714741b03e2034e87b1b42/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.725",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-725-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-725-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-725-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Funding priority will be to provide financial assistance to an entity seeking to establish, reopen, retrofit, expand, or improve a sawmill or other wood-processing facility that will utilize the byproducts of projects on federal land, Indian land and rangeland, that have been identified as high or very high priority for ecological restoration. For-profit entities, state, local governments; Indian Tribes, school districts, community, not-for-profit organizations, institutions of higher education, and special purpose districts (e.g., public utilities districts, fire districts, conservation districts, and ports)."
+    },
+    {
+      "id": "fed:law/16-usc-6592a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 6592a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/6592a"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-725-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-725-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 501-802-7412.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

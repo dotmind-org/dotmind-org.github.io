@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-184",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-184",
+      "title": "Pandemic Relief Activities: Meat and Poultry Processing Capacity - Technical Assistance Grants",
+      "description": "This program establishes technical assistance to support the applicants and awardees of USDA grant programs which focus on expanding domestic meat and poultry processing capacity, as part of a strategy to build a fairer, more competitive, and more resilient U.S. food supply chain.",
+      "assistanceListingNumber": "10.184",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-184-applicant-eligibility",
+        "fed:req/agricultural-marketing-service/al-10-184-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1621-1627"
+      ],
+      "source": [
+        "https://sam.gov/fal/e412356114784142bbda17fa4ff73c97/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.184",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-184-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-184-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible entities must be domestic entities owned, operated, and located within the geographic area of the United States, including the District of Columbia, the Commonwealth of Puerto Rico, the United States Virgin Islands, Guam, American Samoa, and the Commonwealth of the Northern Mariana Islands."
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-184-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-184-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Ultimately, the technical assistance provided under these cooperative agreements will benefit the recipients of U.S. Department of Agriculture financing grants for meat and poultry processing expansion and inspection readiness. These may include independent business owners, entrepreneurs, producers, and other groups, such as cooperatives and worker associations."
+    },
+    {
+      "id": "fed:law/7-usc-1621-1627",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1621-1627",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1621"
+      ]
+    }
+  ]
+}

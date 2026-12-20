@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-173",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-173",
+      "title": "Sheep Production and Marketing Grant Program",
+      "description": "SPMGP program support projects that strengthen and enhance the production and marketing of sheep and sheep products in the United States, including through the improvement of infrastructure, business, resource development, and through the development of innovative approaches to solve long-term needs.",
+      "assistanceListingNumber": "10.173",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-173-applicant-eligibility",
+        "fed:req/agricultural-marketing-service/al-10-173-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-115-343"
+      ],
+      "source": [
+        "https://sam.gov/fal/2db9d5389d7d4f22ab702c7ef65e604e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.173",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-173-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-173-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "National entities whose mission is consistent with strengthening and enhancing the production and marketing of sheep and sheep products in the United States."
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-173-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-173-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "U.S. sheep producers."
+    },
+    {
+      "id": "fed:law/pl-115-343",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-343",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/343"
+      ]
+    }
+  ]
+}

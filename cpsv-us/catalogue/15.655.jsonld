@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-655",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-655",
+      "title": "Migratory Bird Monitoring, Assessment and Conservation",
+      "description": "Working with others to conserve, enhance, and better understand the ecology and habitats of migratory bird species.",
+      "assistanceListingNumber": "15.655",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-655-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-655-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b5918dfc9bbf4869b859112d9877374c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.655",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-655-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-655-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-655-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-655-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federal; Interstate; Intrastate; State; Local; including Tribal Government; Public Nonprofit Institution/Organization; Other Public Institution/Organization; Federally Recognized Tribal Government; U.S. Territory or Possession; Institutions of Higher Education including Public Private, State College, University, Junior, and Community College; Individual/Family; Specialized Group; Small Business; Profit Organization; Private Nonprofit Institution/Organization; Quasi-Public Nonprofit Institution/Organization; Other Private Institution/Organization; or Native American Organization."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-655-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-655-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federal; Interstate; Intrastate; State; Local; including Tribal Government; Public Nonprofit Institution/Organization; Other Public Institution/Organization; Federally Recognized Tribal Government; U.S. Territory or Possession; Institutions of Higher Education including Public Private, State College, University, Junior, and Community College; Individual/Family; Specialized Group; Small Business; Profit Organization; Private Nonprofit Institution/Organization; Quasi-Public Nonprofit Institution/Organization; Other Private Institution/Organization."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-655-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-655-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Projects and informal or formal proposals may be requested by the Regional or National Migratory Bird Program office directly from appropriate eligible applicants. These funding opportunities will be posted at www.grants.gov and will clearly outline the required forms or supplements (e.g. SF-424, full budget, etc.). Unsolicited project proposals from eligible applicants may also be submitted for consideration to Regional or National offices. Projects may also be mutually developed by the Regional or National office and appropriate eligible applicants. All projects contain mutually agreed upon deliverables and funding. Applicant must complete the Standard Form (SF)-424, and the appropriate Budget Assurances forms (SF-424A and SF 424B - Non-construction; or SF-424C and SF-424D - Construction).",
+      "endpointURL": "https://www.fws.gov/program/migratory-birds",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-655-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-655-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 358-1757.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

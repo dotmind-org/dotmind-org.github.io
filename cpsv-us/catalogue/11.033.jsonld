@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-telecommunications-and-information-administration/al-11-033",
+      "type": "PublicService",
+      "identifier": "national-telecommunications-and-information-administration.al-11-033",
+      "title": "Middle Mile (Broadband) Grant Program",
+      "description": "The Middle Mile (Broadband) Grant Program provides funding for the construction, improvement, or acquisition of middle mile infrastructure. The purpose of the grant program is to expand and extend middle mile infrastructure to reduce the cost of connecting areas that are unserved or underserved to the internet backbone, as well as to promote broadband connection resiliency through the creation of alternative network connection paths that can be designed to prevent single points of failure on a broadband network. The goal of this program is to award grants to a broad range of applications proposing creative ways to fill the gaps in our nation’s middle mile infrastructure and advance our national goals of increasing connectivity, affordability, and equity.",
+      "assistanceListingNumber": "11.033",
+      "competentAuthority": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-telecommunications-and-information-administration/al-11-033-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/008c6d455cbe460eaae30de03524b7c3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.033",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-telecommunications-and-information-administration/al-11-033-website",
+        "fed:channel/national-telecommunications-and-information-administration/al-11-033-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-telecommunications-and-information-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-telecommunications-and-information-administration",
+      "prefLabel": "National Telecommunications and Information Administration",
+      "title": "National Telecommunications and Information Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-telecommunications-and-information-administration"
+    },
+    {
+      "id": "fed:req/national-telecommunications-and-information-administration/al-11-033-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-telecommunications-and-information-administration.al-11-033-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "In order to apply for a middle mile grant, an entity must be a State, political subdivision of a State, Tribal government, technology company, electric utility, utility cooperative, public utility district, telecommunications company, telecommunications cooperative, nonprofit foundation, nonprofit corporation, nonprofit institution, nonprofit association, regional planning council, Native entity, economic development authority, or any partnership of two or more of these entities."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/national-telecommunications-and-information-administration/al-11-033-website",
+      "type": "Channel",
+      "identifier": "national-telecommunications-and-information-administration.al-11-033-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ntia.gov",
+      "ownedBy": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-telecommunications-and-information-administration/al-11-033-phone",
+      "type": "Channel",
+      "identifier": "national-telecommunications-and-information-administration.al-11-033-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024822048.",
+      "ownedBy": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ]
+    }
+  ]
+}

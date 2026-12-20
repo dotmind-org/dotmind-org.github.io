@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-570",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-570",
+      "title": "Community Services Block Grant Discretionary Awards",
+      "description": "CED and RCD are two funding opportunities in this program with a focus on development of communities with low income. CED is the only federal opportunity that primarily focuses on creating jobs for individuals with low income in communities with high unemployment and poverty rates. CED projects utilize multiple strategies such as providing start-up capital, loans, financial equity investments, and funding for construction. Projects create and expand businesses that include but are not limited to: restaurants and commercial kitchens; distribution, shopping, and childcare centers; and agricultural and environmental initiatives. RCD supports the nation’s unincorporated areas and lowest income communities, including tribal and persistent poverty areas that face unique challenges in managing their water and wastewater systems. RCD award recipients use funds to provide training and technical assistance to communities so that they can develop and manage affordable, safe water and wastewater systems.",
+      "assistanceListingNumber": "93.570",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-570-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-570-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/94724c0e532f48268474817e7f1130a8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.570",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-570-website",
+        "fed:channel/administration-for-children-and-families/al-93-570-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-570-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-570-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For each CED award, eligibility is restricted to private, nonprofit organizations that are community development corporations (CDCs) that provide technical and financial assistance for economic development activities designed to address the economic needs of low-income individuals and families by creating employment and business development opportunities. For a CDC to receive funds to carry out CED activities, the corporation shall be governed by a board that shall consist of residents of the community and business and civic leaders and shall have as a principal purpose planning, developing, or managing low-income housing or community development projects. Under RCD, eligibility is restricted to multi-state, regional, private, nonprofit organizations, including those that support tribal entities, with the ability to enable the organizations to provide training and technical assistance to small, rural communities concerning meeting their community facility needs. Applications from individuals (including sole proprietorships) and foreign entities are not eligible and will be disqualified from competitive review and funding under all funding opportunities. Faith-based and community organizations that meet the eligibility requirements are eligible to receive awards under this funding opportunity."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-570-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-570-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "For CED: the beneficiaries are individuals, families, and unemployed individuals with low Income. Seventy-five percent of the jobs created must be filled by individuals whose household income level does not exceed 200 percent of the official poverty guidelines, as found in the most recent revision of the HHS Poverty Guidelines published by HHS at https://aspe.hhs.gov/poverty-guidelines. For RCD: the beneficiaries are small, rural communities that face unique challenges in managing their water and wastewater systems and lack the resources and technical skills to address very small water and wastewater system needs."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-570-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-570-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.hhs.gov/ocs",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-570-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-570-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-425-9287.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

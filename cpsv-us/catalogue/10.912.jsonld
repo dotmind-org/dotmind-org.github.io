@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-912",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-912",
+      "title": "Environmental Quality Incentives Program",
+      "description": "EQIP promotes agricultural production, forest management, and environmental quality as compatible national goals and optimizes environmental benefits on eligible land with farmers, ranchers, and non-industrial private forest land owners. It is a voluntary program using partnerships with local, State, Tribal and Federal agencies, producer associations, and nonprofit organizations to provide flexible technical and financial assistance to implement and maintain structural, vegetative, and land management conservation practices, including practices related to organic production.",
+      "assistanceListingNumber": "10.912",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-912-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-3839aa-3839aa-8"
+      ],
+      "source": [
+        "https://sam.gov/fal/48068b5f87f544439c3ef4785073db09/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.912",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-912-website",
+        "fed:channel/natural-resources-conservation-service/al-10-912-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-912-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-912-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Agricultural producers who face serious threats to soil, water, and related natural resources, or who need assistance with complying with Federal and State environment laws. A participant may be an owner, landlord, operator, or tenant of eligible agricultural lands or non-industrial forestlands. Limited resource producers, small-scale producers, social disadvantaged individuals, federally recognized Indian tribal governments, Alaska natives, and Pacific Islanders are encouraged to apply."
+    },
+    {
+      "id": "fed:law/16-usc-3839aa-3839aa-8",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 3839aa - 3839aa-8",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/3839aa"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-912-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-912-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.nrcs.usda.gov/wps/portal/nrcs/main/national/programs/financial/eqip/",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-912-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-912-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-690-2191.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-992",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-992",
+      "title": "2025 Sugar Processor Block Grants",
+      "description": "The 2025 Sugar Processor Block Grants provides targeted assistance to help agricultural producers continue commodity production and develop or expand markets for sugar commodities.",
+      "assistanceListingNumber": "10.992",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-992-applicant-eligibility",
+        "fed:req/farm-service-agency/al-10-992-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4b1c4a6fa3814767b4570aac1780e37c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.992",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-992-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-992-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Sugar processors with temporary market disruptions and increased production and processing costs in calendar year 2025."
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-992-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-992-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible producers of sugar beets and sugar cane that are members of the sugar processors that suffered from temporary market disruptions and increased production and processing costs in calendar year 2025."
+    }
+  ]
+}

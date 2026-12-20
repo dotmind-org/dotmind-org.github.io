@@ -1,0 +1,109 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-653",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-653",
+      "title": "Indian Health Service Domestic Violence Prevention Programs",
+      "description": "The objective of the Domestic Violence Prevention (DVP) Program is to promote prevention efforts that address domestic and sexual violence including sexual exploitation/human trafficking, Missing and Murdered AI/AN, and child maltreatment.",
+      "assistanceListingNumber": "93.653",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/indian-health-service/al-93-653-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/25-usc-13",
+        "fed:law/25-usc-1601-1683",
+        "fed:law/pl-111-8"
+      ],
+      "source": [
+        "https://sam.gov/fal/3db1d7be05c34135936d688d97e31020/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.653",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/indian-health-service/al-93-653-website",
+        "fed:channel/indian-health-service/al-93-653-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-653-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-653-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible entities include Federally-recognized Indian Tribes as defined by 25 U.S.C. 1603(14); Tribal organizations as defined by 25 U.S.C. 1603(26); and Urban Indian Organizations as defined by 25 U.S.C. 1603(29)."
+    },
+    {
+      "id": "fed:law/25-usc-13",
+      "type": "LegalResource",
+      "uscCitation": "25 U.S.C. 13",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/25/13"
+      ]
+    },
+    {
+      "id": "fed:law/25-usc-1601-1683",
+      "type": "LegalResource",
+      "uscCitation": "25 U.S.C. 1601-1683",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/25/1601"
+      ]
+    },
+    {
+      "id": "fed:law/pl-111-8",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-8",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/8"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-653-website",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-653-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.ihs.gov/dgm",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-653-phone",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-653-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3014435204.",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    }
+  ]
+}

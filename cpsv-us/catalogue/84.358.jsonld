@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-358",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-358",
+      "title": "Rural Education",
+      "description": "To provide financial assistance to rural districts to carry out activities to help improve the quality of teaching and learning in their schools.",
+      "assistanceListingNumber": "84.358",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-358-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-358-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/56d0606b4c384ee8af971b733cfc0ee2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.358",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-358-website",
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-358-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-358-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-358-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For SRSA, eligible recipients are local educational agencies (LEAs) in which (1) the total number of students in average daily attendance at all of the schools served by the LEA is less than 600 or where each school in the LEA is located in a county with a total population density of less than 10 persons per square mile; and (2) all of the schools served by the LEA are designated as rural by the U.S. Department of Education's National Center for Education Statistics (NCES) using the NCES school locale methodology in place at the time of enactment of the Every Student Succeeds Act (ESSA) or the LEA is located in an area of the State defined as rural by a State governmental agency. For RLIS, eligible recipients are State educational agencies (SEAs). SEAs then must distribute funds to local educational agencies (LEAs) on a formula or competitive basis. An LEA is eligible to receive a grant under RLIS only if (1) at least 20 percent of the school children ages 5-17 in the LEA come from families with incomes below the poverty line; and (2) all of the schools served by the LEA are designated with a school locale code of 32, 33, 41, 42, or 43 under the NCES school locale methodology in place at the time of ESSA’s enactment. If an SEA chooses not to participate in the program, the Secretary uses the State's allocation to make direct grants to eligible LEAs in the State. If an LEA is eligible for both SRSA and RLIS, the LEA may choose in which program to participate."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-358-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-358-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Elementary and secondary schools, students, and teachers in rural schools."
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-358-website",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-358-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: For SRSA, the Department requires an application from each eligible. Application forms and instructions are available from the headquarters office. For RLIS, an SEA must submit an application that includes specific, measurable goals and objectives for the activities to be carried out through the grant. If an SEA does not participate in the program, eligible LEAs in the State may submit an application directly to the Department.",
+      "endpointURL": "https://oese.ed.gov/offices/office-of-formula-grants/rural-insular-native-achievement-programs/rural-education-achievement-program/",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-358-phone",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-358-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-6041.",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-railroad-administration/al-20-327",
+      "type": "PublicService",
+      "identifier": "federal-railroad-administration.al-20-327",
+      "title": "Railroad Crossing Elimination",
+      "description": "The goals of the Program are (1) to eliminate highway-rail grade crossings that are frequently blocked by trains; (2) to improve the health and safety of communities; (3) to reduce the impacts that freight movement and railroad operations may have on underserved communities; and (4) to improve the mobility of people and goods.",
+      "assistanceListingNumber": "20.327",
+      "competentAuthority": [
+        "fed:org/federal-railroad-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/federal-railroad-administration/al-20-327-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ca7492795b3249459a51ca36393b96ff/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.327",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-railroad-administration/al-20-327-website",
+        "fed:channel/federal-railroad-administration/al-20-327-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-railroad-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-railroad-administration",
+      "prefLabel": "FEDERAL RAILROAD ADMINISTRATION",
+      "title": "FEDERAL RAILROAD ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-railroad-administration"
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-327-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-327-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State, State (includes District of Columbia, public institutions of higher education and hospitals), U.S. Territories and possessions, Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals, Federally Recognized Indian Tribal Governments, U.S. Territories and possessions (includes institutions of higher education and hospitals), Interstate, Intrastate, Government - General The following entities are eligible to receive a grant: (1) A State, including the District of Columbia, Puerto Rico, and other United States territories and possessions; (2) A political subdivision of a State; (3) A federally recognized Indian Tribe; (4) A unit of local government or a group of local governments; (5) A public port authority; (6) A metropolitan planning organization; (7) A group of entities described in any of paragraphs (1) through (6)."
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-327-website",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-327-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://railroads.dot.gov",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-327-phone",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-327-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023089789.",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    }
+  ]
+}

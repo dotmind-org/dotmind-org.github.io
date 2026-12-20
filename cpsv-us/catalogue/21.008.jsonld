@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/internal-revenue-service/al-21-008",
+      "type": "PublicService",
+      "identifier": "internal-revenue-service.al-21-008",
+      "title": "Low Income Taxpayer Clinics",
+      "description": "The objective of the grant program is to provide low-income taxpayers with access to representation in controversies with the IRS, to advocate for improvement in IRS processes and services provided to taxpayers, and to educate low-income individuals and those for whom English is a second language about their tax rights and responsibilities.",
+      "assistanceListingNumber": "21.008",
+      "competentAuthority": [
+        "fed:org/internal-revenue-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/internal-revenue-service/al-21-008-applicant-eligibility",
+        "fed:req/internal-revenue-service/al-21-008-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e6d442f1aa064d5b9c2123c05ead981a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=21.008",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/internal-revenue-service/al-21-008-website",
+        "fed:channel/internal-revenue-service/al-21-008-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/internal-revenue-service",
+      "type": "PublicOrganisation",
+      "identifier": "internal-revenue-service",
+      "prefLabel": "INTERNAL REVENUE SERVICE",
+      "title": "INTERNAL REVENUE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "internal-revenue-service"
+    },
+    {
+      "id": "fed:req/internal-revenue-service/al-21-008-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "internal-revenue-service.al-21-008-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public nonprofit institution/organization (includes institutions of higher education and hospitals), Private nonprofit institution/organization (includes institutions of higher education and hospitals) Examples of a qualified organizations include: 1. a clinical program at an accredited law, business, or accounting school whose students represent low-income taxpayers in tax controversies with the IRS (and when necessary, refer to qualified volunteers to provide representation when the students cannot do so), 2. an organization exempt from tax under IRC section 501(a) whose employees and volunteers represent low-income taxpayers in controversies with the IRS, 3. an organization exempt from tax under IRC section 501(a) whose employees and volunteers refer to qualified representatives to provide representation, 4. an organization that operates a program to inform ESL taxpayers about their taxpayer rights and responsibilities, and 5. an organization that refers taxpayers to qualified representatives for controversy representation, but such organization must be tax-exempt under section 501(a); and an LITC may not charge more than a nominal fee for its services and organizations that provide representation are expected to also provide educational services to low income and ESL individuals."
+    },
+    {
+      "id": "fed:req/internal-revenue-service/al-21-008-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "internal-revenue-service.al-21-008-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Low Income Taxpayers are: Individuals whose household income does not exceed 250 percent of the Federal Poverty Guidelines published annually by the Department of Health and Human Services. ESL Taxpayers are: individuals for whom English is not their first language."
+    },
+    {
+      "id": "fed:channel/internal-revenue-service/al-21-008-website",
+      "type": "Channel",
+      "identifier": "internal-revenue-service.al-21-008-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.irs.gov/advocate/low-income-taxpayer-clinics",
+      "ownedBy": [
+        "fed:org/internal-revenue-service"
+      ]
+    },
+    {
+      "id": "fed:channel/internal-revenue-service/al-21-008-phone",
+      "type": "Channel",
+      "identifier": "internal-revenue-service.al-21-008-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-317-4700.",
+      "ownedBy": [
+        "fed:org/internal-revenue-service"
+      ]
+    }
+  ]
+}

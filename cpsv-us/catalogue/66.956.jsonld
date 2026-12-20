@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-956",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-956",
+      "title": "Targeted Airshed Grant Program",
+      "description": "The overall goal of the Targeted Airshed Grant program is to reduce air pollution in the nation’s nonattainment areas with the highest levels of ozone and fine particulate matter (PM2.5) ambient air concentrations. Funding Priorities: The Targeted Airshed Grant Program funds activities in applicable nonattainment areas that will achieve documentable reductions of emissions that contribute to ozone and/or direct PM2.5 concentrations in the applicable nonattainment areas. Pollutants contributing to ozone concentrations are nitrous oxides (NOx) and volatile organic compounds (VOCs). Pollutants contributing to PM2.5 concentrations are direct PM2.5 and PM2.5 precursors NOx, VOCs, sulfur dioxide (SO2), and ammonia.",
+      "assistanceListingNumber": "66.956",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-956-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-956-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/fcbf0b48bc0647589bea037011bbe563/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.956",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-956-website",
+        "fed:channel/environmental-protection-agency/al-66-956-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-956-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-956-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Entities eligible to submit applications under this announcement are those air pollution control agencies, as defined by Section 302(b) of the Clean Air Act, that: (a) have submitted a SIP or TIP to EPA to attain and/or maintain the NAAQS for either ozone and/or PM2.5 within one or more of the top five most polluted areas relative to the O3, annual PM2.5, or 24-hour PM2.5 NAAQS (see Summary section); and (b) have an active air program grant under Section 103 or 105 of the Clean Air Act to carry out those responsibilities. For certain competitive funding opportunities under this assistance listing, the Agency may limit eligibility to compete to a number or subset of eligible applicants consistent with the Agency’s Assistance Agreement Competition Policy."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-956-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-956-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State, local, federally recognized Indian tribal government, U.S. territories."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-956-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-956-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/air-quality-implementation-plans/targeted-airshed-grants-program",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-956-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-956-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-564-6004.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-404",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-404",
+      "title": "National Guard ChalleNGe Program",
+      "description": "This is a non discretionary program. The Secretary of Defense, acting through the Chief of the National Guard Bureau, has authorized the conduct of this Program, and the use of the National Guard to provide military-based training, including supervised work experience in service to the community and conservation projects, for civilian youth who are credit deficient and/or cease to attend secondary school before graduating so as to improve the life skills and employment potential of such youth.",
+      "assistanceListingNumber": "12.404",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-404-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/32-usc-509"
+      ],
+      "source": [
+        "https://sam.gov/fal/28dccbb8d5d949d4b43dfa15e3a948ea/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.404",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-army/al-12-404-website",
+        "fed:channel/dept-of-the-army/al-12-404-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-404-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-404-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This is a non-discretionary program. The Secretary of Defense shall provide for the conduct of the National Guard Youth ChalleNGe Program in such States and U.S. territories and possessions as the Secretary considers to be appropriate."
+    },
+    {
+      "id": "fed:law/32-usc-509",
+      "type": "LegalResource",
+      "uscCitation": "32 U.S.C. 509",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/32/509"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-404-website",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-404-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://ngchallenge.org/",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-404-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-404-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 571-651-1631.",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-043",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-043",
+      "title": "Special Programs for the Aging, Title III, Part D, Disease Prevention and Health Promotion Services",
+      "description": "To develop or strengthen preventive health service and health promotion systems through designated State Agencies on Aging and Area Agencies on Aging. Funds are provided for evidence-based disease prevention and health promotion services including programs related to: physical fitness; medication management; chronic disease self-management education; psychosocial behavioral health intervention; HIV; arthritis; brain health; diabetes; falls prevention; depression; and chronic pain.",
+      "assistanceListingNumber": "93.043",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-043-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4d4227babb5b45d795e1294399408f2b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.043",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-043-website",
+        "fed:channel/administration-for-community-living-acl/al-93-043-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-043-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-043-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Only States and U.S. Territories which have State Agencies on Aging designated by the governors are eligible to receive these grants."
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-043-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-043-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acl.gov/programs/health-wellness/disease-prevention",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-043-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-043-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-795-7342.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

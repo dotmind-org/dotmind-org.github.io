@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/economic-development-administration/al-11-023",
+      "type": "PublicService",
+      "identifier": "economic-development-administration.al-11-023",
+      "title": "Science, Technology, Engineering, and Mathematics (STEM) Talent Challenge Program",
+      "description": "The U.S Economic Development Administration’s STEM Talent Challenge aims to build STEM talent training systems to strengthen regional innovation economies.",
+      "assistanceListingNumber": "11.023",
+      "competentAuthority": [
+        "fed:org/economic-development-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/economic-development-administration/al-11-023-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-3723"
+      ],
+      "source": [
+        "https://sam.gov/fal/56d777c9f1f74ce7a83994f75a66f911/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.023",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/economic-development-administration/al-11-023-website",
+        "fed:channel/economic-development-administration/al-11-023-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/economic-development-administration",
+      "type": "PublicOrganisation",
+      "identifier": "economic-development-administration",
+      "prefLabel": "Economic Development Administration",
+      "title": "Economic Development Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "economic-development-administration"
+    },
+    {
+      "id": "fed:req/economic-development-administration/al-11-023-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "economic-development-administration.al-11-023-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applications for and eligible recipients of EDA investment assistance under this NOFO include: • a State; • an Indian tribe; • a city or other political subdivision of a State; • an entity that is— o a nonprofit organization; o an institution of higher education; o a public-private partnership; o a science or research park; o a Federal laboratory; o an economic development organization or similar entity; and that has an application supported by a State, a political subdivision of a State, or a native organization; or • a consortium of any of the above-mentioned eligible applicants."
+    },
+    {
+      "id": "fed:law/15-usc-3723",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 3723",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/3723"
+      ]
+    },
+    {
+      "id": "fed:channel/economic-development-administration/al-11-023-website",
+      "type": "Channel",
+      "identifier": "economic-development-administration.al-11-023-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.eda.gov/funding/programs/stem-challenge",
+      "ownedBy": [
+        "fed:org/economic-development-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/economic-development-administration/al-11-023-phone",
+      "type": "Channel",
+      "identifier": "economic-development-administration.al-11-023-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024828001.",
+      "ownedBy": [
+        "fed:org/economic-development-administration"
+      ]
+    }
+  ]
+}

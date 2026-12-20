@@ -1,0 +1,83 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-142",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-142",
+      "title": "Food Safety Certification for Specialty Crops Program",
+      "description": "FSCSC provides direct financial assistance to eligible specialty crop operations that incurred expenses related to food safety certification in calendar years 2022, 2023, 2024, and 2025.",
+      "assistanceListingNumber": "10.142",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/individual",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-142-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1c5d984376e541d09dd3c20f66a0cfcf/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.142",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-142-website",
+        "fed:channel/farm-service-agency/al-10-142-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-142-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-142-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For 2022 and 2023, applicants must qualify as a small or very small business to be eligible. “Small business” means a farm that had an average annual monetary value of specialty crops sold during the 3-year period preceding the program year of more than $250,000 but not more than $500,000. “Very small business” means a farm that had an average annual monetary value of specialty crops sold during the 3-year period preceding the program year of no more than $250,000. For 2024 and 2025, applicants must qualify as a small or medium size business to be eligible. “Small business” means a farm that had an average annual monetary value of specialty crops sold during the 3-year period preceding the program year of not more than $500,000. “Medium size business” means a farm that had an average annual monetary value of specialty crops sold during the 3-year period preceding the program year of $500,001 but no more than $1,000,000. An applicant must also be a citizen of the United States; resident alien; partnership of citizens of the United States; corporation, limited liability company, or other organizational structure organized under State law; Indian Tribe or Tribal organization. Specialty crop operations must be located in the United States, the Commonwealth of Puerto Rico, Guam, American Samoa, the U.S. Virgin Islands, or the Commonwealth of the Northern Mariana Islands to participate."
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-142-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-142-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/resources/programs/food-safety-certification-specialty-crops-fscsc-program",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-142-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-142-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-253-9843.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

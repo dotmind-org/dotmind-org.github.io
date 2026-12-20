@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-914",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-914",
+      "title": "Wildlife Habitat Incentive Program",
+      "description": "To help participants protect, restore, develop or enhance habitat for upland wildlife, wetland wildlife, threatened and endangered species, fisheries, and other types of wildlife.",
+      "assistanceListingNumber": "10.914",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-914-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-3831"
+      ],
+      "source": [
+        "https://sam.gov/fal/145a3b7a644a49499c44a8999c6c2706/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.914",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-914-website",
+        "fed:channel/natural-resources-conservation-service/al-10-914-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-914-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-914-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicant must meet Highly Erodible Land and Wetland Conservation (HEL/WC) requirements, Adjusted Gross Income (AGI) requirements, verification that applicant will be in control of land for the duration of a contract."
+    },
+    {
+      "id": "fed:law/16-usc-3831",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 3831",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/3831"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-914-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-914-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.nrcs.usda.gov/wps/portal/nrcs/main/national/programs/financial",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-914-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-914-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-609-2191.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

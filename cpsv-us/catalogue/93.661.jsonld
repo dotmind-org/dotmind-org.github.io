@@ -1,0 +1,74 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-661",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-661",
+      "title": "Extramural Research Restoration Program: Hurricanes Fiona and Ian",
+      "description": "As written in the Consolidated Appropriations Act, 2023 (Public Law 117-328), this program will fund necessary expenses directly related to the consequences of Hurricanes Fiona and Ian.",
+      "assistanceListingNumber": "93.661",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-661-applicant-eligibility",
+        "fed:req/national-institutes-of-health/al-93-661-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/714286fa7ece47fd8aaa15ed69892563/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.661",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-661-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-661-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-661-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State (includes District of Columbia, public institutions of higher education and hospitals), Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals, Public nonprofit institution/organization (includes institutions of higher education and hospitals), Other public institution/organization, Federally Recognized Indian Tribal Governments, U.S. Territories and possessions, U.S. Territories and possessions (includes institutions of higher education and hospitals), Non-Government - General, Small business (less than 500 employees), Profit organization, Private nonprofit institution/organization (includes institutions of higher education and hospitals), Quasi-public nonprofit institution/organization, Other private institutions/organizations, State, Native American Organizations (includes Indian groups, cooperatives, corporations, partnerships, associations) Applicants will be required to attest (at time of application) that funds requested will not be used for costs that are reimbursed by the Federal Emergency Management Agency, under a contract for insurance, or by self-insurance. Terms and Conditions of the award will stipulate that the recipient must reimburse HHS for any costs that are subsequently covered by the Federal Emergency Management Agency, under a contract for insurance, or by self-insurance. Definition: Self-Insurance is a formal plan, pursuant to law or regulation, in which amounts are set aside in a fund to cover losses of specified types and amounts, typically by a commercial insurance company. Appropriated funds are precluded from expenses that are or can be reimbursed by the formal self-insurance plan."
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-661-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-661-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Applicants will be required to attest (at time of application) that funds requested will not be used for costs that are reimbursed by the Federal Emergency Management Agency, under a contract for insurance, or by self-insurance. Terms and Conditions of the award will stipulate that the recipient must reimburse HHS for any costs that are subsequently covered by the Federal Emergency Management Agency, under a contract for insurance, or by self-insurance. Definition: Self-Insurance is a formal plan, pursuant to law or regulation, in which amounts are set aside in a fund to cover losses of specified types and amounts, typically by a commercial insurance company. Appropriated funds are precluded from expenses that are or can be reimbursed by the formal self-insurance plan."
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-661-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-661-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-480-4147. How to apply, as stated in SAM.gov: See individual Notice of Funding Opportunity (NOFOs) for specific information.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

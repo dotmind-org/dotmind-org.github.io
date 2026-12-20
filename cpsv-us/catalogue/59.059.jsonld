@@ -1,0 +1,108 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-059",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-059",
+      "title": "Congressional Grants",
+      "description": "Allocate targeted funding for impactful community projects that promote small business development and entrepreneurship initiatives, supporting both programmatic and construction efforts.",
+      "assistanceListingNumber": "59.059",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-059-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-103",
+        "fed:law/pl-117-328",
+        "fed:law/pl-118-47"
+      ],
+      "source": [
+        "https://sam.gov/fal/7397db8841d04f77b6e941b30ae5dd34/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.059",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-059-website",
+        "fed:channel/small-business-administration/al-59-059-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-059-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-059-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "None"
+    },
+    {
+      "id": "fed:law/pl-117-103",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-103",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/103"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-47",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-47",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/47"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-059-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-059-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://sba.gov",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-059-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-059-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-272-3268.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

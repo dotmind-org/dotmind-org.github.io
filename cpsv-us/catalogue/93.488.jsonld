@@ -1,0 +1,67 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-488",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-488",
+      "title": "National Harm Reduction Technical Assistance and Syringe Services Program (SSP) Monitoring and Evaluation Funding Opportunity",
+      "description": "The purpose of this program is to strengthen harm reduction programs in order to prevent infectious disease resulting from injection drug use, and improving health outcomes for people who inject drugs; including strengthening linkage to medication-assisted treatment. It is comprised of three components: technical assistance, communications and monitoring and evaluation.",
+      "assistanceListingNumber": "93.488",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-488-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/57d6353dca5d46469a59441b8ccf616b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.488",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-488-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-488-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-488-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. Territory (or Possession) Government (including freely-associated states), Federally Recognized Indian/Native American/Alaska Native Tribal Government, U.S. State Government (including the District of Columbia), U.S. Federal Government, Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized), Municipality or Township government (inclusive of cities, towns, boroughs (except in Alaska), and villages), County Government (inclusive of boroughs in Alaska, parishes and other governmental entities with geographic regional control and authority), Local, State, Territorial, Tribal, Nonprofit Organization, School District Government."
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-488-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-488-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 4046398432.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

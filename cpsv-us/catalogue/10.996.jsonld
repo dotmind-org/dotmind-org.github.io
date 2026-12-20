@@ -1,0 +1,53 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/usda-office-of-general-counsel/al-10-996",
+      "type": "PublicService",
+      "identifier": "usda-office-of-general-counsel.al-10-996",
+      "title": "Rural Development Policy Public Service and Leadership Development Program",
+      "description": "Fellowships are intended to improve the coordination and effectiveness of Federal programs, services, and actions affecting rural areas.",
+      "assistanceListingNumber": "10.996",
+      "competentAuthority": [
+        "fed:org/usda-office-of-general-counsel"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/usda-office-of-general-counsel/al-10-996-applicant-eligibility",
+        "fed:req/usda-office-of-general-counsel/al-10-996-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/28e08f399d23484192ba1e90c749f4d8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.996",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/usda-office-of-general-counsel",
+      "type": "PublicOrganisation",
+      "identifier": "usda-office-of-general-counsel",
+      "prefLabel": "USDA, OFFICE OF GENERAL COUNSEL",
+      "title": "USDA, OFFICE OF GENERAL COUNSEL",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/usda-office-of-general-counsel/al-10-996-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "usda-office-of-general-counsel.al-10-996-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/usda-office-of-general-counsel/al-10-996-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "usda-office-of-general-counsel.al-10-996-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Rural communities nationwide"
+    }
+  ]
+}

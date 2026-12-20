@@ -1,0 +1,51 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-971",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-971",
+      "title": "Health Professions Preparatory Scholarship Program for Indians",
+      "description": "To provide scholarships to American Indians and Alaska Natives for the purpose of completing compensatory pre-professional education to enable the recipient to qualify for enrollment or re- enrollment in a health professions school or curriculum.",
+      "assistanceListingNumber": "93.971",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/indian-health-service/al-93-971-applicant-eligibility",
+        "fed:req/indian-health-service/al-93-971-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a062d76ceca74c81afd8de755038c7b2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.971",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-971-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-971-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Individuals of American Indian or Alaska Native descent, who have successfully completed high school education or high school equivalency, and have been accepted for enrollment or are enrolled in a compensatory, pre-professional general education course or curriculum."
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-971-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-971-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals of American Indian or Alaska Native descent."
+    }
+  ]
+}

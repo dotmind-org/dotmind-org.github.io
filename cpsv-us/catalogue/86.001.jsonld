@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/pension-benefit-guaranty-corporation/al-86-001",
+      "type": "PublicService",
+      "identifier": "pension-benefit-guaranty-corporation.al-86-001",
+      "title": "Pension Plan Termination Insurance",
+      "description": "To encourage the continuation and maintenance of voluntary private pension plans for the benefit of their participants, to provide for the timely and uninterrupted payment of pension benefits to participants and beneficiaries in plans covered by the PBGC, and to maintain premiums charged by the PBGC at the lowest level consistent with carrying out its obligations.",
+      "assistanceListingNumber": "86.001",
+      "competentAuthority": [
+        "fed:org/pension-benefit-guaranty-corporation"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/pension-benefit-guaranty-corporation/al-86-001-applicant-eligibility",
+        "fed:req/pension-benefit-guaranty-corporation/al-86-001-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/eb993784ecd649ed87fe5aca21463a0c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=86.001",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/pension-benefit-guaranty-corporation",
+      "type": "PublicOrganisation",
+      "identifier": "pension-benefit-guaranty-corporation",
+      "prefLabel": "Pension Benefit Guaranty Corporation",
+      "title": "Pension Benefit Guaranty Corporation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "pension-benefit-guaranty-corporation"
+    },
+    {
+      "id": "fed:req/pension-benefit-guaranty-corporation/al-86-001-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "pension-benefit-guaranty-corporation.al-86-001-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private businesses and organizations that maintain defined benefit plans and participants (and beneficiaries) in such plans."
+    },
+    {
+      "id": "fed:req/pension-benefit-guaranty-corporation/al-86-001-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "pension-benefit-guaranty-corporation.al-86-001-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All participants (and their beneficiaries) in covered single-employer pension plans may be potentially eligible for plan termination insurance payments. All covered multi-employer plans may be eligible for financial assistance needed to ensure payment of guaranteed benefits."
+    }
+  ]
+}

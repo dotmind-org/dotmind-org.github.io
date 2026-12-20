@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-736",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-736",
+      "title": "Bipartisan Infrastructure Act Nursery Vegetation",
+      "description": "The intention for this program is to provide funding for state and Tribal entities to help modernize tree seedling nursery and tree orchard facilities. Investments in capital improvements to facilities and/or maintenance/upgrade of equipment can improve seedling production. By improving production capacity, these facilities can address future reforestation and seed/seedling needs.",
+      "assistanceListingNumber": "10.736",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-736-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-6592"
+      ],
+      "source": [
+        "https://sam.gov/fal/31833b7476404f61b431cc8e169b4904/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.736",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-736-website",
+        "fed:channel/forest-service/al-10-736-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-736-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-736-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State forestry or equivalent State agencies and Federally Recognized Tribes. Puerto Rico, the United States Virgin Islands, the Commonwealth of the Northern Mariana Islands, American Samoa, Guam, the Trust Territory of the Pacific Islands, and territories and possessions of the United States may be eligible as well as Federally Recognized Tribes."
+    },
+    {
+      "id": "fed:law/16-usc-6592",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 6592",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/6592"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-736-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-736-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/managing-land/forest-management/vegetation-management/nurseries/state-and-tribal",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-736-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-736-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 986-226-1811.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

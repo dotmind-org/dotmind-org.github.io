@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/substance-abuse-and-mental-health-services-administration/al-93-959",
+      "type": "PublicService",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-959",
+      "title": "Block Grants for Prevention and Treatment of Substance Abuse",
+      "description": "To provide financial assistance to States and Territories to support projects for the development and implementation of prevention, treatment and rehabilitation activities directed to the diseases of alcohol and drug abuse.",
+      "assistanceListingNumber": "93.959",
+      "competentAuthority": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/substance-abuse-and-mental-health-services-administration/al-93-959-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0c7581a474754e90a79744f690b6bda1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.959",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-959-website",
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-959-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/substance-abuse-and-mental-health-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "substance-abuse-and-mental-health-services-administration",
+      "prefLabel": "Substance Abuse and Mental Health Services Administration",
+      "title": "Substance Abuse and Mental Health Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "substance-abuse-and-mental-health-services-administration"
+    },
+    {
+      "id": "fed:req/substance-abuse-and-mental-health-services-administration/al-93-959-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-959-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Substance Use Prevention, Treatment, and Recovery Services Block Grant program provides funds to all 50 states, the District of Columbia, Puerto Rico, the U.S. Virgin Islands, the Northern Mariana Islands, Guam, American Samoa, 3 Pacific jurisdictions, and the Red Lake Band of Chippewa Indians, as specified in the Public Health Service (PHS) Act."
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-959-website",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-959-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.samhsa.gov/grants/block-grants/subg",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-959-phone",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-959-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 240-276-0421.",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    }
+  ]
+}

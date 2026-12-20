@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-558",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-558",
+      "title": "Temporary Assistance for Needy Families",
+      "description": "The TANF program issues awards to States and the District of Columbia, Territories, and Indian Tribes to assist needy families with children so that children can be cared for in their own homes or in the homes of relatives; end the dependence of needy parents on government benefits by promoting job preparation, work, and marriage; prevent and reduce the incidence of out-of-wedlock pregnancies; and encourage the formation and maintenance of two-parent families.",
+      "assistanceListingNumber": "93.558",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-558-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-558-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-601-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/c1af67b2d60f41e69c5a1fab79f0f927/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.558",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-558-website",
+        "fed:channel/administration-for-children-and-families/al-93-558-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-558-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-558-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible entities include States and Indian Tribes. According to 45 C.F.R. 260.30, State refers to the 50 States of the United States, the District of Columbia, the Commonwealth of Puerto Rico, the United States Virgin Islands, Guam, and American Samoa, unless otherwise specified. Indian Tribe is defined under 25 U.S.C. 5304 per 42 U.S.C. § 619(4)(A), and includes the 13 specified entities in Alaska, per 42 U.S.C. § 619(4)(B). States and Indian Tribes that operate TANF programs must do so under plans determined to be complete (or for Tribes, approved) by the Department of Health and Human Services (HHS). In accordance with 42 U.S.C. § 603(b) for Contingency Funds, all States and the District of Columbia are eligible if they are determined to be a \"needy State\", as defined under 42 U.S.C. § 603(b)(5), by satisfying criteria related to the state's unemployment rate or the average number of participants in the Supplemental Nutrition Assistance Program (or SNAP, formerly known as food stamps). Tribes are not eligible for Contingency Funds. See 45 CFR 264.70(c). Per the American Rescue Plan Act of 2021, eligible recipients for Pandemic Emergency Assistance Funds were: states, the District of Columbia, Tribes operating a Tribal TANF program, and all five U.S. territories."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-558-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-558-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Needy families with children, as determined eligible by the State, Territory, or Tribe in accordance with the State or Tribal plan submitted to HHS."
+    },
+    {
+      "id": "fed:law/42-usc-601-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 601 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/601"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-558-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-558-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acf.hhs.gov/programs/ofa/",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-558-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-558-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024015488.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

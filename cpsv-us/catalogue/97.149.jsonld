@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-149",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-149",
+      "title": "Shelter and Services Program – Competitive",
+      "description": "SSP provides funding to non-federal entities that serve noncitizen migrants recently released from Department of Homeland Security (DHS) custody. SSP awards can fund shelter, food, transportation, acute medical care, personal hygiene supplies, and labor necessary to manage these services. SSP funding allows non-federal entities to increase their shelter capacity through renovations and modifications to existing facilities to serve noncitizen migrants released from DHS custody. Performance Measures Performance measures for FY 2024 SSP are:  Number of meals provided;  Number of nights of lodging provided;  Number of noncitizen migrants transported;  Number of acute medical care items provided, by type;  Number of personal hygiene supplies provided, by type;  Number of hours of labor paid to manage cases to provide these services;  Number of clothing items provided;  Number of noncitizen migrants served through translation services;  Number of noncitizen migrants served through outreach activities; and  Number of renovation or modifications to existing facilities projects completed.",
+      "assistanceListingNumber": "97.149",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-149-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d8bf464e3ce24ddea837daf8765a5a20/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.149",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-149-website",
+        "fed:channel/federal-emergency-management-agency/al-97-149-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-149-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-149-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Non-Government - General, Public nonprofit institution/organization (includes institutions of higher education and hospitals), State."
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-149-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-149-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Eligible applicants should consult the SSP-C NOFO posted on grants.gov for specific steps of the application procedure. 2 C.F.R. 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards apply to this program.",
+      "endpointURL": "http://www.fema.gov",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-149-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-149-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 18003686498.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-451",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-451",
+      "title": "Gulf Coast Ecosystem Restoration Science, Observation, Monitoring, and Technology",
+      "description": "NOAA’s RESTORE Science Program supports long-term research, observation, and monitoring to sustain Gulf of America ecosystems, fisheries, and fishing industries by funding collaborative, co-produced science projects that inform natural resource management decisions. The program is funded through non-appropriated Deepwater Horizon settlement funds under the RESTORE Act of 2012.",
+      "assistanceListingNumber": "11.451",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-451-applicant-eligibility",
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-451-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-112-141"
+      ],
+      "source": [
+        "https://sam.gov/fal/9ab56a16f2e24f319dcd9964efffbd37/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.451",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-451-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-451-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are institutions of higher education; not-for-profit institutions; for-profit organizations; local, state, and tribal government entities; and U.S. territories and federal agencies that possess the statutory authority to accept funding for this type of work. The lead applicant must be from a U.S.-based entity. Science Program funding opportunities may not be used to hire and fund the salaries of any permanent federal employees. Investigators are not required to be employed by an eligible entity that is based in one of the five Gulf States (Florida, Alabama, Mississippi, Louisiana, and Texas)."
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-451-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-451-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The five Gulf Coast states: Texas, Mississippi, Louisiana, Florida, and Alabama"
+    },
+    {
+      "id": "fed:law/pl-112-141",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 112-141",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/112/public/141"
+      ]
+    }
+  ]
+}

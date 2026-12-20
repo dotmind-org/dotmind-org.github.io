@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-revenue-00024/al-15-439",
+      "type": "PublicService",
+      "identifier": "natural-resources-revenue-00024.al-15-439",
+      "title": "National Petroleum Reserve - Alaska",
+      "description": "ONRR shares 50 percent of NPR-A oil and gas mineral leasing revenue with the State of Alaska. Royalties are to be paid monthly, and subject to late disbursement interest. Bonuses, rentals, and other non-royalty revenues are paid semi-annually.",
+      "assistanceListingNumber": "15.439",
+      "competentAuthority": [
+        "fed:org/natural-resources-revenue-00024"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-revenue-00024/al-15-439-applicant-eligibility",
+        "fed:req/natural-resources-revenue-00024/al-15-439-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d30d3aef94444466a6c14e9bc0d49b60/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.439",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-revenue-00024/al-15-439-website",
+        "fed:channel/natural-resources-revenue-00024/al-15-439-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-revenue-00024",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-revenue-00024",
+      "prefLabel": "NATURAL RESOURCES REVENUE (00024)",
+      "title": "NATURAL RESOURCES REVENUE (00024)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-revenue-office"
+    },
+    {
+      "id": "fed:req/natural-resources-revenue-00024/al-15-439-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-revenue-00024.al-15-439-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Revenue from public land leasing will trigger automatic payment distribution computed in accordance with the Law."
+    },
+    {
+      "id": "fed:req/natural-resources-revenue-00024/al-15-439-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-revenue-00024.al-15-439-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Lease lands must be located in the National Petroleum Reserve-Alaska."
+    },
+    {
+      "id": "fed:channel/natural-resources-revenue-00024/al-15-439-website",
+      "type": "Channel",
+      "identifier": "natural-resources-revenue-00024.al-15-439-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: No application is necessary.",
+      "endpointURL": "http://www.ONRR.gov",
+      "ownedBy": [
+        "fed:org/natural-resources-revenue-00024"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-revenue-00024/al-15-439-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-revenue-00024.al-15-439-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 513-0600.",
+      "ownedBy": [
+        "fed:org/natural-resources-revenue-00024"
+      ]
+    }
+  ]
+}

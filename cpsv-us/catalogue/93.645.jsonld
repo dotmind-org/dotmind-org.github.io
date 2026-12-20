@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-645",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-645",
+      "title": "Stephanie Tubbs Jones Child Welfare Services Program",
+      "description": "The purpose of the Stephanie Tubbs Jones Child Welfare Services program is to promote state and tribal flexibility in the development and expansion of a coordinated child and family services program that utilizes community-based agencies and ensures all children are raised in safe, loving families.",
+      "assistanceListingNumber": "93.645",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-645-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-645-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/76e635c71e464fd49e01cc88d8d181c3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.645",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-645-website",
+        "fed:channel/administration-for-children-and-families/al-93-645-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-645-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-645-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Territories and possessions include only Puerto Rico, the U.S. Virgin Islands, the Northern Mariana Islands, Guam, and American Samoa."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-645-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-645-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Families and children in need of child welfare services."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-645-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-645-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acf.hhs.gov/cb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-645-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-645-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 205-5783.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

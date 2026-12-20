@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-postsecondary-education/al-84-274",
+      "type": "PublicService",
+      "identifier": "office-of-postsecondary-education.al-84-274",
+      "title": "American Overseas Research Centers",
+      "description": "To enable American Overseas Research Centers, that are consortia of higher education institutions, to promote postgraduate research, exchanges, and area studies.",
+      "assistanceListingNumber": "84.274",
+      "competentAuthority": [
+        "fed:org/office-of-postsecondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-postsecondary-education/al-84-274-applicant-eligibility",
+        "fed:req/office-of-postsecondary-education/al-84-274-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3d8e7efe53504c0f9e7bba50b86c55a4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.274",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-postsecondary-education/al-84-274-website",
+        "fed:channel/office-of-postsecondary-education/al-84-274-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-postsecondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-postsecondary-education",
+      "prefLabel": "Office of Postsecondary Education",
+      "title": "Office of Postsecondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-274-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-274-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Secretary shall only award grants to centers that: (1) receive more than 50 percent of their funding from public or private United States sources; (2) have a permanent presence in the country in which the center is located; and (3) are organizations described in Section 501(c)(3) of the Internal Revenue Code of 1986 which are exempt from taxation under Section 501(a) of the Code."
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-274-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-274-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Consortia of institutions of higher education that (1) receive more than 50 percent of their funding from public or private United States sources; (2) have a permanent presence in the country in which the center is located; and (3) are organizations described in Section 501(c)(3) of the Internal Revenue Code of 1986 which are exempt from taxation under Section 501(a) of the Code will benefit."
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-274-website",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-274-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Eligible centers may submit an application for funding when a new competition is announced in the Federal Register. Application forms and guidelines for the submission of applications are available from the Office of International and Foreign Language Education within the Office of Postsecondary Education at the Department of Education.",
+      "endpointURL": "http://www.ed.gov/programs/iegpsaorc/",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-274-phone",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-274-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-5690.",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    }
+  ]
+}

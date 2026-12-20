@@ -1,0 +1,76 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-077",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-077",
+      "title": "Rehabilitation, Reconstruction, or Replacement of Carey Act Dams",
+      "description": "Section 40904(b) of the Bipartisan Infrastructure Law, also known as the Infrastructure Investment and Jobs Act, authorized the Secretary of the Interior to fund the rehabilitation, reconstruction, or replacement of a dam in which construction began on or after January 1, 1905, developed pursuant to the Carey Act (43 U.S.C. 641). To be eligible for funding, the Governor of the State in which the dam is located must determine that the dam has reached its useful life and poses significant health and safety concerns; and request Federal support. The rehabilitation, reconstruction, or replacement, engineering, and permitting costs of the dam must exceed $50,000,000.",
+      "assistanceListingNumber": "15.077",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-077-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/43-usc-3204"
+      ],
+      "source": [
+        "https://sam.gov/fal/7e3b1804f8c649d08ecedb202e7b8e1d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.077",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-077-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-077-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-077-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "A Governor or state agency under the authority of a Governor in which the Carey Act Dam is located, pursuant to section 40904(b)(3) of the Bipartisan Infrastructure Law."
+    },
+    {
+      "id": "fed:law/43-usc-3204",
+      "type": "LegalResource",
+      "uscCitation": "43 U.S.C. 3204",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/43/3204"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-077-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-077-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3034452712. How to apply, as stated in SAM.gov: Criteria for selecting the proposal includes the determination that construction of the Carey Act Dam began on or after January 1, 1905, and was developed pursuant to the Carey Act (43 U.S.C. 641). The Governor of the state in which the dam is located must determine that the dam has reached its useful life and poses significant health and safety concerns; and request Federal support. The rehabilitation, reconstruction, or replacement, engineering, and permitting costs of the dam must exceed $50 million.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

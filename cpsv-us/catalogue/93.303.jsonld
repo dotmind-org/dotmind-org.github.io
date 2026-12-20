@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-303",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-303",
+      "title": "Nurse Corps Scholarship",
+      "description": "The Nurse Corps Scholarship Program provides scholarships to nursing students in exchange for a minimum of 2 years, full-time service commitment at an eligible health care facility with a critical shortage of nurses.",
+      "assistanceListingNumber": "93.303",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-303-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-303-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-107-205"
+      ],
+      "source": [
+        "https://sam.gov/fal/23ad500b459d4a0da02bb123ece1ee42/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.303",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-303-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-303-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The applicant must be a U.S. citizen or national, enrolled or accepted for enrollment in a fully accredited academic institution with a graduate, baccalaureate, associate degree or diploma nursing program located in a State, the District of Columbia, or a U.S. Territory. The applicant must be free of any federal judgment liens, not have breached a prior service obligation, is not excluded, debarred, suspended, or disqualified by a federal agency, and have no conflicting service obligations. Financial need is also reviewed as part of the eligibility determination. The applicant must submit an application, and sign a contract agreeing to accept payment of scholarship funds and provide health care services in a health care facility with a critical shortage of nurses for a minimum of two years."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-303-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-303-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "United States citizens or nationals, enrolled or accepted for enrollment in a fully accredited graduate, baccalaureate, associate degree or diploma nursing program."
+    },
+    {
+      "id": "fed:law/pl-107-205",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 107-205",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/107/public/205"
+      ],
+      "description": "Nurse Reinvestment Act of 2002"
+    }
+  ]
+}

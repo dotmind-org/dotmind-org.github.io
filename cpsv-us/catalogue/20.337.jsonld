@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-railroad-administration/al-20-337",
+      "type": "PublicService",
+      "identifier": "federal-railroad-administration.al-20-337",
+      "title": "Consolidated Rail Infrastructure and Safety Improvements Program",
+      "description": "To fund projects that improve the safety, efficiency, and/or reliability of intercity passenger and freight rail systems.",
+      "assistanceListingNumber": "20.337",
+      "competentAuthority": [
+        "fed:org/federal-railroad-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/federal-railroad-administration/al-20-337-applicant-eligibility",
+        "fed:req/federal-railroad-administration/al-20-337-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f9052ff85cf84b2b9851fbcbf532883f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.337",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-railroad-administration/al-20-337-website",
+        "fed:channel/federal-railroad-administration/al-20-337-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-railroad-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-railroad-administration",
+      "prefLabel": "FEDERAL RAILROAD ADMINISTRATION",
+      "title": "FEDERAL RAILROAD ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-railroad-administration"
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-337-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-337-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Interstate, Public nonprofit institution/organization (includes institutions of higher education), Other public institution/organization, Profit organization, State (1) A State. (2) A group of States. (3) An Interstate Compact. (4) A public agency or publicly chartered authority established by 1 or more States. (5) A political subdivision of a State. (6) Amtrak or another rail carrier that provides intercity rail passenger transportation (7) A Class II railroad or Class III railroad (8) Any rail carrier or rail equipment manufacturer in partnership with at least 1 of the entities in (1) through (5). (9) The Transportation Research Board and any entity with which it contracts in the development of rail-related research, including cooperative research programs. (10) A University transportation center engaged in rail-related research. (11) A non-profit labor organization representing a class or craft of employees of rail carriers or rail carrier contractors."
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-337-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-337-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "(1) A State. (2) A group of States. (3) An Interstate Compact. (4) A public agency or publicly chartered authority established by 1 or more States. (5) A political subdivision of a State. (6) Amtrak or another rail carrier that provides intercity rail passenger transportation (7) A Class II railroad or Class III railroad (8) Any rail carrier or rail equipment manufacturer in partnership with at least 1 of the entities in (1) through (5). (9) The Transportation Research Board and any entity with which it contracts in the development of rail-related research, including cooperative research programs. (10) A University transportation center engaged in rail-related research."
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-337-website",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-337-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://railroads.dot.gov",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-337-phone",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-337-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023089789.",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    }
+  ]
+}

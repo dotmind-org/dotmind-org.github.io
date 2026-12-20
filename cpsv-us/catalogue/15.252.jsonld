@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-surface-mining-reclamation-and-enforcement/al-15-252",
+      "type": "PublicService",
+      "identifier": "office-of-surface-mining-reclamation-and-enforcement.al-15-252",
+      "title": "Abandoned Mine Land Reclamation (AMLR)",
+      "description": "The objectives of the Abandoned Mine Lands (AML) Program are defined in the Surface Mining Control and Reclamation Act of 1977 (SMCRA) is the protection of public health, safety, and property from extreme danger of adverse effects of coal mining practices; the restoration of land and water resources and the environment that have been degraded by the adverse effects of coal mining practices, the protection of public health and safety from adverse effects of coal mining practices, the restoration of land and water resources and the environment that have been degraded by the adverse effects of coal mining practices and emergency restoration, reclamation, abatement, control, or prevention of adverse effects of coal mining practices, on eligible lands.",
+      "assistanceListingNumber": "15.252",
+      "competentAuthority": [
+        "fed:org/office-of-surface-mining-reclamation-and-enforcement"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-surface-mining-reclamation-and-enforcement/al-15-252-applicant-eligibility",
+        "fed:req/office-of-surface-mining-reclamation-and-enforcement/al-15-252-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2ab41c4f555e4f2f86924e08e644f262/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.252",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-surface-mining-reclamation-and-enforcement/al-15-252-website",
+        "fed:channel/office-of-surface-mining-reclamation-and-enforcement/al-15-252-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-surface-mining-reclamation-and-enforcement",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-surface-mining-reclamation-and-enforcement",
+      "prefLabel": "OFFICE OF SURFACE MINING, RECLAMATION AND ENFORCEMENT",
+      "title": "OFFICE OF SURFACE MINING, RECLAMATION AND ENFORCEMENT",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "surface-mining-reclamation-and-enforcement-office"
+    },
+    {
+      "id": "fed:req/office-of-surface-mining-reclamation-and-enforcement/al-15-252-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-surface-mining-reclamation-and-enforcement.al-15-252-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The AML program is restricted to States with an approved coal mining regulatory program, lands eligible for reclamation, and active coal mining operations within their borders that are paying coal reclamation fees into the Abandoned Mine Reclamation Fund; and to federally recognized Tribes with eligible lands, and active mining operations paying fees into the Abandoned Mine Reclamation Fund."
+    },
+    {
+      "id": "fed:req/office-of-surface-mining-reclamation-and-enforcement/al-15-252-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-surface-mining-reclamation-and-enforcement.al-15-252-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State, Local Citizens and the general public are protected from physical hazards and benefit from the reclamation of abandoned mine lands and polluted waters by reducing exposure to safety and health risks."
+    },
+    {
+      "id": "fed:channel/office-of-surface-mining-reclamation-and-enforcement/al-15-252-website",
+      "type": "Channel",
+      "identifier": "office-of-surface-mining-reclamation-and-enforcement.al-15-252-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.osmre.gov",
+      "ownedBy": [
+        "fed:org/office-of-surface-mining-reclamation-and-enforcement"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-surface-mining-reclamation-and-enforcement/al-15-252-phone",
+      "type": "Channel",
+      "identifier": "office-of-surface-mining-reclamation-and-enforcement.al-15-252-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-742-0778.",
+      "ownedBy": [
+        "fed:org/office-of-surface-mining-reclamation-and-enforcement"
+      ]
+    }
+  ]
+}

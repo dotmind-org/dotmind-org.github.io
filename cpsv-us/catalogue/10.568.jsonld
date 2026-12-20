@@ -1,0 +1,125 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-568",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-568",
+      "title": "Emergency Food Assistance Program (Administrative Costs)",
+      "description": "Provide funding to State agencies and local organizations for storage and distribution costs incurred to issues The Emergency Food Assistance Program (TEFAP) USDA Foods.",
+      "assistanceListingNumber": "10.568",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-568-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-568-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-2011-2036",
+        "fed:law/7-usc-7501-7516",
+        "fed:law/pl-115-334",
+        "fed:law/pl-117-2"
+      ],
+      "source": [
+        "https://sam.gov/fal/b4af29be71a240738656a05e92f73d98/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.568",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-568-website",
+        "fed:channel/food-and-nutrition-service/al-10-568-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-568-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-568-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State agencies that are designated as distributing agencies by the Governor or other appropriate State executive authority may receive these administrative funds to support the distribution of USDA Foods to low-income persons."
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-568-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-568-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Public or private non-profit organizations, such as food banks, food pantries, and soup kitchens, which provide food assistance to low-income persons."
+    },
+    {
+      "id": "fed:law/7-usc-2011-2036",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 2011-2036",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/2011"
+      ]
+    },
+    {
+      "id": "fed:law/7-usc-7501-7516",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 7501-7516",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/7501"
+      ]
+    },
+    {
+      "id": "fed:law/pl-115-334",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-334",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/334"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/2"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-568-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-568-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: All participating agencies do so via a federal/state agreement.",
+      "endpointURL": "http://www.fns.usda.gov/tefap/emergency-food-assistance-program",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-568-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-568-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7033052746.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

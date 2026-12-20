@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-444",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-444",
+      "title": "Tribal Self-Governance Program: Planning and Negotiation Cooperative Agreement",
+      "description": "To enable Federally recognized Indian tribes to enter into agreements that would allow them to assume programs, services, functions, and activities (PSFA) (or portions thereof) that the IHS would otherwise provide for Indians because of their status as Indians. To accomplish this objective, the Indian Health Service (IHS) offers Planning and Negotiation Cooperative Agreements each year for: (1) additional tribes interested in participating in the IHS Tribal Self-Governance Program, and (2) existing Self-Governance Tribes that would like to plan for the assumption of new and/or expanded programs. The Planning Cooperative Agreements allow Tribes to gather information to determine the current types and extent of PSFA and funding levels available within its service areas and to plan for the types and extent of PSFA and funding to be made available to the tribe under a compact. The Negotiation Cooperative Agreements provide Tribes with additional funding to defray costs involved in and preparing to negotiate Self-Governance compacts pursuant to Title V of the ISDEAA.",
+      "assistanceListingNumber": "93.444",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/indian-health-service/al-93-444-applicant-eligibility",
+        "fed:req/indian-health-service/al-93-444-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/14f35af15700462db2cee928d659cfe8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.444",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/indian-health-service/al-93-444-website",
+        "fed:channel/indian-health-service/al-93-444-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-444-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-444-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For Planning Cooperative Agreements, any Federally recognized tribe that (1) formally requests, through a governing body action, a Planning Cooperative Agreement for the purpose of preparing to enter the IHS Tribal Self-Governance Program and (2) has furnished organization-wide single audit reports as prescribed by Pub. L. 96-502, the Single Audit Act of 1984, as amended, for the previous three years that contain no uncorrected significant and material audit exceptions. See OMB Circular No. A-133 (June 27, 2003 and June 26, 2007). For Negotiation Cooperative Agreements, in addition to the two criteria listed above, applicants must have successfully completed the planning phase as described at 42 CFR § 137.20."
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-444-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-444-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally recognized Indian tribes and tribal organizations (as defined in 25 U.S.C. § 458aaa-(b)) may benefit."
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-444-website",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-444-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The application package may be found in Grants.gov. An electronic copy of a grant application submitted by electronic mail to the IHS will not be accepted.",
+      "endpointURL": "http://www.ihs.gov/dgm/",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-444-phone",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-444-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-443-5204..",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    }
+  ]
+}

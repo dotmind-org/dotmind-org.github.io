@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-559",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-559",
+      "title": "Summer Food Service Program for Children",
+      "description": "The United States Department of Agriculture (USDA) operates SFSP in partnership with State agencies and local organizations to provide free meals to eligible children during the summer months and at other approved times when school is not in session. USDA assists States through grants-in-aid and other means to conduct nonprofit food service programs for children through the SFSP.",
+      "assistanceListingNumber": "10.559",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-559-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-559-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/959eb489279c4ed48257358348533eaf/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.559",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-559-website",
+        "fed:channel/food-and-nutrition-service/al-10-559-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-559-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-559-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The State (includes District of Columbia and Puerto Rico) agency applies for and signs an agreement to receive Federal funds for disbursement. The State agency enters into an agreement with each sponsor that has been approved for participation. The agreement is permanent and may be amended as necessary to ensure compliance with all Federal requirements. Sponsors must agree to operate a nonprofit food service that is available to all eligible children regardless of race, sex, color, national origin, age, or disability."
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-559-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-559-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "A service institution that conducts a regularly scheduled program for children from areas in which poor economic conditions exist is eligible to participate as a sponsor in this program. Sponsors include public or private nonprofit school food authorities; public or private nonprofit colleges or universities operating the National Youth Sports Program during the months of May to September; units of local, municipal, county, or State governments; and other faith or community-based private nonprofit organizations. Public or private nonprofit residential or nonresidential summer camps may also participate. However, at camps, reimbursement will only be paid for meals served to enrolled children who are individually determined to be eligible for free and reduced price school meals under USDA Income Eligibility Guidelines."
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-559-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-559-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: All participating states and territories do so via a Federal State agreement.",
+      "endpointURL": "http://fns.usda.gov",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-559-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-559-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-305-2590.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

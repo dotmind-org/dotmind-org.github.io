@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-268",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-268",
+      "title": "Immunization Cooperative Agreements",
+      "description": "To assist states and communities in establishing and maintaining preventive health service programs to immunize individuals against vaccine-preventable diseases (including measles, rubella, poliomyelitis, diphtheria, pertussis, tetanus, hepatitis B, hepatitis A, varicella, mumps, haemophilus influenza type b, influenza, and pneumococcal pneumonia).",
+      "assistanceListingNumber": "93.268",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-268-applicant-eligibility",
+        "fed:req/centers-for-disease-control-and-prevention/al-93-268-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e2fae0d2dc974c7f94d9ff99bddd7e3e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.268",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-268-website",
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-268-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-268-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-268-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any U.S. state, and in consultation with state health authorities, political subdivisions of states and other public entities and U.S. territories may apply; private individuals and private nonprofit agencies are not eligible for immunization grants."
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-268-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-268-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Any U.S. state, political subdivision (as described above), and other public entities will benefit."
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-268-website",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-268-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.cdc.gov/vaccines",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-268-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-268-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 404-639-0206.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-143",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-143",
+      "title": "Pandemic Assistance Revenue Program",
+      "description": "PARP provides direct financial support for eligible producers of agricultural commodities who suffered an eligible revenue loss in calendar year 2020 due to the COVID-19 pandemic.",
+      "assistanceListingNumber": "10.143",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-143-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-260"
+      ],
+      "source": [
+        "https://sam.gov/fal/c2c5998db50d431486b84966d344452d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.143",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-143-website",
+        "fed:channel/farm-service-agency/al-10-143-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-143-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-143-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be a citizen of the United States; resident alien; partnership of citizens of the United States; corporation, limited liability company, or other organizational structure organized under State law; Indian Tribe or Tribal organization; or foreign person or foreign entity who meets all requirements of 7 CFR part 1400. A person or legal entity, other than a joint venture or general partnership, is ineligible for payments if the person’s or legal entity’s average adjusted gross income (AGI) for the 2016, 2017, and 2018 tax years is more than $900,000, unless the person or legal entity’s AGI for 2020 is $900,000 or less. With respect to joint ventures and general partnerships, this AGI provision will be applied to each member of the joint venture and general partnership."
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-143-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-143-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.farmers.gov/",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-143-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-143-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-6825.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-295",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-295",
+      "title": "Ready-To-Learn Television",
+      "description": "To facilitate student academic achievement by developing educational programming and digital content, with accompanying educational support materials, for preschool and early elementary school children and their families.",
+      "assistanceListingNumber": "84.295",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-295-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-295-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5d6b1f316e8a4577953648d1e09af068/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.295",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-295-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-295-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible to receive a grant, contract, or cooperative agreement, an entity shall be a public telecommunications entity that can demonstrate: 1. A capacity for the development and national distribution of educational and instructional television programming of high quality that is accessible by a large majority of disadvantaged preschool and elementary school children. 2. A capacity to contract with the producers of children’s television programming for the purpose of developing educational television programming of high quality. 3. A capacity, consistent with the entity’s mission and nonprofit nature, to negotiate such contracts in a manner that returns to the entity an appropriate share of any ancillary income from sales of any program-related products. 4. A capacity to localize programming and materials to meet specific State and local needs and to provide educational outreach at the local level."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-295-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-295-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Programming is to be made widely available, with support materials as appropriate, to young children (ages 2-8), their parents/caregivers, child care workers, and Head Start and Even Start providers."
+    }
+  ]
+}

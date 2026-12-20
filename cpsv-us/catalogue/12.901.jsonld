@@ -1,0 +1,56 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-security-agency-nsa/al-12-901",
+      "type": "PublicService",
+      "identifier": "national-security-agency-nsa.al-12-901",
+      "title": "Mathematical Sciences Grants",
+      "description": "The Mathematical Sciences Program supports research for undergraduate programs, conferences and workshops in five subject areas: Algebra, Discrete Mathematics, Number Theory, Probability and Statistics. The award for conferences and workshops will not exceed $25,000 and, to avoid endorsement or the appearance thereof, approaches to cryptography proposals will not be accepted. The Special Situation category is for infrastructure development projects and for events that do not fall within the typical research conference format. Beneficiaries of these grants (including students, speakers and other participants) must be U.S. citizens or permanent residents of the U.S.",
+      "assistanceListingNumber": "12.901",
+      "competentAuthority": [
+        "fed:org/national-security-agency-nsa"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-security-agency-nsa/al-12-901-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/50-usc-3611"
+      ],
+      "source": [
+        "https://sam.gov/fal/6dcb8d77a0e6484384ddc87198b4dbb8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.901",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-security-agency-nsa",
+      "type": "PublicOrganisation",
+      "identifier": "national-security-agency-nsa",
+      "prefLabel": "NATIONAL SECURITY AGENCY (NSA)",
+      "title": "NATIONAL SECURITY AGENCY (NSA)",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/national-security-agency-nsa/al-12-901-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-security-agency-nsa.al-12-901-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:law/50-usc-3611",
+      "type": "LegalResource",
+      "uscCitation": "50 U.S.C. 3611",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/50/3611"
+      ]
+    }
+  ]
+}

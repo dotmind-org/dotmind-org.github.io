@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-161",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-161",
+      "title": "Health Program for Toxic Substances and Disease Registry",
+      "description": "To work closely with State, local, and other Federal agencies to reduce or eliminate illness, disability, and death resulting from exposure of the public and workers to toxic substances at spill and waste disposal sites.",
+      "assistanceListingNumber": "93.161",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-161-applicant-eligibility",
+        "fed:req/centers-for-disease-control-and-prevention/al-93-161-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ba4edcd38d2b41cda5deabcaa58c54eb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.161",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-161-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-161-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States or political subdivisions thereof, to include the District of Columbia, American Samoa, Guam, the Commonwealth of Puerto Rico, the Commonwealth of the Northern Mariana Islands, the Federated States of Micronesia, the Virgin Islands, the Federated States of Marshall Island, the Republic of Palau, National organizations, Federally-recognized Indian tribal governments, public and private non-profit universities and colleges."
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-161-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-161-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The general public and particularly individuals and families who reside around or near hazardous waste sites."
+    }
+  ]
+}

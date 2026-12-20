@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-labor-statistics/al-17-002",
+      "type": "PublicService",
+      "identifier": "bureau-of-labor-statistics.al-17-002",
+      "title": "Labor Force Statistics",
+      "description": "To provide, analyze, and publish statistical data on payroll employment and the civilian labor force, employment and unemployment, persons not in the labor force, wages, hours, earnings, and occupational employment. Data are for the nation, states, metropolitan areas, and counties. Data can be monthly, quarterly, or annual.",
+      "assistanceListingNumber": "17.002",
+      "competentAuthority": [
+        "fed:org/bureau-of-labor-statistics"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-labor-statistics/al-17-002-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/29-usc-1"
+      ],
+      "source": [
+        "https://sam.gov/fal/ea833a38351143c5ac52f859f5f6f989/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.002",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-labor-statistics/al-17-002-website",
+        "fed:channel/bureau-of-labor-statistics/al-17-002-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-labor-statistics",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-labor-statistics",
+      "prefLabel": "Bureau of Labor Statistics",
+      "title": "Bureau of Labor Statistics",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "labor-statistics-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-labor-statistics/al-17-002-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-labor-statistics.al-17-002-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "SWAs designated under Section 4 of the Wagner-Peyser Act (as amended by the Workforce Investment Act and subsequently the Workforce Innovation and Opportunity Act) are eligible to apply for cooperative agreement funding to operate the Current Employment Statistics (CES), Local Area Unemployment Statistics (LAUS), Quarterly Census of Employment and Wages (QCEW), and Occupational Employment and Wage Statistics (OEWS) programs in the states. BLS may select an alternative applicant if a SWA declines to apply for cooperative agreement funding or otherwise substantially fails to meet BLS application and performance requirements. Requests for technical information may be made by the general public."
+    },
+    {
+      "id": "fed:law/29-usc-1",
+      "type": "LegalResource",
+      "uscCitation": "29 U.S.C. 1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/29/1"
+      ],
+      "description": "Labor Statistics"
+    },
+    {
+      "id": "fed:channel/bureau-of-labor-statistics/al-17-002-website",
+      "type": "Channel",
+      "identifier": "bureau-of-labor-statistics.al-17-002-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Draft and final applications for cooperative agreement funding are submitted to the appropriate regional office of the Bureau of Labor Statistics according to a schedule of key dates. Requests for information may be made to the nearest regional office of the Bureau of Labor Statistics listed in Appendix IV of the Catalog.",
+      "endpointURL": "https://www.bls.gov",
+      "ownedBy": [
+        "fed:org/bureau-of-labor-statistics"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-labor-statistics/al-17-002-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-labor-statistics.al-17-002-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 691-5473.",
+      "ownedBy": [
+        "fed:org/bureau-of-labor-statistics"
+      ]
+    }
+  ]
+}

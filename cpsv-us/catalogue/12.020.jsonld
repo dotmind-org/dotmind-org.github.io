@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-020",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-020",
+      "title": "STARBASE Program",
+      "description": "This is a non discretionary award. 1. STARBASE 2.0 is an afterschool, middle and high school mentoring initiative conducted in partnership with local school districts that combines STEM activities with a relationship-rich, school-based environment to provide the missing link for youth making the transition from elementary to middle school, and from middle to high school. STEM clubs are expected to meet no less than four hours per month, for a minimum of 20 hours per school year. 2. STARBASE 3.0 provides extracurricular STEM instruction and projects to high school students and is typically offered after school or during the summer. The program is highly structured and helps support school goals, fosters ingenuity and creativity, builds confidence and resilience, encourages experimentation and teamwork, and teaches students how to solve problems using critical thinking skills to improve knowledge and skills of students from kindergarten through twelfth grade in STEM. 3. The Program is a non-combat, civil-military activity of the National Guard",
+      "assistanceListingNumber": "12.020",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-020-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-2193b"
+      ],
+      "source": [
+        "https://sam.gov/fal/ae415c403d624da6865ec82be4084da6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.020",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-army/al-12-020-website",
+        "fed:channel/dept-of-the-army/al-12-020-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-020-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-020-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This is a non-discretionary award. Recipient must be one of the 50 States, District of Columbia, Commonwealth of Puerto Rico, Virgin Islands, or Guam, and apply through the State Adjutant General's Office to the USPFO through National Guard."
+    },
+    {
+      "id": "fed:law/10-usc-2193b",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 2193b",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/2193b"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-020-website",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-020-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://dodstarbase.org",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-020-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-020-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (571) 651-1631.",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    }
+  ]
+}

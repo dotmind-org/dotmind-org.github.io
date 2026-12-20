@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-142",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-142",
+      "title": "NIEHS Hazardous Waste Worker Health and Safety Training",
+      "description": "The Worker Training Program, congressionally mandated under the Superfund Amendments and Reauthorization Act of 1986 (SARA) provides cooperative agreements and project grant support for the development, delivery, and administration of model worker health and safety training programs that include classroom-based, online, and hands-on instruction. These programs are intended for workers and supervisors engaged in activities involving hazardous materials and hazardous waste generation, treatment, storage, disposal, removal, containment, transportation, environmental restoration, facility decommissioning and decontamination, and disaster/emergency response.",
+      "assistanceListingNumber": "93.142",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-142-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7e08c57dacc84e6e8150925582d2d1cd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.142",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-142-website",
+        "fed:channel/national-institutes-of-health/al-93-142-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-142-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-142-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "A public or private nonprofit entity, Nonprofits with 501(c)(3) IRS Status (Other than Institutions of Higher Education), including tribal governments, that provide worker health and safety education and training, may submit an application and receive a cooperative agreement or project grant for support of waste worker education and training by a named principal investigator. Recipients/grantees may use services, as appropriate, of other public or private organizations necessary to develop, administer, or evaluate proposed worker training programs, as long as the requirement for awards to nonprofit organizations is not violated. Nonprofit organizations which are incorporated under 501(c)(4) are prohibited from receiving grants."
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-142-website",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-142-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.niehs.nih.gov/wtp",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-142-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-142-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (984) 287-3237.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

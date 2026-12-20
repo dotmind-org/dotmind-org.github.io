@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-disability-employment-policy/al-17-720",
+      "type": "PublicService",
+      "identifier": "office-of-disability-employment-policy.al-17-720",
+      "title": "Disability Employment Policy Development",
+      "description": "The Office of Disability Employment Policy (ODEP) provides national leadership on disability employment policy to the Department of Labor and other Federal agencies. ODEP develops and fosters the adoption and implementation of comprehensive and integrated disability employment policies and strategies throughout the workforce development system, in public and private workplaces, and in employment-related supports programs and services. Implementation of these effective policies and strategies increase employment opportunities, the recruitment of, and reduce barriers to the hiring, retention and promotion of people with disabilities. ODEP's response to the low labor force participation of people with disabilities is comprehensive and aggressive, and includes securing the active involvement of and cooperation among a number of stakeholders, including Federal, State and local government agencies, private and public employers, educational and training institutions, and the disability community.",
+      "assistanceListingNumber": "17.720",
+      "competentAuthority": [
+        "fed:org/office-of-disability-employment-policy"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/office-of-disability-employment-policy/al-17-720-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-106-554"
+      ],
+      "source": [
+        "https://sam.gov/fal/658a3f3cef9d47de946d0c1ce854b2dc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.720",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-disability-employment-policy/al-17-720-website",
+        "fed:channel/office-of-disability-employment-policy/al-17-720-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-disability-employment-policy",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-disability-employment-policy",
+      "prefLabel": "Office of Disability Employment Policy",
+      "title": "Office of Disability Employment Policy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "disability-employment-policy-office"
+    },
+    {
+      "id": "fed:req/office-of-disability-employment-policy/al-17-720-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-disability-employment-policy.al-17-720-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Nonprofit and for-profit organizations, State and local government agencies, academic institutions, and other entities are typically eligible. Eligibility requirements are detailed in each funding opportunity for cooperative agreements or grant applications."
+    },
+    {
+      "id": "fed:law/pl-106-554",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-554",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/554"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-disability-employment-policy/al-17-720-website",
+      "type": "Channel",
+      "identifier": "office-of-disability-employment-policy.al-17-720-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.dol.gov/odep",
+      "ownedBy": [
+        "fed:org/office-of-disability-employment-policy"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-disability-employment-policy/al-17-720-phone",
+      "type": "Channel",
+      "identifier": "office-of-disability-employment-policy.al-17-720-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 693-7880.",
+      "ownedBy": [
+        "fed:org/office-of-disability-employment-policy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-771",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-771",
+      "title": "Rural Cooperative Development Grants",
+      "description": "To improve the economic condition of rural areas by assisting individuals and businesses in the startup, expansion or operational improvement of rural cooperatives and other mutually-owned businesses through Cooperative Development Centers.",
+      "assistanceListingNumber": "10.771",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-771-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0d2b15198a254988ac1ea22066a2fefb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.771",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-771-website",
+        "fed:channel/rural-business-cooperative-service/al-10-771-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-771-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-771-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants are not eligible if they have been debarred or suspended or otherwise excluded from participation in Federal assistance programs under Executive Order 12549, “Debarment and Suspension.” Applicants are not eligible if they have an outstanding judgement obtained by the U.S. in a Federal Court (other than U.S. Tax Court), are delinquent on the payment of Federal income taxes, or are delinquent on a Federal debt. Any corporation that has been convicted of a felony criminal violation under any Federal law within the past 24 months or that has any unpaid Federal tax liability that has been assessed, for which all judicial and administrative remedies have been exhausted or have lapsed, and that is not being paid in a timely manner pursuant to an agreement with the authority responsible for collecting the tax liability, is not eligible for funding."
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-771-website",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-771-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/rural-cooperative-development-grant-program",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-771-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-771-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-1400.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

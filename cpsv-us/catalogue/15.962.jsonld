@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-962",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-962",
+      "title": "National Wild and Scenic Rivers System",
+      "description": "The objectives of this program are to assist, advise, and cooperate with States or their political subdivisions, landowners, private organizations, other federal agencies or authorized wild and scenic river management councils or committees to plan, protect, and manage river resources associated with those rivers designated into the National Wild and Scenic River system for which the Department of the Interior is authorized to act as the federal administrator.",
+      "assistanceListingNumber": "15.962",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-962-applicant-eligibility",
+        "fed:req/national-park-service/al-15-962-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1b6b25220b5c4e048e4a732e872e3f47/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.962",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-park-service/al-15-962-website",
+        "fed:channel/national-park-service/al-15-962-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-962-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-962-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States or their political subdivisions, landowners, private non-profit organizations, or duly authorized by a river’s enabling legislation wild and scenic river management councils or committees."
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-962-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-962-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States or their political subdivisions, landowners, private non-profit organizations, other federal agencies or duly authorized by a river’s enabling legislation wild and scenic river management councils or committees."
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-962-website",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-962-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicant coordinates with NPS and their river management council to prepare the cooperative agreement work plan.",
+      "endpointURL": "https://www.nps.gov/wsr",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-962-phone",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-962-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 641-7377.",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    }
+  ]
+}

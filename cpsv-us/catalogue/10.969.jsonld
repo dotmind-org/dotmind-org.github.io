@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-969",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-969",
+      "title": "FSA Conservation Reserve Program Transition Incentive Program: Outreach, Technical Assistance, and Research Agreements",
+      "description": "The objective of this program is to provide education on the CRP-TIP program and connect landowners with expiring CRP acres with Beginning Farmers and Ranchers and Historically Underserved Producers. Technical assistance may be provided. Another objective of this program is to study and report on the reasons producers participate in the program or chose not to participate, and provide suggestions for improvement.",
+      "assistanceListingNumber": "10.969",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-969-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/8c741ba00d6d4d49954c8a9b30811323/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.969",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-969-website",
+        "fed:channel/farm-service-agency/al-10-969-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-969-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-969-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility for this opportunity is limited to the following entity types: City or township governments, County governments, Native American tribal governments (Federally recognized), Native American tribal governments (other than Federally recognized tribal governments), Nonprofits having a 501(c)(3) status with the IRS (other than institutions of higher education), Public, State-controlled, or private institutions of higher education, Special district governments, and State governments"
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-969-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-969-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/programs-and-services/conservation-programs/transition-incentives/index",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-969-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-969-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202 572-5805.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/election-assistance-commission/al-90-404",
+      "type": "PublicService",
+      "identifier": "election-assistance-commission.al-90-404",
+      "title": "HAVA Election Security Grants",
+      "description": "As authorized under Section 101 of the Help America Vote Act of 2002 (Public 107-252) and provided in the Consolidated Appropriations Act, 2018, 2020, 2022, 2023, 2024, and 2025 the funds are to be used to improve the administration of elections for Federal office, including to enhance election technology and make election security improvements.",
+      "assistanceListingNumber": "90.404",
+      "competentAuthority": [
+        "fed:org/election-assistance-commission"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/election-assistance-commission/al-90-404-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-15301-15303",
+        "fed:law/pl-107-252"
+      ],
+      "source": [
+        "https://sam.gov/fal/93c84f7760b947e6b4665d0dd901677c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=90.404",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/election-assistance-commission/al-90-404-website",
+        "fed:channel/election-assistance-commission/al-90-404-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/election-assistance-commission",
+      "type": "PublicOrganisation",
+      "identifier": "election-assistance-commission",
+      "prefLabel": "ELECTION ASSISTANCE COMMISSION",
+      "title": "ELECTION ASSISTANCE COMMISSION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "election-assistance-commission"
+    },
+    {
+      "id": "fed:req/election-assistance-commission/al-90-404-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "election-assistance-commission.al-90-404-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "As defined by HAVA, only state recipients (including U.S. Territories and the District of Columbia) are eligible for this formula funding. Assistance is to be used to improve the administration of elections for federal office, including enhancing election technology and making election security improvements."
+    },
+    {
+      "id": "fed:law/42-usc-15301-15303",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 15301-15303",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/15301"
+      ]
+    },
+    {
+      "id": "fed:law/pl-107-252",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 107-252",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/107/public/252"
+      ]
+    },
+    {
+      "id": "fed:channel/election-assistance-commission/al-90-404-website",
+      "type": "Channel",
+      "identifier": "election-assistance-commission.al-90-404-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.eac.gov/grants/election-security-funds",
+      "ownedBy": [
+        "fed:org/election-assistance-commission"
+      ]
+    },
+    {
+      "id": "fed:channel/election-assistance-commission/al-90-404-phone",
+      "type": "Channel",
+      "identifier": "election-assistance-commission.al-90-404-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 866-747-1471.",
+      "ownedBy": [
+        "fed:org/election-assistance-commission"
+      ]
+    }
+  ]
+}

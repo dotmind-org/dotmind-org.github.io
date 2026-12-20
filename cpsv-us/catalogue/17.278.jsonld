@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/employment-and-training-administration/al-17-278",
+      "type": "PublicService",
+      "identifier": "employment-and-training-administration.al-17-278",
+      "title": "WIOA Dislocated Worker Formula Grants",
+      "description": "Title I of the Workforce Innovation and Opportunity Act (WIOA) authorized three of the six WIOA core programs. The WIOA Dislocated Worker program is one of the three core programs. The purpose of the WIOA Dislocated Worker (DW) program is to help dislocated workers get back to work as quickly as possible and overcome barriers to employment. When individuals become dislocated workers as a result of job loss, mass layoffs, global trade dynamics or transitions in economic sectors, the DW program provides services to assist them in re-entering the workforce. States can reserve up to 25 percent of their DW funds for Rapid Response activities. The program's success is measured by the following core indicators of performance: 1. Employment Rate - 2nd Quarter After Exit; 2. Employment Rate - 4th Quarter After Exit; 3. Median Earnings - 2nd Quarter After Exit; 4. Credential Attainment Rate; 5. Measurable Skill Gains.",
+      "assistanceListingNumber": "17.278",
+      "competentAuthority": [
+        "fed:org/employment-and-training-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/employment-and-training-administration/al-17-278-applicant-eligibility",
+        "fed:req/employment-and-training-administration/al-17-278-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-113-128"
+      ],
+      "source": [
+        "https://sam.gov/fal/55a582ba94a648f095e171594c064dda/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.278",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/employment-and-training-administration/al-17-278-website",
+        "fed:channel/employment-and-training-administration/al-17-278-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/employment-and-training-administration",
+      "type": "PublicOrganisation",
+      "identifier": "employment-and-training-administration",
+      "prefLabel": "EMPLOYMENT AND TRAINING ADMINISTRATION",
+      "title": "EMPLOYMENT AND TRAINING ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "employment-and-training-administration"
+    },
+    {
+      "id": "fed:req/employment-and-training-administration/al-17-278-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "employment-and-training-administration.al-17-278-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Under WIOA, the entities eligible to receive formula-based funding from the Department are the 50 states, Puerto Rico, the District of Columbia and the outlying areas. Funds are allotted based on a statutory formula and states, in turn, allocate funds to local workforce development boards (approximately 600), which are responsible for operating comprehensive American Job Centers (approximately 2,300 nationwide)."
+    },
+    {
+      "id": "fed:req/employment-and-training-administration/al-17-278-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "employment-and-training-administration.al-17-278-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals eligible for assistance through the Act are workers who have lost their jobs, including those dislocated as a result of plant closings or mass layoffs, and are unlikely to return to their previous industry or occupation; formerly self-employed individuals; and displaced homemakers who depend on income of another family member, but are no longer supported by that income. Priority of Service is given to veterans and other covered persons."
+    },
+    {
+      "id": "fed:law/pl-113-128",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 113-128",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/113/public/128"
+      ]
+    },
+    {
+      "id": "fed:channel/employment-and-training-administration/al-17-278-website",
+      "type": "Channel",
+      "identifier": "employment-and-training-administration.al-17-278-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.dol.gov/agencies/eta",
+      "ownedBy": [
+        "fed:org/employment-and-training-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/employment-and-training-administration/al-17-278-phone",
+      "type": "Channel",
+      "identifier": "employment-and-training-administration.al-17-278-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2026933177.",
+      "ownedBy": [
+        "fed:org/employment-and-training-administration"
+      ]
+    }
+  ]
+}

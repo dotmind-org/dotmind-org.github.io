@@ -1,0 +1,119 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-718",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-718",
+      "title": "Infrastructure Investment and Jobs Act Capital Maintenance and Improvement",
+      "description": "Capital Maintenance and Improvement for Forest Service The objective of Capital Maintenance and Improvement for the Forest Service is to ensure the longevity and efficiency of its infrastructure assets. This includes the maintenance and rehabilitation of mission-critical buildings, recreation sites, roads, bridges, dams, and the decommissioning of infrastructure assets no longer needed. The Forest Service aims to reduce the deferred maintenance backlog by investing in capital improvement and maintenance projects that address improvements, repairs, and rehabilitation of these assets. These projects are evaluated against predetermined criteria to ensure efficient and strategic investments that support the agency's mission and strategic goals. The Infrastructure Investment and Jobs Act (IIJA) establishes new funds to address these objectives.",
+      "assistanceListingNumber": "10.718",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-718-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-532-538",
+        "fed:law/16-usc-565a1-a3",
+        "fed:law/23-usc-205",
+        "fed:law/25-usc-3115b"
+      ],
+      "source": [
+        "https://sam.gov/fal/71a91b6b9b4d4a85ba6916a8efda7537/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.718",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-718-website",
+        "fed:channel/forest-service/al-10-718-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-718-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-718-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. Territory (or Possession) Government (including freely-associated states), U.S. State Government (including the District of Columbia), Interstate Organization, Federally Recognized Indian/Native American/Alaska Native Tribal Government, Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized), Municipality or Township government (inclusive of cities, towns, boroughs (except in Alaska), and villages), County Government (inclusive of boroughs in Alaska, parishes and other governmental entities with geographic regional control and authority), Other Local Government Consortium, Regional Organization (Intrastate), or Other Local Government Combination, State, Local, Tribal, Nonprofit Organization."
+    },
+    {
+      "id": "fed:law/16-usc-532-538",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 532-538",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/532"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-565a1-a3",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 565a1-a3",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/565a1-a3"
+      ]
+    },
+    {
+      "id": "fed:law/23-usc-205",
+      "type": "LegalResource",
+      "uscCitation": "23 U.S.C. 205",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/23/205"
+      ]
+    },
+    {
+      "id": "fed:law/25-usc-3115b",
+      "type": "LegalResource",
+      "uscCitation": "25 U.S.C. 3115b",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/25/3115b"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-718-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-718-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-718-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-718-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 707-562-8876.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-686",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-686",
+      "title": "Ending the HIV Epidemic: A Plan for America — Ryan White HIV/AIDS Program Parts A and B",
+      "description": "The purpose of this initiative is to focus resources in 48 counties, Washington, D.C., San Juan, Puerto Rico (PR), and seven states with the highest incidence or burden of HIV to implement effective and innovative strategies, interventions, approaches, and services to reduce new HIV infections in the United States. To reduce the new HIV infections in the U.S., the Ending the HIV Epidemic in the U.S. focuses on four key strategies: • Diagnose all people with HIV as early as possible; • Treat people with HIV rapidly and effectively to reach sustained viral suppression; • Prevent new HIV transmissions by using proven interventions; and • Respond quickly to potential HIV outbreaks to get needed prevention and treatment services to people who need them.",
+      "assistanceListingNumber": "93.686",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-686-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-686-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/89d2528f5a6e40709208c8aba30c0ae6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.686",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-686-website",
+        "fed:channel/health-resources-and-services-administration/al-93-686-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-686-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-686-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "U.S. Territories and possessions, State, Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals Eligible applicants are: RWHAP Part A funded Eligible Metropolitan Areas (EMAs) or Transitional Grant Areas (TGAs) whose service area includes one or more of the identified 48 HIV high burden counties; and the EMAs of Washington, D.C. and San Juan, PR. RWHAP Part B funded States/Territories identified as having a substantial rural HIV burden: Alabama, Arkansas, Kentucky, Mississippi, Missouri, Oklahoma, and South Carolina and the RWHAP Part B Program of the State of Ohio on behalf of Hamilton County."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-686-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-686-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals with HIV."
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-686-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-686-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ryanwhite.hrsa.gov",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-686-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-686-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 443-7344.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

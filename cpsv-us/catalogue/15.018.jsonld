@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/doi-departmental-offices/al-15-018",
+      "type": "PublicService",
+      "identifier": "doi-departmental-offices.al-15-018",
+      "title": "Energy Community Revitalization Program (ECRP)",
+      "description": "To unleash American energy and enhance public safety through grants to State and Tribal governments to plug orphaned oil and gas wells and to remediate and reclaim orphaned well sites on State, Tribal, and private lands, authorized by the Infrastructure Investment and Jobs Act and codified as 42 U.S.C. § 15907.",
+      "assistanceListingNumber": "15.018",
+      "competentAuthority": [
+        "fed:org/doi-departmental-offices"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/doi-departmental-offices/al-15-018-applicant-eligibility",
+        "fed:req/doi-departmental-offices/al-15-018-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/daaa6863b5654cf6bbb4a20be8dc2c0a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.018",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/doi-departmental-offices/al-15-018-website",
+        "fed:channel/doi-departmental-offices/al-15-018-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/doi-departmental-offices",
+      "type": "PublicOrganisation",
+      "identifier": "doi-departmental-offices",
+      "prefLabel": "DEPARTMENTAL OFFICES",
+      "title": "DEPARTMENTAL OFFICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/doi-departmental-offices/al-15-018-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "doi-departmental-offices.al-15-018-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State, Federally Recognized Indian Tribal Governments, Interstate Oil and Gas Compact Commission."
+    },
+    {
+      "id": "fed:req/doi-departmental-offices/al-15-018-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "doi-departmental-offices.al-15-018-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State, Federally Recognized Indian Tribal Governments, Interstate."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/doi-departmental-offices/al-15-018-website",
+      "type": "Channel",
+      "identifier": "doi-departmental-offices.al-15-018-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Funding opportunity announcements for Tribal programs, along with application packages and instructions, points of contact, and procedures for submitting applications will be available on the Tribal Orphaned Wells Program webpage: https://www.doi.gov/tribal-orphaned-wells-program Funding opportunity announcements for State programs, along with application packages, instructions, points of contact, and procedures for submitting application will be available on the State Orphaned Wells Program webpage: https://doi.gov/state-orphaned-wells-program",
+      "endpointURL": "https://www.doi.gov/orphanedwells",
+      "ownedBy": [
+        "fed:org/doi-departmental-offices"
+      ]
+    },
+    {
+      "id": "fed:channel/doi-departmental-offices/al-15-018-phone",
+      "type": "Channel",
+      "identifier": "doi-departmental-offices.al-15-018-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-579-1907.",
+      "ownedBy": [
+        "fed:org/doi-departmental-offices"
+      ]
+    }
+  ]
+}

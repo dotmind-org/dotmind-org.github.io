@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-197",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-197",
+      "title": "Childhood Lead Poisoning Prevention Projects, State and Local Childhood Lead Poisoning Prevention and Surveillance of Blood Lead Levels in Children",
+      "description": "To (1) Develop and/or enhance a surveillance system that monitors all blood lead levels; (2) assure that children who are potentially exposed to lead receive follow up care; (3) assure awareness and action among the general public and affected professionals in relation to preventing childhood lead poisoning in high risk areas in collaboration with other government and community based organizations.",
+      "assistanceListingNumber": "93.197",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-197-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b65d5bbb5ab146bfb3a36fbaa6cf5d3f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.197",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-197-website",
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-197-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-197-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-197-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Assistance will be provided to State health departments or their bonafide agents and the health departments of the following five local jurisdictions (or their bonafide agents)that have the highest estimated number of children with elevated blood lead levels : New York, NY; Chicago, IL; Detroit, MI; Los Angeles County, CA, and Philadelphia, PA, or their bona fide agents. Also eligible are health departments or other official organizational authorities of the District of Columbia, the Commonwealth of Puerto Rico, the Virgin Islands, the Commonwealth of the Northern Mariana Islands, American Samoa, Guam, the Federated States of Micronesia, the Republic of the Marshall Islands, the Republic of Palau, and federally recognized Indian tribal governments. Competition is limited by authorizing legislation."
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-197-website",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-197-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.cdc.gov",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-197-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-197-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 770.488.0563.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

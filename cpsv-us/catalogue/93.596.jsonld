@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-596",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-596",
+      "title": "Child Care Mandatory and Matching Funds of the Child Care and Development Fund",
+      "description": "The Mandatory and Matching portion (or Child Care Entitlement or CCE) of the Child Care and Development Fund (CCDF) program consists of two formula grant opportunities. The purpose of the two formula grants funds is to help certain families with low incomes access child care and to improve the quality of child care for all children.",
+      "assistanceListingNumber": "93.596",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-596-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-596-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-618"
+      ],
+      "source": [
+        "https://sam.gov/fal/af76e6bc37444c5b991129a7203c92f2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.596",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-596-website",
+        "fed:channel/administration-for-children-and-families/al-93-596-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-596-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-596-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility: All 50 States, the District of Columbia, American Samoa, Guam, Puerto Rico, the Commonwealth of the Northern Mariana Islands, the Virgin Islands of the United States, and Federally recognized Tribal Governments, including Alaskan Native Corporations. Eligibility for non-formula awards for technical assistance, research, demonstration, and evaluation projects can be found in the NOFOs or contract solicitations. Applications from individuals (including sole proprietorships) and foreign entities are not eligible and will be disqualified from competitive review and funding under this funding opportunity."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-596-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-596-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Children under age 13 (or, at the option of the lead agency, up to age 19, if physically or mentally incapable of self-care or under court supervision), who (1) reside with a family whose income does not exceed 85% of the State median income (SMI) for a family of the same size, and (2) who reside with a parent (or parents) who is working or attending job training or educational program, who or are in need of, or are receiving protective services. A lead agency shall re-determine a child’s eligibility for child care services no sooner than 12 months following the initial determination or most recent re-determination. Once determined eligible, children are expected to receive a minimum of 12 months of child care services, unless family income rises above 85% SMI or, at lead agency option, the family experiences a non-temporary cessation of work, education, or training."
+    },
+    {
+      "id": "fed:law/42-usc-618",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 618",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/618"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-596-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-596-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: A lead agency desiring to receive an allotment for a fiscal year is required to submit a three-year CCDF plan to the Administration for Children and Families, as well as financial and other information necessary for the award process. Each plan must contain certifications and assurances by the lead agency that it will comply with the requirements of the Child Care and Development Block Grant Act (CCDBG) Act. The plan must also include: the designation of a lead agency; the provision of assurances regarding policies and procedures as stated in Section 658E(c)(2) of the amended CCDBG Act; an outline of the proposed use of block grant funds in compliance with Section 658E(c)(3) of the CCDBG Act; the provision of certification regarding payment rates as stated in Section 658E(c)(4) of the CCDBG Act; and the establishment of a sliding fee scale. Additional requirements are specified by 45 CFR Parts 98 and 99.",
+      "endpointURL": "https://acf.gov/occ",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-596-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-596-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-401-4795.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

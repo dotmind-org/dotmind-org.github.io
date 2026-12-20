@@ -1,0 +1,84 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-624",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-624",
+      "title": "Food for Peace, Title II",
+      "description": "(1) Improve Political and Economic Stability in Beneficiary Countries through Improved Food Security (2) Establish New Markets for U.S. Agricultural Producers",
+      "assistanceListingNumber": "10.624",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-624-applicant-eligibility",
+        "fed:req/foreign-agricultural-service/al-10-624-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1721"
+      ],
+      "source": [
+        "https://sam.gov/fal/7eba9b03e49b4a73aef8fd0f1815581c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.624",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/foreign-agricultural-service/al-10-624-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-624-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-624-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private voluntary organizations or cooperatives (as defined at 7 USC §§ 1732(8) and 1732(4), respectively) and International Organizations (as defined at 22 USC § 288)"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-624-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-624-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Food insecure populations in designated foreign countries"
+    },
+    {
+      "id": "fed:law/7-usc-1721",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1721",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1721"
+      ]
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-624-phone",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-624-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-649-3873.",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-community-planning-and-development/al-14-241",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-241",
+      "title": "Housing Opportunities for Persons with AIDS",
+      "description": "To provide States, units of local government, or nonprofit organizations with the resources and incentives to devise long-term comprehensive strategies for meeting the supportive housing needs of low-income persons and their families living with HIV/AIDS in order to promote positive health outcomes, prevent homelessness, and sustain housing stability for HOPWA program beneficiaries.",
+      "assistanceListingNumber": "14.241",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-community-planning-and-development/al-14-241-applicant-eligibility",
+        "fed:req/assistant-secretary-for-community-planning-and-development/al-14-241-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/160703cf60644c70a3ac307c59139c53/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.241",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-241-website",
+        "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-241-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-community-planning-and-development",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-community-planning-and-development",
+      "prefLabel": "ASSISTANT SECRETARY FOR COMMUNITY PLANNING AND DEVELOPMENT",
+      "title": "ASSISTANT SECRETARY FOR COMMUNITY PLANNING AND DEVELOPMENT",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-community-planning-and-development/al-14-241-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-241-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Formula Program: Eligible applicants include cities that are the most populous unit of general local government in metropolitan statistical areas with more than 500,000 people and at least 2,000 HIV/AIDS cases and States with more than 2,000 HIV/AIDS cases outside of eligible metropolitan statistical areas. Awards are contingent upon the submission and approval by HUD of a jurisdiction's Consolidated Plan and Annual Action Plan. Competitive Program: Eligible applicants include States, units of general local government, and nonprofit organizations. Additional applicant eligibility may apply depending on the competitive grant opportunity. Awards are based on competitive applications, with priority given by congressional authority to the renewal or replacement of expiring permanent supportive housing project grants. If funds remain after the renewal/replacement process, they are distributed under a Notice of Funding Opportunity. Typically, competitive funding is available for two types of projects: 1) Special Projects of National Significance (SPNS): Due to their innovative nature or their potential for replication, SPNS projects are likely to serve as effective models in addressing the needs of eligible persons. These projects included grants that target assistance to underserved populations. 2) New Long-Term Projects: These projects provide housing and services for eligible persons in areas of the nation that did not qualify for HOPWA formula allocations. Nonprofit organizations are eligible to apply as competitive grantees but may also serve as a project sponsor (subrecipient) under any competitive or formula grant."
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-community-planning-and-development/al-14-241-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-241-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "There are two basic elements of HOPWA eligibility: family has a least one person living with HIV/AIDS. This includes families where the only eligible person is a minor. Medical verification of status is required; and total household income is less than 80% of the Area Median Income (AMI), as defined by HUD. A person living with HIV/AIDS or a family member regardless of income is eligible to receive HOPWA housing information services. Any person living in proximity to a community residence is eligible to participate in that residence's community outreach and educational activities regarding HIV/AIDS."
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-241-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-241-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hudexchange.info/programs/hopwa/",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-241-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-241-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-402-5916.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ]
+    }
+  ]
+}

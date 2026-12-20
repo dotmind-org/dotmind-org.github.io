@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-032",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-032",
+      "title": "Indian Economic Development",
+      "description": "To assist Federally Recognized Indian Tribal Governments by providing the resources necessary to develop a self-sustaining economic base. The program provides opportunities for business development, the coordination and integration of programs through out the Federal government, and the partnering of Federally Recognized Indian Tribal Governments with local government and the public and private business sector.",
+      "assistanceListingNumber": "15.032",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-032-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-032-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a4fbcdaf79b34753bb4b9c81de1cd791/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.032",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-032-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-032-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-032-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-032-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-032-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-032-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and their members."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-032-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-032-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Initial applications to administer the program must contain the information specified in 25 CFR, Part 900, Subpart C, \"Contract Proposal Contents.\" Completed applications should be submitted to the local Bureau of Indian Affairs agency office listed in Appendix IV of the Catalog. In some instances, the application will be forwarded to the Regional Director for approval.",
+      "endpointURL": "https://www.grants.gov/",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-032-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-032-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2022083559.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

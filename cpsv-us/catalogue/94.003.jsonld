@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/corporation-for-national-and-community-service/al-94-003",
+      "type": "PublicService",
+      "identifier": "corporation-for-national-and-community-service.al-94-003",
+      "title": "AmeriCorps State Commissions Support Grant",
+      "description": "To develop a State plan, to assist States in the application process, and to provide oversight of funded AmeriCorps programs within each State. The funds enable States to form a 15 to 25 member, independent, bipartisan commission appointed by a governor to implement service programs in their State.",
+      "assistanceListingNumber": "94.003",
+      "competentAuthority": [
+        "fed:org/corporation-for-national-and-community-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/corporation-for-national-and-community-service/al-94-003-applicant-eligibility",
+        "fed:req/corporation-for-national-and-community-service/al-94-003-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-13"
+      ],
+      "source": [
+        "https://sam.gov/fal/cc6abc955caa46b0b5b02d9b242b458f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=94.003",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/corporation-for-national-and-community-service/al-94-003-website",
+        "fed:channel/corporation-for-national-and-community-service/al-94-003-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/corporation-for-national-and-community-service",
+      "type": "PublicOrganisation",
+      "identifier": "corporation-for-national-and-community-service",
+      "prefLabel": "Corporation for National and Community Service",
+      "title": "Corporation for National and Community Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "corporation-for-national-and-community-service"
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-003-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-003-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Only State Service Commissions are eligible to apply."
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-003-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-003-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States will benefit. See program’s Application Instructions."
+    },
+    {
+      "id": "fed:law/pl-111-13",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-13",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/13"
+      ]
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-003-website",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-003-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://americorps.gov",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-003-phone",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-003-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-606-6659.",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    }
+  ]
+}

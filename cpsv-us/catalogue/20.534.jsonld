@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-transit-administration/al-20-534",
+      "type": "PublicService",
+      "identifier": "federal-transit-administration.al-20-534",
+      "title": "Community Project Funding Congressionally Directed Spending",
+      "description": "Community Project Funding is made available in amounts specified by Congress to assist in financing projects specified by Congress.",
+      "assistanceListingNumber": "20.534",
+      "competentAuthority": [
+        "fed:org/federal-transit-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/federal-transit-administration/al-20-534-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c243b59aa901414e998a47177c1b2920/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.534",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-transit-administration/al-20-534-website",
+        "fed:channel/federal-transit-administration/al-20-534-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-transit-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-transit-administration",
+      "prefLabel": "FEDERAL TRANSIT ADMINISTRATION",
+      "title": "FEDERAL TRANSIT ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-transit-administration"
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-534-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-534-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Chapter 53 Bipartisan Infrastructure Law eligible FTA recipients."
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-534-website",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-534-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Grant recipients and their allocations are determined by Congress. All recipients are specifically identified in the Appropriations Act corresponding with the applicable fiscal year.",
+      "endpointURL": "https://www.transit.dot.gov/grant-programs/community-project-fundingcongressionally-directed-spending",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-534-phone",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-534-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023662053.",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-610",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-610",
+      "title": "Surveys, Studies, Investigations and Special Purpose Grants within the Office of the Administrator",
+      "description": "The goals of these assistance programs are to: (1) improve the capability of state environmental agencies and their leadership to protect and improve human health and the environment; (2) develop tools and strategies to reduce interstate barriers to the deployment of innovative environmental technologies; and (3) promote collaboration on projects and activities within the states and enable wider and more coordinated state input on national environmental issues.",
+      "assistanceListingNumber": "66.610",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-610-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-610-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-106-74"
+      ],
+      "source": [
+        "https://sam.gov/fal/a612beb2917c44a495531307e7d1b187/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.610",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-610-website",
+        "fed:channel/environmental-protection-agency/al-66-610-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-610-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-610-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. State Government (including the District of Columbia), State, Nonprofit Organization, U.S. Territory (or Possession) Government (including freely-associated states), Other."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-610-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-610-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State agencies and local governments, U.S. territories and possessions, universities and colleges, hospitals, laboratories, and other public and private nonprofit institutions."
+    },
+    {
+      "id": "fed:law/pl-106-74",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-74",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/74"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-610-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-610-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/aboutepa/about-office-congressional-and-intergovernmental-relations-ocir",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-610-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-610-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-430-9260.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

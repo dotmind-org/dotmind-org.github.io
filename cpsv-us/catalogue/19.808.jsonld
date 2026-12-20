@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-808",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-808",
+      "title": "Multilateral and Nuclear Affairs",
+      "description": "To support the goals of the U.S. Department of State. This is for payments only by/for the office of Multilateral and Nuclear Affairs.",
+      "assistanceListingNumber": "19.808",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-808-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1394e2fe77f044088a532d4457519271/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.808",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-808-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-808-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "There is no application, an agreement must already be in place."
+    }
+  ]
+}

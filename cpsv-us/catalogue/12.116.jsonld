@@ -1,0 +1,102 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-116",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-116",
+      "title": "Department of Defense Appropriation Act of 2003",
+      "description": "For developing a system for prioritization of mitigation and cost to complete estimates for mitigation, on Indian lands resulting from Department of Defense activities. For the mitigation of environmental impacts, including training and technical assistance to tribes, related administrative support, the gathering of information, documenting of environmental damage, and developing a system for prioritization of mitigation and cost to complete estimates for mitigation, on Indian lands resulting from Department of Defense activities.",
+      "assistanceListingNumber": "12.116",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-116-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-2713",
+        "fed:law/pl-119-4"
+      ],
+      "source": [
+        "https://sam.gov/fal/b31cfe5a7f6b4f24acdb2ffd82fe5829/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.116",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-army/al-12-116-website",
+        "fed:channel/dept-of-the-army/al-12-116-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-116-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-116-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The 50 States, the District of Columbia, Guam, American Samoa, the Commonwealth of the Northern Marinas, Palau Island, the Commonwealth of Puerto Rico, the Virgin Islands, and Federally recognized Indian tribes."
+    },
+    {
+      "id": "fed:law/10-usc-2713",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 2713",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/2713"
+      ],
+      "description": "Native American lands environmental mitigation program."
+    },
+    {
+      "id": "fed:law/pl-119-4",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 119-4",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/119/public/4"
+      ],
+      "description": "Full-Year Continuing Appropriations and Extensions Act, Division IV, 2025, March 15, 2025"
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-116-website",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-116-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.spa.usace.army.mil/Missions/Civil-Works/Tribal-Program/NALEMP/",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-116-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-116-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-316-0638.",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    }
+  ]
+}

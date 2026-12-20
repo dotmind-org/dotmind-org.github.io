@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-923",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-923",
+      "title": "Disadvantaged Health Professions Faculty Loan Repayment Program (FLRP)",
+      "description": "The Faculty Loan Repayment Program (FLRP) provides loan repayment assistance to faculty members from economically and environmentally disadvantaged backgrounds with eligible health professions degrees or certificates to serve at eligible academic institutions in the following disciplines: allopathic, osteopathic, podiatric or veterinary medicine; dentistry, pharmacy, optometry, nursing (RN or Advanced Practice RN), physician assistants, allied health or graduate programs in public health or behavioral and mental health for a 2-year service commitment.",
+      "assistanceListingNumber": "93.923",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-923-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/67076fd059ca45daa8d5699afceee369/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.923",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-923-website",
+        "fed:channel/health-resources-and-services-administration/al-93-923-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-923-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-923-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants must: (1) be U.S. citizens (either U.S. born or naturalized), U.S. nationals or lawful permanent residents; (2) be from an economically or environmentally disadvantaged background; (3) have a degree or certificate in one of the following health profession disciplines: allopathic, osteopathic, podiatric or veterinary medicine; dentistry, pharmacy, optometry, nursing (RN or APRN), physician assistants, allied health, or graduate programs in public health or behavioral and mental health; or are enrolled in an approved graduate training program in one of the health professions listed above, or are enrolled as full-time students (in the disciplines listed above) at an accredited health professions institution and are in the final course of study or program leading to a degree from that institution; (4) have an employment commitment from an eligible health professions school for a full-time or part-time (as defined by the school) faculty position for a minimum of 2 years; and (5) have a written agreement with an eligible health professions school that has agreed to pay full or partial match toward the principal and interest for the applicant’s education loans in equivalent loan repayment amounts made by HHS under FLRP. For institutions that are unable to provide matching loan repayments, applicants must provide an official letter from the employer requesting a full or partial waiver with supporting documentation justifying the undue financial hardship necessary for a waiver to be granted."
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-923-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-923-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://bhw.hrsa.gov/loansscholarships/flrp",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-923-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-923-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3014434122.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

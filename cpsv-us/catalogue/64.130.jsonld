@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-affairs-department/al-64-130",
+      "type": "PublicService",
+      "identifier": "veterans-affairs-department.al-64-130",
+      "title": "Veteran Rapid Retraining Assistance Program",
+      "description": "The Veteran Rapid Retraining Assistance Program (VRRAP) was enacted on March 11, 2021, and reached its statutory end date for enrolling new students on December 10, 2022. VRRAP provides an eligible Veteran with up to 12 months of tuition and fees and a monthly housing allowance based on Post-9/11 GI Bill rates, to be used towards training in a covered program of education (high demand occupation, as determined by the Commission of Labor Statistics). VRRAP ends 21 months after the date of enactment and is limited to a maximum of 17,250 participants and up to $386 million. In order to be eligible for VRRAP, a Veteran must meet the following criteria: • At least 22 years of age and less than 67 years of age • Unemployed due to COVID-19 pandemic • Not eligible for GI Bill or Veteran Readiness and Employment benefits • Not enrolled in a Federal or State jobs program • Not rated as totally disabled because you cannot work • Not receiving unemployment compensation including enhanced benefits under the CARES Act, P.L. 116-136 Under VRRAP, schools are paid as follows: • 50-percent of the total amount payable is paid to the school when the eligible Veteran begins the program of education • 25-percent of the total amount payable is paid to the school when the eligible Veteran completes the program of education • 25-percent of the total amount payable is paid to the school when the eligible Veteran finds employment to a field related to the program of education within 180 days after program completion / withdrawal",
+      "assistanceListingNumber": "64.130",
+      "competentAuthority": [
+        "fed:org/veterans-affairs-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/veterans-affairs-department/al-64-130-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-2"
+      ],
+      "source": [
+        "https://sam.gov/fal/e4f6cf94a6b14ae99ca43e82c432a520/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.130",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/veterans-affairs-department/al-64-130-website",
+        "fed:channel/veterans-affairs-department/al-64-130-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/veterans-affairs-department",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-affairs-department",
+      "prefLabel": "Department of Veterans Affairs",
+      "title": "Department of Veterans Affairs",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "veterans-affairs-department"
+    },
+    {
+      "id": "fed:req/veterans-affairs-department/al-64-130-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-affairs-department.al-64-130-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All Veterans who served in the active military, naval or air service, and who were discharged or released there from under conditions other than dishonorable, or a member of a reserve component of the Armed Forces who performs active service for a period of 30 days or longer by reason of a covered public health emergency."
+    },
+    {
+      "id": "fed:law/pl-117-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/2"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-affairs-department/al-64-130-website",
+      "type": "Channel",
+      "identifier": "veterans-affairs-department.al-64-130-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.va.gov/education",
+      "ownedBy": [
+        "fed:org/veterans-affairs-department"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-affairs-department/al-64-130-phone",
+      "type": "Channel",
+      "identifier": "veterans-affairs-department.al-64-130-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-461-9800.",
+      "ownedBy": [
+        "fed:org/veterans-affairs-department"
+      ]
+    }
+  ]
+}

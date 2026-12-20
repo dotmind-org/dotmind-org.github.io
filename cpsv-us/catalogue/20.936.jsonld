@@ -1,0 +1,75 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-the-secretary/al-20-936",
+      "type": "PublicService",
+      "identifier": "office-of-the-secretary.al-20-936",
+      "title": "Transportation Demonstration Program",
+      "description": "Transportation Demonstration grants are for infrastructure projects that expand intermodal and multimodal freight and cargo transportation infrastructure, including airport development under chapter 471 of title 49. The following types of entities are eligible: 1. Maritime port authorities that have a terminal railway that serves a port under the jurisdiction of the authority; AND the location of the authority, as identified by its outermost geographic boundary, is not more than 10 miles from a former military airport classified as a general aviation airport in the National Plan on Integrated Airport System (NPIAS) report for fiscal years (FY) 2019 to 2013. 2. Former military airports where the airport is classified as a general aviation airport in the NPIAS for FY 2019 to 2023; AND the airport is located not more than 10 miles from a maritime port authority that uses a terminal railway.",
+      "assistanceListingNumber": "20.936",
+      "competentAuthority": [
+        "fed:org/office-of-the-secretary"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-the-secretary/al-20-936-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-260"
+      ],
+      "source": [
+        "https://sam.gov/fal/1c3f281a602744aeabc21fedda19749c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.936",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-the-secretary/al-20-936-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-the-secretary",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-the-secretary",
+      "prefLabel": "OFFICE OF THE SECRETARY",
+      "title": "OFFICE OF THE SECRETARY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-the-secretary/al-20-936-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-the-secretary.al-20-936-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "There are only two types of eligible applicants: 1. Maritime Port authorities with a terminal railway that serves a port under the jurisdiction of the authority; AND the location of the authority, as identified by its outermost geographic boundary, is not more than 10 miles from a former military airport classified as a general aviation airport in the National Plan on Integrated Airport System (NPIAS) report for fiscal years (FY) 2019 to 2023. 2. Former military airports that are classified as a general aviation airport in the NPIAS for FY 2019 to 2023; AND the airport is located not more than 10 miles from a maritime port authority that uses a terminal railway."
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-the-secretary/al-20-936-phone",
+      "type": "Channel",
+      "identifier": "office-of-the-secretary.al-20-936-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-893-0552.",
+      "ownedBy": [
+        "fed:org/office-of-the-secretary"
+      ]
+    }
+  ]
+}

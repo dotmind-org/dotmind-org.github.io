@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-050",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-050",
+      "title": "Prime Technical Assistance",
+      "description": "To increase the number of microenterprises and to enhance the management capability of microentrepreneurs in starting, expanding and/or growing their business; to provide training and capacity building services to enhance existing Microenterprise Development Organizations (MDOs) and expand the universe of MDOs that provide microenterprise development training programs and services; and to fund research and development of best practices for training and technical assistance consistent with the PRIME Act.",
+      "assistanceListingNumber": "59.050",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-050-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-050-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-106-102"
+      ],
+      "source": [
+        "https://sam.gov/fal/fe1f1cac49fd4afc8d7ccd1e74a5718e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.050",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-050-website",
+        "fed:channel/small-business-administration/al-59-050-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-050-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-050-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Grant recipients shall be non-profit microenterprise development organizations or programs (or a collaborative thereof) that have a demonstrated record of delivering microenterprise services to disadvantaged entrepreneurs, an intermediary, a microenterprise development organization or program that is accountable to a local community, working in conjunction with a State or local government or Indian tribe, or an Indian tribe acting on its' own, if the tribe can certify that no private organization or program referred to in this paragraph exists within its' jurisdiction."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-050-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-050-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Disadvantaged entrepreneurs, microenterprises, and microenterprise development organizations as defined in the Act."
+    },
+    {
+      "id": "fed:law/pl-106-102",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-102",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/102"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-050-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-050-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov/",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-050-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-050-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-710-5133.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

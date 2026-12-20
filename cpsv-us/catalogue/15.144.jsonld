@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-144",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-144",
+      "title": "Indian Child Welfare Act Title II Grants",
+      "description": "To promote the stability and security of American Indian tribes and families by protecting American Indian children and preventing the separation of American Indian families and providing assistance to Indian tribes in the operation of child and family service programs designed to prevent the break up families.",
+      "assistanceListingNumber": "15.144",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-144-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-144-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3cf28c768b8545bf88880d78838b516e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.144",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-144-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-144-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-144-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-144-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-144-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-144-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "American Indian children and families."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-144-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-144-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Application procedures are contained in 25 CFR Part 23, Subpart C \"Grants to Indian Tribes for Title II Indian Child and Family Service Programs.\" The application must contain the information specified in Section 23.33 \"Tribal Government Application Content.\" Completed applications should be submitted to the local Bureau of Indian Affairs agency or regional office listed in Appendix IV.",
+      "endpointURL": "https://www.bia.gov/bia/ois/dhs",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-144-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-144-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-513-7621.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

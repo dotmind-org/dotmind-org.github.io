@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-576",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-576",
+      "title": "Refugee and Entrant Assistance Discretionary Grants",
+      "description": "The goal of this listing is to provide assistance to refugees by: 1. Assisting refugees in obtaining the skills which are necessary for economic self-sufficiency, including projects for job training, employment services, day care, professional refresher training, and other recertification services; 2. Providing training in English where necessary (regardless of whether the refugees are employed or receiving cash or other assistance); and 3. Providing where specific needs have been shown and recognized by the Director, health (including mental health) services, social services, educational and other services. Funded discretionary programs under this listing include: Refugee Individual Development Accounts (IDA), Refugee Agricultural Partnership Project (RAPP), Refugee Family Child Care Microenterprise Development (RFCCMED), Refugee Career Pathways (RCP), Refugee Microenterprise Development (MED), Preferred Communities (PC), Ethnic Community Self-Help (ECSH), Refugee Technical Assistance Program (RTAP), Services for Afghan Survivors Impacted by Combat (SASIC), Support for Trauma-Affected Refugees (STAR), Employer Engagement Program (EEP), National Refugee Children and Youth Resilience (NRCYR) Program, and National Refugee Leadership and Lived Experience Council (NRLLEC) Program.",
+      "assistanceListingNumber": "93.576",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-576-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-576-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/75454365b57e43858922f72128d27f84/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.576",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-576-website",
+        "fed:channel/administration-for-children-and-families/al-93-576-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-576-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-576-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public and private nonprofit agencies may apply for these awards. Faith-based and community organizations that meet the eligibility requirements are eligible."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-576-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-576-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Refugees, certain Amerasian immigrants from Vietnam, Cuban/Haitian entrants, asylees, victims of a severe form of trafficking, Iraqi and Afghan Special Immigrants and Afghan and Ukrainian Humanitarian Parolees as outlined in ORR PL 22-10 and ORR PL 22-13 are eligible for services and assistance through funded projects in a community. Detailed information on eligibility of ORR-funded projects is available at 45 § CFR 400.43 and ORR Policy Letter 16-01, which can be found on the ORR website at: www.acf.hhs.gov/programs/orr/resource/policy-letter-16-01."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-576-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-576-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.gov/orr",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-576-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-576-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024014559.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

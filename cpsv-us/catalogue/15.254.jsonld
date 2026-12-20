@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-surface-mining-reclamation-and-enforcement/al-15-254",
+      "type": "PublicService",
+      "identifier": "office-of-surface-mining-reclamation-and-enforcement.al-15-254",
+      "title": "OSM/VISTA AmeriCorps",
+      "description": "The purpose of the OSMRE Youth Program is to carry out appropriate environmental projects cooperatively with non-profit IRS 501(c)(3) eligible applicants that have access to AmeriCorps Volunteers to Service to America positions through partnership with the Corporation for National and Community or other intermediary organization on issues impacting coal communities and historic coal mining areas. The goal is to promote and stimulate public purposes such as education, job training, development of responsible citizenship and productive community involvement. The program is designed to further the understanding and appreciation of natural and cultural resources through the involvement of youth and young adults. It is also designed to continue the longstanding efforts of OSMRE to provide opportunities for public service, youth employment, minority youth development, training, and participation of young adults in accomplishing environmental-related work.",
+      "assistanceListingNumber": "15.254",
+      "competentAuthority": [
+        "fed:org/office-of-surface-mining-reclamation-and-enforcement"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-surface-mining-reclamation-and-enforcement/al-15-254-applicant-eligibility",
+        "fed:req/office-of-surface-mining-reclamation-and-enforcement/al-15-254-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/23b00f36f1604a5081c7ab7a82eae719/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.254",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-surface-mining-reclamation-and-enforcement/al-15-254-website",
+        "fed:channel/office-of-surface-mining-reclamation-and-enforcement/al-15-254-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-surface-mining-reclamation-and-enforcement",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-surface-mining-reclamation-and-enforcement",
+      "prefLabel": "OFFICE OF SURFACE MINING, RECLAMATION AND ENFORCEMENT",
+      "title": "OFFICE OF SURFACE MINING, RECLAMATION AND ENFORCEMENT",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "surface-mining-reclamation-and-enforcement-office"
+    },
+    {
+      "id": "fed:req/office-of-surface-mining-reclamation-and-enforcement/al-15-254-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-surface-mining-reclamation-and-enforcement.al-15-254-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The not-for-profit sponsor organization will be responsible for the daily operation of the OSMRE/VISTA Program, working closely with OSMRE to ensure the program aligns with the mission of the Bureau. Eligible sponsor organizations will have, at minimum, the following to be considered eligible: • Have a 501(c)(3) status • Have access to AmeriCorps positions through partnership with the Corporation for National and Community Service, or other intermediary organization • Have the organizational capacity to oversee participants in the field and across the country"
+    },
+    {
+      "id": "fed:req/office-of-surface-mining-reclamation-and-enforcement/al-15-254-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-surface-mining-reclamation-and-enforcement.al-15-254-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Youth and local communities that benefit from reclamation of abandoned mine lands; Youth interested in gaining experience in a Federal agency."
+    },
+    {
+      "id": "fed:channel/office-of-surface-mining-reclamation-and-enforcement/al-15-254-website",
+      "type": "Channel",
+      "identifier": "office-of-surface-mining-reclamation-and-enforcement.al-15-254-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Application should be submitted in response to a Notice of Funding Opportunity (NOFO) posted on Grants.gov.",
+      "endpointURL": "http://www.osmre.gov",
+      "ownedBy": [
+        "fed:org/office-of-surface-mining-reclamation-and-enforcement"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-surface-mining-reclamation-and-enforcement/al-15-254-phone",
+      "type": "Channel",
+      "identifier": "office-of-surface-mining-reclamation-and-enforcement.al-15-254-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 208-2868.",
+      "ownedBy": [
+        "fed:org/office-of-surface-mining-reclamation-and-enforcement"
+      ]
+    }
+  ]
+}

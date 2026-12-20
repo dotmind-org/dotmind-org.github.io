@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-770",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-770",
+      "title": "Water and Waste Facility Loans and Grants to Alleviate Health Risks for Colonias and Tribal Lands",
+      "description": "This program helps get safe reliable drinking water and waste disposal services to low-income rural areas whose residents are experiencing a significant health risk due to the fact that a significant proportion of the community's residents do not have access to, or are not served by, adequate affordable water supply systems or waste disposal facilities.",
+      "assistanceListingNumber": "10.770",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-770-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1005",
+        "fed:law/7-usc-1989"
+      ],
+      "source": [
+        "https://sam.gov/fal/afe25d4d59d34ec6959880fdb6e20c5c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.770",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-utilities-service/al-10-770-website",
+        "fed:channel/rural-utilities-service/al-10-770-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-770-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-770-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Local level governments, Indian Tribes on Federal and State reservations, and other federally recognized Indian Tribes, U.S. Territories and possessions, and nonprofit associations can receive assistance under this program. Except for rural areas known as \"Colonia\" along the U.S./Mexico border, the projects funded under this program must primarily provide water and/or waste disposal services to residents of a county where the per capita income of the residents is not more than 70 percent of the most recent national average per capita income, as determined by the U.S. Department of Commerce, and unemployment rate of the residents is not less than 125 percent of the most recent national average unemployment rate, as determined by the Bureau of Labor Statistics. Also the residents must face significant health risks due to not having access to an affordable community water and/or waste disposal system."
+    },
+    {
+      "id": "fed:law/16-usc-1005",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1005",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1005"
+      ]
+    },
+    {
+      "id": "fed:law/7-usc-1989",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1989",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1989"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-770-website",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-770-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/all-programs/water-environmental-programs",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-770-phone",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-770-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-690-1078.",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    }
+  ]
+}

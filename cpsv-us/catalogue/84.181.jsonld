@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-special-education-and-rehabilitative-services/al-84-181",
+      "type": "PublicService",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-181",
+      "title": "Special Education-Grants for Infants and Families",
+      "description": "To provide grants to States to assist them to implement and maintain a Statewide, comprehensive, coordinated, multidisciplinary, interagency system to make available early intervention services to infants and toddlers with disabilities and their families.",
+      "assistanceListingNumber": "84.181",
+      "competentAuthority": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-special-education-and-rehabilitative-services/al-84-181-applicant-eligibility",
+        "fed:req/office-of-special-education-and-rehabilitative-services/al-84-181-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/70d7275037594bbd8818b43b8aea1a0a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.181",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-181-website",
+        "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-181-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-special-education-and-rehabilitative-services",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-special-education-and-rehabilitative-services",
+      "prefLabel": "Office of Special Education and Rehabilitative Services",
+      "title": "Office of Special Education and Rehabilitative Services",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-special-education-and-rehabilitative-services/al-84-181-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-181-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are the following 57 entities: the 50 States, the District of Columbia, the Commonwealth of Puerto Rico, the Bureau of Indian Education within the U.S. Department of the Interior and the following four outlying area jurisdictions: Guam, American Samoa, the Virgin Islands, and the Commonwealth of the Northern Mariana Islands."
+    },
+    {
+      "id": "fed:req/office-of-special-education-and-rehabilitative-services/al-84-181-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-181-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The beneficiaries are infants and toddlers with disabilities aged birth through 2 and their families and at the State's option, children with disabilities ages three through five and their families."
+    },
+    {
+      "id": "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-181-website",
+      "type": "Channel",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-181-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Specific application procedures are provided in the application form for the program. The State lead agencies, the applicants for this program, are designated by the Governor.",
+      "endpointURL": "https://www.ed.gov/grants-and-programs/formula-grants/formula-grants-special-populations/special-education-early-intervention-program-for-infants-and-toddlers-with-disabilities",
+      "ownedBy": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-181-phone",
+      "type": "Channel",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-181-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 245-7309.",
+      "ownedBy": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ]
+    }
+  ]
+}

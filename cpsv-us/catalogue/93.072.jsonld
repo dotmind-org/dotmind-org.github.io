@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-072",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-072",
+      "title": "Lifespan Respite Care Program",
+      "description": "To expand and enhance respite care services to family caregivers; improve the statewide dissemination and coordination of respite care; and to provide, supplement, or improve access and quality of respite care services to family caregivers, thereby reducing family caregiver strain. The Act also creates a National Lifespan Respite Resource Center designed to maintain a national database on lifespan respite care; provide training and technical assistance to State, community and nonprofit respite care programs; and provide information, referral, and educational programs to the public on lifespan respite care.",
+      "assistanceListingNumber": "93.072",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-072-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-201",
+        "fed:law/pl-109-442"
+      ],
+      "source": [
+        "https://sam.gov/fal/5f3a2e368aa34306ad952ed6f3829d6b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.072",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-072-website",
+        "fed:channel/administration-for-community-living-acl/al-93-072-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-072-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-072-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "None"
+    },
+    {
+      "id": "fed:law/42-usc-201",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 201",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/201"
+      ]
+    },
+    {
+      "id": "fed:law/pl-109-442",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-442",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/442"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-072-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-072-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acl.gov",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-072-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-072-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 795-7342.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

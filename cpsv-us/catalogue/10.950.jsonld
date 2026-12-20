@@ -1,0 +1,55 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-agricultural-statistics-service/al-10-950",
+      "type": "PublicService",
+      "identifier": "national-agricultural-statistics-service.al-10-950",
+      "title": "Agricultural Statistics Reports",
+      "description": "The objective for NASS is to formulate, develop, and administer programs for collecting and publishing statistics related to agriculture, resources, and rural communities.",
+      "assistanceListingNumber": "10.950",
+      "competentAuthority": [
+        "fed:org/national-agricultural-statistics-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/information",
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-agricultural-statistics-service/al-10-950-applicant-eligibility",
+        "fed:req/national-agricultural-statistics-service/al-10-950-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4464d1a32dd24f3b8d7c48abd2ccf1af/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.950",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-agricultural-statistics-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-agricultural-statistics-service",
+      "prefLabel": "National Agricultural Statistics Service",
+      "title": "National Agricultural Statistics Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-agricultural-statistics-service"
+    },
+    {
+      "id": "fed:req/national-agricultural-statistics-service/al-10-950-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-agricultural-statistics-service.al-10-950-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Anyone/general public. REE Agencies may enter into a non-assistance cooperative agreements with eligible entities to further research, extension, or teaching programs in the food and agricultural sciences. Eligible entities are any State agricultural experimental station, State cooperative extension service, any college or university, other research or education institution or organization, Federal or private agency or organization, an individual, or other party, either foreign or domestic. 7 USC 3318."
+    },
+    {
+      "id": "fed:req/national-agricultural-statistics-service/al-10-950-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-agricultural-statistics-service.al-10-950-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Farmers and agricultural producers, marketing and processing groups, transportation and handler groups, consumers, state and local governments, educational institutions, and the general public including those located in the U.S. Territories."
+    }
+  ]
+}

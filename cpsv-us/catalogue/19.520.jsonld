@@ -1,0 +1,64 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-population-refugees-and-migration/al-19-520",
+      "type": "PublicService",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-520",
+      "title": "Overseas Refugee Assistance Programs for Europe",
+      "description": "Assist refugees and internally displaced persons (IDPs) in Europe and Central Asia. Provides life-saving assistance to the most vulnerable IDPs and refugees produced by the war in Ukraine and conflict in Georgia, Armenia, and Azerbaijan and critical humanitarian assistance to those affected by the conflict. Provide protection to refugees, asylum seekers, and individuals at risk for statelessness.",
+      "assistanceListingNumber": "19.520",
+      "competentAuthority": [
+        "fed:org/bureau-of-population-refugees-and-migration"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-520-applicant-eligibility",
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-520-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-2601"
+      ],
+      "source": [
+        "https://sam.gov/fal/dba4b53ba37e490399a8281e6c444e19/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.520",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-population-refugees-and-migration",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-population-refugees-and-migration",
+      "prefLabel": "Bureau of Population, Refugees, and Migration",
+      "title": "Bureau of Population, Refugees, and Migration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-520-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-520-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: International Organization, Nonprofit Organization."
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-520-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-520-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: International Organization, Nonprofit Organization, Refugee."
+    },
+    {
+      "id": "fed:law/22-usc-2601",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 2601",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/2601"
+      ]
+    }
+  ]
+}

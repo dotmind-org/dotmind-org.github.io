@@ -1,0 +1,64 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-population-refugees-and-migration/al-19-041",
+      "type": "PublicService",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-041",
+      "title": "Strategic Global Priorities",
+      "description": "Addresses the humanitarian needs of displaced and stateless persons and their receiving communities, including returnees and promotes durable solutions—including voluntary return, local (re)integration, and resettlement and conducts strategic diplomacy with governments and stakeholders.",
+      "assistanceListingNumber": "19.041",
+      "competentAuthority": [
+        "fed:org/bureau-of-population-refugees-and-migration"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-041-applicant-eligibility",
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-041-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/21-usc-2601"
+      ],
+      "source": [
+        "https://sam.gov/fal/fe37d7eb952c4f769b29d41c7c4b5bce/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.041",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-population-refugees-and-migration",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-population-refugees-and-migration",
+      "prefLabel": "Bureau of Population, Refugees, and Migration",
+      "title": "Bureau of Population, Refugees, and Migration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-041-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-041-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Migration and Refugee Assistance (MRA) Account designates primary UN or IO recipient organizations. NGO or other private sector activities must be complementary to, and coordinated with, UN programs."
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-041-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-041-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Refugees, victims of conflict, internally displaced persons, stateless persons, vulnerable migrants, and other persons at risk and in need of assistance."
+    },
+    {
+      "id": "fed:law/21-usc-2601",
+      "type": "LegalResource",
+      "uscCitation": "21 U.S.C. 2601",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/21/2601"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-048",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-048",
+      "title": "Special Programs for the Aging, Title IV, and Title II, Discretionary Projects",
+      "description": "To support the development and testing of innovative programs, services and systems of support that respond to the needs of the nation’s growing elderly population and those individuals in need of long term services and supports (LTSS), to improve knowledge of the problems and needs of the elderly, to help ensure adequately trained personnel in the field of aging, and to demonstrate better ways of improving the quality of life for the elderly, their caregivers and people with disabilities.",
+      "assistanceListingNumber": "93.048",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-048-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/10b1701229cd4492a3e5fbfd8fc446ab/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.048",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-048-website",
+        "fed:channel/administration-for-community-living-acl/al-93-048-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-048-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-048-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Grants may be made to any public or nonprofit private agency, organization, or institution. Contracts may be awarded to any agency, organization or institution. Grants and contracts are not available to individuals."
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-048-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-048-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acl.gov",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-048-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-048-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202 795-7342.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

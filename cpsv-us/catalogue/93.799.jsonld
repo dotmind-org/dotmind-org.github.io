@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-799",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-799",
+      "title": "CARA ACT Comprehensive Addition and Recovery Act of 2016",
+      "description": "Grants awarded through the CARA Act are intended as an enhancement to current or formerly funded Drug-Free Communities (DFC) Support Program grant award recipients as established community-based youth substance use prevention coalitions capable of effecting community-level change. For the purposes of the DFC Support Program, a coalition is defined as a community-based formal arrangement for cooperation and collaboration among groups or sectors of a community in which each group retains its identity, but all agree to work together toward a common goal of building a safe, healthy, and drug-free community. CARA grant award recipients, also referred to as “recipients,” are expected to conduct the day-to-day operations of the grant program. CARA recipients are not permitted to serve as a conduit for CARA funds passing through them or to another agency. Coalitions receiving CARA Act funds, as current or formerly funded DFC recipients, are expected to work with leaders in their communities to identify and address local youth opioid, methamphetamine, and/or prescription medication abuse and create sustainable community-level change. Additionally, recipients are expected to implement comprehensive community-wide strategies.",
+      "assistanceListingNumber": "93.799",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-799-applicant-eligibility",
+        "fed:req/centers-for-disease-control-and-prevention/al-93-799-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-201",
+        "fed:law/pl-114-198"
+      ],
+      "source": [
+        "https://sam.gov/fal/10ff750f67f141be97e99f3719a09880/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.799",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-799-website",
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-799-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-799-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-799-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The statutory authority for this program, 42 USC 1536 of the Comprehensive Addiction and Recovery Act, limits eligibility to domestic public and private nonprofit entities that are current or former Drug-Free Communities (DFC) Support Program recipients. Eligible applicants are community-based coalitions addressing local youth opioid, methamphetamine, and/or prescription medication abuse. Reference posted NOFOs available on grants.gov."
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-799-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-799-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The purpose of this program is to prevent and reduce the abuse of opioids or methamphetamines and the abuse of prescription medications among youth ages 12-18 in communities throughout the United States *For the purposes of this NOFO, “youth” is defined as individuals 18 years of age and younger."
+    },
+    {
+      "id": "fed:law/42-usc-201",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 201",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/201"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-198",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-198",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/198"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-799-website",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-799-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.cdc.gov",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-799-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-799-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 770.488.3703.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

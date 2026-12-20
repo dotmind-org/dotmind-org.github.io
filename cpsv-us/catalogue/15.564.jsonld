@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-564",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-564",
+      "title": "Central Valley Project Conservation",
+      "description": "Provide financial support for activities to benefit federally listed endangered and threatened terrestrial species to compensate for impacts to species resulting from the operation and maintenance of the Central Valley Project (CVP) of California.",
+      "assistanceListingNumber": "15.564",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-564-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-564-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/96fa0d02b7a54e77976b98cb281496f2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.564",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-564-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-564-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any non-federal entity"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-564-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-564-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Any non-federal entity"
+    }
+  ]
+}

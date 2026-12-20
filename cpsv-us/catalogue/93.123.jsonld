@@ -1,0 +1,51 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-123",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-123",
+      "title": "Health Professions Pre-graduate Scholarship Program for Indians",
+      "description": "To provide scholarships to American Indians and Alaska Natives for the purpose of completing pre-graduate education leading to a baccalaureate degree only in the following areas: (1) Pre-medicine: priority as follows: senior, junior, sophomore, freshman; (2) Pre-dentistry: priority as follows: senior, junior, sophomore, freshman; (3) Pre-optometry: priority as follows: senior, junior, sophomore, freshman; (4) Pre-podiatry: priority as follows: senior, junior, sophomore, freshman.",
+      "assistanceListingNumber": "93.123",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/indian-health-service/al-93-123-applicant-eligibility",
+        "fed:req/indian-health-service/al-93-123-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/355032c7976e4cffb94b9292f8a95ea5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.123",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-123-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-123-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Individuals of American Indian or Alaska Native descent, who have successfully completed high school education or high school equivalency, and have been accepted for enrollment or are enrolled in an accredited pre-graduate program in a pre-medicine, pre-dentistry, pre-optometry or pre-podiatry curriculum."
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-123-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-123-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals of American Indian or Alaska Native descent."
+    }
+  ]
+}

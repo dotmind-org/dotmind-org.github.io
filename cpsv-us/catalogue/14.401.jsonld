@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-fair-housing-and-equal-opportunity/al-14-401",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-fair-housing-and-equal-opportunity.al-14-401",
+      "title": "Fair Housing Assistance Program",
+      "description": "Provide assistance to State and local fair housing enforcement agencies for complaint processing, training, technical assistance, education and outreach, data and information systems and other activities that will further fair housing within the agency's jurisdiction. The intent of the Fair Housing Assistance Program (FHAP) is to build a coordinated intergovernmental enforcement of fair housing laws and provide incentives for States and localities to assume a greater share of responsibility for administering fair housing laws.",
+      "assistanceListingNumber": "14.401",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-fair-housing-and-equal-opportunity"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-fair-housing-and-equal-opportunity/al-14-401-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-3601-3631"
+      ],
+      "source": [
+        "https://sam.gov/fal/8bd95f52ea094e2980b635a69b243941/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.401",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-fair-housing-and-equal-opportunity/al-14-401-website",
+        "fed:channel/assistant-secretary-for-fair-housing-and-equal-opportunity/al-14-401-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-fair-housing-and-equal-opportunity",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-fair-housing-and-equal-opportunity",
+      "prefLabel": "ASSISTANT SECRETARY FOR FAIR HOUSING AND EQUAL OPPORTUNITY",
+      "title": "ASSISTANT SECRETARY FOR FAIR HOUSING AND EQUAL OPPORTUNITY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-fair-housing-and-equal-opportunity/al-14-401-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-fair-housing-and-equal-opportunity.al-14-401-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include State and local government fair housing enforcement agencies administering fair housing laws that have been certified by HUD as providing substantially equivalent rights and remedies as those provided by the Fair Housing Act and which have executed formal written Agreements with HUD to process housing discrimination complaints. In determining eligibility, HUD may also take into consideration whether a jurisdiction is already served by a FHAP agency."
+    },
+    {
+      "id": "fed:law/42-usc-3601-3631",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 3601-3631",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/3601"
+      ],
+      "description": "Fair Housing Act, as amended"
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-fair-housing-and-equal-opportunity/al-14-401-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-fair-housing-and-equal-opportunity.al-14-401-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hud.gov/offices/fheo/partners/FHAP/index.cfm",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-fair-housing-and-equal-opportunity"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-fair-housing-and-equal-opportunity/al-14-401-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-fair-housing-and-equal-opportunity.al-14-401-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2062205132.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-fair-housing-and-equal-opportunity"
+      ]
+    }
+  ]
+}

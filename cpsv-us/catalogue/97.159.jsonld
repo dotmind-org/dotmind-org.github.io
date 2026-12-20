@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-159",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-159",
+      "title": "State Border Security Reinforcement Fund",
+      "description": "The program will enhance border security by funding construction of border walls and barriers, ground preparation for construction and maintenance, detection and interdiction of illicit substances and unlawful aliens, and relocation of unlawfully present aliens.",
+      "assistanceListingNumber": "97.159",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-159-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/834a7fea5d07433e8ce732b60b46c25c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.159",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-159-website",
+        "fed:channel/federal-emergency-management-agency/al-97-159-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-159-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-159-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants to the program are State Administrative Agencies of the United States. Please see the NOFO for further eligibility information."
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-159-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-159-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fema.gov/",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-159-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-159-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 8003686498.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

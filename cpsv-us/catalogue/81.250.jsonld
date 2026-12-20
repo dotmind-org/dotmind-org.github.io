@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-250",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-250",
+      "title": "Energy Policy and Systems Analysis",
+      "description": "The objective is to develop decision-relevant data and analysis on the market viability and program readiness (including availability, technological feasibility, incremental benefits, regulatory treatment, and cost-effectiveness) of potential consensus specification requirements for incentive-eligible equipment, and support deployment and in-field efficiency of qualifying equipment as part of utility ratepayer-funded energy efficiency programs. Recipient tasks include technical and market analysis to inform decisions on updating Energy Efficiency Product Performance Tiers, coordinate market transformation efforts to support the uptake and in-field performance of IRA Tax Credit-eligible residential equipment in the home retrofit market, and coordinate market transformation efforts to support the uptake and in-field performance of IRA Tax Credit-eligible residential equipment in targeted product-only programs and their controls in the “emergency” or “end of useful life\" home equipment replacement market.",
+      "assistanceListingNumber": "81.250",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-250-applicant-eligibility",
+        "fed:req/energy-department/al-81-250-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/6aa3baa855464ee1959618053dec3a64/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.250",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-250-website",
+        "fed:channel/energy-department/al-81-250-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-250-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-250-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Public nonprofit institution/organization (includes institutions of higher education and hospitals), Other public institution/organization, Non-Government - General."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-250-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-250-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Public nonprofit institution/organization."
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-250-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-250-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. This program is subject to the provisions of FAR 15.6.",
+      "endpointURL": "http://www.energy.gov/policy",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-250-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-250-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 240-477-3313.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

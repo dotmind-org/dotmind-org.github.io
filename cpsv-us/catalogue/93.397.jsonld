@@ -1,0 +1,82 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-397",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-397",
+      "title": "Cancer Centers Support Grants",
+      "description": "To provide an organizational focus and stimulus for the highest quality cancer research that effectively promotes interdisciplinary cancer research aimed toward the ultimate goal of reducing cancer incidence, mortality and morbidity. The Cancer Center Support Grant (CCSG) provides the resources and infrastructure to facilitate the coordination of interdisciplinary programs across a broad spectrum of research from basic laboratory research to clinical investigation to population science. The CCSG supports salaries for scientific leadership of the Center, shared resources for funded center investigators, certain administrative costs, planning and evaluation, and developmental funds for new recruitments and feasibility studies.",
+      "assistanceListingNumber": "93.397",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-397-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/435ff291df984386b2f6618bc1370155/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.397",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-397-website",
+        "fed:channel/national-institutes-of-health/al-93-397-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-397-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-397-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any nonprofit institution within the United States with a peer-reviewed cancer research base of 4.0 million dollars in direct costs may apply for a Cancer Center Support Grant."
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-397-website",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-397-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://cancercenters.cancer.gov/",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-397-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-397-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 240-276-6038.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

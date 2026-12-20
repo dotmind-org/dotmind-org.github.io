@@ -1,0 +1,64 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-public-and-indian-housing/al-14-866",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-866",
+      "title": "Demolition and Revitalization of Severely Distressed Public Housing",
+      "description": "Revitalization Grants enable PHAs to improve the living environment for public housing residents of severely distressed public housing projects through the demolition, substantial rehabilitation, reconfiguration, and/or replacement of severely distressed units; revitalize the sites on which severely distressed public housing projects are located and contribute to the improvement of the surrounding neighborhood; lessen isolation and reduce the concentration of low-income families; build sustainable mixed-income communities; and provide well-coordinated, results-based community and supportive services that directly complement housing redevelopment and that help residents to achieve self-sufficiency, young people to obtain educational excellence, and the community to secure a desirable quality of life.",
+      "assistanceListingNumber": "14.866",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-866-applicant-eligibility",
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-866-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-8"
+      ],
+      "source": [
+        "https://sam.gov/fal/0c9ca7fe59224a7ab33d770e0d636c58/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.866",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-public-and-indian-housing",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-public-and-indian-housing",
+      "prefLabel": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "title": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-866-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-866-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For HOPE VI Revitalization Grants, Public Housing Agencies (PHAs) operating public housing units are eligible to apply. Indian Housing Authorities and PHAs that only administer the Section 8 Program are not eligible to apply."
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-866-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-866-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "For HOPE VI Revitalization Grants, the ultimate beneficiaries are residents of the severely distressed public housing and residents of the revitalized development."
+    },
+    {
+      "id": "fed:law/pl-111-8",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-8",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/8"
+      ]
+    }
+  ]
+}

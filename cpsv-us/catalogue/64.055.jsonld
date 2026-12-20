@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-affairs-department/al-64-055",
+      "type": "PublicService",
+      "identifier": "veterans-affairs-department.al-64-055",
+      "title": "Staff Sergeant Parker Gordon Fox Suicide Prevention Grant Program",
+      "description": "To provide resources toward community-based suicide prevention efforts to meet the needs of Veterans and their families through outreach, suicide prevention services, and connection to VA and community resources.",
+      "assistanceListingNumber": "64.055",
+      "competentAuthority": [
+        "fed:org/veterans-affairs-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/veterans-affairs-department/al-64-055-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-171"
+      ],
+      "source": [
+        "https://sam.gov/fal/3049b0b5b0c34dbf93fa0d9fe4794f03/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.055",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/veterans-affairs-department",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-affairs-department",
+      "prefLabel": "Department of Veterans Affairs",
+      "title": "Department of Veterans Affairs",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "veterans-affairs-department"
+    },
+    {
+      "id": "fed:req/veterans-affairs-department/al-64-055-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-affairs-department.al-64-055-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "• Incorporated private institutions or foundations • A corporation wholly owned or controlled by an incorporated private institution or foundation • Indian tribes • Community-based organizations that can effectively network with local civic organizations, regional health systems, and other settings where eligible individuals and their families are likely to have contact • State or local governments"
+    },
+    {
+      "id": "fed:law/pl-116-171",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-171",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/171"
+      ]
+    }
+  ]
+}

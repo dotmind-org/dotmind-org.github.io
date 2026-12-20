@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-210",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-210",
+      "title": "Global Material Security",
+      "description": "The objective of the Global Material Security Program is to enhance global security by working with partners worldwide to secure and prevent the smuggling of nuclear and radioactive materials and promote the development and deployment of secure nuclear technologies. For more than 25 years, the U.S. Department of Energy National Nuclear Security Administration’s (DOE/NNSA) Office of Global Material Security (GMS) has worked globally to secure and prevent the smuggling of radioactive and nuclear (R/N) materials. GMS plays a key role in implementing both the U.S. National Security Strategy and the National Security Memorandum (NSM-19) on countering weapons of mass destruction terrorism and advancing nuclear and radioactive material security worldwide. GMS works in the United States and across the globe with foreign partners to reduce the reliance on high-activity radioactive sources, remove and dispose of disused radioactive sources, secure and protect R/N materials in storage, use, and transit, and detect and investigate R/N material out of regulatory control.",
+      "assistanceListingNumber": "81.210",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-210-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b4592c4b1c2a49aa9cdb1148bb016a89/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.210",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-210-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-210-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-210-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Those entities whose activities benefit the general public through results which are available to the National Nuclear Security Administration. NNSA Applications are requested directly from those organizations with which the program has established plans of action."
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-210-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-210-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2029248119. How to apply, as stated in SAM.gov: Applications are requested directly from participating organizations.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

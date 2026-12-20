@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-standards-and-technology/al-11-092",
+      "type": "PublicService",
+      "identifier": "national-institute-of-standards-and-technology.al-11-092",
+      "title": "CHIPS Measurement Science and Engineering (MSE) Research Grant Program",
+      "description": "To advance the development of semiconductor technologies",
+      "assistanceListingNumber": "11.092",
+      "competentAuthority": [
+        "fed:org/national-institute-of-standards-and-technology"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-standards-and-technology/al-11-092-applicant-eligibility",
+        "fed:req/national-institute-of-standards-and-technology/al-11-092-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-167"
+      ],
+      "source": [
+        "https://sam.gov/fal/0e9da1ca7735480aabfe9b3682b8c946/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.092",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-institute-of-standards-and-technology",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-standards-and-technology",
+      "prefLabel": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY",
+      "title": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-standards-and-technology"
+    },
+    {
+      "id": "fed:req/national-institute-of-standards-and-technology/al-11-092-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-standards-and-technology.al-11-092-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/national-institute-of-standards-and-technology/al-11-092-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-standards-and-technology.al-11-092-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Specific Restrictions Determined at NOFO Level."
+    },
+    {
+      "id": "fed:law/pl-117-167",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-167",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/167"
+      ],
+      "description": "Authorizes the establishment of a CHIPS Metrology Program tasked with advancing measurement science, standards, material characterization, and instrumentation to accelerate next-generation microelectronics research."
+    }
+  ]
+}

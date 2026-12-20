@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-endowment-for-the-humanities/al-45-149",
+      "type": "PublicService",
+      "identifier": "national-endowment-for-the-humanities.al-45-149",
+      "title": "Promotion of the Humanities Division of Preservation and Access",
+      "description": "This program supports enhanced free, public access to historical U.S. newspapers. Recipients will digitize newspapers published in U.S. states or jurisdictions for ingest into Chronicling America, produce title essays to accompany digitized newspapers, and create educational materials and/or other digital initiatives to increase the use of Chronicling America.",
+      "assistanceListingNumber": "45.149",
+      "competentAuthority": [
+        "fed:org/national-endowment-for-the-humanities"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-endowment-for-the-humanities/al-45-149-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/20-usc-951"
+      ],
+      "source": [
+        "https://sam.gov/fal/7b252c1bcc55482295e3ffcda0705eec/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=45.149",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-endowment-for-the-humanities/al-45-149-website",
+        "fed:channel/national-endowment-for-the-humanities/al-45-149-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-endowment-for-the-humanities",
+      "type": "PublicOrganisation",
+      "identifier": "national-endowment-for-the-humanities",
+      "prefLabel": "National Endowment for the Humanities",
+      "title": "National Endowment for the Humanities",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-endowment-for-the-humanities"
+    },
+    {
+      "id": "fed:req/national-endowment-for-the-humanities/al-45-149-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-endowment-for-the-humanities.al-45-149-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include U.S. nonprofit organizations with 501(c)(3) tax-exempt status, public and 501(c)(3) accredited institutions of higher education, state and local governmental agencies, and federally recognized Native American Tribal governments."
+    },
+    {
+      "id": "fed:law/20-usc-951",
+      "type": "LegalResource",
+      "uscCitation": "20 U.S.C. 951",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/20/951"
+      ]
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-humanities/al-45-149-website",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-humanities.al-45-149-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.neh.gov/grants/preservation/national-digital-newspaper-program",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-humanities"
+      ]
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-humanities/al-45-149-phone",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-humanities.al-45-149-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 606-8570.",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-humanities"
+      ]
+    }
+  ]
+}

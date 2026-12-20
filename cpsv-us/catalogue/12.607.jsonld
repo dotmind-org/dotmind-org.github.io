@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-local-defense-community-cooperation/al-12-607",
+      "type": "PublicService",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-607",
+      "title": "Community Economic Adjustment Assistance for Realignment or Closure of a Military Installation",
+      "description": "Assist States and local governments to: plan and carry out adjustment strategies; engage the private sector in order to plan and undertake community economic development and base redevelopment; and, partner with the Military Departments in response to the proposed or actual expansion, establishment, realignment or closure of a military installation by the Department of Defense (DoD) or any action of the Department of Defense that negatively affects a covered depot.",
+      "assistanceListingNumber": "12.607",
+      "competentAuthority": [
+        "fed:org/office-of-local-defense-community-cooperation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-local-defense-community-cooperation/al-12-607-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/8d2ac512be024ff1933d8524e9f4e440/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.607",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-local-defense-community-cooperation/al-12-607-website",
+        "fed:channel/office-of-local-defense-community-cooperation/al-12-607-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-local-defense-community-cooperation",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-local-defense-community-cooperation",
+      "prefLabel": "OFFICE OF LOCAL DEFENSE COMMUNITY COOPERATION",
+      "title": "OFFICE OF LOCAL DEFENSE COMMUNITY COOPERATION",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-local-defense-community-cooperation/al-12-607-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-607-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants for this assistance are to contact the Office of Local Defense Community Cooperation and a Project Manager will be assigned to work with the applicant to determine eligibility for assistance under this program. States, counties, municipalities, other political subdivisions of a State, special purpose units of a State or local government, and tribal nations are eligible for this assistance if there is a proposed or actual realignment or closure of a military installation that is likely to have a direct and significant adverse consequence on the affected community, or any action of the Department of Defense negatively affects a covered depot . In the case of the establishment or expansion of a military installation, assistance may be made only if community impact assistance is not otherwise available and if the establishment or expansion involves the assignment to the installation of: (1) more than 2,000 military, civilian, and contractor Department of Defense personnel or (2) more military, civilian, and contractor DoD personnel than the number equal to ten percent of the number of persons employed in counties or municipalities within fifteen miles of the installation, whichever is lesser. Where multiple jurisdictions may be affected, one program of assistance will be available and the affected jurisdictions will need to combine their efforts into one responsive program."
+    },
+    {
+      "id": "fed:channel/office-of-local-defense-community-cooperation/al-12-607-website",
+      "type": "Channel",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-607-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://oldcc.gov/our-programs/mission-realignment",
+      "ownedBy": [
+        "fed:org/office-of-local-defense-community-cooperation"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-local-defense-community-cooperation/al-12-607-phone",
+      "type": "Channel",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-607-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 697-2161.",
+      "ownedBy": [
+        "fed:org/office-of-local-defense-community-cooperation"
+      ]
+    }
+  ]
+}

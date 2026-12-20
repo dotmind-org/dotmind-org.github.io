@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-128",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-128",
+      "title": "Heirs’ Property Relending Program",
+      "description": "As specified in 7 U.S.C. 1936c(c), HPRP provides loan funds to intermediaries who will re-lend loan funds to individuals and entities with undivided ownership interests in order to resolve ownership and succession issues relating to a farm owned in common by multiple owners.",
+      "assistanceListingNumber": "10.128",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-128-applicant-eligibility",
+        "fed:req/farm-service-agency/al-10-128-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1936c",
+        "fed:law/pl-115-334"
+      ],
+      "source": [
+        "https://sam.gov/fal/6bfec97c028b46149f374e4dd418b132/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.128",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-128-website",
+        "fed:channel/farm-service-agency/al-10-128-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-128-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-128-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "(a) Eligible entity types. The types of entities eligible to serve as intermediaries for HPRP are cooperatives, credit unions, and nonprofit organizations. (b) Certification. The intermediary must be certified as a community development financial institution under 12 CFR 1805.201 (or successor regulations) to operate as a lender. (c) Citizenship. The applicant and the member of the intermediary must be U.S. citizens. (d) Experience. The intermediary must have: (1) At least 5 years of experience assisting socially disadvantaged farmers and ranchers (as defined in subsection (a) of section 2501 of the Food, Agriculture, Conservation, and Trade Act of 1990 (7 U.S.C. 2279)) or limited resource or new and beginning farmers and ranchers, rural businesses, cooperatives, or credit unions; (2) The requisite experience and capability in making and servicing agricultural and commercial loans that are similar in nature to HPRP. If consultants will be used, the agency will assess the intermediary’s experience in choosing and supervising consultants; (3) The legal authority necessary to carry out the proposed loan purposes and to obtain, provide security for, and repay the proposed loan; and (4) Demonstrated ability and willingness to repay the loan based on the intermediary’s financial condition, managerial capabilities, and other resources."
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-128-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-128-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "(a) The eligibility requirements for the ultimate recipient are: (1) Ultimate recipients may be individuals or legal entities, with authority to incur the debt and to resolve ownership and succession of a farm owned by multiple owners; and (2) As a condition of receiving a loan from the intermediary, the ultimate recipient must agree to complete a succession plan. (b) The intermediary will determine the eligibility of the applicant to become the ultimate recipient in accordance with the rules provided in this subpart and in accordance with the intermediary’s relending plan as approved by the agency in the HPRP loan agreement."
+    },
+    {
+      "id": "fed:law/7-usc-1936c",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1936c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1936c"
+      ]
+    },
+    {
+      "id": "fed:law/pl-115-334",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-334",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/334"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-128-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-128-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fsa.usda.gov",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-128-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-128-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-5847.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

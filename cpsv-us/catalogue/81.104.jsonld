@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-104",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-104",
+      "title": "Environmental Remediation and Waste Processing and Disposal",
+      "description": "The Environmental Management Research and Development Program provides for the development of technologies to safely expedite tank waste processing and tank closure, remediation of contaminated groundwater and soil, disposition of nuclear materials and spent (used) nuclear fuel, and deactivation and decommissioning of contaminated excess facilities. The Environmental Management Research and Development program transforms science and innovation into practical solutions for environmental cleanup. The new technologies will transform the Environmental Management cleanup effort by reducing risk (technological, environmental, safety, and health), schedule, and cost. The Environmental Management Research and Development program focuses on resolving technical challenges with an overall emphasis on transformational technical solutions in response to the highest priority needs of Environmental Management sites. Applied engineering and research demonstrating the technical feasibility of high-risk, high-payoff technologies are included. The Environmental Management Research and Development program matures technologies from concept/basic science through feasibility assessment and technology development (bench scale and scale-up testing and flow-sheet evaluation), then production-level demonstration, and finally to full deployment.",
+      "assistanceListingNumber": "81.104",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-104-applicant-eligibility",
+        "fed:req/energy-department/al-81-104-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7e6ab421dd6a48d3b9e6b452dcbced73/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.104",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-104-website",
+        "fed:channel/energy-department/al-81-104-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-104-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-104-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public, quasi-public, private industry, individuals, groups, educational institutions, organizations, and nonprofit organizations may apply including State or local level governments, federally recognized Indian tribal governments, and institutions in U.S. Territories and possessions may apply. Determinations are made by DOE EM Headquarters or EM Field Offices, or both."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-104-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-104-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States, affected Indian tribes, regional organizations, (including U.S. Territories) local governments, and the public will benefit."
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-104-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-104-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: A formal proposal by the organization interested in doing the work must be submitted through an appropriate official of the corporate entity, organization, or institution. Financial assistance requests will be reviewed pursuant to the Office of Environmental Management Merit Review System (May 5, 1991) and the DOE Financial Assistance Manual, as amended.",
+      "endpointURL": "https://www.energy.gov/em/office-environmental-management",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-104-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-104-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-903-7654.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

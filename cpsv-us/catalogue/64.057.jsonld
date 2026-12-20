@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-affairs-department/al-64-057",
+      "type": "PublicService",
+      "identifier": "veterans-affairs-department.al-64-057",
+      "title": "Suicide Mortality Review Cooperative Agreements",
+      "description": "This funding supports States, territories, and Tribal entities in establishing, coordinating, and managing suicide mortality review committees (SMRC) to identify and characterize suicide deaths and support the capacity to develop and implement data-informed strategies to prevent suicide. Veterans must be a population of focus for the SMRC efforts of the awarded entity.",
+      "assistanceListingNumber": "64.057",
+      "competentAuthority": [
+        "fed:org/veterans-affairs-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/veterans-affairs-department/al-64-057-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/43e6461d8b264f8591be8536ce7bab52/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.057",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/veterans-affairs-department",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-affairs-department",
+      "prefLabel": "Department of Veterans Affairs",
+      "title": "Department of Veterans Affairs",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "veterans-affairs-department"
+    },
+    {
+      "id": "fed:req/veterans-affairs-department/al-64-057-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-affairs-department.al-64-057-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants must be one of the following: 1. American Indian, Alaskan Native Tribal governments. 2.A State or territory. This may include, States, the District of Columbia, Guam, the Commonwealth of Puerto Rico, the Commonwealth of the Northern Mariana Islands, the U.S. Virgin Islands, and American Samoa. Note: States, territories, and Tribes may identify key counties, cities, municipalities, or other political subdivisions within their own jurisdiction with whom they wish to coordinate for local SMRC development and implementation, which must be noted in the application."
+    }
+  ]
+}

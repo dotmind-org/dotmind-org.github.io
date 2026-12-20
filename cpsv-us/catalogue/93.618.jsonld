@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-618",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-618",
+      "title": "Voting Access for Individuals with Disabilities-Grants for Protection and Advocacy Systems",
+      "description": "Section 291 of HAVA provides that funds be made available to Protection and Advocacy Systems to: (1) ensure full participation in the electoral process for individuals with disabilities; (2) provide education, training and assistance to individuals with disabilities that will promote their participation in the electoral process; (3) participate in advocacy and education efforts revolving around HAVA implementation efforts in their State or Territory; (4) training and education of election officials, poll workers, and election volunteers regarding the rights of the voters with disabilities and best practices in working with individuals with disabilities; (5) assist individuals with disabilities in filing complaints under the State-based administrative grievance procedure required by HAVA and represent individuals with disabilities in any hearing that may be held regarding the complaint; (6) provide assistance to States and other governmental entities regarding the physical accessibility of polling places; and (7) obtain training and technical assistance on voting issues, including education regarding accessible voting equipment and systems. Once educated, the information may be used to inform others of the availability of accessible voting equipment and its use.",
+      "assistanceListingNumber": "93.618",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-618-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-107-252"
+      ],
+      "source": [
+        "https://sam.gov/fal/a67aef402dd547039ca0fa86e7189dad/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.618",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-618-website",
+        "fed:channel/administration-for-community-living-acl/al-93-618-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-618-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-618-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States and Territories who have a Protection and Advocacy System in place in accordance with the Developmental Disabilities Assistance and Bill of Rights Act of 2000 with the exception of the Commonwealth of the Northern Mariana Islands and Native Americans."
+    },
+    {
+      "id": "fed:law/pl-107-252",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 107-252",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/107/public/252"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-618-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-618-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acl.gov/Programs/AIDD/Index.aspx",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-618-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-618-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 795-7472.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

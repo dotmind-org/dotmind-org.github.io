@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-141",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-141",
+      "title": "Shelter and Services Program",
+      "description": "• To provide funding to non-federal entities that serve noncitizen migrants recently released from DHS custody to temporarily provide shelter, food, transportation, acute medical care, personal hygiene supplies, and labor necessary to manage cases to provide these services; and, • To provide funding to non-federal entities to increase their capacity to temporarily shelter noncitizen migrants recently released from DHS custody, including renovations and modifications to existing facilities. Priorities The safe, orderly, and humane release of noncitizen migrants from DHS short-term holding facilities. Performance Measures Performance measures for SSP recipients are:  Number of meals provided;  Number of nights of lodging provided;  Number of noncitizen migrants transported;  Number of acute medical care items provided, by type;  Number of personal hygiene supplies provided, by type; and  Number of hours of labor paid to manage cases to provide these services. FEMA will calculate and analyze the above metrics through a review of programmatic performance reports and award monitoring to ensure that the funds are expended for their intended purpose and achieve the stated outcomes in the grant application.",
+      "assistanceListingNumber": "97.141",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-141-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-328"
+      ],
+      "source": [
+        "https://sam.gov/fal/ce66baa9f1974de6bd9931c20f4e8530/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.141",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-141-website",
+        "fed:channel/federal-emergency-management-agency/al-97-141-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-141-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-141-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are listed in the Notice of Funding Opportunity (NOFO). These eligible applicants must demonstrate the capability, either internally or through a partnership, to provide the SSP allowable activity proposed for funding. Funding will not be provided to any applicant that charges any noncitizen migrant for services."
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-141-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-141-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fema.gov",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-141-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-141-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-853-2230.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

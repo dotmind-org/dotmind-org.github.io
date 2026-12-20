@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-557",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-557",
+      "title": "Education and Prevention Grants to Reduce Sexual Abuse of Runaway, Homeless and Street Youth",
+      "description": "The Service Connection for Youth on the Streets, also referred to as the Street Outreach Program (SOP), makes funding available to nonprofit agencies for the purpose of providing street-based services to runaway, homeless and street youth who have been subjected to, or are at risk of being subjected to sexual abuse, prostitution, sexual exploitation, and severe form of trafficking in persons.",
+      "assistanceListingNumber": "93.557",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-557-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-557-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/34-usc-11261"
+      ],
+      "source": [
+        "https://sam.gov/fal/0e5f07df2415467b9be4a63a84cd67b4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.557",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-557-website",
+        "fed:channel/administration-for-children-and-families/al-93-557-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-557-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-557-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public (state and local) and private non-profit entities (including faith-based and community organizations) and coordinated networks of such entities, are eligible to apply for a RHY Program award unless they are part of the juvenile justice system. For-profit organizations are not eligible. Private institutions of higher education must be non-profit entities. In selecting applications to receive awards under the SOP, priority will be given to public and non-profit private agencies that have experience in providing services to runaway, homeless, and street youth. Applications from individuals (including sole proprietorships) and foreign entities are not eligible. Faith-based and community organizations that meet the eligibility requirements are eligible to receive awards."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-557-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-557-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Runaway and homeless street youth 21 years of age or younger and their families are the beneficiaries."
+    },
+    {
+      "id": "fed:law/34-usc-11261",
+      "type": "LegalResource",
+      "uscCitation": "34 U.S.C. 11261",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/34/11261"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-557-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-557-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.gov/fysb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-557-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-557-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 205-9560.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

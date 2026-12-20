@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-079",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-079",
+      "title": "Cybersecurity for Small Business Pilot Program",
+      "description": "Funding opportunity for state governments to assist small business concerns address cybersecurity.",
+      "assistanceListingNumber": "59.079",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-079-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-079-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/982cd1671f9e4720b7a694ff5b9323b7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.079",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-079-website",
+        "fed:channel/small-business-administration/al-59-079-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-079-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-079-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State government are sole eligible applicants"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-079-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-079-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Small Business Person."
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-079-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-079-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.grants.gov",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-079-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-079-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202.557.4074.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-endowment-for-the-arts/al-45-201",
+      "type": "PublicService",
+      "identifier": "national-endowment-for-the-arts.al-45-201",
+      "title": "Arts and Artifacts Indemnity",
+      "description": "To provide for indemnification against loss or damage for eligible art works, artifacts, and objects (1) when borrowed from abroad for exhibition in the U.S.; (2) when borrowed from the U.S. for exhibition abroad, preferably when there is an exchange exhibition from a foreign country; (3) when borrowed from the U.S. for exhibition in the U.S. as part of exhibitions from abroad which include foreign-owned objects; and 4) when borrowed from U.S. collections for exhibition in the U.S.",
+      "assistanceListingNumber": "45.201",
+      "competentAuthority": [
+        "fed:org/national-endowment-for-the-arts"
+      ],
+      "serviceKind": [
+        "usv:service-kind/insurance"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-endowment-for-the-arts/al-45-201-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/20-usc-977-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/b50c39e486fc44ffa518de25a2df9c93/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=45.201",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-endowment-for-the-arts/al-45-201-website",
+        "fed:channel/national-endowment-for-the-arts/al-45-201-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-endowment-for-the-arts",
+      "type": "PublicOrganisation",
+      "identifier": "national-endowment-for-the-arts",
+      "prefLabel": "National Endowment for the Arts",
+      "title": "National Endowment for the Arts",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-endowment-for-the-arts"
+    },
+    {
+      "id": "fed:req/national-endowment-for-the-arts/al-45-201-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-endowment-for-the-arts.al-45-201-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federal, State, local government, Federally recognized tribal entities, and nonprofit agencies and institutions may apply."
+    },
+    {
+      "id": "fed:law/20-usc-977-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "20 U.S.C. 977 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/20/977"
+      ]
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-arts/al-45-201-website",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-arts.al-45-201-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.arts.gov",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-arts"
+      ]
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-arts/al-45-201-phone",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-arts.al-45-201-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-682-5400.",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-arts"
+      ]
+    }
+  ]
+}

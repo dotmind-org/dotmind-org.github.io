@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-railroad-administration/al-20-301",
+      "type": "PublicService",
+      "identifier": "federal-railroad-administration.al-20-301",
+      "title": "Railroad Safety",
+      "description": "Funding for this program supports the certification of state inspectors to conduct investigative and surveillance activities to ensure that the application and interpretation of federal railroad safety rules, regulations, orders, and standards reflect the same national uniformity.",
+      "assistanceListingNumber": "20.301",
+      "competentAuthority": [
+        "fed:org/federal-railroad-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-railroad-administration/al-20-301-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-115-31"
+      ],
+      "source": [
+        "https://sam.gov/fal/c283d716f45d4df69286f5351c249c67/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.301",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-railroad-administration/al-20-301-website",
+        "fed:channel/federal-railroad-administration/al-20-301-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-railroad-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-railroad-administration",
+      "prefLabel": "FEDERAL RAILROAD ADMINISTRATION",
+      "title": "FEDERAL RAILROAD ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-railroad-administration"
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-301-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-301-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals, Private nonprofit institution/organization (includes institutions of higher education and hospitals), State (includes District of Columbia, public institutions of higher education and hospitals), Other public institution/organization, Profit organization States, Local, Private nonprofit institution/organization (includes institutions of higher education), Other public institution/organization, Profit organization"
+    },
+    {
+      "id": "fed:law/pl-115-31",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-31",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/31"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-301-website",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-301-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://railroads.dot.gov",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-301-phone",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-301-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 493-6437.",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    }
+  ]
+}

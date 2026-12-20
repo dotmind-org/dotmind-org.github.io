@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-690",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-690",
+      "title": "Lake Tahoe Erosion Control Grant Program",
+      "description": "The goal of the program is to fund projects that address urban stormwater runoff pollution. This program addresses urban runoff from public roads and right of ways and funds research projects high in technical merit and relevant to land management and regulatory agencies working in the Tahoe Basin. The environmental goals of the Lake Tahoe Environmental Improvement Program are defined using thresholds that were established to protect the natural environment and maintain public health and safety within the basin. The thresholds applicable to this program are water quality, soil conservation, and air quality.",
+      "assistanceListingNumber": "10.690",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-690-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-106-506",
+        "fed:law/pl-108-108"
+      ],
+      "source": [
+        "https://sam.gov/fal/49cbc179b72c4c6baeba5b95dcd3de9f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.690",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-690-website",
+        "fed:channel/forest-service/al-10-690-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-690-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-690-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants for National Forest System awards include State Forestry or equivalent agencies, tribes, non-profits, and municipalities in the local governing bodies of political subdivisions in the Lake Tahoe basin. Eligible applicants for competitive research awards include State Agricultural Experiment Stations, universities and colleges, State and local governments, U.S. Territories, nonprofit research institutions or organizations, international organizations, individuals, and for-profit organizations. Eligible applicants for State, Private and Tribal Forestry awards include local governments."
+    },
+    {
+      "id": "fed:law/pl-106-506",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-506",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/506"
+      ]
+    },
+    {
+      "id": "fed:law/pl-108-108",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 108-108",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/108/public/108"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-690-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-690-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/tahoe",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-690-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-690-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 530-543-2788.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

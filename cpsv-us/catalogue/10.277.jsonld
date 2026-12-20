@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-277",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-277",
+      "title": "4-H Military Extension Educator Program",
+      "description": "The USDA National Institute of Food and Agriculture (NIFA) Division of Youth and 4-H (DY4-H) partners with the Department of Defense’s (DoD) Office of Military Community and Family Policy, the Military-Civilian Transition Office and the Army, Navy, and Air Force to support military-connected children and youths and to ensure that service members are able to focus on readiness and the mission. The objectives of these partnerships include fostering access to consistent and evidence informed programs and services, both on and off military installations, that encourage youth development.",
+      "assistanceListingNumber": "10.277",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-277-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/31-usc-1535"
+      ],
+      "source": [
+        "https://sam.gov/fal/22b0c81bde9e4e0b826ba823254a0509/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.277",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-277-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-277-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-277-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-277-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Nonprofit Organization, State, Other."
+    },
+    {
+      "id": "fed:law/31-usc-1535",
+      "type": "LegalResource",
+      "uscCitation": "31 U.S.C. 1535",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/31/1535"
+      ],
+      "description": "31 U.S.C. 1535; 7 U.S.C. 3318"
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-277-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-277-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nifa.usda.gov/grants/funding-opportunities/4-h-military-extension-educator-program",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-277-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-277-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024014939.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

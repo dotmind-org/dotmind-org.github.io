@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-605",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-605",
+      "title": "Performance Partnership Grants",
+      "description": "Fostering EPA’s partnership with states and Tribes is critical to accelerating environmental outcomes. Performance Partnership Grants (PPGs) are the cornerstone of the National Environmental Performance Partnership System (NEPPS), which aims to strengthen partnerships and build a results-based management system. PPGs allow states and Tribes to combine eligible categorical State and Tribal Assistance Grants (STAG) into a single grant with a single budget and work plan. EPA's overarching goal is to optimize the leveraging power of PPGs to focus strategically on the joint priorities of EPA and recipients in order to achieve environmental outcomes. Key objectives of NEPPS and PPGs are: (1) strengthen partnerships between EPA and recipients through joint planning, priority setting, and efficient and effective management of resources; (2) provide states, and Tribes with flexibility to direct resources where they are needed to address environmental and public health priorities; (3) link program activities more effectively with environmental and public health goals and environmental outcomes; (4) support cross-media approaches and initiatives; and (5) reduce administrative burdens and transaction costs. Through one consolidated work plan, states and Tribes can efficiently manage anticipated environmental outcomes of their PPGs.",
+      "assistanceListingNumber": "66.605",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-605-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/09d1a54ae1de4166bcc84cd283dff25c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.605",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-605-website",
+        "fed:channel/environmental-protection-agency/al-66-605-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-605-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-605-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States agencies (including environmental, health, agriculture, and other agencies where authorized by state or Tribal law), interstate agencies, U.S. territories, the District of Columbia, federally recognized Indian Tribes (including Alaska Native villages), and intertribal consortia are eligible to receive more than one of the 18 categorical grant programs are eligible to apply for PPGs. Any duly authorized state or Tribal entity that currently receives or is eligible to receive EPA categorical program grants may request a PPG for the funds it administers."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-605-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-605-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.epa.gov/nepps",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-605-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-605-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-564-5455.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

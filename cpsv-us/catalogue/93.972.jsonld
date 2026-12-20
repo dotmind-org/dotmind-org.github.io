@@ -1,0 +1,51 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-972",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-972",
+      "title": "Health Professions Scholarship Program",
+      "description": "To provide scholarships to American Indians and Alaska Natives at health professions schools in order to obtain health professionals to serve Indians. Upon completion, scholarship recipients are obligated to serve in the Indian Health Service or an Indian health organization for each year of support with a minimum of 2 years.",
+      "assistanceListingNumber": "93.972",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/indian-health-service/al-93-972-applicant-eligibility",
+        "fed:req/indian-health-service/al-93-972-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/65c52e5279774e3ebed6e5cb51dc6cf5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.972",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-972-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-972-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Individuals of American Indian or Alaska Native who are enrolled members of a Federally-recognized tribe are eligible. Applicants for new awards: (1) must be accepted by an accredited U.S. educational institution for a full-time or part-time course of study leading to a degree in medicine, osteopathy, dentistry, or other participating health profession which is deemed necessary by the Indian Health Service; (2) be eligible for or hold an appointment as a Commissioned Officer in the Regular or Reserve Corps of the Public Health Service; or (3) be eligible for civil service in the Indian Health Service."
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-972-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-972-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals of American Indian or Alaska Native who are enrolled members of Federally-recognized tribe; full-time students of medicine or other health professions; prospective or currently Commissioned Officers in the Regular or Reserve Corps of the Public Health Service; or eligible civilians of the Indian Health Service."
+    }
+  ]
+}

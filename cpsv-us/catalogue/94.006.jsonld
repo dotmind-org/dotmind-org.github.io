@@ -1,0 +1,109 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/corporation-for-national-and-community-service/al-94-006",
+      "type": "PublicService",
+      "identifier": "corporation-for-national-and-community-service.al-94-006",
+      "title": "AmeriCorps State and National 94.006",
+      "description": "AmeriCorps State and National grants are awarded to eligible organizations that identify an unmet need in their community that will be addressed by AmeriCorps members that the organization recruits, trains, and manages. An AmeriCorps member is an individual who is enrolled in an approved national service position and engages in community service. Members may receive a living allowance and other benefits while serving. Upon successful completion of their service, members receive an education award from the National Service Trust. AmeriCorps grant funding is distributed to Governor-appointed State Commissions and multi-state grantees. State Commissions award subgrants to organizations in their states, and the multi-state grantees work through operating sites in more than one state. These organizations recruit AmeriCorps members to respond to local needs. The grantee as a whole has the opportunity to enhance civic and community engagement to build volunteer and workforce skills.",
+      "assistanceListingNumber": "94.006",
+      "competentAuthority": [
+        "fed:org/corporation-for-national-and-community-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/corporation-for-national-and-community-service/al-94-006-applicant-eligibility",
+        "fed:req/corporation-for-national-and-community-service/al-94-006-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-12501-note",
+        "fed:law/pl-111-13"
+      ],
+      "source": [
+        "https://sam.gov/fal/dd4e085574f542d2b4a8cfe700e56753/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=94.006",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/corporation-for-national-and-community-service/al-94-006-website",
+        "fed:channel/corporation-for-national-and-community-service/al-94-006-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/corporation-for-national-and-community-service",
+      "type": "PublicOrganisation",
+      "identifier": "corporation-for-national-and-community-service",
+      "prefLabel": "Corporation for National and Community Service",
+      "title": "Corporation for National and Community Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "corporation-for-national-and-community-service"
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-006-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-006-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Use of assistance must be consistent with the funded approved grant application. See program’s Notice of Funding."
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-006-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-006-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries must be identified within application for assistance."
+    },
+    {
+      "id": "fed:law/42-usc-12501-note",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 12501 note.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/12501"
+      ]
+    },
+    {
+      "id": "fed:law/pl-111-13",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-13",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/13"
+      ]
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-006-website",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-006-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://americorps.gov",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-006-phone",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-006-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-606-6659.",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-telecommunications-and-information-administration/al-11-553",
+      "type": "PublicService",
+      "identifier": "national-telecommunications-and-information-administration.al-11-553",
+      "title": "Special Projects",
+      "description": "To assist various organizations identified by Congress or through non-competitive grants that promote the availability and support new sources of advanced telecommunications.",
+      "assistanceListingNumber": "11.553",
+      "competentAuthority": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-telecommunications-and-information-administration/al-11-553-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-5"
+      ],
+      "source": [
+        "https://sam.gov/fal/16b63f34fc9b4d1b9aca7748d2aa1145/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.553",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-telecommunications-and-information-administration/al-11-553-website",
+        "fed:channel/national-telecommunications-and-information-administration/al-11-553-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-telecommunications-and-information-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-telecommunications-and-information-administration",
+      "prefLabel": "National Telecommunications and Information Administration",
+      "title": "National Telecommunications and Information Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-telecommunications-and-information-administration"
+    },
+    {
+      "id": "fed:req/national-telecommunications-and-information-administration/al-11-553-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-telecommunications-and-information-administration.al-11-553-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Organizations specifically identified by Congress in agency appropriations legislation or other authority that provides for non-competitive grants."
+    },
+    {
+      "id": "fed:law/pl-111-5",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-5",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/5"
+      ]
+    },
+    {
+      "id": "fed:channel/national-telecommunications-and-information-administration/al-11-553-website",
+      "type": "Channel",
+      "identifier": "national-telecommunications-and-information-administration.al-11-553-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program.",
+      "endpointURL": "https://www.ntia.gov",
+      "ownedBy": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-telecommunications-and-information-administration/al-11-553-phone",
+      "type": "Channel",
+      "identifier": "national-telecommunications-and-information-administration.al-11-553-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-482-3167.",
+      "ownedBy": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ]
+    }
+  ]
+}

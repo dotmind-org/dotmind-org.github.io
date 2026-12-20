@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/corporation-for-national-and-community-service/al-94-013",
+      "type": "PublicService",
+      "identifier": "corporation-for-national-and-community-service.al-94-013",
+      "title": "AmeriCorps Volunteers In Service to America 94.013",
+      "description": "AmeriCorps Volunteers in Service to America (VISTA) is the national service program of AmeriCorps designed specifically to fight poverty. VISTA supports efforts to alleviate poverty by engaging individuals, 18 years and older, from all walks of life, in a year of full-time service with a sponsoring organization (sponsor) to create or expand programs designed to bring individuals and communities out of poverty.",
+      "assistanceListingNumber": "94.013",
+      "competentAuthority": [
+        "fed:org/corporation-for-national-and-community-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/corporation-for-national-and-community-service/al-94-013-applicant-eligibility",
+        "fed:req/corporation-for-national-and-community-service/al-94-013-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-4951-49600"
+      ],
+      "source": [
+        "https://sam.gov/fal/b8399074b58146c284d8872f006ce7be/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=94.013",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/corporation-for-national-and-community-service/al-94-013-website",
+        "fed:channel/corporation-for-national-and-community-service/al-94-013-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/corporation-for-national-and-community-service",
+      "type": "PublicOrganisation",
+      "identifier": "corporation-for-national-and-community-service",
+      "prefLabel": "Corporation for National and Community Service",
+      "title": "Corporation for National and Community Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "corporation-for-national-and-community-service"
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-013-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-013-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The proposed project must have a clear anti-poverty focus, include the involvement of the low-income community, and the activities must lead to sustainability of the project. The activities of the VISTA members may not supplant staff or current volunteers. See program's Notice of Funding Opportunity for more information."
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-013-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-013-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "VISTA activities must benefit low-income persons and communities by building the capacity of the sponsoring organization to find permanent solutions to poverty. VISTAs live and serve in some of our nation’s poorest areas. They receive a modest living allowance and other benefits during their service. After successfully completing a term of service, VISTAs and Summer Associates may receive a Segal AmeriCorps Education Award, which can be used to pay for college or student loans, or an end-of-service cash stipend. Sponsors may contribute to the cost of a VISTA through \"cost share,\" but are under no obligation to do so."
+    },
+    {
+      "id": "fed:law/42-usc-4951-49600",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 4951-49600",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/4951"
+      ]
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-013-website",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-013-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://americorps.gov",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-013-phone",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-013-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 606-6849.",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    }
+  ]
+}

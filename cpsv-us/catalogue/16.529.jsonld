@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-on-violence-against-women/al-16-529",
+      "type": "PublicService",
+      "identifier": "office-on-violence-against-women.al-16-529",
+      "title": "Education, Training, and Enhanced Services to End Violence Against and Abuse of Women with Disabilities",
+      "description": "To provide training, consultation, and information on domestic violence, dating violence, stalking, sexual assault, and abuse by caregivers against individuals with disabilities (as defined in section 3 of the Americans with Disabilities Act of 1990 (42 U.S.C. 12102)) and Deaf people; and to enhance direct services to such individuals.",
+      "assistanceListingNumber": "16.529",
+      "competentAuthority": [
+        "fed:org/office-on-violence-against-women"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-on-violence-against-women/al-16-529-applicant-eligibility",
+        "fed:req/office-on-violence-against-women/al-16-529-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/34-usc-20122"
+      ],
+      "source": [
+        "https://sam.gov/fal/651057d1d5524971ae271d549aabf097/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.529",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-on-violence-against-women/al-16-529-website",
+        "fed:channel/office-on-violence-against-women/al-16-529-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-on-violence-against-women",
+      "type": "PublicOrganisation",
+      "identifier": "office-on-violence-against-women",
+      "prefLabel": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "title": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-529-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-529-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, units of local government, Indian tribal governments or tribal organizations, and victim service providers, such as state or tribal domestic violence or sexual assault coalitions or nonprofit, nongovernmental organizations serving individuals with disabilities and Deaf people. For profit organizations and individuals are not eligible."
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-529-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-529-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries include victim service agencies who respond to crime victims who are individuals with disabilities."
+    },
+    {
+      "id": "fed:law/34-usc-20122",
+      "type": "LegalResource",
+      "uscCitation": "34 U.S.C. 20122",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/34/20122"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-529-website",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-529-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicants must apply through the on-line Grants.gov portal and the Department of Justice's JustGrants System.",
+      "endpointURL": "https://www.justice.gov/ovw",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-529-phone",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-529-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023076026.",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    }
+  ]
+}

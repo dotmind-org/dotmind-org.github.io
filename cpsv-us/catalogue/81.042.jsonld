@@ -1,0 +1,128 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-042",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-042",
+      "title": "Weatherization Assistance for Low-Income Persons",
+      "description": "To improve home energy efficiency for low-income families through the most cost-effective measures possible. The program’s additional objectives are: 1. To reduce fossil fuel emissions created as a result of activities within the jurisdictions of eligible entities; and 2. To reduce the total energy use of the eligible units while ensuring their health and safety.",
+      "assistanceListingNumber": "81.042",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-042-applicant-eligibility",
+        "fed:req/energy-department/al-81-042-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-109-58",
+        "fed:law/pl-110-140",
+        "fed:law/pl-117-167",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/041e41c213304ba9b5f1749779fd9fac/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.042",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-042-website",
+        "fed:channel/energy-department/al-81-042-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-042-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-042-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States and Territories, including the District of Columbia, Puerto Rico, U.S. Virgin Islands, American Samoa, Guam, Commonwealth of the Northern Marianas, and, Native American tribal organizations (Navajo Nation, Northern Cheyenne, Intertribal Council of Arizona). In the event a State does not apply, a unit of general purpose local government, or community action agencies and/or other nonprofit agencies within that State becomes eligible to apply."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-042-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-042-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All low-income households are eligible to receive weatherization assistance. A low-income household is one whose combined income falls at or below 200 percent of the Federal poverty level determined by the Office of Management and Budget's poverty income guidelines or the basis on which Federal, State, or local cash assistance payments have been made. A State may also elect to make all homes eligible under the HHS Low-income Home Energy Assistance Program (LIHEAP) eligible for weatherization assistance and may use either 150 percent of poverty or 60 percent of State median income."
+    },
+    {
+      "id": "fed:law/pl-109-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/58"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-140",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-140",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/140"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-167",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-167",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/167"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-042-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-042-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: State applications for the WAP Program must be submitted through the PAGE system (https://www.page.energy.gov/login.aspx) to be considered for award.",
+      "endpointURL": "http://www.eere.energy.gov",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-042-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-042-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 720-672-1445.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

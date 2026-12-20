@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-618",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-618",
+      "title": "Regional Agricultural Promotion Program",
+      "description": "The Regional Agricultural Promotion Program (RAPP) is available to nonprofit U.S. agricultural trade organizations that promote the export and sale of United States agricultural commodities, nonprofit state regional trade groups (SRTGs), U.S. agricultural cooperatives, and state agencies and is intended to foster expanded exports and sales of U.S. commodities by encouraging the development, maintenance, and expansion of diverse commercial export markets for United States agricultural commodities and products.",
+      "assistanceListingNumber": "10.618",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-618-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5d1eba39aedd406eaed5b10deee08f5a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.618",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/foreign-agricultural-service/al-10-618-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-618-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-618-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be either a nonprofit U.S. agricultural trade organization that promotes the export and sale of United States agricultural commodities, a State Regional Trade Group, a U.S. agricultural cooperative, or a state government agency."
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-618-phone",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-618-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2026904784.",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    }
+  ]
+}

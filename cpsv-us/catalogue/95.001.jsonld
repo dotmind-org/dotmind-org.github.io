@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/executive-office-of-the-president/al-95-001",
+      "type": "PublicService",
+      "identifier": "executive-office-of-the-president.al-95-001",
+      "title": "High Intensity Drug Trafficking Areas Program",
+      "description": "To reduce drug trafficking and drug production in the United States by-- (A) facilitating cooperation among federal, state, local, Tribal, and territorial law enforcement agencies to share information and implement coordinated enforcement activities; (B) enhancing law enforcement intelligence sharing among federal, state, local, Tribal, and territorial law enforcement agencies; (C) providing reliable law enforcement intelligence to law enforcement agencies needed to design effective enforcement strategies and operations; and (D) supporting coordinated law enforcement strategies which maximize use of available resources to reduce the supply of illegal drugs in designated areas and in the United States as a whole.",
+      "assistanceListingNumber": "95.001",
+      "competentAuthority": [
+        "fed:org/executive-office-of-the-president"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/executive-office-of-the-president/al-95-001-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-115-271"
+      ],
+      "source": [
+        "https://sam.gov/fal/d097de7ea2734713a9a555392943fd19/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=95.001",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/executive-office-of-the-president/al-95-001-website",
+        "fed:channel/executive-office-of-the-president/al-95-001-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/executive-office-of-the-president",
+      "type": "PublicOrganisation",
+      "identifier": "executive-office-of-the-president",
+      "prefLabel": "Executive Office of the President",
+      "title": "Executive Office of the President",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "executive-office-of-the-president"
+    },
+    {
+      "id": "fed:req/executive-office-of-the-president/al-95-001-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "executive-office-of-the-president.al-95-001-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "In order to apply for and receive funds, the law enforcement initiatives must be located and operate in an area designated as a HIDTA by the Director of ONDCP. The request for funding must be supported by the Executive Board of the regional HIDTA under which they will operate. Petitions may be submitted for consideration to become a new HIDTA or to become a part of an already existing HIDTA. In both cases the petition must be submitted by a coalition of law enforcement leaders. In the case of submitting to become a new HIDTA region, a funding request will be provided by the coalition of law enforcement officers. In the case where the petition is to become a part of an already established HIDTA, the funding request will be submitted to the Executive Board for their consideration/action. Applicants must agree to operate in accordance with HIDTA Program Policy and Budget Guidance and the Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards. Applicants must also ensure compliance with all federal laws, regulations, Executive Orders, and public policies governing financial assistance awards."
+    },
+    {
+      "id": "fed:law/pl-115-271",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-271",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/271"
+      ]
+    },
+    {
+      "id": "fed:channel/executive-office-of-the-president/al-95-001-website",
+      "type": "Channel",
+      "identifier": "executive-office-of-the-president.al-95-001-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Using a directed announcement, the SF-424 application must be completed for consideration within the annual budget and award. Awardees will be subject to such additional requirements expressed in governing law and the HIDTA Program Policy and Budget Guidance. See 2 C.F.R. Part 200 et seq.",
+      "endpointURL": "https://www.whitehouse.gov/ondcp",
+      "ownedBy": [
+        "fed:org/executive-office-of-the-president"
+      ]
+    },
+    {
+      "id": "fed:channel/executive-office-of-the-president/al-95-001-phone",
+      "type": "Channel",
+      "identifier": "executive-office-of-the-president.al-95-001-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 395-6639.",
+      "ownedBy": [
+        "fed:org/executive-office-of-the-president"
+      ]
+    }
+  ]
+}

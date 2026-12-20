@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-628",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-628",
+      "title": "Multistate Conservation Grant",
+      "description": "This program provides funding for sport fish and wildlife restoration projects and recruitment, retention and reactivation (R3) projects that address regional or national priority needs of State fish and wildlife agencies and their partners that are beyond the scale, scope, and capabilities of a single State. The priority needs, also known as Strategic Priorities, are identified annually by the Association of Fish and Wildlife Agencies (AFWA) with input from State fish and wildlife agencies and their partners. Recipients awarded Traditional Multistate Conservation Grants (T-MSCG) may use the funds for wildlife or sport fish projects involving research, restoration, conservation and management of wild birds, wild mammals, sport fish, and their habitats. These funds may also be used for projects providing for public use and benefit from these resources, including hunter safety education, aquatic education, angler R3 projects and other purposes consistent with the enabling legislation. Recipients awarded R3 Multistate Conservation Grants (R3-MSCG) may use the funds for hunting and shooting sports R3 projects that promote a national hunting and shooting sport recruitment program, including related communication and outreach activities. Multistate Conservation Grants are awarded by the U.S. Fish and Wildlife Service (Service), and the Service and AFWA work cooperatively to manage the program.",
+      "assistanceListingNumber": "15.628",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-628-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-628-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/9cd6f49e95da459eac5db0149b697727/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.628",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-628-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-628-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-628-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-628-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility is limited to: 1) Agencies with lead management responsibility for fish and wildlife resources in each of the 50 States, the District of Columbia, Commonwealths of Puerto Rico and the Northern Mariana Islands, and the territories of American Samoa, Guam, and the U.S. Virgin Islands, or a group of these agencies; 2) The Service, only for the purpose of carrying out the National Survey; or 3) Non-governmental organizations (NGOs). NGOs including educational institutions that are invited to submit full proposals must submit a certification that their organization will not use grant funds to fund, in whole or in part, any activity that promotes or encourages opposition to the regulated hunting or trapping of wildlife or the regulated taking of fish in their application. Proposed projects must address traditional sport fish or wildlife restoration projects or recruitment, retention and reactivation (R3) projects that address regional or national priority needs of State fish and wildlife agencies and their partners that are beyond the scale, scope, and capabilities of a single State. The priority needs, also known as Strategic Priorities, are identified annually by AFWA with input from State fish and wildlife agencies and their partners. Only projects that propose benefits to sport fish, wild birds and/or wild mammals are eligible. Proposed projects must also benefit: 1) At least 26 States or; 2) A majority of the States in a Service Region; or 3) A majority of States in a regional association of State fish and wildlife agencies. Only projects that propose benefits to sport fish, wild birds and/or mammals are eligible. Proposed projects must also benefit: 1) At least 26 States or; 2) A majority of the States in a Service Region; or 3) A regional association of State fish and wildlife agencies."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-628-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-628-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Projects must benefit at least 26 States, a majority of States in a Region of the U.S. Fish and Wildlife Service, or a majority of States in a Regional association of State fish and wildlife agencies."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-628-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-628-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The Notice of Funding Opportunities (NOFO) for this listing will be posted on Grants.gov. Contact the Headquarters Office for application deadlines. 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program.",
+      "endpointURL": "https://www.fws.gov/program/multistate-conservation",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-628-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-628-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 615-3226.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

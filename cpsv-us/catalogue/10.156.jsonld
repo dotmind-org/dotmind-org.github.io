@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-156",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-156",
+      "title": "Federal-State Marketing Improvement Program",
+      "description": "FSMIP program supports projects that explore and identify new market opportunities for U.S. food and agricultural products. The program encourages research and innovation aimed at improving the efficiency, effectiveness, and performance of the U.S. agricultural marketing system. FSMIP funds a wide range of applied research projects that address barriers, challenges, and opportunities in marketing, transportation, and distribution of U.S. food and agricultural products domestically and internationally.",
+      "assistanceListingNumber": "10.156",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-156-applicant-eligibility",
+        "fed:req/agricultural-marketing-service/al-10-156-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/aa9917ed8a6f4e149e7303b30663c3e7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.156",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-156-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-156-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-156-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-156-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Farmer/Rancher/Agriculture Producer, Consumer, State, Anyone/general public"
+    }
+  ]
+}

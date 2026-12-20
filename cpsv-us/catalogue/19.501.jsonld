@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-501",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-501",
+      "title": "Public Diplomacy Programs for Afghanistan and Pakistan",
+      "description": "The U.S. Government (USG) is providing resources to support U.S. foreign policy goals by promoting diplomatic solutions and strengthening the relationship between the people and government of the United States and citizens of the rest of the world through targeted public diplomacy programming, such as English language instruction, critical skills development and other educational and cultural programs. These resources support the people, platforms, and programs necessary to meet the international challenges to American national security and welfare. Targeted educational and cultural engagement with foreign governments and foreign publics to promote mutual understanding between nations and develop future leaders, creates opportunities for further cooperation and strengthens bilateral and multilateral partnerships favorable to U.S. national security objectives.",
+      "assistanceListingNumber": "19.501",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-501-applicant-eligibility",
+        "fed:req/state-department/al-19-501-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/faa758aaf9b74932be102dd75c4a6502/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.501",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/state-department/al-19-501-website",
+        "fed:channel/state-department/al-19-501-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-501-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-501-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For more specific information on eligible applicants and use of assistance, please reference the specific Notice of Funding Opportunity (NOFO) posted on grants.gov."
+    },
+    {
+      "id": "fed:req/state-department/al-19-501-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-501-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "For more specific information on eligible beneficiaries, please reference the specific NOFO posted on grants.gov."
+    },
+    {
+      "id": "fed:channel/state-department/al-19-501-website",
+      "type": "Channel",
+      "identifier": "state-department.al-19-501-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://simpler.grants.gov/",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    },
+    {
+      "id": "fed:channel/state-department/al-19-501-phone",
+      "type": "Channel",
+      "identifier": "state-department.al-19-501-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-647-4000.",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    }
+  ]
+}

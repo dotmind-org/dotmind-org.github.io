@@ -1,0 +1,103 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-728",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-728",
+      "title": "Inflation Reduction Act Hazardous Fuels Transportation Assistance",
+      "description": "The focus of this program is to support the hauling of material removed to reduce hazardous fuels to locations where that material can be utilized for other purposes.",
+      "assistanceListingNumber": "10.728",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-728-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-7655d",
+        "fed:law/pl-117-169"
+      ],
+      "source": [
+        "https://sam.gov/fal/8d9b1f4276da4f1eb12072f3f913a63a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.728",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-728-website",
+        "fed:channel/forest-service/al-10-728-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-728-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-728-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. State Government (including the District of Columbia), Department or Agency of a U.S. State Government, Department or Agency of a U.S. Territorial Government, Interstate Organization, Federally Recognized Indian/Native American/Alaska Native Tribal Government, Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized), Municipality or Township government (inclusive of cities, towns, boroughs (except in Alaska), and villages), County Government (inclusive of boroughs in Alaska, parishes and other governmental entities with geographic regional control and authority), Other Special Disctrict Government, For-Profit Organization, Nonprofit Organization."
+    },
+    {
+      "id": "fed:law/7-usc-7655d",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 7655d",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/7655d"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-169",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-169",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/169"
+      ],
+      "description": "The Inflation Reduction Act of 2022"
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-728-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-728-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/managing-land/forest-management/products/hazardous-fuels-transport-assist-grants",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-728-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-728-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 5018027412.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

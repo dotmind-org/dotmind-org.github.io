@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-928",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-928",
+      "title": "Battlefield Land Acquisition Grants",
+      "description": "To assist States and local communities acquire and preserve threatened battlefield land from the Revolutionary War, War of 1812, and Civil War. This grant program enables the permanent protection of historic battlefield lands through fee simple acquisition or through the purchase of an interest in the land through a preservation covenant.",
+      "assistanceListingNumber": "15.928",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-928-applicant-eligibility",
+        "fed:req/national-park-service/al-15-928-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/cfa0f01162d24849bf78910b5bc46932/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.928",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-park-service/al-15-928-website",
+        "fed:channel/national-park-service/al-15-928-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-928-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-928-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State and local governments. Private nonprofit organizations seeking to acquire battlefield land or easements must apply in partnership with the State or local government agency that has jurisdiction over the proposed parcel. The government agency may then sub-grant the Federal funds to the nonprofit organization."
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-928-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-928-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and local governments (local communities, nonprofits, and battlefield landowners) benefit."
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-928-website",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-928-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Funding announcements for this program, along with registration procedures, application packages and instructions, points of contact, and procedures for submitting applications will be available on www.grants.gov and the ABPP’s website www.nps.gov/abpp. Applicants are responsible for initiating the Section 106 Review with the appropriate SHPO and consulting parties prior to submitting a complete application.",
+      "endpointURL": "https://www.nps.gov/abpp",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-928-phone",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-928-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-354-2037.",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    }
+  ]
+}

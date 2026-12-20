@@ -1,0 +1,63 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-712",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-712",
+      "title": "Great American Outdoors Act Deferred Maintenance Program",
+      "description": "The Great American Outdoors Act (GAOA) establishes a new fund for five years to address the maintenance backlog of the US Forest Service and other federal land management agencies.",
+      "assistanceListingNumber": "10.712",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/forest-service/al-10-712-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-532",
+        "fed:law/16-usc-565a-1"
+      ],
+      "source": [
+        "https://sam.gov/fal/9f4d9dabf0cf419b94d756577b736424/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.712",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-712-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-712-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:law/16-usc-532",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 532",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/532"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-565a-1",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 565a-1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/565a-1"
+      ]
+    }
+  ]
+}

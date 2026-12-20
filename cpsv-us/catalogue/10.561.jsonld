@@ -1,0 +1,117 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-561",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-561",
+      "title": "State Administrative Matching Grants for the Supplemental Nutrition Assistance Program",
+      "description": "SNAP State Administrative Expenses: Provide Federal financial assistance to State agencies for costs incurred to operate the Supplemental Nutrition Assistance Program (SNAP). SNAP Employment and Training (E&T) 100 Percent Federal Funds and Reimbursement for 50 percent of allowable expenses: Provide grants to States to provide E&T services to assist SNAP participants in moving towards meaningful employment. An E&T program may consist of many different types of components, including but not limited to: independent job search; job search training and support; workfare; educational programs to improve employability; work experience or training to improve employability; other employment oriented activities (e.g., job placement, supported work experience, Workforce Investment Opportunity Act (WIOA) services); and self–employment training. USDA provide States with 100 percent Federal funding for E&T based on a specific formula. USDA also reimburses States for 50 percent of certain allowable, reasonable and necessary E&T expenses that exceed their 100 percent grant. USDA also provides 50 percent reimbursement for transportation and childcare costs to ensure successful participation in E&T programs. States are not allowed to use 100 percent grants for participant expenses. The Nutrition Education and Obesity Prevention Grants (SNAP-Ed): Provide 100 percent Federal funding for States based on a specified formula for nutrition education for low income people through FY2025 . SNAP Earnings and Verification is a non-competitive grant opportunity to support SNAP State agencies’ use of electronic earned income verification services. Approximately $38 million was available for these grants for Fiscal Year (FY) 2024 and 2025. N-PEARS: Provided SNAP Nutrition Education (SNAP-Ed) funds to award an 18-month noncompetitive cooperative agreement to Kansas State University Research Foundation (KSURF) to continue to develop, maintain, and update the SNAP-Ed National Program Evaluation and Reporting System (N-PEARS). SNAP E&T Partnership Grants - $3 million to support grants to non-profit national organizations with broad member or affiliate networks with demonstrated expertise providing workforce development services, including to SNAP participants",
+      "assistanceListingNumber": "10.561",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-561-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-561-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-260",
+        "fed:law/pl-117-7",
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/d12592ed17ef4858b92ebc1cddaa2b85/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.561",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-561-website",
+        "fed:channel/food-and-nutrition-service/al-10-561-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-561-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-561-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "SNAP SAE, E&T, and SNAP Ed: Agreements are between USDA-FNS and State cooperators. (U.S. Territories qualify as States for grant purposes.)"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-561-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-561-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All funding ultimately benefits the people who are SNAP eligible."
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-7",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-7",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/7"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-561-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-561-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fns.usda.gov/snap/supplemental-nutrition-assistance-program",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-561-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-561-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 305-2022.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

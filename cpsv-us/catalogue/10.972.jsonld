@@ -1,0 +1,73 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-972",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-972",
+      "title": "Supplemental Disaster Block Grants",
+      "description": "The Supplemental Disaster Block Grants purpose is to provide compensation to producers who have suffered certain losses as a consequence of hurricanes in 2023 and 2024.",
+      "assistanceListingNumber": "10.972",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-972-applicant-eligibility",
+        "fed:req/farm-service-agency/al-10-972-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ad754fe305014cc799092c44f78c4101/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.972",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-972-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-972-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-972-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States with hurricane losses in 2023 and 2024."
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-972-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-972-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible producers in the 6 eligible states that suffered losses, as a consequence of hurricanes in 2023 or 2024."
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-972-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-972-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027206870.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

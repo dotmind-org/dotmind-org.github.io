@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-092",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-092",
+      "title": "Remedial Action and Waste Management",
+      "description": "An objective of the Oak Ridge Office of Environmental Management is to maintain its responsibilities under the Comprehensive Environmental Response, Compensation and Liability Act (CERCLA) and the Resource Conservation and Recovery Act (RCRA). The Federal Facility Agreement (FFA) for the Oak Ridge site is a long-term agreement designed for the numerous stages of the CERCLA process. Activities under the FFA include site evaluations, remedial investigations, feasibility studies, engineering evaluations, removal actions, records of decision, remedial designs, remedial actions, and follow-up evaluations to ensure remedy success. Other FFA related activities include: Natural Resource Damage Assessment, interagency working groups, surveillance, land use planning, and long-term stewardship activities.",
+      "assistanceListingNumber": "81.092",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-092-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3dc326f7bed54d1a9f505f948a74540b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.092",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-092-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-092-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-092-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Only available to the State of Tennessee due to location of Oak Ridge Site."
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-092-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-092-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 586-1487.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/directory-national-cemetery-administration/al-64-205",
+      "type": "PublicService",
+      "identifier": "directory-national-cemetery-administration.al-64-205",
+      "title": "VA Casket or Urn Allowance Program",
+      "description": "To provide a monetary allowance for the purchase of a casket or urn used to inter Veteran remains in VA national or VA-grant -funded cemeteries when there is no next of kin or sufficient resources for a casket or urn.",
+      "assistanceListingNumber": "64.205",
+      "competentAuthority": [
+        "fed:org/directory-national-cemetery-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/directory-national-cemetery-administration/al-64-205-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/38-usc-2306-f"
+      ],
+      "source": [
+        "https://sam.gov/fal/6a504c6d655a40fe8e3018093eb0d60c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.205",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/directory-national-cemetery-administration",
+      "type": "PublicOrganisation",
+      "identifier": "directory-national-cemetery-administration",
+      "prefLabel": "DIRECTORY/NATIONAL CEMETERY ADMINISTRATION",
+      "title": "DIRECTORY/NATIONAL CEMETERY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/directory-national-cemetery-administration/al-64-205-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "directory-national-cemetery-administration.al-64-205-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An individual or entity who purchased the casket or urn for the unclaimed Veteran who was interred in a VA national or VA grant-funded cemetery may apply for the monetary allowance."
+    },
+    {
+      "id": "fed:law/38-usc-2306-f",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 2306 (f)",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/2306"
+      ]
+    }
+  ]
+}

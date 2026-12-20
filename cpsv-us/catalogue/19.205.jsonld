@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-205",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-205",
+      "title": "Foreign Affairs IT (FAIT) Fellowship",
+      "description": "Develop new Information Technology talent for the Department of State’s Foreign Service at the undergraduate and graduate level; individuals who are dedicated to pursuing Foreign Service careers, and can effectively “respond to the complex challenges of modern diplomacy and international relations,” particularly in the vital Information Technology realm. The program seeks to attract and recruit highly talented and qualified candidates to a Foreign Service career in the U.S. Department of State through a program of educational support and professional development",
+      "assistanceListingNumber": "19.205",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-205-applicant-eligibility",
+        "fed:req/state-department/al-19-205-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f804de0a456b4e64adbb94d3a06b445d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.205",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-205-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-205-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public nonprofit institution/organization (includes institutions of higher education and hospitals), Other public institution/organization, Non-Government - General, Minority group, Private nonprofit institution/organization (includes institutions of higher education and hospitals), Quasi-public nonprofit institution/organization."
+    },
+    {
+      "id": "fed:req/state-department/al-19-205-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-205-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Minority group, Specialized group (e.g. health professionals, students, veterans), Private nonprofit institution/organization, Quasi-public nonprofit organization, Education Professional, U.S. Citizen, Public nonprofit institution/organization, Other public institution/organization"
+    }
+  ]
+}

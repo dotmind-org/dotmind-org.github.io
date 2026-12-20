@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/community-development-financial-institutions/al-21-012",
+      "type": "PublicService",
+      "identifier": "community-development-financial-institutions.al-21-012",
+      "title": "Native Initiatives",
+      "description": "To promote economic revitalization and community development through financial and technical assistance to certified and emerging Native Community Development Financial Institutions (CDFIs).",
+      "assistanceListingNumber": "21.012",
+      "competentAuthority": [
+        "fed:org/community-development-financial-institutions"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/community-development-financial-institutions/al-21-012-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/dab51639cb524c939d2cb1e1a46df9c9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=21.012",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/community-development-financial-institutions/al-21-012-website",
+        "fed:channel/community-development-financial-institutions/al-21-012-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/community-development-financial-institutions",
+      "type": "PublicOrganisation",
+      "identifier": "community-development-financial-institutions",
+      "prefLabel": "COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS",
+      "title": "COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/community-development-financial-institutions/al-21-012-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "community-development-financial-institutions.al-21-012-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Only a certified CDFI that demonstrates that at least 50% of its past activities were in one or more Native Communities and describes how it will target its lending/investing activities to one or more Native Communities is eligible to apply for FA awards. Additionally, an organization wishing to apply for an FA award through the NACA Program must have an approved certification Target Market that consists of either an Investment Area or Other Targeted Population that includes a Native Community. Organizations that are certified CDFIs and non-certified entities, including Sponsoring Entities, seeking to become certified CDFIs that demonstrate they will primarily serve one or more Native Communities as its Target Market may apply for Technical Assistance awards. No awards may be issued to federal agencies, departments or instrumentalities, State governments, local governments, or any agency or instrumentalities thereof."
+    },
+    {
+      "id": "fed:channel/community-development-financial-institutions/al-21-012-website",
+      "type": "Channel",
+      "identifier": "community-development-financial-institutions.al-21-012-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.cdfifund.gov/programs-training/programs/native-initiatives",
+      "ownedBy": [
+        "fed:org/community-development-financial-institutions"
+      ]
+    },
+    {
+      "id": "fed:channel/community-development-financial-institutions/al-21-012-phone",
+      "type": "Channel",
+      "identifier": "community-development-financial-institutions.al-21-012-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 653-0300.",
+      "ownedBy": [
+        "fed:org/community-development-financial-institutions"
+      ]
+    }
+  ]
+}

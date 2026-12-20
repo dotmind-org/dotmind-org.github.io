@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/insular-affairs/al-15-081",
+      "type": "PublicService",
+      "identifier": "insular-affairs.al-15-081",
+      "title": "COMPACTS OF FREE ASSOCIATION",
+      "description": "The long-term goal of United States’ Compact financial support is to assist the Freely Associated States in their efforts to advance the economic self-sufficiency of their peoples.",
+      "assistanceListingNumber": "15.081",
+      "competentAuthority": [
+        "fed:org/insular-affairs"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/insular-affairs/al-15-081-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/48-usc-1921",
+        "fed:law/pl-108-188"
+      ],
+      "source": [
+        "https://sam.gov/fal/5188e53b117f4a4ea17b9013b2000be0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.081",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/insular-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "insular-affairs",
+      "prefLabel": "INSULAR AFFAIRS",
+      "title": "INSULAR AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/insular-affairs/al-15-081-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "insular-affairs.al-15-081-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other (specify)."
+    },
+    {
+      "id": "fed:law/48-usc-1921",
+      "type": "LegalResource",
+      "uscCitation": "48 U.S.C. 1921",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/48/1921"
+      ]
+    },
+    {
+      "id": "fed:law/pl-108-188",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 108-188",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/108/public/188"
+      ]
+    }
+  ]
+}

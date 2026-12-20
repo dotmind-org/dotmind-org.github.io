@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-304",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-304",
+      "title": "Food and Agriculture Defense Initiative (FADI)",
+      "description": "To provide funding to protect the food supply and agricultural production. This is accomplished by providing Federal assistance, through existing cooperative agreements, to three (3) national agricultural homeland security networks: the National Animal Health Laboratory Network (NAHLN), the National Plant Diagnostic Network (NPDN), the Extension Disaster Education Network (EDEN).",
+      "assistanceListingNumber": "10.304",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-304-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-3351"
+      ],
+      "source": [
+        "https://sam.gov/fal/864e3067f6604292b6500e046649e709/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.304",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-304-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-304-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-304-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-304-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "In accordance with section 1472(c) of the National Agricultural Research, Extension, and Teaching Policy Act of 1977, (NARETPA) applicant may be: State agricultural experiment stations, State cooperative extension services, all colleges and universities, other research or education institutions and organizations, Federal and private agencies and organizations, individuals, and any other contractor or recipient, either foreign or domestic, to further research, extension, or teaching programs in the food and agricultural sciences of the Department of Agriculture."
+    },
+    {
+      "id": "fed:law/7-usc-3351",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3351",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3351"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-304-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-304-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nifa.usda.gov/grants/programs/food-agriculture-defense-initiative-extension-disaster-education-network-fadi-eden",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-304-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-304-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 816-894-7228.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

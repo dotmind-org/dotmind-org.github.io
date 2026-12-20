@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-544",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-544",
+      "title": "Platte River Recovery Implementation",
+      "description": "Implementation of the Platte River Recovery Program Cooperative Agreement which implements certain aspects of the U.S. Fish and Wildlife Service’s recovery plans for four target species (interior least tern, whooping crane, piping plover and pallid sturgeon) listed as threatened or endangered pursuant to the Endangered Species Act.",
+      "assistanceListingNumber": "15.544",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-544-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-544-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/fdf2c3d6fd3947ec8e338ba3299b0dce/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.544",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-544-website",
+        "fed:channel/bureau-of-reclamation/al-15-544-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-544-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-544-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Legislation authorizes the agreement. The term ‘‘Agreement’’ means the Platte River Recovery Implementation Program Cooperative Agreement entered into by the Governors of the States of Wyoming, Nebraska, and Colorado and the Secretary."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-544-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-544-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public, irrigation and/or water districts, State and local entities, farmers and ranchers, agricultural producers, property owners, municipal water users, and power users."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-544-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-544-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The recipient submits annual work plans and budgets.",
+      "endpointURL": "http://www.platteriverprogram.org",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-544-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-544-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (307) 532-1093.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

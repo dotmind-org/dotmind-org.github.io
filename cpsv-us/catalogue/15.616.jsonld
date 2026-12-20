@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-616",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-616",
+      "title": "Clean Vessel Act",
+      "description": "This program provides funding to States, the District of Columbia, Commonwealths, and territories for the construction, renovation, operation, and maintenance of sewage pumpout stations, waste reception facilities, and pumpout boats for recreational boaters and for educational programs that inform boaters of the importance of proper disposal of their sewage.",
+      "assistanceListingNumber": "15.616",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-616-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-616-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/6bca1beb35f14387939a407e17af9b44/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.616",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-616-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-616-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-616-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-616-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Agencies from the 50 States, the District of Columbia, the Commonwealths of Puerto Rico and the Northern Mariana Islands, and the territories of Guam, the U.S. Virgin Islands, and American Samoa may submit grant proposals to the U.S. Fish and Wildlife Service."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-616-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-616-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public, recreational boaters, municipalities, and private marinas within eligible States, the District of Columbia, Commonwealths, and territories."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-616-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-616-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fws.gov/program/clean-vessel-act",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-616-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-616-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 358-2156..",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

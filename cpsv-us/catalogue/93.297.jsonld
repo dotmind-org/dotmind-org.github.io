@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-assistant-secretary-for-health/al-93-297",
+      "type": "PublicService",
+      "identifier": "office-of-assistant-secretary-for-health.al-93-297",
+      "title": "Teenage Pregnancy Prevention Program",
+      "description": "The purpose of the Teenage Pregnancy Prevention (TPP) Program is to support competitive grants to public and private entities to (1) replicate effective teen pregnancy prevention program models that have been shown to be effective through rigorous evaluation and (2) develop and test additional models and innovative strategies to prevent teen pregnancy through research and demonstration projects.",
+      "assistanceListingNumber": "93.297",
+      "competentAuthority": [
+        "fed:org/office-of-assistant-secretary-for-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/office-of-assistant-secretary-for-health/al-93-297-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-118-47"
+      ],
+      "source": [
+        "https://sam.gov/fal/7650078bde4d4eebbd66cece73899b25/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.297",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-assistant-secretary-for-health/al-93-297-website",
+        "fed:channel/office-of-assistant-secretary-for-health/al-93-297-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-assistant-secretary-for-health",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-assistant-secretary-for-health",
+      "prefLabel": "OFFICE OF ASSISTANT SECRETARY FOR HEALTH",
+      "title": "OFFICE OF ASSISTANT SECRETARY FOR HEALTH",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-assistant-secretary-for-health/al-93-297-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-assistant-secretary-for-health.al-93-297-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any private (either profit or nonprofit) or public entity located in a State is eligible to apply for an award. “State” includes, in addition to the several States, only the District of Columbia, Guam, the Commonwealth of Puerto Rico, the Northern Mariana Islands, the Virgin Islands, American Samoa, the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau. (42 U.S.C. § 201(f) (PHS Act, Section 2(f)); see also, 45 C.F.R. § 75.2). Eligible entities include private (either profit or nonprofit) or public faith-based organizations, community-based organizations, and American Indian, Alaska Native, Native Hawaiian, and Pacific Islander organizations."
+    },
+    {
+      "id": "fed:law/pl-118-47",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-47",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/47"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-assistant-secretary-for-health/al-93-297-website",
+      "type": "Channel",
+      "identifier": "office-of-assistant-secretary-for-health.al-93-297-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hhs.gov/opa",
+      "ownedBy": [
+        "fed:org/office-of-assistant-secretary-for-health"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-assistant-secretary-for-health/al-93-297-phone",
+      "type": "Channel",
+      "identifier": "office-of-assistant-secretary-for-health.al-93-297-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (240) 453-8134.",
+      "ownedBy": [
+        "fed:org/office-of-assistant-secretary-for-health"
+      ]
+    }
+  ]
+}

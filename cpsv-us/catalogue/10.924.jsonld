@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-924",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-924",
+      "title": "Conservation Stewardship Program",
+      "description": "Through CSP, NRCS provides financial and technical assistance to eligible producers to conserve and enhance soil, water, air, and related natural resources on their land. Eligible lands include cropland, grassland, prairie land, pastureland, rangeland, nonindustrial private forest lands, agricultural land under the jurisdiction of an Indian tribe, and other private agricultural land (including cropped woodland, marshes, and agricultural land used for the production of livestock) on which resource concerns related to agricultural production could be addressed. Participation in the program is voluntary. CSP encourages land stewards to improve their conservation performance by installing and adopting additional activities, and improving, maintaining, and managing existing activities on agricultural land and nonindustrial private forest land. The NRCS will make CSP available nationwide on a continuous application basis.",
+      "assistanceListingNumber": "10.924",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-924-applicant-eligibility",
+        "fed:req/natural-resources-conservation-service/al-10-924-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-3838d-3838g"
+      ],
+      "source": [
+        "https://sam.gov/fal/ee4a0c39ae0b4abd8a6acbf5eca6bab0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.924",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-924-website",
+        "fed:channel/natural-resources-conservation-service/al-10-924-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-924-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-924-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The program provides equitable access to all producers, regardless of operation size, crops produced, or geographic location. Individual producers, legal entities, corporations, and Indian Tribes may be eligible for the program. Eligible lands include cropland, grassland, prairie land, pastureland, rangeland, nonindustrial private forest land, and agricultural land under the jurisdiction of an Indian tribe. Applicants must have documented control of the land for the term of the proposed contract and include the eligible land in their entire operation as represented for other USDA programs. The applicant’s operation must also meet a stewardship threshold."
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-924-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-924-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "To be eligible the agricultural producers must be in compliance with highly erodible land and wetland conservation provisions and in compliance with the Adjusted Gross Income (AGI) payment limitations"
+    },
+    {
+      "id": "fed:law/16-usc-3838d-3838g",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 3838d-3838g",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/3838d-3838g"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-924-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-924-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.nrcs.usda.gov/wps/portal/nrcs/main/national/programs/financial/csp/",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-924-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-924-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-690-2191.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

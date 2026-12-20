@@ -1,0 +1,111 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-housing-service/al-10-427",
+      "type": "PublicService",
+      "identifier": "rural-housing-service.al-10-427",
+      "title": "Rural Rental Assistance Payments",
+      "description": "To reduce the tenant contribution paid by low-income families occupying eligible Rural Rental Housing (RRH), Rural Cooperative Housing (RCH), and Farm Labor Housing (LH) projects financed by the Rural Housing Service (RHS) through its Sections 515, 514 and 516 loans and grants, and those properties under a Stand-Alone Rental Assistance contract.",
+      "assistanceListingNumber": "10.427",
+      "competentAuthority": [
+        "fed:org/rural-housing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/rural-housing-service/al-10-427-applicant-eligibility",
+        "fed:req/rural-housing-service/al-10-427-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1480",
+        "fed:law/pl-119-37"
+      ],
+      "source": [
+        "https://sam.gov/fal/c2683dd935444bc5908cc7d3367e44b6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.427",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-housing-service/al-10-427-website",
+        "fed:channel/rural-housing-service/al-10-427-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-housing-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-housing-service",
+      "prefLabel": "RURAL HOUSING SERVICE",
+      "title": "RURAL HOUSING SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-housing-service"
+    },
+    {
+      "id": "fed:req/rural-housing-service/al-10-427-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-housing-service.al-10-427-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible to participate in the rental assistance program, borrowers must have an eligible project. All projects must convert to Interest Credit Plan II before they are eligible, except direct RRH and insured RRH loans approved prior to August 1, 1968, and LH loans and grants. For a borrower to have an eligible project, the loan must be an RRH insured or direct loan made to a broad-based nonprofit organization, or State or local agency or; an RRH insured loan made to an individual or organization who has or will agree to operate the housing on a limited profit basis as defined in 7 CFR 3560.254 (a) or; an RCH insured or direct loan or; an LH loan, or an LH loan and grant combination made to a broad-based nonprofit organization or nonprofit organization of farm workers or a State or local public agency; or the owner must have a Stand-Alone Rental Assistance contract. New construction and/or rehabilitation projects, utilizing the Section 8 program from HUD will not be considered eligible projects, although it may be used for eligible families in existing projects utilizing Section 8 for part of the units."
+    },
+    {
+      "id": "fed:req/rural-housing-service/al-10-427-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-housing-service.al-10-427-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Any very low and low-income family, handicapped or senior citizen that is unable to pay the approved rental rate for an eligible RHS rental assistance unit within 30 percent of their adjusted monthly income. Households eligible for rental assistance are those 1) whose net tenant contribution to rent, determined in accordance with 3560.203 (a), is less than the basic rent for the unit; 2) who meet the occupancy rules established by the owner in accordance with 3560.155 (e); and 3) who have a signed, unexpired tenant certification form on file with the owner. Additional eligibility requirements must be met for Section 514 Farm Labor Housing Program occupancy."
+    },
+    {
+      "id": "fed:law/42-usc-1480",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1480",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1480"
+      ]
+    },
+    {
+      "id": "fed:law/pl-119-37",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 119-37",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/119/public/37"
+      ],
+      "description": "Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026"
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-427-website",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-427-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-427-phone",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-427-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-430-3115.",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    }
+  ]
+}

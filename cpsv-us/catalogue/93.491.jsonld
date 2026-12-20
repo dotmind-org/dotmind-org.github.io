@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-491",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-491",
+      "title": "Community Integrated Service Systems (CISS)",
+      "description": "The Community Integrated Service Systems program works to assist states and communities with building a comprehensive, integrated system of care to improve access and outcomes for all children, including children with special health care needs.",
+      "assistanceListingNumber": "93.491",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-491-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-491-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c5f1221de79b4101b0b542dd5dd1c495/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.491",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-491-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-491-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Award preference is provided to areas with high infant mortality for CISS investments supporting the following investment areas: Maternal and infant health home visiting programs; Projects designed to increase the participation of obstetricians and pediatricians; Integrated maternal and child health service delivery systems; Maternal and child health centers; Maternal and child health projects to serve rural populations."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-491-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-491-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Investments supported under the CISS authority are designed to help states and communities build a comprehensive, integrated system of care to improve health care access and health outcomes for all children, including children with special health care needs. CISS investments are intended to develop and expand the following: Maternal and infant health home visiting programs; Projects designed to increase the participation of obstetricians and pediatricians; Integrated maternal and child health service delivery systems; Maternal and child health centers; Maternal and child health projects to serve rural populations; and Outpatient and community-based services programs (including day care services) for children with special health care needs whose medical services are provided primarily through inpatient institutional care."
+    }
+  ]
+}

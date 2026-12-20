@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-railroad-administration/al-20-340",
+      "type": "PublicService",
+      "identifier": "federal-railroad-administration.al-20-340",
+      "title": "Federal-State Partnership for Intercity Passenger Rail Grant Program",
+      "description": "To fund capital projects that repair, replace, or rehabilitate publicly-owned or controlled railroad assets and improve intercity passenger rail performance.",
+      "assistanceListingNumber": "20.340",
+      "competentAuthority": [
+        "fed:org/federal-railroad-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-railroad-administration/al-20-340-applicant-eligibility",
+        "fed:req/federal-railroad-administration/al-20-340-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/132175dd5b054093b1350f958c696fd3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.340",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-railroad-administration/al-20-340-website",
+        "fed:channel/federal-railroad-administration/al-20-340-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-railroad-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-railroad-administration",
+      "prefLabel": "FEDERAL RAILROAD ADMINISTRATION",
+      "title": "FEDERAL RAILROAD ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-railroad-administration"
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-340-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-340-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "(A) a State (including the District of Columbia); (B) a group of States; (C) an Interstate Compact; (D) a public agency or publicly chartered authority established by 1 or more States; (E) a political subdivision of a State; (F) Amtrak, acting on its own behalf or under a cooperative agreement with 1 or more States; or (G) any combination of the entities described in (A) through (F)."
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-340-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-340-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Profit organization, Interstate, State, Local (A) a State (including the District of Columbia); (B) a group of States; (C) an Interstate Compact; (D) a public agency or publicly chartered authority established by 1 or more States; (E) a political subdivision of a State; (F) Amtrak, acting on its own behalf or under a cooperative agreement with 1 or more States; or (G) any combination of the entities described in subparagraphs (A) through (F)."
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-340-website",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-340-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://railroads.dot.gov/",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-340-phone",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-340-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-308-9789.",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    }
+  ]
+}

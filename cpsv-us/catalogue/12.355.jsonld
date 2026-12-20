@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-355",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-355",
+      "title": "Pest Management and Vector Control Research",
+      "description": "Research designed to develop new interventions for protection of deployed military personnel from diseases caused by arthropod-borne pathogens and to improve control of filth flies.",
+      "assistanceListingNumber": "12.355",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-355-applicant-eligibility",
+        "fed:req/dept-of-the-army/al-12-355-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ab989c095676457fb8101d62486848e9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.355",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-355-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-355-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be a public or private educational institution, nonprofit organizations operated for purposes in the public interest and commercial firms."
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-355-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-355-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries are relatively independent investigators associated with an applicant organization."
+    }
+  ]
+}

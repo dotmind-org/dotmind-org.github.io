@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-665",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-665",
+      "title": "National Wetlands Inventory",
+      "description": "Emergency Wetlands Resources Act - National Wetlands Inventory, 16 U.S.C. §3901 and §§3931-3932. The Emergency Wetlands Resource Act requires the National Wetlands Inventory Program (NWI) to map wetlands of the nation, digitize the maps, archive and distribute the data, and produce a 10-year national wetlands status and trends report to Congress.",
+      "assistanceListingNumber": "15.665",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-665-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-665-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/845988a96ebf4cd68b1bf6077dd268fa/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.665",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-665-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-665-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-665-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-665-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Organizations receiving financial assistance must be experienced in image-interpretation for wetlands and for arid western riparian for targeted ecosystems using National standards (Cowardin et al. 1979 and Wetlands Mapping Standard 2009); in wetlands mapping or delivery research or technologies, or in supporting activities (e.g. mapping standards training or analysis) for wetlands mapping; or have the project-specific imagery or ancillary data needed for wetlands mapping. Based on Agency need, financial assistance, in general, is available to qualified Americans, profit or nonprofit corporations or institutions, domestic organizations, and Federal, State, Tribal, Territorial, and local agencies."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-665-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-665-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The American public, and Federal, State, Tribal, Territorial, and local agencies, profit and nonprofit corporations or institutions benefit from having wetlands geospatial data to help inform decision making for clean water, fish and wildlife conservation, wetlands conservation, landscape-level planning, as well as urban and rural, infrastructure planning and construction, and energy development."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-665-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-665-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The Service funds projects based on changing national program priorities.",
+      "endpointURL": "https://www.fws.gov/program/national-wetlands-inventory/wetlands-mapper",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-665-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-665-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 358-2341.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

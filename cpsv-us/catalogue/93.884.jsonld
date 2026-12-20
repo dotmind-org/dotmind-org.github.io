@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-884",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-884",
+      "title": "Primary Care Training and Enhancement",
+      "description": "The overarching purpose of the PCTE Program is to strengthen the primary care workforce by supporting enhanced training for future primary care. Activities include: (1) plan, develop, and operate a program that provides training experiences in new competencies, such as providing training relevant to providing care through patient-centered medical homes, developing tools and curricula relevant to patient-centered medical homes, and providing continuing education to primary care providers relevant to patient-centered medical homes; (2) plan, develop and operate a program for the training of physicians who plan to teach in family medicine, general internal medicine, or general pediatrics; (3) plan, develop, and operate a program for the training of physicians or physician assistants teaching in community-based settings; (4) provide need-based financial assistance in the form of traineeships and fellowships to students, residents, practicing physicians or other medical personnel, who are participants in any such program, who plan to work in, teach, or conduct research in family medicine, general internal medicine, general pediatrics, or physician assistant education; and (5) plan, develop and operate joint degree programs to provide interdisciplinary and interprofessional graduate training in public health and other health professions to provide training in environmental health, infectious disease, disease prevention and health promotion, epidemiological studies and injury control.",
+      "assistanceListingNumber": "93.884",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-884-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-884-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a0450b31944649dab913652056f93c97/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.884",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-884-website",
+        "fed:channel/health-resources-and-services-administration/al-93-884-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-884-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-884-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible entities include accredited public or nonprofit private hospitals, schools of allopathic or osteopathic medicine, academically affiliated physician assistant training programs, or a public or nonprofit private entity that the Secretary has determined is capable of carrying out such grants. Federally Recognized Indian Tribal Government and Native American Organizations may apply if they are otherwise eligible."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-884-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-884-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries include physician and physician assistant training programs that train medical students, physician assistant students, medical residents, practicing physician and physician assistants, and physician and physician assistant faculty."
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-884-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-884-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hrsa.gov",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-884-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-884-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-443-4170.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

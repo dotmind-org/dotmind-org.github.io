@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-734",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-734",
+      "title": "Inflation Reduction Act - Forest Legacy Program",
+      "description": "To effectively identify and protect environmentally important forest areas threatened by conversion to non-forest uses, through the use of conservation easements or fee simple purchase. The Forest Legacy Program (FLP) is a voluntary private land conservation partnership between the Forest Service, participating States, land trusts, private landowners, and others. The Program works with State partners and operates on a willing seller and willing buyer basis and is completely nonregulatory in its approach. No eminent domain authority or adverse condemnation is authorized for this Program.",
+      "assistanceListingNumber": "10.734",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-734-applicant-eligibility",
+        "fed:req/forest-service/al-10-734-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-2103c"
+      ],
+      "source": [
+        "https://sam.gov/fal/0e5139910a28455fb10040aac303093a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.734",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-734-website",
+        "fed:channel/forest-service/al-10-734-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-734-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-734-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Projects are evaluated and prioritized by State lead agencies, in consultation with the State Forest Stewardship Coordinating Committees. All States and territories participate except North Dakota, the Commonwealth of the Northern Mariana Islands, and Guam."
+    },
+    {
+      "id": "fed:req/forest-service/al-10-734-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-734-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State Agency, Landowners of Private Forest Lands, and Land Trust Organizations"
+    },
+    {
+      "id": "fed:law/16-usc-2103c",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2103c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2103c"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-734-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-734-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/managing-land/private-land/forest-legacy",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-734-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-734-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 612-258-0020.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/treas-departmental-offices/al-21-029",
+      "type": "PublicService",
+      "identifier": "treas-departmental-offices.al-21-029",
+      "title": "Coronavirus Capital Projects Fund",
+      "description": "Section 604 of the Social Security Act, as added by section 9901 of the American Rescue Plan Act of 2021 (the “Act”), Pub. L. No. 117-2 (Mar. 11, 2021), established the $10 billion Coronavirus Capital Projects Fund (CPF). The Secretary of the Treasury (the “Secretary”) will make payments directly to States (defined to include each of the 50 states, the District of Columbia, and Puerto Rico), U.S. Territories and freely associated states (United States Virgin Islands, Guam, American Samoa, the Commonwealth of the Northern Mariana Islands, the Republic of the Marshall Islands, the Federated States of Micronesia, and the Republic of Palau), and Tribal governments to carry out critical capital projects directly enabling work, education, and health monitoring, including remote options, in response to the public health emergency with respect to the Coronavirus Disease (COVID-19).",
+      "assistanceListingNumber": "21.029",
+      "competentAuthority": [
+        "fed:org/treas-departmental-offices"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/treas-departmental-offices/al-21-029-applicant-eligibility",
+        "fed:req/treas-departmental-offices/al-21-029-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-2"
+      ],
+      "source": [
+        "https://sam.gov/fal/f9ecd4d19b634858b7fb1a73ac9921a1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=21.029",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/treas-departmental-offices/al-21-029-website",
+        "fed:channel/treas-departmental-offices/al-21-029-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/treas-departmental-offices",
+      "type": "PublicOrganisation",
+      "identifier": "treas-departmental-offices",
+      "prefLabel": "DEPARTMENTAL OFFICES",
+      "title": "DEPARTMENTAL OFFICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/treas-departmental-offices/al-21-029-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "treas-departmental-offices.al-21-029-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. State Government (including the District of Columbia)."
+    },
+    {
+      "id": "fed:req/treas-departmental-offices/al-21-029-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "treas-departmental-offices.al-21-029-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Municipality or Township government (inclusive of cities, towns, boroughs (except in Alaska), and villages)."
+    },
+    {
+      "id": "fed:law/pl-117-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/2"
+      ]
+    },
+    {
+      "id": "fed:channel/treas-departmental-offices/al-21-029-website",
+      "type": "Channel",
+      "identifier": "treas-departmental-offices.al-21-029-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://home.treasury.gov/policy-issues/coronavirus/assistance-for-state-local-and-tribal-governments/capital-projects-funds",
+      "ownedBy": [
+        "fed:org/treas-departmental-offices"
+      ]
+    },
+    {
+      "id": "fed:channel/treas-departmental-offices/al-21-029-phone",
+      "type": "Channel",
+      "identifier": "treas-departmental-offices.al-21-029-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 844-529-9527.",
+      "ownedBy": [
+        "fed:org/treas-departmental-offices"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-146",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-146",
+      "title": "Farm Service Agency Taxpayer Outreach Education and Technical Assistance (American Rescue Plan Assistance)",
+      "description": "The American Rescue Plan Act 2021, H.R. 1319, signed into law on March 11, 2021, Section 1003 allocated funding to USDA for this work and leverages FSA’s cooperative agreement authority. This was followed by the August 16, 2022, Inflation Reduction Act (IRA). Section 22006 of this law provided additional funding to provide relief for distressed borrowers with certain FSA direct and guaranteed loans and expedited assistance to agricultural operations at risk. Throughout the pandemic USDA has provided vital support to farmers and ranchers experiencing a variety of hardships from natural disasters to supply chain disruption. Many producers are not aware that receiving funds from USDA through activities such as an EQIP contract, disaster payments, and the pending debt relief legislation payments creates a tax liability for their farm business. Taxpayer education has been a longstanding issue in the agricultural community. USDA frequently works with historically underserved, beginning, and limited resource producers who lack access to legal and certified public accounting services or who are unfamiliar with agricultural accounting best practices. To address these issues the Farm Service Agency (FSA), an agency of the United States Department of Agriculture (USDA), is partnering with cooperators to develop and deliver taxpayer education to producers and key stakeholders. These agreements will support the creation of educational ag tax resources for agricultural producers who receive USDA payments.",
+      "assistanceListingNumber": "10.146",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-146-applicant-eligibility",
+        "fed:req/farm-service-agency/al-10-146-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/8fd60929f5a743ca9d7230b5772a65ec/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.146",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-146-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-146-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants and applications must meet eligibility criteria by the application deadline to be considered for award. Applicant entities identified in the SAM.gov exclusions database as ineligible, prohibited/restricted, or excluded from receiving Federal contracts and certain Federal assistance and benefits will not be considered for Federal funding, as applicable to the funding being requested under this Federal program (2 CFR 200.206(d))."
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-146-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-146-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Farmer/Rancher/Agriculture Producer."
+    }
+  ]
+}

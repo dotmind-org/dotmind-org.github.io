@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/defense-threat-reduction-agency-dtra/al-12-351",
+      "type": "PublicService",
+      "identifier": "defense-threat-reduction-agency-dtra.al-12-351",
+      "title": "Scientific Research - Combating Weapons of Mass Destruction",
+      "description": "To support and stimulate basic, applied and advanced research at educational or research institutions, non-profit organizations, and commercial firms, which support the advancement of fundamental knowledge and understanding of the sciences with an emphasis on exploring new and innovative research for combating or countering Weapons of Mass Destruction (WMD).",
+      "assistanceListingNumber": "12.351",
+      "competentAuthority": [
+        "fed:org/defense-threat-reduction-agency-dtra"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/defense-threat-reduction-agency-dtra/al-12-351-applicant-eligibility",
+        "fed:req/defense-threat-reduction-agency-dtra/al-12-351-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0f13ea2782384d15b34b5fe2bc26b450/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.351",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/defense-threat-reduction-agency-dtra/al-12-351-website",
+        "fed:channel/defense-threat-reduction-agency-dtra/al-12-351-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/defense-threat-reduction-agency-dtra",
+      "type": "PublicOrganisation",
+      "identifier": "defense-threat-reduction-agency-dtra",
+      "prefLabel": "DEFENSE THREAT REDUCTION AGENCY (DTRA)",
+      "title": "DEFENSE THREAT REDUCTION AGENCY (DTRA)",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/defense-threat-reduction-agency-dtra/al-12-351-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "defense-threat-reduction-agency-dtra.al-12-351-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "As stated in individual program BAAs. Generally, competitions are open to private and public educational accredited institutions of higher education that carry out science and engineering research and/or related science and engineering education on a non-profit basis. Some awards are made to other non-profit and for profit organizations that conduct research. Awards are not made to individuals."
+    },
+    {
+      "id": "fed:req/defense-threat-reduction-agency-dtra/al-12-351-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "defense-threat-reduction-agency-dtra.al-12-351-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "See above."
+    },
+    {
+      "id": "fed:channel/defense-threat-reduction-agency-dtra/al-12-351-website",
+      "type": "Channel",
+      "identifier": "defense-threat-reduction-agency-dtra.al-12-351-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://grants.gov/",
+      "ownedBy": [
+        "fed:org/defense-threat-reduction-agency-dtra"
+      ]
+    },
+    {
+      "id": "fed:channel/defense-threat-reduction-agency-dtra/al-12-351-phone",
+      "type": "Channel",
+      "identifier": "defense-threat-reduction-agency-dtra.al-12-351-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 571-616-6159.",
+      "ownedBy": [
+        "fed:org/defense-threat-reduction-agency-dtra"
+      ]
+    }
+  ]
+}

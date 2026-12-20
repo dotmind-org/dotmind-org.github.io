@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-local-defense-community-cooperation/al-12-610",
+      "type": "PublicService",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-610",
+      "title": "Community Economic Adjustment Assistance for Compatible Use and Joint Land Use Studies",
+      "description": "Provide technical and financial assistance to state and local governments to plan and implement civilian actions necessary to alleviate and /or prevent incompatible civilian development and other civilian activities that are likely to impair the continued operational utility of a DoD installation, range, special use air space, military operations area, and/or military training route.",
+      "assistanceListingNumber": "12.610",
+      "competentAuthority": [
+        "fed:org/office-of-local-defense-community-cooperation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-local-defense-community-cooperation/al-12-610-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d776e15da5324d128d4af11172fd8f63/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.610",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-local-defense-community-cooperation/al-12-610-website",
+        "fed:channel/office-of-local-defense-community-cooperation/al-12-610-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-local-defense-community-cooperation",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-local-defense-community-cooperation",
+      "prefLabel": "OFFICE OF LOCAL DEFENSE COMMUNITY COOPERATION",
+      "title": "OFFICE OF LOCAL DEFENSE COMMUNITY COOPERATION",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-local-defense-community-cooperation/al-12-610-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-610-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants for this assistance are to contact the Office of Local Defense Community Cooperation and a Project Manager will be assigned to work with the applicant to determine eligibility for assistance under this program. States, counties, municipalities, other political subdivisions of a State, and special purpose units of a State or local government are eligible for this assistance if the Director, Office of Local Defense Community Cooperation determines that the encroachment of the civilian community is likely to impair the continued operational utility of the military installation."
+    },
+    {
+      "id": "fed:channel/office-of-local-defense-community-cooperation/al-12-610-website",
+      "type": "Channel",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-610-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://oldcc.gov/our-programs/mission-realignment",
+      "ownedBy": [
+        "fed:org/office-of-local-defense-community-cooperation"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-local-defense-community-cooperation/al-12-610-phone",
+      "type": "Channel",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-610-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 697-2130.",
+      "ownedBy": [
+        "fed:org/office-of-local-defense-community-cooperation"
+      ]
+    }
+  ]
+}

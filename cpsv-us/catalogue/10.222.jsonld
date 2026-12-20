@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-222",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-222",
+      "title": "Tribal Colleges Endowment Program",
+      "description": "To enhance educational opportunities at the thirty-five (35) Land Grant Institutions by strengthening their teaching programs in the food and agricultural sciences in targeted need areas. The legislation designates that the interest from the endowment funds benefit the 1994 land-Grant institutions by supporting teaching programs in the food and agricultural sciences in the target areas of: 1) Curricula design and instructional materials 2) Faculty development and preparation for teaching 3) Instruction delivery systems 4) Student experiential learning 5) Equipment & instrumentation for teaching 6) Student recruitment and retention Additionally, endowment funds released on or after October 1, 2001, also may be used for facility renovation, repair, construction and maintenance to support teaching programs in the food and agriculture sciences in addition to the above six (6) areas, to support the land-grant mission.",
+      "assistanceListingNumber": "10.222",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-222-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-301-note",
+        "fed:law/pl-105-185"
+      ],
+      "source": [
+        "https://sam.gov/fal/856235bfa2bd4a11a115eca24f83554a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.222",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-222-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-222-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-222-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-222-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility is defined by legislation. An institution must be an accredited 1994 Land Grant Institution with current accreditation from a recognized accreditation organization."
+    },
+    {
+      "id": "fed:law/7-usc-301-note",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 301 note",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/301"
+      ]
+    },
+    {
+      "id": "fed:law/pl-105-185",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 105-185",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/105/public/185"
+      ],
+      "description": "Equity in Educational Land-Grant Status Act of 1994"
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-222-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-222-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://nifa.usda.gov/program/tribal-college-endowment-program",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-222-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-222-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (816) 926-2131.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

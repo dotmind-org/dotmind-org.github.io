@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-034",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-034",
+      "title": "Disaster Unemployment Assistance",
+      "description": "The Disaster Unemployment Assistance (DUA) Program supports the National Preparedness Goal (NPG) Mission Area of Recovery and the specific capability target of Economic Recovery. The objective and goal of DUA is to provide temporary benefits to individuals whose employment or self-employment has been lost or interrupted as a direct result of a Presidentially-declared major disaster and who are not eligible for regular unemployment insurance (UI).",
+      "assistanceListingNumber": "97.034",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-034-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-034-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/abccf1de3f3b4db89c51215ab65a3bde/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.034",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-034-website",
+        "fed:channel/federal-emergency-management-agency/al-97-034-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-034-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-034-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments, U.S. Territories (includes institutions of higher education and hospitals), States, the District of Columbia The State Workforce Agency (SWA) applies for Disaster Unemployment Assistance funds to provide to eligible beneficiaries."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-034-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-034-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The (DUA) program provides weekly benefits and re-employment assistance services to individuals unemployed as a direct result of a presidentially-declared major disaster that includes Individual Assistance. Funds are used for benefit payments to individuals and administrative costs to states. DUA weekly benefits and re-employment assistance require proof of employment eligibility, proof of employment or self-employment to assist in determining a Weekly Benefit Amount (WBA). Aliens must prove they are \"qualified aliens\" (as determined by the U.S. Citizenship and Immigration Services (USCIS)) in order to be eligible to receive a federal public benefit."
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-034-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-034-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Based upon the request of a state Governor or Tribal Governor/Chief, the President may declare a major disaster in the state. The state Governor or Tribal Governor/Chief will also submit a request for funding to the Department of Labor. Public announcements are made in the disaster area advising that DUA is available and providing information on how and when individuals can file for benefits.",
+      "endpointURL": "http://www.fema.gov",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-034-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-034-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202) 646-2500.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

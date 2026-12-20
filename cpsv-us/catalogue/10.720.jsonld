@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-720",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-720",
+      "title": "Infrastructure Investment and Jobs Act Community Wildfire Defense Grants",
+      "description": "With respect to nonfederal lands, to develop community wildfire protection plans for communities considered at-risk to damage and loss of values or life from wildfire, and to update community wildfire protection plans that are greater than ten years old. To implement projects described in a community wildfire protection plan or equivalent document less than ten years old for the purposes of protecting an at-risk community from damage or loss from wildfire, including but not limited to wildfire mitigation, fuel reduction, prevention and response.",
+      "assistanceListingNumber": "10.720",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-720-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/380704a1ec334c8b91030f2fd4c157a5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.720",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-720-website",
+        "fed:channel/forest-service/al-10-720-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-720-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-720-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, non-profits, and other organizations may apply on behalf of communities that are at risk of wildfire, or those communities may apply directly. Indian Tribes, Alaska Native Corporations, and other Organizations may also apply."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-720-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-720-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/managing-land/fire/grants/cwdg",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-720-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-720-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2085990500.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

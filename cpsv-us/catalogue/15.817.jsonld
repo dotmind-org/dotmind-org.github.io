@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-geological-survey/al-15-817",
+      "type": "PublicService",
+      "identifier": "us-geological-survey.al-15-817",
+      "title": "National Geospatial Program: Building The National Map",
+      "description": "The National Map is a collaborative effort among the USGS and other Federal, State, Universities, and local partners to improve and deliver topographic information for the Nation. The 3D National Topography Model, including the 3D Elevation Program (3DEP) and the 3D Hydrography Program (3DHP), is an initiative that updates, improves, and integrates USGS elevation and hydrography data to support the most demanding scientific requirements and enable data-driven decisions across user communities.",
+      "assistanceListingNumber": "15.817",
+      "competentAuthority": [
+        "fed:org/us-geological-survey"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/us-geological-survey/al-15-817-applicant-eligibility",
+        "fed:req/us-geological-survey/al-15-817-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-169"
+      ],
+      "source": [
+        "https://sam.gov/fal/f972d26c1bc64760abd293efa2a98299/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.817",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-geological-survey/al-15-817-website",
+        "fed:channel/us-geological-survey/al-15-817-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-geological-survey",
+      "type": "PublicOrganisation",
+      "identifier": "us-geological-survey",
+      "prefLabel": "U. S. Geological Survey",
+      "title": "U. S. Geological Survey",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "geological-survey"
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-817-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-817-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Proposals from State, Local, Interstate, Federally or State recognized Indian Tribal Governments, US Territories and Possessions, Institutions of Higher Education, Private Foundations, and Nonprofit Organizations are invited. Due to limited availability of funding to support new external projects, consultation with the U.S. Geological Survey (USGS) is strongly recommended prior to submission of applications."
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-817-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-817-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Interstate, State, intrastate, and local government agencies, educational institutions, private firms, private foundations, nonprofit organizations, Federally-acknowledged or state-recognized Native American tribes or groups, U.S. territories and possessions, public decision makers, research scientists, engineers, graduate students, students/trainees, and the general public will ultimately benefit from knowledge gained under the program."
+    },
+    {
+      "id": "fed:law/pl-117-169",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-169",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/169"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-817-website",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-817-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: This program is subject to the provisions of 2 CFR Part 200 and Department of the Interior regulations 2 CFR Part 1402. Application form Standard Form (SF) 424 must be used. The application requirements as contained in the announcement packages and the above regulations must be used for this program. Applications may be made only through the internet site http://www.grants.gov.",
+      "endpointURL": "http://www.usgs.gov/3DNTM/DCA",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-817-phone",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-817-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (775) 546-3059.",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    }
+  ]
+}

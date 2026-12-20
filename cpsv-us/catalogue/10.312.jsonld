@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-312",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-312",
+      "title": "Biomass Research and Development Initiative Competitive Grants Program (BRDI)",
+      "description": "To carry out research on and development and demonstration of: (A) biofuels and biobased products; and (B) the methods, practices, and technologies, for the production of biofuels and biobased products.",
+      "assistanceListingNumber": "10.312",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-312-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-8606",
+        "fed:law/pl-109-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/9051f194a456401caedbc3450abf2269/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.312",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-312-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-312-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-312-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-312-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible entities include: (A) an institution of higher education; (B) a National Laboratory; (C) a Federal research agency; (D) a State research agency; (E) a private sector entity; (F) a nonprofit organization; or (G) a consortium of 2 or more entities described in subparagraphs (A) through (F)"
+    },
+    {
+      "id": "fed:law/7-usc-8606",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 8606",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/8606"
+      ]
+    },
+    {
+      "id": "fed:law/pl-109-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-312-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-312-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://nifa.usda.gov/program/biobased-products-processing-programs",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-312-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-312-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 401-5244.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

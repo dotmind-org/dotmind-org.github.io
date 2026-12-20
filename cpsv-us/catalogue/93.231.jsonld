@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/indian-health-service/al-93-231",
+      "type": "PublicService",
+      "identifier": "indian-health-service.al-93-231",
+      "title": "Epidemiology Program",
+      "description": "The purpose of this program is to fund Tribes, Tribal and urban Indian organizations, and intertribal consortia to provide epidemiological support for the American Indian / Alaska Native (AI/AN) population served by IHS. Tribal Epidemiology Center (TEC) activities should include, but are not limited to, enhancement of surveillance for disease conditions; research, prevention and control of disease, injury, or disability; assessment of the effectiveness of AI/AN public health programs; epidemiologic analysis, interpretation, and dissemination of surveillance data; investigation of disease outbreaks; development and implementation of epidemiologic studies; development and implementation of disease control and prevention programs; and coordination of activities with other public health authorities in the region. It is the intent of IHS to fund several TECs that will serve Tribes and urban Indian communities in all 12 IHS Administrative Areas.",
+      "assistanceListingNumber": "93.231",
+      "competentAuthority": [
+        "fed:org/indian-health-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/indian-health-service/al-93-231-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/25-usc-1621m",
+        "fed:law/pl-117-2"
+      ],
+      "source": [
+        "https://sam.gov/fal/5e55e6020c9743fcae8d84cede5f09fd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.231",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/indian-health-service/al-93-231-website",
+        "fed:channel/indian-health-service/al-93-231-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/indian-health-service",
+      "type": "PublicOrganisation",
+      "identifier": "indian-health-service",
+      "prefLabel": "Indian Health Service",
+      "title": "Indian Health Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-health-service"
+    },
+    {
+      "id": "fed:req/indian-health-service/al-93-231-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "indian-health-service.al-93-231-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "AI/AN Tribes, Tribal organizations, and eligible intertribal consortia or urban Indian organizations as defined by 25 U.S.C. 1603(e) may be eligible for a TEC cooperative agreement. Such entities must represent or serve a population of at least 60,000 AI/AN to be eligible as demonstrated by Tribal resolutions or the equivalent documentation from urban Indian clinic directors/Chief Executive Officers (CEOs). Applicants must describe the population of AI/ANs and Tribes that will be represented. The number of AI/ANs served must be substantiated by documentation describing IHS user populations, United States Census Bureau data, clinical catchment data, or any method that is scientifically and epidemiologically valid. An intertribal consortium or urban Indian organization is eligible to receive a cooperative agreement if it is incorporated for the primary purpose of improving AI/AN health, and represents the Tribes, AN villages, or urban Indian communities in which it is located. Resolutions from each Tribe, AN village and equivalent documentation from each urban Indian community represented must be included in the application package. Collaborations with IHS Areas, Federal agencies such as the Centers for Disease Control and Prevention (CDC), State, academic institutions or other organizations are encouraged (letters of support and collaboration should be included in the application). AI/AN Tribes, Tribal organizations, and eligible intertribal consortia or urban Indian organizations as defined by 25 U.S.C. 1603(e) may be eligible for Native Public Health Resilience awards and Native Public Health Resilience Planning awards. Applicants must describe the population of AI/ANs and Tribes that will be represented. An intertribal consortium or urban Indian organization is eligible to receive an award if it is incorporated for the primary purpose of improving AI/AN health, and represents the Tribes, AN villages, or urban Indian communities in which it is located. Resolutions from each Tribe, AN village and equivalent documentation from each urban Indian community represented must be included in the application package."
+    },
+    {
+      "id": "fed:law/25-usc-1621m",
+      "type": "LegalResource",
+      "uscCitation": "25 U.S.C. 1621m",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/25/1621m"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/2"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-231-website",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-231-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ihs.gov/DGM",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    },
+    {
+      "id": "fed:channel/indian-health-service/al-93-231-phone",
+      "type": "Channel",
+      "identifier": "indian-health-service.al-93-231-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-443-5204.",
+      "ownedBy": [
+        "fed:org/indian-health-service"
+      ]
+    }
+  ]
+}

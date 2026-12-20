@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-geological-survey/al-15-818",
+      "type": "PublicService",
+      "identifier": "us-geological-survey.al-15-818",
+      "title": "Volcano Hazards Program Research and Monitoring",
+      "description": "To advance the scientific understanding of volcanic processes and to lessen the harmful impacts of volcanic activity. The Volcano Hazards Program (VHP) monitors active and potentially active volcanoes, assesses their hazards, responds to volcanic crises, and conducts research on how volcanoes work to fulfill a Congressional mandate (Public Law 93-288) that the USGS issue \"timely warnings\" of potential volcanic hazards to responsible emergency-management authorities and to the populace affected. VHP provides domestic assistance in order to expand the expertise and capabilities applied to fulfilling its mission.",
+      "assistanceListingNumber": "15.818",
+      "competentAuthority": [
+        "fed:org/us-geological-survey"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/us-geological-survey/al-15-818-applicant-eligibility",
+        "fed:req/us-geological-survey/al-15-818-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2b7a241b263b498c9d1b6e04905bd6ee/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.818",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-geological-survey/al-15-818-website",
+        "fed:channel/us-geological-survey/al-15-818-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-geological-survey",
+      "type": "PublicOrganisation",
+      "identifier": "us-geological-survey",
+      "prefLabel": "U. S. Geological Survey",
+      "title": "U. S. Geological Survey",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "geological-survey"
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-818-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-818-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "None."
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-818-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-818-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "None."
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-818-website",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-818-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: This program is subject to the provisions of 2 CFR Part 200 and Department of the Interior regulations 2 CFR Part 1402. Application form Standard Form (SF) 424 must be used. The application requirements as contained in the announcement package and the above regulations must be used for this program. Applications may be made only through the internet site http://www.grants.gov.",
+      "endpointURL": "https://www.usgs.gov/programs/VHP",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-818-phone",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-818-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 360-993-8911.",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    }
+  ]
+}

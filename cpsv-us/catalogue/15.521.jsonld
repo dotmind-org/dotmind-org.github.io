@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-521",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-521",
+      "title": "Lower Rio Grande Valley Water Resources Conservation and Improvement",
+      "description": "Awards will be made to investigate and identify opportunities to improve the supply of water in the program area identified as the counties in the State of Texas in the Rio Grande Regional Water Planning Area known as Region “M” as designated by the Texas Water Development Board; and the counties of Hudspeth and El Paso, Texas. The program includes the review of studies and planning reports, conduct of or participation in funding engineering work, infrastructure construction, and improvements for the purpose of conserving and transporting raw water.",
+      "assistanceListingNumber": "15.521",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-521-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-521-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7a55c1e9a35d4394b169a7d3c1523483/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.521",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-521-website",
+        "fed:channel/bureau-of-reclamation/al-15-521-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-521-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-521-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The State of Texas, water users in the program area, specified irrigation districts, and other non-Federal entities."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-521-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-521-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The general public located in the state of Texas."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-521-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-521-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Scopes of Work are provided to the Bureau of Reclamation for annual award and funding.",
+      "endpointURL": "http://www.usbr.gov/gp/",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-521-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-521-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (406) 247-7606.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-066",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-066",
+      "title": "State Vital Statistics Improvement Program",
+      "description": "To enhance the performance of the National Vital Statistics System (NVSS) by convening states to aid in a) improving vital statistics data quality, timeliness and public health utility, b) increasing the competencies of the vital statistics workforce, and c) promoting accreditation of jurisdictional vital statistics programs consistent with National Center for Health Statistics goals.",
+      "assistanceListingNumber": "93.066",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-066-applicant-eligibility",
+        "fed:req/centers-for-disease-control-and-prevention/al-93-066-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-242b-242k"
+      ],
+      "source": [
+        "https://sam.gov/fal/a59a60ccd8694fbe971eb71ccb4aa746/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.066",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-066-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-066-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any application requesting an award higher than the funded amount is considered nonresponsive and will receive no further review. In addition, application will be considered non-responsive if they do not contain a letter of support written on behalf of the 57 jurisdictions' vital statistics offices. The letter of support must include the following information or the application will be considered non-responsive: confirmation that the applicant has established relationships with all 57 jurisdiction vital statistics offices, including experience in supporting vital statistics standards and best practices and convening vital statistics offices to advance vital statistics initiatives."
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-066-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-066-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "An organization with demonstrated support of the 57 jurisdiction vital statistics offices. (See eligibility requirements.)"
+    },
+    {
+      "id": "fed:law/42-usc-242b-242k",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 242b, 242k",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/242b"
+      ]
+    }
+  ]
+}

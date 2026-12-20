@@ -1,0 +1,68 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/social-security-administration/al-96-011",
+      "type": "PublicService",
+      "identifier": "social-security-administration.al-96-011",
+      "title": "Analyzing Relationships between Disability, Rehabilitation, and Work",
+      "description": "The objective of the program is to foster new analysis of work, rehabilitation, and disability issues, which may develop innovative and fresh perspectives on disability primarily through graduate students.",
+      "assistanceListingNumber": "96.011",
+      "competentAuthority": [
+        "fed:org/social-security-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/social-security-administration/al-96-011-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/fa4613b3fe18444ab9f4cb379f364cf0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=96.011",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/social-security-administration/al-96-011-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/social-security-administration",
+      "type": "PublicOrganisation",
+      "identifier": "social-security-administration",
+      "prefLabel": "Social Security Administration",
+      "title": "Social Security Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "social-security-administration"
+    },
+    {
+      "id": "fed:req/social-security-administration/al-96-011-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "social-security-administration.al-96-011-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. State Government (including the District of Columbia), U.S. Territory (or Possession) Government (including freely-associated states), Federally Recognized Indian/Native American/Alaska Native Tribal Government, Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized), Municipality or Township government (inclusive of cities, towns, boroughs (except in Alaska), and villages), County Government (inclusive of boroughs in Alaska, parishes and other governmental entities with geographic regional control and authority), School District Government, School District, Other Local Government Consortium, Regional Organization (Intrastate), or Other Local Government Combination, Other Special Disctrict Government, Local, State, Territorial, Tribal, Nonprofit Organization, Not-for-Profit Organization, For-Profit Organization."
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-011-phone",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-011-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 410-965-9469.",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    }
+  ]
+}

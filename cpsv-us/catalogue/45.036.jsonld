@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-endowment-for-the-humanities/al-45-036",
+      "type": "PublicService",
+      "identifier": "national-endowment-for-the-humanities.al-45-036",
+      "title": "National Endowment for the Humanities: Media Projects",
+      "description": "Under this program, development awards should result in a script or detailed treatment. Production awards must result in the production and distribution of radio, podcast, television, or documentary film projects.",
+      "assistanceListingNumber": "45.036",
+      "competentAuthority": [
+        "fed:org/national-endowment-for-the-humanities"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-endowment-for-the-humanities/al-45-036-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e797e8be785c4d04bebb4921771d1083/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=45.036",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-endowment-for-the-humanities/al-45-036-website",
+        "fed:channel/national-endowment-for-the-humanities/al-45-036-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-endowment-for-the-humanities",
+      "type": "PublicOrganisation",
+      "identifier": "national-endowment-for-the-humanities",
+      "prefLabel": "National Endowment for the Humanities",
+      "title": "National Endowment for the Humanities",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-endowment-for-the-humanities"
+    },
+    {
+      "id": "fed:req/national-endowment-for-the-humanities/al-45-036-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-endowment-for-the-humanities.al-45-036-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "A nonprofit organization recognized as tax-exempt under section 501(c)(3) of the Internal Revenue Code; an accredited institution of higher education (public or nonprofit); a state or local government or one of their agencies ; a federally recognized Native American Tribal government ."
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-humanities/al-45-036-website",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-humanities.al-45-036-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.neh.gov/program/media-projects",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-humanities"
+      ]
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-humanities/al-45-036-phone",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-humanities.al-45-036-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-606-8400.",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-humanities"
+      ]
+    }
+  ]
+}

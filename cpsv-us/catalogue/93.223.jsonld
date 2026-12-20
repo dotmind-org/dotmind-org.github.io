@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-223",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-223",
+      "title": "Development and Coordination of Rural Health Services",
+      "description": "The purpose of this program is to serve as a national clearinghouse for information on rural health to support access to health care and improve population health in rural communities.",
+      "assistanceListingNumber": "93.223",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-223-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-223-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/023c2897132f4539ae67fddd629900c6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.223",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-223-website",
+        "fed:channel/health-resources-and-services-administration/al-93-223-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-223-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-223-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include domestic public, private and nonprofit entities. Domestic faith-based and community-based organizations, tribes, and tribal organizations are eligible to apply."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-223-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-223-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The National Rural Health Information Clearinghouse is a gateway to information on rural health and social services for residents in rural areas of the United States and for all others interested in these issues."
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-223-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-223-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hrsa.gov/ruralhealth",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-223-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-223-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3014433822.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

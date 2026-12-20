@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-149",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-149",
+      "title": "Migrant Education College Assistance Migrant Program",
+      "description": "To assist students who are engaged, or whose immediate family is engaged, in migrant and other seasonal farmwork, are enrolled or are admitted for enrollment on a full-time basis, at institutions of higher education and are in the first academic year at such an institution.",
+      "assistanceListingNumber": "84.149",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-149-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-149-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/20-usc-1070d-2"
+      ],
+      "source": [
+        "https://sam.gov/fal/7693afd9a49c469c8c6ad8c77419f335/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.149",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-149-website",
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-149-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-149-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-149-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Institutions of higher education or private nonprofit agencies in cooperation with institutions of higher education may apply."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-149-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-149-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "First-year college students who are engaged, or whose immediate family member is engaged, in migrant and other seasonal farmwork or who have participated or been eligible to participate in the Title I, Migrant Education Program, or the Department of Labor's National Farmworker Jobs Program."
+    },
+    {
+      "id": "fed:law/20-usc-1070d-2",
+      "type": "LegalResource",
+      "uscCitation": "20 U.S.C. 1070d-2",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/20/1070d-2"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-149-website",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-149-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Application forms are available from the Department of Education (the Department), as announced in a Notice Inviting Applications (NIA). An eligible applicant submits its application to the Department no later than the date announced by the Department in the Federal Register. An application must be prepared and submitted in accordance with the regulations, instructions, and forms included in the grant application package. Applications are reviewed and evaluated by a panel of peer reviewers.",
+      "endpointURL": "http://www.ed.gov/programs/camp/index.html",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-149-phone",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-149-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 401-1427.",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-062",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-062",
+      "title": "Replacement and Repair of Indian Schools",
+      "description": "Providing safe, functional, code-compliant, economical, and energy efficient education facilities for American Indian students attending Bureau of Indian Affairs owned or funded primary and secondary schools and/or residing in Bureau owned or funded dormitories. Additional objectives include having a demonstrated or potential ability to deliver programmatic results, optimizing economic activity and the number of jobs created or saved, achieving long-term public benefits from improved school infrastructure, fostering energy independence or improving educational quality.",
+      "assistanceListingNumber": "15.062",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-062-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-062-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/07769038f755486188e83b4bc89ddc1c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.062",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-062-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-062-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-062-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-062-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and Tribal Organizations, including School Boards, who have a prioritized Replacement School Construction or Facilities Improvement and Repair, for which funds have been specifically approved through the appropriation process."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-062-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-062-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "American Indian children attending Bureau owned or funded primary and secondary schools and/or American Indian children residing in Bureau owned or funded dormitories."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-062-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-062-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: For a Self-Determination Contract (or Grant), applications are filed in accordance with 25 CFR Part 900 \"Contracts under the Indian Self-Determination and Education Assistance Act;\" for a Financial Assistance Award applications are filled pursuant to 2 CFR 200 Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards, and the Tribally Controlled Schools Act of 1988, as amended, 25 U.S.C. 2501 et seq., as applicable.",
+      "endpointURL": "https://www.bie.edu/",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-062-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-062-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2022083559.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

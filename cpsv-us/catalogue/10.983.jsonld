@@ -1,0 +1,67 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-983",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-983",
+      "title": "Outreach Education and Technical Assistance for Disaster Assistance Programs",
+      "description": "These cooperative agreements require recipients to work with producers to evaluate their operations and assist them in strengthening their business through USDA programs and resources, and activities such as farm registration, implementing conservation practices, transitioning to organic production, setting up a financial records system, loan application assistance, and developing a tax management and asset protection strategy.",
+      "assistanceListingNumber": "10.983",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-983-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/8e78335ecef641329adb138a61533dd0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.983",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-983-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-983-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-983-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Nonprofit Organization, County Government (inclusive of boroughs in Alaska, parishes and other governmental entities with geographic regional control and authority), Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized), U.S. State Government (including the District of Columbia), State."
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-983-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-983-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-510-6739.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

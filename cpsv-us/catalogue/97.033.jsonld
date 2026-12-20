@@ -1,0 +1,62 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-033",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-033",
+      "title": "Disaster Legal Services",
+      "description": "The Disaster Legal Services Program (DLS) supports the National Preparedness Goal (NPG) Mission Area of Recovery and the specific capability targets of economic recovery and health and social services. The objective and goal of DLS is to provide legal assistance to low-income individuals who, prior to or as a result of a presidentially-declared major disaster, are unable to secure legal services adequate to meet their disaster-related needs.",
+      "assistanceListingNumber": "97.033",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-033-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-033-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-5182"
+      ],
+      "source": [
+        "https://sam.gov/fal/65f32ea947d1474d9256e1f017153ac0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.033",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-033-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-033-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "FEMA enters into a contract with the American Bar Association Young Lawyers Division to cover the administrative costs of implementing and managing the Disaster Legal Services program."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-033-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-033-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The Disaster Legal Services program provides free legal advice for individuals impacted by a presidentially-declared major disaster that includes Individual Assistance. Legal advice is limited to cases that do not produce a fee. This free legal advice for disaster-related matters includes, but is not limited to, assistance with insurance claims; landlord/tenant problems; home repair contracts; consumer protection matters; mortgage foreclosure problems; replacement of wills and other important legal documents; drafting of powers of attorney; estate administration; preparation of guardianships and conservatorships; and referrals to local and state agencies for additional assistance."
+    },
+    {
+      "id": "fed:law/42-usc-5182",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 5182",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/5182"
+      ]
+    }
+  ]
+}

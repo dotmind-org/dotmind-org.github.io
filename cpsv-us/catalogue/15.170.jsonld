@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-170",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-170",
+      "title": "Tiwahe Demonstration Project-Tribal Court",
+      "description": "Tiwahe Tribal Court funding supports Tribal courts with multiple Tribal Nations. Special employee positions, Tribal attorneys, and court equipment including tables, chairs, computers, case management software, and court safety items can be provided through this funding stream.",
+      "assistanceListingNumber": "15.170",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-170-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/713cc87c51314c33bbd06cd70f2fe893/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.170",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-170-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-170-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-170-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-170-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Must be a Tiwahe Demonstration Site"
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-170-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-170-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Application is done through Letter of Intent as additional funds become available for Tiwahe sites. 2 CFR 200 Subpart E does not apply as Direct Payment Assistance.",
+      "endpointURL": "https://www.bia.gov/tiwahe",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-170-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-170-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 615-564-6500.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

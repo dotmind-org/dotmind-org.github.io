@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-576",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-576",
+      "title": "Yakima River Basin Water Enhancement Phase III (Yakima Basin Integrated Plan)",
+      "description": "To fund grants or cooperative agreements for the purpose of land and water transfers, leases, and acquisitions in support of water conservation projects to improve tributary and mainstem streamflow.",
+      "assistanceListingNumber": "15.576",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-576-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-9"
+      ],
+      "source": [
+        "https://sam.gov/fal/00132ec7378a4e5ead75f97627dc4ba5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.576",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-576-website",
+        "fed:channel/bureau-of-reclamation/al-15-576-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-576-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-576-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Agricultural, municipal and industrial water users; irrigation or water districts; Tribes, nonprofits, and state governmental entities with water or power delivery authority located in the Yakima Basin."
+    },
+    {
+      "id": "fed:law/pl-116-9",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-9",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/9"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-576-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-576-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.usbr.gov/pn/programs/yrbwep/index.html",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-576-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-576-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 509-573-8101.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

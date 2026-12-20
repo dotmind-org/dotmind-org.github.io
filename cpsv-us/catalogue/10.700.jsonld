@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-research-service/al-10-700",
+      "type": "PublicService",
+      "identifier": "agricultural-research-service.al-10-700",
+      "title": "National Agricultural Library",
+      "description": "To serve as the Nation's Chief Agricultural information resource by providing agricultural information products and services through traditional library functions and through modern electronic dissemination to agencies of the USDA, public organizations, and individuals.",
+      "assistanceListingNumber": "10.700",
+      "competentAuthority": [
+        "fed:org/agricultural-research-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/agricultural-research-service/al-10-700-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-3319a"
+      ],
+      "source": [
+        "https://sam.gov/fal/f41a79c2f275419abc3ec3a0f7494ee3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.700",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/agricultural-research-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-research-service",
+      "prefLabel": "Agricultural Research Service",
+      "title": "Agricultural Research Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-research-service"
+    },
+    {
+      "id": "fed:req/agricultural-research-service/al-10-700-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-research-service.al-10-700-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Those who may receive assistance and mutual interest cooperative agreements are described in 7 U.S.C. 3318 and whose primary purpose is conducting agricultural research. Mutual interest Research Support Agreements are limited to only colleges and universities."
+    },
+    {
+      "id": "fed:law/7-usc-3319a",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3319a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3319a"
+      ]
+    }
+  ]
+}

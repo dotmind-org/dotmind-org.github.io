@@ -1,0 +1,55 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-681",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-681",
+      "title": "Cooperative Agriculture",
+      "description": "The objectives for the use of cooperative agriculture in the National Wildlife Refuge System (NWRS) are: Production or modification of specific cover types and/or growing methods that meet the life history requirements of species for which we have established objectives (e.g., waterfowl production); and Production of foods for wildlife species for which we have established objectives or maintenance, rehabilitation, or reestablishment of natural habitat.",
+      "assistanceListingNumber": "15.681",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/individual",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-681-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-681-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1b1cf010245f4cfcb6d115578c63f362/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.681",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-681-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-681-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be private individuals or small business entities."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-681-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-681-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Selected cooperators who conduct cooperative agriculture on NWRS lands under this program, excluding coordination areas (which are areas managed by the Service in coordination with the States)."
+    }
+  ]
+}

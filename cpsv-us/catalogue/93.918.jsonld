@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-918",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-918",
+      "title": "Grants to Provide Outpatient Early Intervention Services with Respect to HIV Disease",
+      "description": "The purpose of the RWHAP Part C Early Intervention Services (EIS) Program funding is to provide comprehensive HIV primary care and support services in an outpatient setting for low-income people with HIV. This includes: 1) counseling for individuals with respect to HIV; 2) targeted HIV testing; 3) periodic medical evaluations of individuals with HIV and clinical and diagnostic services for HIV care and treatment; 4) therapeutic measures for preventing and treating the deterioration of the immune system, and for preventing and treating conditions arising from HIV; and 5) referrals for people with HIV to appropriate providers of health care and support services. These services are to be provided directly or through referrals, contracts, or memoranda of understanding. The purpose of the RWHAP Part C Capacity Development Program is to strengthen organizational capacity to respond to the changing health care landscape and to increase access to high-quality HIV primary health care services for low-income people with HIV.",
+      "assistanceListingNumber": "93.918",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-918-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-918-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-42-u-s-c-300ff-51-300ff-67-and-300ff-121-sections-2651-2667-and-2693-of-the-public-health-service-phs-act"
+      ],
+      "source": [
+        "https://sam.gov/fal/de50908969a94877aa51aad20e61118b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.918",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-918-website",
+        "fed:channel/health-resources-and-services-administration/al-93-918-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-918-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-918-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public and nonprofit private entities that are: a) Federally qualified health centers under section 1905(1)(2)(B) of the Social Security Act; b) Grant recipients under section 1001 (regarding family planning) other than States; c) Comprehensive hemophilia diagnostic and treatment centers; d) Rural health clinics; e) Health facilities operated by or pursuant to a contract with the Indian Health Service; f) Community-based organizations, clinics, hospitals, and other health facilities that provide early intervention services to people who contracted HIV through intravenous drug use; or g) Nonprofit private entities that provide comprehensive primary care services to populations at risk of HIV, including faith-based and community-based organizations."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-918-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-918-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individual/Family Low income, people with HIV."
+    },
+    {
+      "id": "fed:law/42-usc-42-u-s-c-300ff-51-300ff-67-and-300ff-121-sections-2651-2667-and-2693-of-the-public-health-service-phs-act",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 42 U.S.C. §§ 300ff-51 – 300ff-67, and 300ff-121 (sections 2651-2667 and 2693 of the Public Health Service (PHS) Act).",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/42"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-918-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-918-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://ryanwhite.hrsa.gov/",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-918-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-918-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 443-2075.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

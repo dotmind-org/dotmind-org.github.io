@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-153",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-153",
+      "title": "Market News",
+      "description": "To provide timely and accurate information on prices, demand, movement, volume, and quality on all major U.S. agricultural commodities to state departments of agriculture.",
+      "assistanceListingNumber": "10.153",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/information"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-153-applicant-eligibility",
+        "fed:req/agricultural-marketing-service/al-10-153-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2fc093b799894578a2a8fce997bd3ff0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.153",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/agricultural-marketing-service/al-10-153-website",
+        "fed:channel/agricultural-marketing-service/al-10-153-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-153-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-153-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State Departments of Agriculture may subscribe to existing market news reports or bulletins pertaining to specific agricultural commodities and markets."
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-153-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-153-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The market news reports give farmers, producers and other agricultural businesses the information they need to evaluate market conditions, identify trends, make purchasing decisions, monitor price patterns, evaluate transportation equipment needs and accurately assess movement."
+    },
+    {
+      "id": "fed:channel/agricultural-marketing-service/al-10-153-website",
+      "type": "Channel",
+      "identifier": "agricultural-marketing-service.al-10-153-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.ams.usda.gov/market-news",
+      "ownedBy": [
+        "fed:org/agricultural-marketing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/agricultural-marketing-service/al-10-153-phone",
+      "type": "Channel",
+      "identifier": "agricultural-marketing-service.al-10-153-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 690-4024.",
+      "ownedBy": [
+        "fed:org/agricultural-marketing-service"
+      ]
+    }
+  ]
+}

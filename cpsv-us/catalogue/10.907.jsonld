@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-907",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-907",
+      "title": "Snow Survey and Water Supply Forecasting",
+      "description": "To provide reliable, accurate, and timely forecasts of surface water supply to water users and water managers in the West. To efficiently obtain, manage, and disseminate high quality data and information on snow, water, climate, and hydrologic conditions. To provide climate data to support NRCS conservation planning tools.",
+      "assistanceListingNumber": "10.907",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-907-applicant-eligibility",
+        "fed:req/natural-resources-conservation-service/al-10-907-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-590a-f"
+      ],
+      "source": [
+        "https://sam.gov/fal/1cdde456ebbb4ff6a948da1c347abc5e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.907",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-907-website",
+        "fed:channel/natural-resources-conservation-service/al-10-907-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-907-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-907-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federal and state, including public institutions of higher education, including those located in U.S. Territories."
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-907-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-907-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Unrestricted by Entity Type, Unrestricted by Individual Type."
+    },
+    {
+      "id": "fed:law/16-usc-590a-f",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 590a-f",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/590a-f"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-907-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-907-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Individuals can make requests for reports from NRCS Field and State offices that issued them, and from the NRCS National Water and Climate Center (NWCC) in Portland, OR.",
+      "endpointURL": "https://www.nrcs.usda.gov/programs-initiatives/sswsf-snow-survey-and-water-supply-forecasting-program",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-907-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-907-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 971-325-5171.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

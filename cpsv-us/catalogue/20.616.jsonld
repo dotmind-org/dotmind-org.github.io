@@ -1,0 +1,108 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-highway-traffic-safety-administration/al-20-616",
+      "type": "PublicService",
+      "identifier": "national-highway-traffic-safety-administration.al-20-616",
+      "title": "National Priority Safety Programs",
+      "description": "The formula grant program is designed to encourage States to address national highway safety priorities to improve traffic safety for travelers using public roadways for areas identified by Congress which includes —Occupant Protection, State Traffic Safety Information System Improvements, Impaired Driving Countermeasures, Distracted Driving, Motorcyclist Safety, Nonmotorized Safety, Preventing Roadside Deaths, and Driver and Officer Safety Education.",
+      "assistanceListingNumber": "20.616",
+      "competentAuthority": [
+        "fed:org/national-highway-traffic-safety-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-highway-traffic-safety-administration/al-20-616-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-112-141",
+        "fed:law/pl-114-94",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/69b16729eaf2475d9e2e0e24d223109d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.616",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-highway-traffic-safety-administration/al-20-616-website",
+        "fed:channel/national-highway-traffic-safety-administration/al-20-616-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-highway-traffic-safety-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-highway-traffic-safety-administration",
+      "prefLabel": "NATIONAL HIGHWAY TRAFFIC SAFETY ADMINISTRATION",
+      "title": "NATIONAL HIGHWAY TRAFFIC SAFETY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-highway-traffic-safety-administration"
+    },
+    {
+      "id": "fed:req/national-highway-traffic-safety-administration/al-20-616-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-highway-traffic-safety-administration.al-20-616-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "With the exception of the Motorcyclist Safety Program, the 50 States, District of Columbia, Puerto Rico, U.S. territories (American Samoa, Guam, Northern Marianas, and Virgin Islands) are eligible for funding. Under the Motorcyclist Safety Program, the 50 States, District of Columbia, and Puerto Rico are eligible for grant awards."
+    },
+    {
+      "id": "fed:law/pl-112-141",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 112-141",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/112/public/141"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/94"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/national-highway-traffic-safety-administration/al-20-616-website",
+      "type": "Channel",
+      "identifier": "national-highway-traffic-safety-administration.al-20-616-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://nhtsa.dot.gov",
+      "ownedBy": [
+        "fed:org/national-highway-traffic-safety-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-highway-traffic-safety-administration/al-20-616-phone",
+      "type": "Channel",
+      "identifier": "national-highway-traffic-safety-administration.al-20-616-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 366 0144.",
+      "ownedBy": [
+        "fed:org/national-highway-traffic-safety-administration"
+      ]
+    }
+  ]
+}

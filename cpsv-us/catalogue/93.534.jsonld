@@ -1,0 +1,73 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-534",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-534",
+      "title": "Affordable Care Act Program for Early Detection of Certain Medical Conditions Related to Environmental Health Hazards",
+      "description": "The overall goals of this program are for Early Detection of Certain Medical Conditions Related to Environmental Health Hazards.",
+      "assistanceListingNumber": "93.534",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-534-applicant-eligibility",
+        "fed:req/centers-for-disease-control-and-prevention/al-93-534-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/437c00159293435fb38f2384f5437175/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.534",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-534-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-534-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-534-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility as defined by the authorizing legislation. • A hospital or community health center. • A Federally qualified health center. • A facility of the Indian Health Service. • A National Cancer Institute-designated cancer center. • An agency of any State or local government. • A nonprofit organization."
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-534-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-534-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligibility as defined by the authorizing legislation. • A hospital or community health center. • A Federally qualified health center. • A facility of the Indian Health Service. • A National Cancer Institute-designated cancer center. • An agency of any State or local government. • A nonprofit organization."
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-534-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-534-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7704880563.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-special-education-and-rehabilitative-services/al-84-187",
+      "type": "PublicService",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-187",
+      "title": "Supported Employment Services for Individuals with the Most Significant Disabilities",
+      "description": "To assist States in developing collaborative programs with appropriate public and private non-profit organizations to provide supported employment services for individuals with the most significant disabilities.",
+      "assistanceListingNumber": "84.187",
+      "competentAuthority": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-special-education-and-rehabilitative-services/al-84-187-applicant-eligibility",
+        "fed:req/office-of-special-education-and-rehabilitative-services/al-84-187-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/730639134dcb4847bd7dbe0676a35236/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.187",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-187-website",
+        "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-187-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-special-education-and-rehabilitative-services",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-special-education-and-rehabilitative-services",
+      "prefLabel": "Office of Special Education and Rehabilitative Services",
+      "title": "Office of Special Education and Rehabilitative Services",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-special-education-and-rehabilitative-services/al-84-187-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-187-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The State VR agency designated in the VR services portion of the Unified or Combined State plan to administer the VR program is eligible to receive Federal funds under this program."
+    },
+    {
+      "id": "fed:req/office-of-special-education-and-rehabilitative-services/al-84-187-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-187-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals with the most significant disabilities who have been determined eligible for VR services under Title I of the Rehabilitation Act and whose individualized plan for employment identifies supported employment as the employment outcome."
+    },
+    {
+      "id": "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-187-website",
+      "type": "Channel",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-187-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Each State must submit a Supported Employment supplement to the VR services portion of the Unified or Combined State plan submitted in accordance with Title I under WIOA.",
+      "endpointURL": "https://rsa.ed.gov/about/programs/supported-employment-services-for-individuals-with-the-most-significant-disabilities",
+      "ownedBy": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-187-phone",
+      "type": "Channel",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-187-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 245-7454.",
+      "ownedBy": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ]
+    }
+  ]
+}

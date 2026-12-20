@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-987",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-987",
+      "title": "Good Neighbor Authority for Restoration",
+      "description": "The Good Neighbor Authority (GNA) is intended to expand limited federal capacity to implement and plan forest, rangeland, and watershed restoration projects by facilitating partnerships with authorized states, counties, and federally recognized Indian tribes. The GNA authority specifically allows the National Park Service (NPS) to enhance state-federal relationships and address cross-boundary land restoration needs. This includes activities such as treating insect-and-disease-infested trees; reducing hazardous fuels; and any other activities to restore or improve forest, rangeland, and watershed health, including fish and wildlife habitat. This type of work reduces wildfire risk to habitat, communities, and state trust lands; creates greater forest and watershed resilience against drought, insects, disease, and wildfire; and expands much-needed work across state and federal lands.",
+      "assistanceListingNumber": "15.987",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-987-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/63304967c665401a9e74166224005189/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.987",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-park-service/al-15-987-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-987-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-987-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible partners include a Governor, Indian Tribe, or county “Governors” includes other appropriate executive officials of an affected state or the Commonwealth of Puerto Rico “County” includes appropriate executive official of an affected county or of a compact of the affected counties when multiple counties are affected. 16 USC 2113a(a)(5) defines “Governor” to also include an “…appropriate executive official of an affected State or Indian tribe or the Commonwealth of Puerto Rico,” and 16 USC 2113a(a)(7) defines “Indian Tribes” as having the meaning given in 25 USC 5304."
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-987-phone",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-987-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 303-987-6697.",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    }
+  ]
+}

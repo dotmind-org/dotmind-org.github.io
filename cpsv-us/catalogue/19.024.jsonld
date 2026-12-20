@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-024",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-024",
+      "title": "Soft Target Program for Overseas Schools",
+      "description": "Improve physical security of overseas schools to deter or lessen the impact of terrorism and/or violent crime.",
+      "assistanceListingNumber": "19.024",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-024-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/541a7b678441465aa2fa3fa14f6acd28/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.024",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-024-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-024-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible overseas schools with U.S. Department of State dependents in attendance."
+    }
+  ]
+}

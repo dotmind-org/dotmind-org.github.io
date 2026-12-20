@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-204",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-204",
+      "title": "Multipurpose Grants to States and Tribes",
+      "description": "Multipurpose Grants (MPGs) are intended to be used at state and tribal discretion, for high-priority activities to complement activities funded under established environmental statutes.",
+      "assistanceListingNumber": "66.204",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-204-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c36df54d6e114f4c9d383e816205e092/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.204",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-204-website",
+        "fed:channel/environmental-protection-agency/al-66-204-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-204-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-204-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other, U.S. Territory (or Possession) Government (including freely-associated states), U.S. State Government (including the District of Columbia), State, Federally Recognized Indian/Native American/Alaska Native Tribal Government."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-204-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-204-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Issuing office will provide location of application procedure details as appropriate.",
+      "endpointURL": "https://www.epa.gov/grants/multipurpose-grants-states-and-tribes",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-204-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-204-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-564-5607.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

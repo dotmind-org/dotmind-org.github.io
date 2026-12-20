@@ -1,0 +1,84 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/education-department/al-84-417",
+      "type": "PublicService",
+      "identifier": "education-department.al-84-417",
+      "title": "Directed Grants and Awards",
+      "description": "Objectives of the programs vary based on the directed grant award. Awards are made to specified institutions for purposes specified in the appropriations or authorization bills.",
+      "assistanceListingNumber": "84.417",
+      "competentAuthority": [
+        "fed:org/education-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/education-department/al-84-417-applicant-eligibility",
+        "fed:req/education-department/al-84-417-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/20-usc-101"
+      ],
+      "source": [
+        "https://sam.gov/fal/17eada0555a143138e581e71631bceb5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.417",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/education-department/al-84-417-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/education-department",
+      "type": "PublicOrganisation",
+      "identifier": "education-department",
+      "prefLabel": "Department of Education",
+      "title": "Department of Education",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "education-department"
+    },
+    {
+      "id": "fed:req/education-department/al-84-417-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-417-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The use of the grants varies based on the appropriation and authorization language."
+    },
+    {
+      "id": "fed:req/education-department/al-84-417-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-417-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The National Technical Institute for the Deaf (NTID), American Printing House for the Blind (APHB), Gallaudet University, Howard University, and other institutions and organization will benefit."
+    },
+    {
+      "id": "fed:law/20-usc-101",
+      "type": "LegalResource",
+      "uscCitation": "20 U.S.C. 101",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/20/101"
+      ]
+    },
+    {
+      "id": "fed:channel/education-department/al-84-417-phone",
+      "type": "Channel",
+      "identifier": "education-department.al-84-417-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-435-6135.",
+      "ownedBy": [
+        "fed:org/education-department"
+      ]
+    }
+  ]
+}

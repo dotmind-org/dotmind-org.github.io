@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-air-force/al-12-800",
+      "type": "PublicService",
+      "identifier": "dept-of-the-air-force.al-12-800",
+      "title": "Air Force Defense Research Sciences Program",
+      "description": "To maintain technological superiority in the scientific areas relevant to Air Force needs; to prevent technological surprise to our nation and create it for our adversaries; to maintain a strong research infrastructure composed of Air Force laboratories, industry, and universities; and to complement the national research effort.",
+      "assistanceListingNumber": "12.800",
+      "competentAuthority": [
+        "fed:org/dept-of-the-air-force"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-air-force/al-12-800-applicant-eligibility",
+        "fed:req/dept-of-the-air-force/al-12-800-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3f6b1878d5924db6a859aab35e0cbc5e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.800",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-air-force/al-12-800-website",
+        "fed:channel/dept-of-the-air-force/al-12-800-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-air-force",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-air-force",
+      "prefLabel": "DEPT OF THE AIR FORCE",
+      "title": "DEPT OF THE AIR FORCE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "air-force-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-air-force/al-12-800-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-air-force.al-12-800-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private/public educational institutions; other private/public nonprofit organizations which are operated primarily for scientific, educational, or similar purposes in the public interest, and commercial concerns."
+    },
+    {
+      "id": "fed:req/dept-of-the-air-force/al-12-800-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-air-force.al-12-800-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Private/public educational institutions; other private/public nonprofit organizations which are operated primarily for scientific, educational, or similar purposes in the public interest, and commercial concerns."
+    },
+    {
+      "id": "fed:channel/dept-of-the-air-force/al-12-800-website",
+      "type": "Channel",
+      "identifier": "dept-of-the-air-force.al-12-800-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.af.mil",
+      "ownedBy": [
+        "fed:org/dept-of-the-air-force"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-air-force/al-12-800-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-air-force.al-12-800-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 571-256-2427.",
+      "ownedBy": [
+        "fed:org/dept-of-the-air-force"
+      ]
+    }
+  ]
+}

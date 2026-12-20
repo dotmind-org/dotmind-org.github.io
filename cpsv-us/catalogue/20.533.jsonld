@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-transit-administration/al-20-533",
+      "type": "PublicService",
+      "identifier": "federal-transit-administration.al-20-533",
+      "title": "All Stations Accessibility Program",
+      "description": "To assist in financing capital and planning projects to upgrade the accessibility of legacy rail fixed guideway public transportation systems for people with disabilities, including those who use wheelchairs, by increasing the number of existing stations or facilities for passenger use that meet or exceed the new construction standards of Title II of the Americans with Disabilities Act of 1990 (42 U.S.C. 12131 et seq.).",
+      "assistanceListingNumber": "20.533",
+      "competentAuthority": [
+        "fed:org/federal-transit-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-transit-administration/al-20-533-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/b0e3dcc03f934003b5a88085fa213d87/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.533",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-transit-administration/al-20-533-website",
+        "fed:channel/federal-transit-administration/al-20-533-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-transit-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-transit-administration",
+      "prefLabel": "FEDERAL TRANSIT ADMINISTRATION",
+      "title": "FEDERAL TRANSIT ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-transit-administration"
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-533-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-533-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public transportation providers that are FTA Designated Recipients, states (including territories and Washington, D.C.), and local governmental entities that operate or financially support legacy rail public transportation systems and corresponding legacy stations or facilities."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-533-website",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-533-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.transit.dot.gov/ASAP",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-533-phone",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-533-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023662053.",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    }
+  ]
+}

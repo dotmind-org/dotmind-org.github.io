@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-643",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-643",
+      "title": "Children's Justice Grants to States",
+      "description": "This program encourages states to enact reforms which are designed to improve (1) the assessment and investigation of suspected child abuse and neglect cases, including cases of suspected child sexual abuse and exploitation, in a manner that limits additional trauma to the child and the child's family; (2) the assessment and investigation of cases of suspected child abuse-related fatalities and suspected child neglect-related fatalities; (3) the investigation and prosecution of cases of child abuse and neglect, including child sexual abuse and exploitation; and (4) the assessment and investigation of cases involving children with disabilities or serious health-related problems who are suspected victims of child abuse or neglect.",
+      "assistanceListingNumber": "93.643",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-643-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-643-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0b01834b6bfb4946b4791e4f3a94779a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.643",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-643-website",
+        "fed:channel/administration-for-children-and-families/al-93-643-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-643-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-643-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States (including Puerto Rico and the District of Columbia), Virgin Islands, Guam, American Samoa, and the Commonwealth of the Northern Marianas."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-643-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-643-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries include victims of child abuse and neglect, particularly child sexual abuse and exploitation."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-643-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-643-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acf.hhs.gov/cb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-643-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-643-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 205-4539.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

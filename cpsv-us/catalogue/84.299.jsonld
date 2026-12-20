@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-299",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-299",
+      "title": "Indian Education -- Special Programs for Indian Children",
+      "description": "Funds support two grant programs, (1) Demonstration Grants for Indian Children and Youth (CFDA 84.299A), authorized under section 6121 of the Elementary and Secondary Education Act of 1965, as amended, (ESEA) (20 U.S.C. 7441) and (2) Professional Development (CFDA 84.299B), authorized under section 6122 of the ESEA (20 U.S.C. 7442). The objective of 84.299A is to support projects to develop, test, and demonstrate the effectiveness of services and programs to improve educational opportunities and achievement of Indian children and youth. The objective of 84.299B is to increase the number of qualified Indian individuals in teaching or other education professions that serve Indian people, to provide training to qualified Indian individuals to enable such individuals to become teachers, administrators, teacher aides, social workers, and ancillary educational personnel, and to improve the skills of qualified Indian individuals who serve in education professions. In addition, section 11006(1) of the American Rescue Plan Act of 2021 provided onetime funding for a new grant program, the American Rescue Plan--American Indian Resilience in Education (ARP-AIRE) program, CFDA 84.299C.§§.",
+      "assistanceListingNumber": "84.299",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-299-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-299-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/03c25b434f5b45cb921d3221ac423ee6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.299",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-299-website",
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-299-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-299-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-299-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For Demonstration grants (84.299A), eligible applicants include State educational agencies (SEAs); local educational agencies (LEAs), including charter schools that are considered LEAs under State law; Indian Tribes; Indian organizations; federally supported elementary or secondary schools for Indian students (including Department of the Interior/Bureau of Indian Education-funded schools); Indian institutions (including Indian institutions of higher education); or a consortium of any of these entities. For Professional Development grants (84.299B), eligible applicants include institutions of higher education, including Indian institutions of higher education; SEAs or LEAs in consortium with an institution of higher education; Indian Tribes or organizations in consortium with an institution of higher education; and Department of the Interior/Bureau of Indian Education-funded schools in consortium with an institution of higher education. LEAs include charter schools that are considered LEAs under State law. For ARP-AIRE grants (84.299C), eligible applicants are Tribal Educational Agencies (TEAs), including a consortium of TEAs, as defined in the Notice Inviting Applications. See Applications for New Awards; American Rescue Plan-American Indian Resilience in Education (ARP-AIRE), 86 Fed. Reg. 36716 (July 13, 2021)."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-299-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-299-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "SEAs, LEAs, Indian students, and teachers and administrators will benefit."
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-299-website",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-299-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Details of the application process are published in the federal register in a notice inviting applications. Successful applicants are subject to the requirements of applicable OMB Circulars, OMB Memoranda, and regulations related to grant award agreements.",
+      "endpointURL": "https://oese.ed.gov/offices/office-of-indian-education/",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-299-phone",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-299-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-7077.",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    }
+  ]
+}

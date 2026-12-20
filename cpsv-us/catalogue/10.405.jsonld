@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-housing-service/al-10-405",
+      "type": "PublicService",
+      "identifier": "rural-housing-service.al-10-405",
+      "title": "Farm Labor Housing Loans and Grants",
+      "description": "To provide decent, safe, and sanitary low-rent housing and related facilities for domestic farm laborers.",
+      "assistanceListingNumber": "10.405",
+      "competentAuthority": [
+        "fed:org/rural-housing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant",
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/rural-housing-service/al-10-405-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1486"
+      ],
+      "source": [
+        "https://sam.gov/fal/51eca84659734ecc845226ef5a520708/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.405",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-housing-service/al-10-405-website",
+        "fed:channel/rural-housing-service/al-10-405-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-housing-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-housing-service",
+      "prefLabel": "RURAL HOUSING SERVICE",
+      "title": "RURAL HOUSING SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-housing-service"
+    },
+    {
+      "id": "fed:req/rural-housing-service/al-10-405-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-housing-service.al-10-405-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Loans are available to farmers, family farm partnership, family farm corporations, or an association of farmers. Loans and grants are available to States, Puerto Rico, the U.S. Virgin Islands, political subdivisions of States, broad-based public or private nonprofit organizations, federally recognized Indian Tribes and non- profit corporations of farm workers. Grants are available to eligible applicants only when there is a pressing need and when it is doubtful that such facilities could be provided unless grant assistance is available."
+    },
+    {
+      "id": "fed:law/42-usc-1486",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1486",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1486"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-405-website",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-405-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rd.usda.gov/programs-services/farm-labor-housing-direct-loans-grants",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-405-phone",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-405-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 400-0127.",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    }
+  ]
+}

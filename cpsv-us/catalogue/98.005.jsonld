@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agency-for-international-development/al-98-005",
+      "type": "PublicService",
+      "identifier": "agency-for-international-development.al-98-005",
+      "title": "Institutional Capacity Building (ICB)",
+      "description": "To strengthen the capacity of new and experienced Food for Peace Title II Partners, both to plan and implement effective food security programs which reduce vulnerability of food insecure populations, including in emergency situations.",
+      "assistanceListingNumber": "98.005",
+      "competentAuthority": [
+        "fed:org/agency-for-international-development"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/agency-for-international-development/al-98-005-applicant-eligibility",
+        "fed:req/agency-for-international-development/al-98-005-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c4bdeece13084bbf95922d967b846c65/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=98.005",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/agency-for-international-development/al-98-005-website",
+        "fed:channel/agency-for-international-development/al-98-005-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/agency-for-international-development",
+      "type": "PublicOrganisation",
+      "identifier": "agency-for-international-development",
+      "prefLabel": "Agency for International Development",
+      "title": "Agency for International Development",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agency-for-international-development"
+    },
+    {
+      "id": "fed:req/agency-for-international-development/al-98-005-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agency-for-international-development.al-98-005-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private non-profit institutions/organizations are eligible for this program. Specifically, an organization must be a US Private Voluntary Organization (PVO) or cooperative headquartered in the US, that is registered with USAID as of the date of its application."
+    },
+    {
+      "id": "fed:req/agency-for-international-development/al-98-005-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agency-for-international-development.al-98-005-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Private, non-profit institutions/organizations will benefit from this program along with vulnerable and food insecure populations in low income food deficit countries (LIFDCs) and least developed countries. (LDCs)."
+    },
+    {
+      "id": "fed:channel/agency-for-international-development/al-98-005-website",
+      "type": "Channel",
+      "identifier": "agency-for-international-development.al-98-005-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Submission of Technical and Cost Application (including SF 424 and 424a as required by a published Request for Applications.",
+      "endpointURL": "http://www.usaid.gov",
+      "ownedBy": [
+        "fed:org/agency-for-international-development"
+      ]
+    },
+    {
+      "id": "fed:channel/agency-for-international-development/al-98-005-phone",
+      "type": "Channel",
+      "identifier": "agency-for-international-development.al-98-005-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-916-2573.",
+      "ownedBy": [
+        "fed:org/agency-for-international-development"
+      ]
+    }
+  ]
+}

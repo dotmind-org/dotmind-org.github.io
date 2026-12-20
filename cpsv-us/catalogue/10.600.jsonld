@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-600",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-600",
+      "title": "Foreign Market Development Cooperator Program",
+      "description": "FMD award recipients will implement various market development activities in foreign markets to create, expand, and maintain long–term export markets for U.S. agricultural products. These activities will benefit U.S. farmers, processors, and exporters by assisting them in maintaining or increasing market share in foreign markets by addressing long–term foreign market import constraints and by identifying new markets or new uses for U.S. agricultural products in foreign markets.",
+      "assistanceListingNumber": "10.600",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-600-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4ace08cfc749432eac55c06215376f5d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.600",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/foreign-agricultural-service/al-10-600-website",
+        "fed:channel/foreign-agricultural-service/al-10-600-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-600-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-600-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This program is open to United States trade organizations that promote the export of 1 or more United States agricultural commodities and do not have a business interest in or receive remuneration from specific sales of agricultural commodities."
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-600-website",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-600-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fas.usda.gov/programs/foreign-market-development-program-fmd",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-600-phone",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-600-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2026904784.",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    }
+  ]
+}

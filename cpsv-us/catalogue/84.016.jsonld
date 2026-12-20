@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-postsecondary-education/al-84-016",
+      "type": "PublicService",
+      "identifier": "office-of-postsecondary-education.al-84-016",
+      "title": "Undergraduate International Studies and Foreign Language Programs",
+      "description": "The Undergraduate International Studies and Foreign Language Program supports awards to institutions of higher education and public and nonprofit private agencies and organizations. The awards assist: (1) institutions of higher education to plan, develop, and carry out a program to strengthen and improve undergraduate instruction in international studies and foreign languages; and (2) associations and organizations to develop projects that will make an especially significant contribution to strengthening and improving undergraduate instruction in international studies and foreign languages.",
+      "assistanceListingNumber": "84.016",
+      "competentAuthority": [
+        "fed:org/office-of-postsecondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-postsecondary-education/al-84-016-applicant-eligibility",
+        "fed:req/office-of-postsecondary-education/al-84-016-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3e6b4231baf24af8845797dbcc159100/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.016",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-postsecondary-education/al-84-016-website",
+        "fed:channel/office-of-postsecondary-education/al-84-016-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-postsecondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-postsecondary-education",
+      "prefLabel": "Office of Postsecondary Education",
+      "title": "Office of Postsecondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-016-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-016-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Accredited colleges and universities, and public and nonprofit private agencies and organizations."
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-016-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-016-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Accredited colleges and universities, and public and nonprofit private agencies and organizations will benefit."
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-016-website",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-016-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: When funds are available for the support of new programs, announcements are issued in the Federal Register. Application forms and guidelines for submission of proposals are available from the Office of International and Foreign Language Education within the Office of Postsecondary Education at the Department of Education.",
+      "endpointURL": "http://www.ed.gov/programs/iegpsugisf/",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-016-phone",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-016-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-6391.",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    }
+  ]
+}

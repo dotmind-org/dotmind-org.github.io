@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/education-department/al-84-426",
+      "type": "PublicService",
+      "identifier": "education-department.al-84-426",
+      "title": "Randolph-Sheppard – Financial Relief and Restoration Payments",
+      "description": "To provide financial relief and restoration payments to offset losses to blind vendors that occurred as a result of the global pandemic during calendar year 2020, if those losses were not otherwise compensated, and to support State Business Enterprise Programs by allowing any remaining funds to be used for the purposes set forth in 34 C.F.R. 395.9.",
+      "assistanceListingNumber": "84.426",
+      "competentAuthority": [
+        "fed:org/education-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/education-department/al-84-426-applicant-eligibility",
+        "fed:req/education-department/al-84-426-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/80e11b476a7145139ca6b00525eaf83a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.426",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/education-department/al-84-426-website",
+        "fed:channel/education-department/al-84-426-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/education-department",
+      "type": "PublicOrganisation",
+      "identifier": "education-department",
+      "prefLabel": "Department of Education",
+      "title": "Department of Education",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "education-department"
+    },
+    {
+      "id": "fed:req/education-department/al-84-426-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-426-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Pursuant to the statute, each State Licensing Agency will receive an amount based on a formula that is in proportion to the number of blind vendors operating a vending facility in such State as compared to the number of blind vendors operating a vending facility in all the States on September 30, 2019."
+    },
+    {
+      "id": "fed:req/education-department/al-84-426-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-426-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Industrialist/ Business person, Individual/Family."
+    },
+    {
+      "id": "fed:channel/education-department/al-84-426-website",
+      "type": "Channel",
+      "identifier": "education-department.al-84-426-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: State licensing agencies must submit to the Rehabilitation Services Administration, for review and approval, a statement of assurances and anticipated use of these funds to receive Financial Relief and Restoration Payments.",
+      "endpointURL": "https://rsa.ed.gov/about/programs/randolph-sheppard-vending-facility-program/randolph-sheppard-frrphttps://rsa.ed.gov",
+      "ownedBy": [
+        "fed:org/education-department"
+      ]
+    },
+    {
+      "id": "fed:channel/education-department/al-84-426-phone",
+      "type": "Channel",
+      "identifier": "education-department.al-84-426-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-245-6529.",
+      "ownedBy": [
+        "fed:org/education-department"
+      ]
+    }
+  ]
+}

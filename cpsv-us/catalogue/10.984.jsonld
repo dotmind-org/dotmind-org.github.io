@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-984",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-984",
+      "title": "Discrimination Financial Assistance Program",
+      "description": "The U.S. Department of Agriculture (USDA) is authorized by Section 22007 of the Inflation Reduction Act (IRA) to provide financial assistance for farmers, ranchers, and forest landowners who experienced discrimination by USDA in farm lending prior to 2021. The law provides $2.2 billion for this purpose. USDA established the Discrimination Financial Assistance Program (DFAP) to implement this assistance.",
+      "assistanceListingNumber": "10.984",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-984-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-2279",
+        "fed:law/pl-117-169"
+      ],
+      "source": [
+        "https://sam.gov/fal/feeefde1d637442fa2f4af600cf65b20/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.984",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-984-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-984-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:law/7-usc-2279",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 2279",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/2279"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-169",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-169",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/169"
+      ]
+    }
+  ]
+}

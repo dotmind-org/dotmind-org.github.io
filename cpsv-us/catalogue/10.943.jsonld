@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-943",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-943",
+      "title": "Grazing Lands Conservation Initiative",
+      "description": "To expand the delivery of conservation technical assistance to support grazing planning and conservation practice implementation, education, on-farm/ranch demonstrations, farmer networks, and workforce training projects to improve resilience. GLCI is a competitive grant program offered through an annual notice of funding opportunity.",
+      "assistanceListingNumber": "10.943",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-943-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-590a-590f-and-590q"
+      ],
+      "source": [
+        "https://sam.gov/fal/8ccc796004234ddca416204d10bf3fae/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.943",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-943-website",
+        "fed:channel/natural-resources-conservation-service/al-10-943-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-943-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-943-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private grazing land producers are the primary beneficiaries of GLCI."
+    },
+    {
+      "id": "fed:law/16-usc-590a-590f-and-590q",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 590a-590f and 590q.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/590a-590f"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-943-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-943-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nrcs.usda.gov/programs-initiatives/glci-grazing-lands-conservation-initiative",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-943-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-943-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 469-712-0817.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

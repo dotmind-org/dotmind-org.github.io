@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-680",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-680",
+      "title": "Medical Student Education",
+      "description": "The MSE Program provides grants to public institutions of higher education to expand or support graduate education for medical students preparing to become physicians in the top quintile of states with a projected primary care provider shortage in 2036. The program is designed to prepare and encourage medical students training in the most underserved states to choose residencies and careers in primary care that serve tribal communities, rural communities, and/or medically underserved communities (MUCs) after they graduate. This will be accomplished by supporting the development of medical school curricula, clinical training site partnerships, and faculty training programs, with the goal of educating medical students who are likely to choose career paths in primary care, especially for tribal communities, rural communities, and/or MUCs.",
+      "assistanceListingNumber": "93.680",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-680-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-680-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-118-47"
+      ],
+      "source": [
+        "https://sam.gov/fal/1d655b5412f84538882a28969c4d33c9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.680",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-680-website",
+        "fed:channel/health-resources-and-services-administration/al-93-680-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-680-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-680-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Per statute, funds must be awarded to public institutions of higher education in states in the top quintile of states with a projected primary care physician shortage as determined by the Secretary of the U.S. Department of Health and Human Services. To determine the eligible states, HRSA used the National Center for Health Workforce Analysis projections through 2036, which indicate there are 10 states in the top quintile. Eligible states are Alabama, Arizona, Florida, Idaho, Mississippi, Nevada, New Jersey, Oklahoma, Tennessee, and Utah."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-680-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-680-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries include physician training programs that train medical students. Public non-profit colleges of medicine in the states in the top quintile of states with projected shortage of primary care physicians in 2036."
+    },
+    {
+      "id": "fed:law/pl-118-47",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-47",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/47"
+      ],
+      "description": "Further Consolidated Appropriations Act, 2024"
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-680-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-680-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://bhw.hrsa.gov/grants/medicine",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-680-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-680-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-443-8437.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

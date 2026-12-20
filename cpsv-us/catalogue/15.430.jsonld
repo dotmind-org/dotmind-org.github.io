@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-revenue-00024/al-15-430",
+      "type": "PublicService",
+      "identifier": "natural-resources-revenue-00024.al-15-430",
+      "title": "8(g) State Coastal Zone",
+      "description": "ONRR shares 27 percent of mineral leasing revenue derived from any lease issued after September 18, 1978, of any Federal tract which lies wholly or partially within 3 nautical miles of the Seaward boundary of any coastal state. Shared revenue is paid monthly.",
+      "assistanceListingNumber": "15.430",
+      "competentAuthority": [
+        "fed:org/natural-resources-revenue-00024"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-revenue-00024/al-15-430-applicant-eligibility",
+        "fed:req/natural-resources-revenue-00024/al-15-430-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1fa76118816b4d70b4289a7813c2270f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.430",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-revenue-00024/al-15-430-website",
+        "fed:channel/natural-resources-revenue-00024/al-15-430-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-revenue-00024",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-revenue-00024",
+      "prefLabel": "NATURAL RESOURCES REVENUE (00024)",
+      "title": "NATURAL RESOURCES REVENUE (00024)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-revenue-office"
+    },
+    {
+      "id": "fed:req/natural-resources-revenue-00024/al-15-430-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-revenue-00024.al-15-430-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Revenue from qualified leasing will trigger automatic payment disbursement computed in accordance with the law."
+    },
+    {
+      "id": "fed:req/natural-resources-revenue-00024/al-15-430-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-revenue-00024.al-15-430-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Coastal states adjacent to the Outer Continental Shelf (OCS) benefit directly through revenue sharing. This funding supports coastal restoration, infrastructure, environmental protection and other state level initiatives. Local communities benefit indirectly through job creation, economic development, and environmental protection. Energy companies indirectly benefit through clear leasing boundaries, stable regulatory frameworks and access to resource-rich offshore areas."
+    },
+    {
+      "id": "fed:channel/natural-resources-revenue-00024/al-15-430-website",
+      "type": "Channel",
+      "identifier": "natural-resources-revenue-00024.al-15-430-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: No application is necessary.",
+      "endpointURL": "http://www.ONRR.gov",
+      "ownedBy": [
+        "fed:org/natural-resources-revenue-00024"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-revenue-00024/al-15-430-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-revenue-00024.al-15-430-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 513-0600.",
+      "ownedBy": [
+        "fed:org/natural-resources-revenue-00024"
+      ]
+    }
+  ]
+}

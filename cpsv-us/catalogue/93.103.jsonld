@@ -1,0 +1,119 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-drug-administration/al-93-103",
+      "type": "PublicService",
+      "identifier": "food-and-drug-administration.al-93-103",
+      "title": "Food and Drug Administration Research",
+      "description": "To assist institutions and organizations, to establish, expand, and improve research, demonstration, education and information dissemination activities; acquired immunodeficiency syndrome (AIDS), biologics, blood and blood products, therapeutics, vaccines and allergenic projects; drug hazards, human and veterinary drugs, clinical trials on drugs and devices for orphan products development; nutrition, sanitation and microbiological hazards; medical devices and diagnostic products, radiation emitting devices and materials; food safety and food additives. These programs are supported directly or indirectly by the following Centers and Offices: Center for Biologics Evaluation and Research (CBER); Center for Drug Evaluation and Research (CDER); Center for Devices and Radiological Health (CDRH); Center for Veterinary Medicine (CVM), Center for Food Safety and Applied Nutrition (CFSAN), National Center for Toxicological Research (NCTR), the Office of Orphan Products Development (OPD), the Center for Tobacco Products (CTP), and Office of Regulatory Affairs (ORA), and the Office of the Commissioner (OC). Small Business Innovation Research (SBIR) Programs: to stimulate technological innovation; to encourage the role of small business to meet Federal research and development needs; to increase private sector commercialization of innovations derived from Federal research and development; and to foster and encourage participation by minority and disadvantaged persons in technological innovation. Funding support for scientific conferences that are relevant to the FDA scientific mission and public health are also available.",
+      "assistanceListingNumber": "93.103",
+      "competentAuthority": [
+        "fed:org/food-and-drug-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/food-and-drug-administration/al-93-103-applicant-eligibility",
+        "fed:req/food-and-drug-administration/al-93-103-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-241-and-263",
+        "fed:law/42-usc-300u",
+        "fed:law/pl-112-81"
+      ],
+      "source": [
+        "https://sam.gov/fal/9692084aa50d466ca5391937d97fc0c6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.103",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-drug-administration/al-93-103-website",
+        "fed:channel/food-and-drug-administration/al-93-103-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-drug-administration",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-drug-administration",
+      "prefLabel": "Food and Drug Administration",
+      "title": "Food and Drug Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-drug-administration"
+    },
+    {
+      "id": "fed:req/food-and-drug-administration/al-93-103-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-drug-administration.al-93-103-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants should review the individual funding opportunity announcement issued under this CFDA program to see which applicant organizations are eligible to apply."
+    },
+    {
+      "id": "fed:req/food-and-drug-administration/al-93-103-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-drug-administration.al-93-103-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Applicants should review the individual funding opportunity announcement issued under this CFDA program to see which applicant organizations are eligible to apply."
+    },
+    {
+      "id": "fed:law/42-usc-241-and-263",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 241 and 263",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/241"
+      ]
+    },
+    {
+      "id": "fed:law/42-usc-300u",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 300u",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/300u"
+      ]
+    },
+    {
+      "id": "fed:law/pl-112-81",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 112-81",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/112/public/81"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-drug-administration/al-93-103-website",
+      "type": "Channel",
+      "identifier": "food-and-drug-administration.al-93-103-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fda.gov",
+      "ownedBy": [
+        "fed:org/food-and-drug-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-drug-administration/al-93-103-phone",
+      "type": "Channel",
+      "identifier": "food-and-drug-administration.al-93-103-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 240-402-7610.",
+      "ownedBy": [
+        "fed:org/food-and-drug-administration"
+      ]
+    }
+  ]
+}

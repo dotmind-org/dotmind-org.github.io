@@ -1,0 +1,82 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-353",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-353",
+      "title": "21st Century Cures Act - Beau Biden Cancer Moonshot",
+      "description": "To provide support for initiatives funded under the 21st Century Cures Act to support cancer research, such as the development of cancer vaccines, the development of more sensitive diagnostic tests for cancer, immunotherapy and the development of combination therapies, and research that has the potential to transform the scientific field, that has inherently higher risk, and that seeks to address major challenges related to cancer.",
+      "assistanceListingNumber": "93.353",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-353-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/6398e5e3bc5d474db29d52658d7736e7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.353",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-353-website",
+        "fed:channel/national-institutes-of-health/al-93-353-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-353-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-353-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The awardee will be a university, college, hospital, public agency, nonprofit research institution or for-profit organization that applies and receives a grant for support of research by a named principal investigator. To be eligible for funding, a grant application must be approved for scientific merit and program relevance by a scientific review group and a national advisory council."
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-353-website",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-353-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.cancer.gov/research/key-initiatives/moonshot-cancer-initiative",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-353-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-353-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 240-276-6437.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

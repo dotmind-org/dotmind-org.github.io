@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-676",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-676",
+      "title": "Youth Engagement, Education, and Employment",
+      "description": "This program seeks to partner with qualified non-profit Youth or Conservation Corps, State Conservation Corps, Indian Tribes, Universities, or veteran serving organizations to carry out appropriate natural and cultural resource conservation, education, and fire management projects on Department of the Interior managed lands through authorized U.S. Fish and Wildlife Service programs.",
+      "assistanceListingNumber": "15.676",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-676-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7780c79528ea459198130b7e960b6367/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.676",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-676-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-676-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-676-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-676-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State Government, County Government, City or Township Government, Special District Government, Regional Organization, U.S. Territory or Possession, Public/State Controlled Institution of Higher Education, Indian/Native American Tribal Government (Federally Recognized), Indian/Native American Tribal Government (Other than Federally Recognized), Indian/Native American Tribally Designated Organization, Nonprofit with 501C3 IRS Status (Other than institution of Higher Education), Nonprofit without 501C3 IRS Status (Other than Institution of Higher Education), Private Institution of Higher Education, Hispanic Serving Institution, Historically Black Colleges and Universities (HBCUs), Tribally Controlled Colleges and Universities (TCCUs), Alaska Native and Native Hawaiian Serving Institutions."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-676-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-676-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: F24AS000129 grants.gov/search-results-detail/350838",
+      "endpointURL": "https://www.fws.gov/careers",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-676-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-676-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703)358-2567.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

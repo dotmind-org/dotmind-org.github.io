@@ -1,0 +1,73 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-990",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-990",
+      "title": "International Justice and Accountability Programming",
+      "description": "Increased justice and accountability worldwide.",
+      "assistanceListingNumber": "19.990",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-990-applicant-eligibility",
+        "fed:req/state-department/al-19-990-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/fd274e3065f24e7090189dd249a3bb83/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.990",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/state-department/al-19-990-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-990-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-990-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Non-Government - General, Other public institution/organization, Public nonprofit institution/organization (includes institutions of higher education and hospitals), Other private institutions/organizations."
+    },
+    {
+      "id": "fed:req/state-department/al-19-990-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-990-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Public nonprofit institution/organization, Other public institution/organization, Private nonprofit institution/organization, Quasi-public nonprofit organization, Other private institution/organization."
+    },
+    {
+      "id": "fed:channel/state-department/al-19-990-phone",
+      "type": "Channel",
+      "identifier": "state-department.al-19-990-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-555-5555.",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    }
+  ]
+}

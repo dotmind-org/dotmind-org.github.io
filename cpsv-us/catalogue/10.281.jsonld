@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-281",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-281",
+      "title": "Military Teen Adventure Camps",
+      "description": "Military Teen Adventure Camps (MTAC), which gather military youths and families from coast to coast to participate in exhilarating multiday adventures.",
+      "assistanceListingNumber": "10.281",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-281-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/31-usc-1535"
+      ],
+      "source": [
+        "https://sam.gov/fal/a1a00b1734134e89b6c425139d127489/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.281",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-281-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-281-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-281-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-281-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility Requirements Applications must be submitted by the Cooperative Extension at 1862 and 1890 Land-Grant Colleges and Universities including the University of the District of Columbia, Tuskegee University, West Virginia State University, and Central State University. Applicants must partner with private non-profit organizations providing direct service to individuals with disabilities. Applications must include commitment letters from the non-profit partner organization. Award recipients may subcontract to organizations not eligible to apply (such as 1994 Land-Grant Colleges, Hispanic-Serving Institutions) provided such organizations are necessary for the conduct of the project. Also, the 1862 and 1890 Land-Grant Institutions may partner with each other and/or other Land-Grant Institutions (e.g., 1994 Land-Grants) and Non-Land-Grant Institutions within their state or region on joint proposals. Applications proposing such partnerships must include commitment letters from all partnering organizations."
+    },
+    {
+      "id": "fed:law/31-usc-1535",
+      "type": "LegalResource",
+      "uscCitation": "31 U.S.C. 1535",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/31/1535"
+      ],
+      "description": "31 U.S.C. 1535; 7 U.S.C. 3318 (c))"
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-281-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-281-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nifa.usda.gov/about-nifa/impacts/military-teen-adventure-camps-equip-young-people-success",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-281-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-281-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-401-4939.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

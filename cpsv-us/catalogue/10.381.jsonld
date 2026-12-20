@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-381",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-381",
+      "title": "Meat and Poultry Processing Expansion Program",
+      "description": "USDA is making grant funding available to meat and poultry processors for start-up and expansion. The objective is to provide more and better processing options to producers as soon as possible.",
+      "assistanceListingNumber": "10.381",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-381-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/197b5867b5c24157acd9037d970b7c7f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.381",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-381-website",
+        "fed:channel/rural-business-cooperative-service/al-10-381-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-381-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-381-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants, which include an individual sole proprietor business and other business entities, must engage or propose to engage in meat and poultry processing which will expand capacity in the sector. Entities are eligible regardless of legal structure and may include, but are not limited to, federally recognized tribes, tribal entities, for-profit entities, corporations, non-profit entities, producer-owned cooperatives and corporations, certified benefit corporations, and State or local government entities. Private entities must be independently owned and operated. All entities must be domestically owned, and their meat and poultry processing facilities (existing or planned) must be physically located and operated within the U.S. or its territories. Eligible applicants must process or plan to process one or more species subject to the Federal Meat Inspection Act (FMIA) or the Poultry Product Inspection Act (PPIA) and possess or plan to obtain a Federal Grant of Inspection, a grant of inspection under a Cooperative Interstate Shipment Program, or a tribal or state meat and poultry inspection program with standards at least equal to Federal inspection at the time of application. Plants processing non-amenable species under voluntary Food Safety and Inspection Service inspection are also eligible to apply for funding. Eligible applicants, including affiliates of the eligible applicant, must not hold a market share greater than or equal to the entity that holds the fourth largest share of that market for any of the following species: beef, pork, chicken, or turkey processing. All applicants must list and certify their market share for beef, pork, chicken, and turkey processing at the time of the application and indicate whether or not they are in the top four processors in those species. Applicants that engage or propose to engage in further processing may be eligible provided that the project increases demand for animals; increases opportunities for producers to access value-added markets; or improves the viability of an existing processing operation. Additionally, for applicants that engage or plan to engage in further processing, inputs must be the products of primary processing. A resolution of support is required for projects on tribal lands, from the governing body of the Tribe with jurisdiction over that land, if the applicant is not the Tribe nor an entity owned or operated by that Tribe. Eligible applicants must be registered in the System for Award Management (SAM) at time of application and must maintain annual SAM registration while an application is active and through the term of an award. Please refer to Section 3.7.1 for instructions on how to register your entity in the SAM. Multiple applications from separate applicant entities with identical or greater than 75 percent common ownership, or from a parent, subsidiary or affiliated organization (with ‘‘affiliation’’ defined by Small Business Administration regulation 13 CFR 121.103, or successor regulation) are not permitted."
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-381-website",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-381-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rd.usda.gov/mppep",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-381-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-381-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-9549.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-872",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-872",
+      "title": "Healthy Food Financing Initiative",
+      "description": "The Healthy Food Financing Initiative (HFFI) is an inter-Department initiative that is carried out by the U.S. Treasury through its CDFI fund, Health and Human Services’ Community Economic Development Program, and USDA’s Rural Development. The purpose of the program is to improve access to affordable, healthy foods in urban and rural areas, particularly those areas composed predominantly of lower income neighborhoods and communities. RD provides financial assistance to a National Fund Manager, who administers a grant program and provides technical assistance.",
+      "assistanceListingNumber": "10.872",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-872-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-6953",
+        "fed:law/pl-113-79"
+      ],
+      "source": [
+        "https://sam.gov/fal/eb5a10754b6f4440811c25a68c01d953/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.872",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-872-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-872-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-872-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An applicant must be a Community Development Financial Institutions (CFDI) certified by the U.S. Department of the Treasury Department CDFI Fund. The applicant must have been in existence as of February 7, 2014 and still be in existence at the time of application."
+    },
+    {
+      "id": "fed:law/7-usc-6953",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 6953",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/6953"
+      ]
+    },
+    {
+      "id": "fed:law/pl-113-79",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 113-79",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/113/public/79"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-872-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-872-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2026902426.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

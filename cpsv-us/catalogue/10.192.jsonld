@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-192",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-192",
+      "title": "Bison Production and Marketing Grant Program",
+      "description": "To develop projects that strengthen and enhance the production and marketing of Bison and Bison products in the United States, including through the improvement of infrastructure, business, resource development, and through the development of innovative approaches to solve long-term needs.",
+      "assistanceListingNumber": "10.192",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-192-applicant-eligibility",
+        "fed:req/agricultural-marketing-service/al-10-192-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0b879abfac7b4de69d31714a8622e822/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.192",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/agricultural-marketing-service/al-10-192-website",
+        "fed:channel/agricultural-marketing-service/al-10-192-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-192-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-192-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public nonprofit institution/organization (includes institutions of higher education and hospitals), Other public institution/organization, Federally Recognized Indian Tribal Governments, Private nonprofit institution/organization (includes institutions of higher education and hospitals), Quasi-public nonprofit institution/organization, Other (specify) National entities whose mission is consistent with strengthening and enhancing the production and marketing of bison and bison products in the United States. Eligible entities are described in the program’s request for applications. Eligible applicants include national entities with a mission consistent with the BPMGP’s purpose and must be located in the 50 States, American Samoa, the District of Columbia, Guam, the Federated States of Micronesia, the Commonwealth of the Northern Mariana Islands, the Commonwealth of Puerto Rico, or the U.S. Virgin Islands."
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-192-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-192-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "U.S. bison producers. Funds must be used to support one or more of the project types as identified in the Request for Applications. Funds must be used in accordance with the requirements of the Request for Applications and 2 CFR 200.Discretionary funds will be distributed as described in the request for applications."
+    },
+    {
+      "id": "fed:channel/agricultural-marketing-service/al-10-192-website",
+      "type": "Channel",
+      "identifier": "agricultural-marketing-service.al-10-192-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ams.usda.gov/grants",
+      "ownedBy": [
+        "fed:org/agricultural-marketing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/agricultural-marketing-service/al-10-192-phone",
+      "type": "Channel",
+      "identifier": "agricultural-marketing-service.al-10-192-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-690-1300.",
+      "ownedBy": [
+        "fed:org/agricultural-marketing-service"
+      ]
+    }
+  ]
+}

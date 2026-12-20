@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-045",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-045",
+      "title": "Special Programs for the Aging, Title III, Part C, Nutrition Services",
+      "description": "To provide grants to States and U.S. Territories to support nutrition services including nutritious meals, nutrition education and other appropriate nutrition services for older adults in order to maintain health, independence and quality of life. Meals and nutrition services are to be served in a congregate setting or delivered to the home, if the older adult is homebound.",
+      "assistanceListingNumber": "93.045",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-045-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/79819d46a13c405093b8837602e9d89e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.045",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-045-website",
+        "fed:channel/administration-for-community-living-acl/al-93-045-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-045-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-045-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Only States and U.S. Territories which have State Units on Aging designated by the governors are eligible to receive these grants."
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-045-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-045-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.aoa.acl.gov/AoA_Programs/HPW/Nutrition_Services/index.aspx",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-045-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-045-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-795-7342.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

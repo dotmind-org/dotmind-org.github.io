@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-643",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-643",
+      "title": "Alaska Migratory Bird Co-Management Council",
+      "description": "To facilitate and administer regional programs to involve subsistence hunters of migratory birds in the management and regulation of migratory birds.",
+      "assistanceListingNumber": "15.643",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-643-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-643-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/047ffb330b0f4d8e921f19fb18d534f9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.643",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-643-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-643-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-643-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-643-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Native American Organizations, Public nonprofit institutions/organizations, other public institutions/organizations, Federally Recognized Indian Tribal Governments, and Local governments."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-643-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-643-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Native American Organizations, Public nonprofit institutions/organizations, Federally recognized Indian Tribal Governments, local governments, and Alaska Native American Indians."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-643-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-643-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fws.gov/office/alaska-migratory-birds/alaska-migratory-bird-co-management-council",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-643-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-643-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 907-301-5491.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

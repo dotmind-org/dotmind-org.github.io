@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/animal-and-plant-health-inspection-service/al-10-031",
+      "type": "PublicService",
+      "identifier": "animal-and-plant-health-inspection-service.al-10-031",
+      "title": "Plant Pest and Disease Management (PPDM)",
+      "description": "Safeguarding our Nation's crops and forests against the entry, establishment, and spread of economically and environmentally significant pests. Assist U.S. agriculture thrive—across the country and around the world.",
+      "assistanceListingNumber": "10.031",
+      "competentAuthority": [
+        "fed:org/animal-and-plant-health-inspection-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/animal-and-plant-health-inspection-service/al-10-031-applicant-eligibility",
+        "fed:req/animal-and-plant-health-inspection-service/al-10-031-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-119-60"
+      ],
+      "source": [
+        "https://sam.gov/fal/96e2bab775fa47dc87abf5f2a3ed636c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.031",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/animal-and-plant-health-inspection-service",
+      "type": "PublicOrganisation",
+      "identifier": "animal-and-plant-health-inspection-service",
+      "prefLabel": "Animal and Plant Health Inspection Service",
+      "title": "Animal and Plant Health Inspection Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "animal-and-plant-health-inspection-service"
+    },
+    {
+      "id": "fed:req/animal-and-plant-health-inspection-service/al-10-031-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "animal-and-plant-health-inspection-service.al-10-031-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Farmers, ranchers, agriculture producers, State, local, U.S. Territorial government agencies, public and private institutions and organizations benefit from Federal assistance to eradicate or control injurious plant and animal diseases and pests that are a threat to regional or national agriculture."
+    },
+    {
+      "id": "fed:req/animal-and-plant-health-inspection-service/al-10-031-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "animal-and-plant-health-inspection-service.al-10-031-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Farmers, ranchers, agriculture producers, State, local, U.S. Territorial government agencies, public and private institutions and organizations benefit from Federal assistance to eradicate or control injurious plant and animal diseases and pests that are a threat to regional or national agriculture."
+    },
+    {
+      "id": "fed:law/pl-119-60",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 119-60",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/119/public/60"
+      ],
+      "description": "Animal Health Protection Act"
+    }
+  ]
+}

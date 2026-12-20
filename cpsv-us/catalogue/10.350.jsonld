@@ -1,0 +1,67 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-350",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-350",
+      "title": "Technical Assistance to Cooperatives",
+      "description": "To develop and administer research, technical assistance, statistical, and educational programs on financial, organizational, management, legal, social, and economic aspects of rural cooperatives, and to work with cooperatives and educational organizations in promoting the knowledge of cooperative principles and practices.",
+      "assistanceListingNumber": "10.350",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-350-applicant-eligibility",
+        "fed:req/rural-business-cooperative-service/al-10-350-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-451-455"
+      ],
+      "source": [
+        "https://sam.gov/fal/e04bc7ec98e748af9c3c0a81d0a2d71c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.350",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-350-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-350-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Farmer and rural cooperatives and rural residents in all U.S. States and Territories."
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-350-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-350-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Ultimate beneficiaries must be located in rural areas."
+    },
+    {
+      "id": "fed:law/7-usc-451-455",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 451-455",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/451"
+      ]
+    }
+  ]
+}

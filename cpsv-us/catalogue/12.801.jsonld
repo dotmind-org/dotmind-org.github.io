@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-air-force/al-12-801",
+      "type": "PublicService",
+      "identifier": "dept-of-the-air-force.al-12-801",
+      "title": "Air Force Academy Athletic Programs",
+      "description": "To operate and support the United States Air Force Academy athletic program.",
+      "assistanceListingNumber": "12.801",
+      "competentAuthority": [
+        "fed:org/dept-of-the-air-force"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-air-force/al-12-801-applicant-eligibility",
+        "fed:req/dept-of-the-air-force/al-12-801-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7a889fe0d7ec470192fce31be32e1b72/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.801",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-air-force/al-12-801-website",
+        "fed:channel/dept-of-the-air-force/al-12-801-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-air-force",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-air-force",
+      "prefLabel": "DEPT OF THE AIR FORCE",
+      "title": "DEPT OF THE AIR FORCE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "air-force-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-air-force/al-12-801-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-air-force.al-12-801-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Per 10 U.S.C. 9362, the Secretary of the Air Force may, in accordance with the laws of the State of Incorporation, establish a corporation to support the athletic programs of the Academy. There is only 1 eligible entity, the Air Force Academy Athletic Corporation, a 501(c)(3) nonprofit, incorporated in the state of Colorado, and per 10 USC 9362 the Secretary of the Air Force may enter into cooperative agreements with the corporation for the purposes related to the athletic programs of the Academy."
+    },
+    {
+      "id": "fed:req/dept-of-the-air-force/al-12-801-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-air-force.al-12-801-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "No additional information"
+    },
+    {
+      "id": "fed:channel/dept-of-the-air-force/al-12-801-website",
+      "type": "Channel",
+      "identifier": "dept-of-the-air-force.al-12-801-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.airforce.com",
+      "ownedBy": [
+        "fed:org/dept-of-the-air-force"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-air-force/al-12-801-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-air-force.al-12-801-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 571-256-2427.",
+      "ownedBy": [
+        "fed:org/dept-of-the-air-force"
+      ]
+    }
+  ]
+}

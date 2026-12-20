@@ -1,0 +1,113 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-secretary-of-def-policy/al-12-017",
+      "type": "PublicService",
+      "identifier": "office-of-secretary-of-def-policy.al-12-017",
+      "title": "Readiness and Environmental Protection Integration (REPI) Program",
+      "description": "The Department of War’s (DoW) REPI program supports the military mission by funding technical and implementation projects that inform effective and efficient military land management on or near DoW installations and ranges to preserve and enhance test, training, and operational capabilities. The projects funded through these programs enable mission-driven use of DoW working lands, protect strategic defense priorities, to facilitate the DoW mission, avoid regulatory restrictions of military lands, and improve military installation resilience. REPI funds projects in coordination with the Military Services, private organizations, and Federal, state, and local entities.",
+      "assistanceListingNumber": "12.017",
+      "competentAuthority": [
+        "fed:org/office-of-secretary-of-def-policy"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/office-of-secretary-of-def-policy/al-12-017-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-2679",
+        "fed:law/10-usc-2684a",
+        "fed:law/10-usc-670c-1"
+      ],
+      "source": [
+        "https://sam.gov/fal/168885d33a9b4fe58b2a9b7f01a57e38/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.017",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-secretary-of-def-policy/al-12-017-website",
+        "fed:channel/office-of-secretary-of-def-policy/al-12-017-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-secretary-of-def-policy",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-secretary-of-def-policy",
+      "prefLabel": "OFFICE OF SECRETARY OF DEF POLICY",
+      "title": "OFFICE OF SECRETARY OF DEF POLICY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-secretary-of-def-policy/al-12-017-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-secretary-of-def-policy.al-12-017-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Government - General, Federal, state (includes District of Columbia, public institutions of higher education and hospitals), public nonprofit institutions/organizations (includes institutions of higher education and hospitals), Federally Recognized Indian Tribal Governments, Profit organizations, private nonprofit institutions/organizations (includes institutions of higher education and hospitals). Natural Resources Management; Historic Preservation; Readiness and Range Sustainment; Military Installation Resilience; New and Emerging Technologies; Regulatory and Management Efficiencies; Technology Transfer/Transition; Technology Demonstration and Validation in the Military Environment; Development, Demonstration, and Commercialization of Key Technologies"
+    },
+    {
+      "id": "fed:law/10-usc-2679",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 2679",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/2679"
+      ],
+      "description": "Installation-support services: intergovernmental support agreements"
+    },
+    {
+      "id": "fed:law/10-usc-2684a",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 2684a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/2684a"
+      ],
+      "description": "Agreements to limit encroachments and other constraints on military training, testing, and operations"
+    },
+    {
+      "id": "fed:law/10-usc-670c-1",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 670c-1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/670c-1"
+      ],
+      "description": "Cooperative and interagency agreements (IAA) for land management on installations (Sikes Act)"
+    },
+    {
+      "id": "fed:channel/office-of-secretary-of-def-policy/al-12-017-website",
+      "type": "Channel",
+      "identifier": "office-of-secretary-of-def-policy.al-12-017-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.repi.mil/",
+      "ownedBy": [
+        "fed:org/office-of-secretary-of-def-policy"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-secretary-of-def-policy/al-12-017-phone",
+      "type": "Channel",
+      "identifier": "office-of-secretary-of-def-policy.al-12-017-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-614-6523.",
+      "ownedBy": [
+        "fed:org/office-of-secretary-of-def-policy"
+      ]
+    }
+  ]
+}

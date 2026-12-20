@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-navy/al-12-340",
+      "type": "PublicService",
+      "identifier": "dept-of-the-navy.al-12-340",
+      "title": "Naval Medical Research and Development",
+      "description": "To enhance the health, safety, readiness, and performance of Navy and Marine Corps personnel through basic and applied medical research executed largely through grants, cooperative agreements, and contracts with civilian educational and research institutions/organizations.",
+      "assistanceListingNumber": "12.340",
+      "competentAuthority": [
+        "fed:org/dept-of-the-navy"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-navy/al-12-340-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d55a123853464eab913ef577ae823cd4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.340",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/dept-of-the-navy",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-navy",
+      "prefLabel": "DEPT OF THE NAVY",
+      "title": "DEPT OF THE NAVY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "navy-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-navy/al-12-340-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-navy.al-12-340-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be an institution/organization. Applications will not be accepted from individuals."
+    }
+  ]
+}

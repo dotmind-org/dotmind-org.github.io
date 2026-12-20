@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-benefits-administration/al-64-051",
+      "type": "PublicService",
+      "identifier": "veterans-benefits-administration.al-64-051",
+      "title": "Specially Adapted Housing Assistive Technology Grant Program",
+      "description": "Pursuant to the Veterans’ Benefit Act of 2010, the Secretary of Veterans Affairs (Secretary), through the Loan Guaranty Service (LGY) of the Veterans Benefits Administration (VBA), is authorized to provide grants of financial assistance to develop new assistive technology. The objective of the grant, known as the Specially Adapted Housing Assistive Technology (SAHAT) Grant Program, is to encourage the development of new assistive technologies for specially adapted housing grant participants. In particular, Veterans that have lost the use of their upper or lower extremities, and blindness.",
+      "assistanceListingNumber": "64.051",
+      "competentAuthority": [
+        "fed:org/veterans-benefits-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/veterans-benefits-administration/al-64-051-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/38-usc-2108",
+        "fed:law/pl-111-275"
+      ],
+      "source": [
+        "https://sam.gov/fal/f38741a0472044baafccb387edf072c2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.051",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/veterans-benefits-administration/al-64-051-website",
+        "fed:channel/veterans-benefits-administration/al-64-051-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/veterans-benefits-administration",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-benefits-administration",
+      "prefLabel": "Veterans Benefits Administration",
+      "title": "Veterans Benefits Administration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/veterans-benefits-administration/al-64-051-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-benefits-administration.al-64-051-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "As authorized by 38 U.S.C. § 2108, the Secretary may award grants to a “person or entity” for the development of specially adapted housing assistive technologies. In order to foster competition and best serve the needs of Veterans and Servicemembers, VA is placing no restrictions on the types of eligible entities outside of threshold criteria listed in the NOFA. All technology grant recipients, including individuals and entities formed as for-profit entities, will be subject to the rules of the Uniform Administrative Requirements for Grants and Agreements with Institutions of Higher Education, Hospitals, and other Non-profit Organizations, as found at 2 CFR Part 200. Where the Secretary determines that 2 CFR Part 200 is not applicable or where the Secretary determines that additional requirements are necessary due to the uniqueness of a situation, the Secretary will apply the same standard applicable to exceptions under 2 CFR 200.102."
+    },
+    {
+      "id": "fed:law/38-usc-2108",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 2108",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/2108"
+      ]
+    },
+    {
+      "id": "fed:law/pl-111-275",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-275",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/275"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-051-website",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-051-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: VA will publish, in the Federal Register, Grants.Gov, or authorized equivalent, a notice of funding availability NOFO, soliciting applications for the grant program and information on applications for requesting eligibility to receive grant funds. Environmental impact information is not required for this program. Forms furnished by VA must be used for the program. Applications will only be accepted when received within the timeframe and meeting the requirements described in a notice of funding availability NOFO published in the Federal Register.",
+      "endpointURL": "http://www.benefits.va.gov/homeloans/adaptedhousing.asp",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-051-phone",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-051-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 632-6461.",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    }
+  ]
+}

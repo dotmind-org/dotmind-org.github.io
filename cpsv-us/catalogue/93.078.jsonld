@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/immed-office-of-the-secretary-of-health-and-human-services/al-93-078",
+      "type": "PublicService",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-078",
+      "title": "Strengthening Emergency Care Delivery in the United States Healthcare System through Health Information and Promotion",
+      "description": "To assist in planning or developing emergency care health information and promotion activities, documents or materials that focus on strengthening emergency care and service delivery and the development of regionalized, coordinated and accountable systems of emergency care in the United States that can address both daily demands and those resulting from a public health emergency or disaster.",
+      "assistanceListingNumber": "93.078",
+      "competentAuthority": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-078-applicant-eligibility",
+        "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-078-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/97a78cd4ad6244b690a512d7ca93e9f4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.078",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-078-website",
+        "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-078-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/immed-office-of-the-secretary-of-health-and-human-services",
+      "type": "PublicOrganisation",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services",
+      "prefLabel": "IMMED OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+      "title": "IMMED OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-078-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-078-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Domestic public or private non-profit entities including state and local governments Indian tribal governments and organizations (American Indian/Alaskan Native/Native American) Faith-based organizations Community-based organizations, hospitals, and institutions of higher education."
+    },
+    {
+      "id": "fed:req/immed-office-of-the-secretary-of-health-and-human-services/al-93-078-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-078-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Domestic public or private non-profit entities including state and local governments Indian tribal governments and organizations (American Indian/Alaskan Native/Native American) Faith-based organizations Community-based organizations, hospitals, and institutions of higher education Specialized group (e.g. health professionals, students, veterans) Other private institution/organization Public nonprofit institution/organization Other public institution/organization"
+    },
+    {
+      "id": "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-078-website",
+      "type": "Channel",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-078-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.phe.gov",
+      "ownedBy": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ]
+    },
+    {
+      "id": "fed:channel/immed-office-of-the-secretary-of-health-and-human-services/al-93-078-phone",
+      "type": "Channel",
+      "identifier": "immed-office-of-the-secretary-of-health-and-human-services.al-93-078-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-631-2013.",
+      "ownedBy": [
+        "fed:org/immed-office-of-the-secretary-of-health-and-human-services"
+      ]
+    }
+  ]
+}

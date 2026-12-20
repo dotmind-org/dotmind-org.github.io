@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-574",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-574",
+      "title": "Water Storage Enhancement",
+      "description": "Section 4007 of Public Law 114-322, also known as The Water Infrastructure Improvements for the Nation (WIIN) Act allows the Secretary of the Interior to negotiate and enter into an agreement on behalf of the United States for the design, study and construction or expansion of federally owned or State-led water storage project. The Secretary may participate in a federally owned storage project “in an amount equal to not more than 50 percent of the total cost of the federally owned storage project,” (4007(b)(2)) and may participate in a State-led storage project “in an amount equal to not more than 25 percent of the total cost of the State-led storage project” (4007(c)(1)). In return for this cost-share, “at least a proportional share of the project benefits are the Federal benefits, including water supplies dedicated to specific purposes such as environmental enhancement and wildlife refuges” (4007(c)(2)(C)). To be eligible for funding, the Secretary of the Interior must have determined the project to be feasible before January 1, 2021.",
+      "assistanceListingNumber": "15.574",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-574-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-574-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-114-322"
+      ],
+      "source": [
+        "https://sam.gov/fal/ac9f099e571d4b52af5bf415f454f864/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.574",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-574-website",
+        "fed:channel/bureau-of-reclamation/al-15-574-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-574-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-574-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any State, department, agency, or subdivision of a State, or any public agency organized pursuant to State law."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-574-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-574-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Water users, including municipal, industrial, agricultural, and environmental that benefit from the additional water storage."
+    },
+    {
+      "id": "fed:law/pl-114-322",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-322",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/322"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-574-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-574-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Applicant must submit all applicable SF-424 forms; and a statement of work separating the work into major tasks, level of cooperation with parties involved, and how the subject proposal will provide the outcome sought.",
+      "endpointURL": "https://www.usbr.gov/mp/wiin-act/",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-574-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-574-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 303-445-3240.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

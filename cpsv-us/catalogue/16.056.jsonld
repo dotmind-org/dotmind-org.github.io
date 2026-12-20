@@ -1,0 +1,64 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-on-violence-against-women/al-16-056",
+      "type": "PublicService",
+      "identifier": "office-on-violence-against-women.al-16-056",
+      "title": "National Deaf Services Line",
+      "description": "To provide remote services to Deaf victims of domestic violence, dating violence, sexual assault, and stalking.",
+      "assistanceListingNumber": "16.056",
+      "competentAuthority": [
+        "fed:org/office-on-violence-against-women"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/office-on-violence-against-women/al-16-056-applicant-eligibility",
+        "fed:req/office-on-violence-against-women/al-16-056-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-328"
+      ],
+      "source": [
+        "https://sam.gov/fal/484b0b85775b4be9bc63b06706c9e4f1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.056",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/office-on-violence-against-women",
+      "type": "PublicOrganisation",
+      "identifier": "office-on-violence-against-women",
+      "prefLabel": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "title": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-056-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-056-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Victim service providers and nonprofit, nongovernmental organizations serving Deaf people"
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-056-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-056-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Deaf victims of domestic violence, dating violence, sexual assault, and stalking."
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    }
+  ]
+}

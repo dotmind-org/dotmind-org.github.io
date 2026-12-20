@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/united-states-institute-of-peace/al-91-005",
+      "type": "PublicService",
+      "identifier": "united-states-institute-of-peace.al-91-005",
+      "title": "Priority Grant Competition",
+      "description": "USIP grants increase the breadth and depth of the Institute’s work by supporting peacebuilding projects managed by nonprofit organizations including educational institutions, research institutions, and civil society organizations.",
+      "assistanceListingNumber": "91.005",
+      "competentAuthority": [
+        "fed:org/united-states-institute-of-peace"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/united-states-institute-of-peace/al-91-005-applicant-eligibility",
+        "fed:req/united-states-institute-of-peace/al-91-005-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-1701-1712"
+      ],
+      "source": [
+        "https://sam.gov/fal/7aa45458abc7400abcfa07e234a8f671/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=91.005",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/united-states-institute-of-peace/al-91-005-website",
+        "fed:channel/united-states-institute-of-peace/al-91-005-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/united-states-institute-of-peace",
+      "type": "PublicOrganisation",
+      "identifier": "united-states-institute-of-peace",
+      "prefLabel": "UNITED STATES INSTITUTE OF PEACE",
+      "title": "UNITED STATES INSTITUTE OF PEACE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "united-states-institute-of-peace"
+    },
+    {
+      "id": "fed:req/united-states-institute-of-peace/al-91-005-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "united-states-institute-of-peace.al-91-005-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Nonprofit or public institutions are eligible to apply. USIP does not accept applications from individuals who are not affiliated with an eligible institution. Funding is not available for degree work (payment of tuition fees or support for M.A. or Ph.D.-related work). Inquiries for dissertation research support should be directed to USIP’s Jennings Randolph Peace Scholar Dissertation Program. Applications that list as participants, consultants, or project personnel members of USIP’s Board of Directors, staff or fellows will not be accepted. For additional questions regarding eligibility, please contact GrantsAdministration@usip.org. USIP does not fund grant proposals of a partisan political nature or proposals that would inject the grantee or USIP into the policy processes of the United States government or any foreign government or international organization. In addition, in accord with the United States of Peace Act, Section 1709 (b), USIP will not use political tests or political qualifications in selecting or monitoring any grantees. Projects that lead to policy recommendations for governments, international organizations, or nongovernmental organizations are welcome and encouraged, although such recommendations will be those of the grantee and not USIP. USIP does not provide support for the creation of a new organization, construction or maintenance purposes, direct social services, or microenterprise projects, nor does it provide funding to government agencies or to individuals working for government agencies. All application materials must be in English unless specified otherwise in the specific call for proposals. For additional information about eligibility, please consult the specific grant opportunity guidelines and the Frequently Asked Questions (FAQs) page."
+    },
+    {
+      "id": "fed:req/united-states-institute-of-peace/al-91-005-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "united-states-institute-of-peace.al-91-005-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Private nonprofit institution/organization, Quasi-public nonprofit organization, Other private institution/organization, U.S. Citizen, Public nonprofit institution/organization, Other public institution/organization."
+    },
+    {
+      "id": "fed:law/22-usc-1701-1712",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 1701-1712",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/1701"
+      ]
+    },
+    {
+      "id": "fed:channel/united-states-institute-of-peace/al-91-005-website",
+      "type": "Channel",
+      "identifier": "united-states-institute-of-peace.al-91-005-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: All assistance offered by USIP is subject to USIP's General Grants Provisions. Applicants can view any current grant opportunities at the USIP website: https://www.usip.org/grants-fellowships/grants",
+      "endpointURL": "http://www.usip.org",
+      "ownedBy": [
+        "fed:org/united-states-institute-of-peace"
+      ]
+    },
+    {
+      "id": "fed:channel/united-states-institute-of-peace/al-91-005-phone",
+      "type": "Channel",
+      "identifier": "united-states-institute-of-peace.al-91-005-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024293841.",
+      "ownedBy": [
+        "fed:org/united-states-institute-of-peace"
+      ]
+    }
+  ]
+}

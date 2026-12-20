@@ -1,0 +1,106 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-public-and-indian-housing/al-14-867",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-867",
+      "title": "Indian Housing Block Grants",
+      "description": "The Indian Housing Block Grants (IHBG) program is authorized under the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. §4101 et seq.) (NAHASDA). Regulations for the program, which are found at 24 CFR Part 1000, were written by HUD in negotiation with Tribes and Tribally Designated Housing Entities (TDHEs). The grants, which are awarded based on a formula to Tribes and TDHEs, fund a range of affordable housing activities that primarily benefit low-income American Indian and Alaska Native families living in Indian Country and include activities that: 1) assist and promote affordable housing activities to develop, maintain, and operate affordable housing in safe and healthy environments on Indian reservations and in other Indian areas for occupancy by low-income Indian families; 2) coordinate activities to provide housing for Indian tribes and their members and to promote self-sufficiency and their members; 3) plan for and integrate infrastructure resources for Indian tribes with housing development for Indian tribes.",
+      "assistanceListingNumber": "14.867",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-867-applicant-eligibility",
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-867-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-328",
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/821cf4090ded44828bb971c45c58611c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.867",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-867-website",
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-867-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-public-and-indian-housing",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-public-and-indian-housing",
+      "prefLabel": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "title": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-867-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-867-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Indian tribes (as defined under section 4(13) of NAHASDA); Tribally Designated Housing Entity (TDHE) (as defined under 4(22) of NAHASDA)"
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-867-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-867-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The primary beneficiaries of funds are families that meet the criteria of NAHASDA and 24 CFR 1000.104."
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-867-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-867-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hud.gov/program_offices/public_indian_housing/ih/grants/ihbg",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-867-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-867-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 402-5934.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    }
+  ]
+}

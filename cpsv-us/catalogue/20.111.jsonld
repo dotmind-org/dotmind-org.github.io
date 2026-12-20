@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-aviation-administration/al-20-111",
+      "type": "PublicService",
+      "identifier": "federal-aviation-administration.al-20-111",
+      "title": "Aircraft Pilots Workforce Development Grant Program",
+      "description": "The goal of the Aircraft Pilots Workforce Development Program is to support the creation and delivery of curriculum designed to provide high school students with aircraft pilot education in accordance with the FAA Reauthorization Act of 2018.",
+      "assistanceListingNumber": "20.111",
+      "competentAuthority": [
+        "fed:org/federal-aviation-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/federal-aviation-administration/al-20-111-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-115-254"
+      ],
+      "source": [
+        "https://sam.gov/fal/a156ae625e15483b8b81388879ae82ce/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.111",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-aviation-administration/al-20-111-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-aviation-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-aviation-administration",
+      "prefLabel": "FEDERAL AVIATION ADMINISTRATION",
+      "title": "FEDERAL AVIATION ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-aviation-administration"
+    },
+    {
+      "id": "fed:req/federal-aviation-administration/al-20-111-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-aviation-administration.al-20-111-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "(1) Accredited Higher Education Institution (20 U.S.C. 1001), Secondary school or high school (20 U.S.C. 7801) (2) State or local government entity (3) Air Carriers (sec. 40102, title 49) or labor unions representing aircraft pilots (4) Flight School that provides flight training (part 61, title 14) or holds a pilot school certificate (part, 141, title 14) or (5) An organization representing aircraft users, aircraft owners, or aircraft pilots."
+    },
+    {
+      "id": "fed:law/pl-115-254",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-254",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/254"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-aviation-administration/al-20-111-phone",
+      "type": "Channel",
+      "identifier": "federal-aviation-administration.al-20-111-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2022677540.",
+      "ownedBy": [
+        "fed:org/federal-aviation-administration"
+      ]
+    }
+  ]
+}

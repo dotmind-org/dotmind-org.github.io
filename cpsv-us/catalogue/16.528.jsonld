@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-on-violence-against-women/al-16-528",
+      "type": "PublicService",
+      "identifier": "office-on-violence-against-women.al-16-528",
+      "title": "Enhanced Training and Services to End Violence and Abuse of Women Later in Life",
+      "description": "To provide training, services, and collaboration to address the needs of victims of abuse in later life, including domestic violence, dating violence, sexual assault, stalking, exploitation, and neglect.",
+      "assistanceListingNumber": "16.528",
+      "competentAuthority": [
+        "fed:org/office-on-violence-against-women"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-on-violence-against-women/al-16-528-applicant-eligibility",
+        "fed:req/office-on-violence-against-women/al-16-528-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/34-usc-12421"
+      ],
+      "source": [
+        "https://sam.gov/fal/4c96f630b7a34f2dafce5142d262d825/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=16.528",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-on-violence-against-women/al-16-528-website",
+        "fed:channel/office-on-violence-against-women/al-16-528-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-on-violence-against-women",
+      "type": "PublicOrganisation",
+      "identifier": "office-on-violence-against-women",
+      "prefLabel": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "title": "OFFICE ON VIOLENCE AGAINST WOMEN",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-528-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-528-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include States, tribal governments and tribal organizations, units of local government, population specific organizations, victim service providers, and state, tribal, or territorial domestic violence or sexual assault coalitions. The applicant must be part of a multidisciplinary partnership that includes a law enforcement agency, a prosecution office, a victim service provider, and a nonprofit program or government agency with experience assisting individuals 50m years of age or over."
+    },
+    {
+      "id": "fed:req/office-on-violence-against-women/al-16-528-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-on-violence-against-women.al-16-528-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "law enforcement, prosecution, victim services, and service providers for people 50 years of age or older."
+    },
+    {
+      "id": "fed:law/34-usc-12421",
+      "type": "LegalResource",
+      "uscCitation": "34 U.S.C. 12421",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/34/12421"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-528-website",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-528-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applicants must apply through the on-line Grants.gov portal and the Department of Justice's JustGrants System.",
+      "endpointURL": "https://www.justice.gov/ovw",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    },
+    {
+      "id": "fed:channel/office-on-violence-against-women/al-16-528-phone",
+      "type": "Channel",
+      "identifier": "office-on-violence-against-women.al-16-528-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023076026.",
+      "ownedBy": [
+        "fed:org/office-on-violence-against-women"
+      ]
+    }
+  ]
+}

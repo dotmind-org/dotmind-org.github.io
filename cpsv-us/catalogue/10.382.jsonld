@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-382",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-382",
+      "title": "Meat and Poultry Intermediary Lending Program",
+      "description": "Grants can be made to intermediaries to facilitate financing to qualified ultimate recipients. Eligible ultimate recipient projects involve the start-up or expansion of meat and poultry processors to increase processing capacity and help create a more resilient, diverse, and secure U.S. food supply chain.",
+      "assistanceListingNumber": "10.382",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-382-applicant-eligibility",
+        "fed:req/rural-business-cooperative-service/al-10-382-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4ea3050ab15c4dbea7c05dcfa51c2392/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.382",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-382-website",
+        "fed:channel/rural-business-cooperative-service/al-10-382-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-382-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-382-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An Eligible Intermediary must be domiciled in a state and be one of the following entity types: 1) private nonprofit corporation, 2) public agency, 3) Indian Tribe or Tribal Entity, or 4) a cooperative."
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-382-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-382-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "An ultimate recipient must be a legal entity in a State organized as a cooperative organization, corporation, partnership, or other legal entity organized and operated on a for-profit or nonprofit basis; an Indian Tribe or Tribal Entity; a public body; or an individual. Additional requirements listed in the Notice."
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-382-website",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-382-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rd.usda.gov/programs-services/business-programs/meat-and-poultry-intermediary-lending-program",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-382-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-382-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-1400.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

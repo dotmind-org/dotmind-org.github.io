@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-565",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-565",
+      "title": "Implementation of the Taos Pueblo Indian water rights settlement",
+      "description": "The Claims Resolution Act of 2010 was signed into law on December 8, 2010, authorizing the settlement of two long-running New Mexico Indian water rights cases. Title V, the Taos Pueblo Indian Water Rights Settlement Act, authorizes implementation of the Abeyta (Taos Pueblo) settlement. The Settlement Act authorizes and directs the Bureau of Reclamation to provide financial assistance in the form of grants on a non-reimbursable basis to plan, permit, design, engineer, and construct Mutual-Benefit Projects that will minimize adverse effects on the Pueblo’s water resources by moving future non-Indian ground water pumping away from the Pueblo’s Buffalo Pasture, a culturally sensitive wetland. The Federal Team is working with the Mutual-Benefit Project parties as they get ready for the on-the-ground phase of settlement implementation. Reclamation’s Albuquerque Area Office is in the process of completing environmental compliance and awarding grants to the entities that are moving forward with their projects. The overall cost of the settlement is $144 million, of which $124 million would be paid by the Federal government and $20 million by the State of New Mexico. The total federal contribution of $124 million includes $88.0 million directed to the Bureau of Indian Affairs for the Taos Pueblo Water Development Fund, and a $36 million settlement fund ($16 million mandatory and $20 million discretionary funds) directed to Reclamation for the Mutual-Benefit Projects.",
+      "assistanceListingNumber": "15.565",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-565-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-565-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/73fb3d05acfe4555b0a9548709ae466f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.565",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-565-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-565-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Only the eligible non-Pueblo entities identified in section 503(1) of the Settlement Act are eligible to receive financial assistance."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-565-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-565-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Only the eligible non-Pueblo entities identified in section 503(1) are eligible to receive financial assistance."
+    }
+  ]
+}

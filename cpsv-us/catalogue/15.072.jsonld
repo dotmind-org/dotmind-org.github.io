@@ -1,0 +1,84 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-geological-survey/al-15-072",
+      "type": "PublicService",
+      "identifier": "us-geological-survey.al-15-072",
+      "title": "USGS Experienced Services Program",
+      "description": "To implement legislation that authorizes cooperative agreements with eligible nonprofit organizations that will recruit and provide the services of professionals, age 55 and older, who have the experience and expertise to support the USGS mission across a range of capacities on a temporary, full or part time, project-specific basis.",
+      "assistanceListingNumber": "15.072",
+      "competentAuthority": [
+        "fed:org/us-geological-survey"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/us-geological-survey/al-15-072-applicant-eligibility",
+        "fed:req/us-geological-survey/al-15-072-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-103"
+      ],
+      "source": [
+        "https://sam.gov/fal/718760aec1a8446b8e19f5303b2e4c73/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.072",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-geological-survey/al-15-072-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-geological-survey",
+      "type": "PublicOrganisation",
+      "identifier": "us-geological-survey",
+      "prefLabel": "U. S. Geological Survey",
+      "title": "U. S. Geological Survey",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "geological-survey"
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-072-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-072-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This program is limited to qualified non-profit organizations subject to 26 USC 501 c(3) of the tax code, and must be designated by the Secretary of Labor under Title V of the Older Americans Act of 1965. Proof of establishment must be submitted with the application."
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-072-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-072-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals (Americans, age 55 years and older) who qualify for temporary positions, as described in approved position descriptions provided by the contracting, Federal agency. These individuals may include Federal pension recipients."
+    },
+    {
+      "id": "fed:law/pl-117-103",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-103",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/103"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-072-phone",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-072-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 303-882-3038. How to apply, as stated in SAM.gov: Applications must include all required Standard Forms (SF), including a Project Proposal, a Budget Detail, and a copy the applicant's approved federal agency Negotiated Indirect Cost Rate Agreement (NICRA), if applicable. Other required documents: SF-424, Application for Federal Assistance; SF-424A, Budget Information-Non-Construction Programs; SF-424B Assurances-Non-Construction Programs; Proof of establishment under the Secretary of Labor, Title V of the Older Americans Act of 1965; Financial Assistance Evaluation Questionnaire (if applicable).",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    }
+  ]
+}

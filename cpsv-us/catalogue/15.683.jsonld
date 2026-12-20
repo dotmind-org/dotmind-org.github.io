@@ -1,0 +1,83 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-683",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-683",
+      "title": "Prescott Marine Mammal Rescue Assistance",
+      "description": "To provide financial assistance to eligible entities for: response, recovery, rescue, treatment, and, as appropriate, release of West Indian manatees, sea otters, Pacific walruses, and polar bears; the collection of data for scientific research associated with the health of these species; and facility operation costs for these species, as appropriate.",
+      "assistanceListingNumber": "15.683",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/individual",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-683-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/053cc02fcda44c96afc7868227629ab8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.683",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-683-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-683-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-683-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-683-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible, an applicant must be a current participant or researcher associated with marine mammal stranding efforts and must demonstrate they have authorization under the Marine Mammal Protection Act (MMPA; 16 U.S.C. 1361, et seq.) and the Endangered Species Act (ESA; 16 U.S.C. 1531, et seq.), if the marine mammal species is listed under the ESA. Authorization may include a permit issued under section 104(c) or an agreement under section 112(c) to take marine mammals as described in section 109(h)(1) in response to stranded marine mammals. Eligibility also includes Federal (except DOI and DOC), State, or local government employees operating in the course of their official duties as indicated under 109(h)."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-683-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-683-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Proposals are submitted through Grants.gov. Applicants need to address the program and species-specific priorities identified in the Notices of Funding Opportunity (NOFO). The NOFO also identifies the documents that must accompany the application.",
+      "endpointURL": "https://www.fws.gov/service/john-h-prescott-marine-mammal-rescue-and-response-grant-program",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-683-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-683-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 358-2206.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

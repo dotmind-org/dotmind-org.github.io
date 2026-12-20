@@ -1,0 +1,108 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-489",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-489",
+      "title": "Child Care Disaster Relief",
+      "description": "Child care disaster relief funds are used for child care recovery to state, territory, and Tribal lead agencies administering the CCDF program in areas affected by major disasters and emergencies. Funds will be awarded in FY 2026 for necessary expenses directly related to the consequences of major disasters and emergencies occurring in 2023 and 2024. In addition, in FY 2023 and FY 2024, funds were awarded for implementation of disaster recovery efforts in areas impacted by Hurricanes Fiona and Ian.",
+      "assistanceListingNumber": "93.489",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-489-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-489-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-328",
+        "fed:law/pl-118-158"
+      ],
+      "source": [
+        "https://sam.gov/fal/ce9ec6eaf8b44ab2a2f0418575243738/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.489",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-489-website",
+        "fed:channel/administration-for-children-and-families/al-93-489-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-489-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-489-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For FY 2026 funding: State, territory, and Tribal lead agencies administering the CCDF program in areas impacted by major disasters and emergencies declared pursuant to the Robert T. Stafford Disaster Relief and Emergency Assistance Act (42 U.S.C. 5121 et seq.) occurring in 2023 and 2024 . For FY 2023-2024 funding: State, territory, and Tribal lead agencies administering the CCDF program in areas affected by Hurricanes Fiona or Ian in which a major disaster or emergency has been declared under section 401 or 501 of the Robert T. Stafford Disaster Relief and Emergency Assistance Act (42 U.S.C. 5170 and 5191)."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-489-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-489-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "If funds are used for child care subsidies, eligible beneficiaries are children under age 13 (or, at the option of the recipient, up to age 19, if physically or mentally incapable of self-care or under court supervision), who (1) reside with a family whose income does not exceed 85% of State median income for a family of the same size, and (2) who reside with a parent (or parents) who is working or attending job training or education, or who are in need of, or are receiving protective services."
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-158",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-158",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/158"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-489-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-489-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: See Program Instructions CCDF-ACF-PI-2023-2, CCDF-ACF-PI-2024-02, and CCDF-PI-2025-06 at: https://www.acf.gov/occ/program-instructions.",
+      "endpointURL": "https://acf.gov/occ",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-489-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-489-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-401-4795.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

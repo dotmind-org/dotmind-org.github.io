@@ -1,0 +1,133 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-public-and-indian-housing/al-14-850",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-850",
+      "title": "Public Housing Operating Fund",
+      "description": "To provide and operate cost-effective, decent, safe and affordable dwellings for lower income families through an authorized local Public Housing Agency (PHA).",
+      "assistanceListingNumber": "14.850",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-850-applicant-eligibility",
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-850-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-114-113",
+        "fed:law/pl-116-94",
+        "fed:law/pl-117-103",
+        "fed:law/pl-117-328",
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/f841543fb2a84017bf37978cbd6d6bb2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.850",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-850-website",
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-850-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-public-and-indian-housing",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-public-and-indian-housing",
+      "prefLabel": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "title": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-850-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-850-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public Housing Agencies established in accordance with State law are eligible. The proposed program must be approved by the local governing body. Pursuant to the Native American Housing Assistance and Self Determination Act of 1996, Indian Housing Authorities (IHAs) are no longer eligible for funding under the U.S. Housing Act (of 1937) or the Indian Housing Act."
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-850-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-850-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Families which include citizens or eligible immigrants. The term \"Families\" includes but is not limited to: (1) a family with or without children; (2) an elderly family (head, spouse, or sole member 62 years or older), (3) near elderly family (head, spouse, or sole member 50 years old but less than 62 years old); (4) a disabled family; (5) a displaced family; (6) the remaining member of a tenant family; or (7) a single person who is neither elderly, near-elderly, displaced, or a person with disabilities."
+    },
+    {
+      "id": "fed:law/pl-114-113",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-113",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/113"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/94"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-103",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-103",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/103"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-850-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-850-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: PHAs may submit a full proposal (HUD-52483-A) which includes, but is not limited to a project description, development method, offer of sale of real property, site information and financial feasibility pursuant to 24 CFR Part 941 and Handbook 7417.l REV-l and, if applicable, additional statutory or policy requirements governing the funds provided for the particular fiscal year. This program is excluded from coverage under OMB Circular No. A-110.",
+      "endpointURL": "http://www.hud.gov/offices/pih/programs/ph/am/",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-850-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-850-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202.402.4192.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/general-services-administration/al-39-002",
+      "type": "PublicService",
+      "identifier": "general-services-administration.al-39-002",
+      "title": "Disposal of Federal Surplus Real Property",
+      "description": "To assist State and local governments, and certain eligible (501(c)(3) tax-exempt status) non-profit organizations with acquiring surplus Federal real property for various public uses that benefit communities.",
+      "assistanceListingNumber": "39.002",
+      "competentAuthority": [
+        "fed:org/general-services-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/general-services-administration/al-39-002-applicant-eligibility",
+        "fed:req/general-services-administration/al-39-002-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0ba9b6ece830465e8e51d6bd6ae650c4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=39.002",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/general-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "general-services-administration",
+      "prefLabel": "General Services Administration",
+      "title": "General Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "general-services-administration"
+    },
+    {
+      "id": "fed:req/general-services-administration/al-39-002-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "general-services-administration.al-39-002-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State and local government agencies are eligible to apply for surplus real property for park and recreation, correctional facility, law enforcement, historic monument, public airport, public health, educational, homeless assistance, self help housing, emergency management, public road widening and port facilities. Eligibility for property for wildlife conservation use, other than for migratory birds and highway use, is limited to the States. Tax-supported and nonprofit medical and educational institutions, housing assistance and homeless assistance providers which have been held exempt from taxation under 501(c)(3) of the Internal Revenue Code are also eligible to apply for property for health, educational, self help housing and homeless assistance use, respectively"
+    },
+    {
+      "id": "fed:req/general-services-administration/al-39-002-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "general-services-administration.al-39-002-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and local governments and for certain programs, nonprofit organizations (501(c)(3) may also apply."
+    }
+  ]
+}

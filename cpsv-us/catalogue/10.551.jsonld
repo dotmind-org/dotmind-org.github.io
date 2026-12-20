@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-551",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-551",
+      "title": "Supplemental Nutrition Assistance Program",
+      "description": "SNAP Benefits: Improve nutrition of eligible low-income households by ensuring access to more nutritious diets through the issuance of monthly benefits that are used for the purchase of food at authorized retailers. Contingency Fund: Placed in reserve for use only in such amounts and at such times as may be necessary to carry out program operations.",
+      "assistanceListingNumber": "10.551",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-551-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-551-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-2013"
+      ],
+      "source": [
+        "https://sam.gov/fal/b15e4e5eabfc4ee98249fec6d0044d3c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.551",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-551-website",
+        "fed:channel/food-and-nutrition-service/al-10-551-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-551-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-551-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "SNAP Benefits: SNAP is a Federal program administered by the States. The State or U.S. Territory agency responsible for Federally aided public assistance programs submits requests for funding to USDA's Food and Nutrition Service. Contingency Fund: Placed in reserve for use only in such amounts and at such times as may be necessary to carry out program operations."
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-551-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-551-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Applications for SNAP are made through a local social services agency which determines eligibility and benefit amount. Eligibility is based on household size, income, and expenses. Eligibility is also based on assets, citizenship or legal immigration status, and other factors. A gross income test is based on 130 percent of the poverty line, and the net income (after expenses) test is based on 100 percent of the poverty line. For further information visit https://www.fns.usda.gov/snap/recipient/eligibility"
+    },
+    {
+      "id": "fed:law/7-usc-2013",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 2013",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/2013"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-551-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-551-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fns.usda.gov/snap/",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-551-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-551-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 305-2022.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

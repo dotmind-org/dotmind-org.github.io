@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-postsecondary-education/al-84-120",
+      "type": "PublicService",
+      "identifier": "office-of-postsecondary-education.al-84-120",
+      "title": "Minority Science and Engineering Improvement",
+      "description": "To (1) effect long-range improvement in science and engineering education at predominantly minority institutions and (2) increase the participation of underrepresented ethnic minorities, particularly minority women, in scientific and technological careers.",
+      "assistanceListingNumber": "84.120",
+      "competentAuthority": [
+        "fed:org/office-of-postsecondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-postsecondary-education/al-84-120-applicant-eligibility",
+        "fed:req/office-of-postsecondary-education/al-84-120-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2145fd72afab411abaa0112200eb8011/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.120",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-postsecondary-education/al-84-120-website",
+        "fed:channel/office-of-postsecondary-education/al-84-120-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-postsecondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-postsecondary-education",
+      "prefLabel": "Office of Postsecondary Education",
+      "title": "Office of Postsecondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-120-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-120-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private and public nonprofit accredited (or successfully working toward accreditation) institutions of higher education that award baccalaureate degrees; and are minority institutions; public or private accredited (or successfully working toward accreditation) nonprofit institutions of higher education that award associate degrees, and are minority institutions that have a curriculum that includes science and engineering subjects; and enters into a partnership with public or private nonprofit institutions of higher education that award baccalaureate degrees in science or engineering. Applications may also be submitted by nonprofit science-oriented organizations, professional scientific societies, and institutions of higher education that award baccalaureate degrees, that provide a needed service to a group of minority institutions; or provide in-service training for project directors, scientists, and engineers from minority institutions; or consortia of organizations, that provide needed services to one or more minority institutions, the membership of which may include: institutions of higher education which have a curriculum in science or engineering; institutions of higher education that have graduate or professional programs in science or engineering; research laboratories of, or under contract with the Department of Energy; private organizations that have science or engineering facilities; or quasi-governmental entities that have a significant scientific or engineering mission."
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-120-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-120-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Private or public accredited (or successfully working toward accreditation) 2- and 4-year institutions of higher education whose enrollments of a single minority or a combination of minorities exceed 50 percent of the total enrollment. The term minorities refer to American Indian; Alaskan Native; Native Hawaiian, Black (not of Hispanic origin); Hispanic (including persons of Mexican, Puerto Rican, Cuban, and Central or South American origin); Pacific Islander; or other ethnic group who are underrepresented in science and engineering."
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-120-website",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-120-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: An eligible institution may submit a proposal for funding of a planned project and proposed amount of the grant when announcement of a new competition appears in the Federal Register. See 34 CFR 637 and the specific program guidelines. Application forms are available from the MSEIP.",
+      "endpointURL": "http://www.ed.gov/programs/iduesmsi/",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-120-phone",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-120-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-7913.",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    }
+  ]
+}

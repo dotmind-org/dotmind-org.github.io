@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-652",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-652",
+      "title": "Adoption Opportunities",
+      "description": "The purpose of this program is to eliminate barriers, including geographic barriers, to adoption and to provide permanent, loving home environments for children who would benefit from adoption from foster care, particularly children with special needs.",
+      "assistanceListingNumber": "93.652",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-652-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-652-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b488d92f9ab549659c85d24d2a16e112/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.652",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-652-website",
+        "fed:channel/administration-for-children-and-families/al-93-652-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-652-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-652-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State, local government entities, public or private licensed child welfare or adoption agencies or community based organizations are eligible. See the Notice of Funding Opportunity (NOFO) for information on eligibility. Applications from individuals (including sole proprietorships) and foreign entities are not eligible and will be disqualified from the merit review and funding under this funding opportunity. Faith-based and community organizations that meet the eligibility requirements are eligible to receive awards under this funding opportunity."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-652-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-652-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Children who are in foster care with the goal of adoption, especially children with special needs, that is, children who are older and infants and toddlers with disabilities who have a life-threatening condition."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-652-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-652-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.hhs.gov/cb",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-652-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-652-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-205-8172.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

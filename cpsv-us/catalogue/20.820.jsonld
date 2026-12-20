@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/maritime-administration/al-20-820",
+      "type": "PublicService",
+      "identifier": "maritime-administration.al-20-820",
+      "title": "Maritime Studies and Innovations",
+      "description": "The purpose of this program is to provide assistance for projects involving studies and innovations related to shipping, vessel operations, shipyards, maritime financing and insurance, and all other maritime activities in support of the policy of the United States Government to encourage and aid the development and maintenance of a merchant marine.",
+      "assistanceListingNumber": "20.820",
+      "competentAuthority": [
+        "fed:org/maritime-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/maritime-administration/al-20-820-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/46-usc-50101-50111"
+      ],
+      "source": [
+        "https://sam.gov/fal/1eb23ec39b0b431caced3de95ec88034/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.820",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/maritime-administration",
+      "type": "PublicOrganisation",
+      "identifier": "maritime-administration",
+      "prefLabel": "MARITIME ADMINISTRATION",
+      "title": "MARITIME ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "maritime-administration"
+    },
+    {
+      "id": "fed:req/maritime-administration/al-20-820-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "maritime-administration.al-20-820-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The assistance must be used for projects involving studies and innovations related to shipping, vessel operations, shipyards, maritime financing and insurance, and all other maritime activities in support of the policy of the United States Government to encourage and aid the development and maintenance of a merchant marine. Limitations on applicant eligibility for a specific project, if any, will be explained and included in any Notice of Funding Opportunity posted on grants.gov."
+    },
+    {
+      "id": "fed:law/46-usc-50101-50111",
+      "type": "LegalResource",
+      "uscCitation": "46 U.S.C. 50101 -50111",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/46/50101"
+      ]
+    }
+  ]
+}

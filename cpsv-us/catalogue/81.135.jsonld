@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-135",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-135",
+      "title": "Advanced Research Projects Agency - Energy",
+      "description": "To support the President’s National Objectives for the Department of Energy, and the Objectives contained in the authorizing legislation.",
+      "assistanceListingNumber": "81.135",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-135-applicant-eligibility",
+        "fed:req/energy-department/al-81-135-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d643aff548e1436ab64b53df7b69fafa/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.135",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-135-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-135-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "As described in the Funding Opportunity Announcement."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-135-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-135-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public"
+    }
+  ]
+}

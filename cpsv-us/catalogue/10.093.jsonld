@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-093",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-093",
+      "title": "Voluntary Public Access and Habitat Incentive Program",
+      "description": "The primary objective of VPA-HIP is to encourage owners and operators of privately-held farm, ranch, and forest land to voluntarily make that land available for access by the public for wildlife-dependent recreation, including hunting or fishing, under programs implemented by state or tribal governments.",
+      "assistanceListingNumber": "10.093",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-093-applicant-eligibility",
+        "fed:req/natural-resources-conservation-service/al-10-093-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-3839bb-5"
+      ],
+      "source": [
+        "https://sam.gov/fal/7b2ea826696949859c9ce1b23c2a5e09/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.093",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-093-website",
+        "fed:channel/natural-resources-conservation-service/al-10-093-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-093-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-093-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants for VPA-HIP are limited to state, territorial and tribal Governments."
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-093-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-093-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The beneficiary eligibility is extended to the public for the purposes of expanding existing public access programs or create new public access programs or provide incentives to improve habitat on enrolled program lands."
+    },
+    {
+      "id": "fed:law/16-usc-3839bb-5",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 3839bb-5",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/3839bb-5"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-093-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-093-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nrcs.usda.gov/programs-initiatives/vpa-hip-voluntary-public-access-and-habitat-incentive-program",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-093-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-093-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 435-253-0920.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

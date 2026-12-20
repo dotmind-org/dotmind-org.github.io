@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-614",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-614",
+      "title": "Coastal Wetlands Planning, Protection and Restoration",
+      "description": "To provide competitive matching grants to coastal States for coastal wetlands conservation projects. The Coastal Wetlands Planning, Protection, and Restoration Act (Section 305, Title III, Public Law 101-646 U.S.C. 3954) established the National Coastal Wetlands Conservation Grant Program to acquire, restore, and enhance wetlands in coastal States.",
+      "assistanceListingNumber": "15.614",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-614-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-614-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/09a459ee761a42c98600f12c995404bf/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.614",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-614-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-614-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-614-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-614-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include any agency or agencies designated by the Governor of a coastal State. It is usually a State natural resource or fish and wildlife agency. Eligible coastal States are States bordering the Great Lakes (Illinois, Michigan, Minnesota, New York, Ohio, Pennsylvania, and Wisconsin); States bordering the Atlantic, Gulf (except Louisiana), and Pacific coasts (Alabama, Alaska, California, Connecticut, Delaware, Florida, Georgia, Hawaii, Maine, Maryland, Massachusetts, Mississippi, New Hampshire, New Jersey, New York, North Carolina, Oregon, Rhode Island, South Carolina, Texas, Virginia, and Washington); and American Samoa, Commonwealth of the Northern Mariana Islands, Guam, Puerto Rico, and the Virgin Islands."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-614-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-614-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: State."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-614-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-614-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fws.gov/service/national-coastal-wetlands-conservation-grants",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-614-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-614-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (720) 498-0335.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

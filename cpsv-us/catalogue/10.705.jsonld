@@ -1,0 +1,75 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-705",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-705",
+      "title": "Cooperative Forest Road Agreements",
+      "description": "Allows the Forest Service to work cooperatively with State, county, or local public road authorities for the cooperative planning, survey, design, construction, reconstruction, improvement and maintenance of certain \"Forest Roads\" (as defined by 36 CFR 212.1)",
+      "assistanceListingNumber": "10.705",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-705-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-532-538",
+        "fed:law/23-usc-105-205",
+        "fed:law/pl-115-334"
+      ],
+      "source": [
+        "https://sam.gov/fal/35e3e545b3944a5ab14b10af958aa8d8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.705",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-705-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-705-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State, county or local public road authorities. An exchange work or reimbursement done for operational efficiencies on transportation assets of joint interest as listed in Schedule A of the agreement."
+    },
+    {
+      "id": "fed:law/16-usc-532-538",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 532-538",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/532"
+      ]
+    },
+    {
+      "id": "fed:law/23-usc-105-205",
+      "type": "LegalResource",
+      "uscCitation": "23 U.S.C. 105 & 205",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/23/105"
+      ]
+    },
+    {
+      "id": "fed:law/pl-115-334",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-334",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/334"
+      ]
+    }
+  ]
+}

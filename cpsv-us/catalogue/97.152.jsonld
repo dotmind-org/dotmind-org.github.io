@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-152",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-152",
+      "title": "Rehabilitation of High Hazard Potential Dams Grant Program",
+      "description": "Rehabilitation of High Hazard Potential Dams (HHPD) Grant Program: The HHPD grant program accomplishes this objective by providing funding to state and U.S. territory governments for the rehabilitation of eligible high hazard potential dams that fail to meet minimum state dam safety standards and pose unacceptable risk to life and property. This program is implemented by Department of Homeland Security and Presidential Preparedness Directive (PPD)-8 objective of hazard mitigation, to develop and maintain those capabilities necessary to reduce the loss of lives and property by lessening the impact of the failure of dams.",
+      "assistanceListingNumber": "97.152",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-152-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0727ef50bcf943e894bf346486f4f14d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.152",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-152-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-152-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-152-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "A state with a state dam safety program authorized by state legislation is the only entity eligible to submit HHPD applications to DHS/FEMA. For the purposes of the HHPD, the term “state” means each of the several states of the United States, the District of Columbia, the Commonwealth of Puerto Rico, the Virgin Islands, Guam, American Samoa, the Commonwealth of the Northern Mariana Islands, and any other territory or possession of the United States. Each Recipient must have a FEMA-approved state mitigation plan that includes all dam risks; and complies with the Disaster Mitigation Act of 2000 (Public Law 106–390; 114 Stat. 1552) that amended the Robert T. Stafford Disaster Relief and Emergency Assistance Act, PL 100-707. For more information on the Mitigation Plan Requirements, see Section E.1.a, Programmatic Criteria for Mitigation Plan Requirement. For links to mitigation plan guidance documents and for questions, see Section H.12., Mitigation Plan Requirement Resources."
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-152-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-152-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-805-8655. How to apply, as stated in SAM.gov: Notice of Funding Opportunities (NOFO) for this listing will be posted on grants.gov. Application deadline and other information are contained in the application/program guidance.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

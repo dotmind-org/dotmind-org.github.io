@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/defense-human-resources-activity/al-12-550",
+      "type": "PublicService",
+      "identifier": "defense-human-resources-activity.al-12-550",
+      "title": "The Language Flagship Grants to Institutions of Higher Education",
+      "description": "(1) To establish centers for the teaching of critical languages that enable students to reach or exceed Level 3 in proficiency based on the Interagency Language Roundtable (ILR) scale in African Languages, Arabic, Chinese, Hindi/Urdu, Korean, Persian, and Russian; (2) To develop curricular, institutional, and instructional models for advanced language learning; (3) To test those models; (4) To stimulate institutional support and long term commitment to reforming language learning; and (5) To improve national capacity in critical languages",
+      "assistanceListingNumber": "12.550",
+      "competentAuthority": [
+        "fed:org/defense-human-resources-activity"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/defense-human-resources-activity/al-12-550-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/50-usc-1901-1912"
+      ],
+      "source": [
+        "https://sam.gov/fal/bfb0eba4b40049baadbfffe62c72f653/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.550",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/defense-human-resources-activity/al-12-550-website",
+        "fed:channel/defense-human-resources-activity/al-12-550-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/defense-human-resources-activity",
+      "type": "PublicOrganisation",
+      "identifier": "defense-human-resources-activity",
+      "prefLabel": "DEFENSE HUMAN RESOURCES ACTIVITY",
+      "title": "DEFENSE HUMAN RESOURCES ACTIVITY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/defense-human-resources-activity/al-12-550-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "defense-human-resources-activity.al-12-550-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The award for this program is made to a nonprofit organization that administers this assistance program on behalf of DoD. The award is typically a cooperative agreement made to administer this CFDA program as well as CFDA # 12.551 (National Security Education Program David L. Boren Scholarships) and CFDA # 12.552 (National Security Education Program David L. Boren Fellowships). The award is reported to USASpending.gov only under this CFDA number since it has the most funding of the three programs."
+    },
+    {
+      "id": "fed:law/50-usc-1901-1912",
+      "type": "LegalResource",
+      "uscCitation": "50 U.S.C. 1901 - 1912",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/50/1901"
+      ]
+    },
+    {
+      "id": "fed:channel/defense-human-resources-activity/al-12-550-website",
+      "type": "Channel",
+      "identifier": "defense-human-resources-activity.al-12-550-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.thelanguageflagship.org",
+      "ownedBy": [
+        "fed:org/defense-human-resources-activity"
+      ]
+    },
+    {
+      "id": "fed:channel/defense-human-resources-activity/al-12-550-phone",
+      "type": "Channel",
+      "identifier": "defense-human-resources-activity.al-12-550-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 571.256.0756.",
+      "ownedBy": [
+        "fed:org/defense-human-resources-activity"
+      ]
+    }
+  ]
+}

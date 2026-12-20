@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-782",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-782",
+      "title": "Appropriate Technology Transfer for Rural Areas",
+      "description": "To provide diverse technical information and educational resources about sustainable agriculture to farmers, information providers, agriculture-related businesses, and community food organizations across the U.S.",
+      "assistanceListingNumber": "10.782",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-782-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0cf2d1d1a75042fd8da6bbee89c716a3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.782",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-782-website",
+        "fed:channel/rural-business-cooperative-service/al-10-782-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-782-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-782-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants are not eligible if they have been debarred or suspended. This program is solely for National Center for Appropriate Technology (NCAT)."
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-782-website",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-782-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.attra.ncat.org",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-782-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-782-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2026901371.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

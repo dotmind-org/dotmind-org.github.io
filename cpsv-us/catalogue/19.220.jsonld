@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-220",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-220",
+      "title": "Ambassadors' Special Self Help Fund",
+      "description": "The U.S. Ambassadors' Special Self-Help program is a grass-roots assistance program that allows U.S. embassies to respond quickly to local requests for small community-based development projects. This Self-Help fund provides small, short-term grants to community groups that are working to improve the basic economic and social conditions of their communities. Special Self-Help projects help to improve basic economic or social conditions at the local community, or village level, and have long-lived value.",
+      "assistanceListingNumber": "19.220",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-220-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/dd97af6e736c46cfb38ec550cd1b741f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.220",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-220-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-220-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Non-profit, community based organizations with the ability to operate legally in country, focused on improving basic norms of a society. Local educational and civic institutions for the improvement of schools, orphanages, and other small-scale associations to benefit those in need."
+    }
+  ]
+}

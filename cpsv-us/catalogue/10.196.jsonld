@@ -1,0 +1,73 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-196",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-196",
+      "title": "Chesapeake Bay Blue Catfish Purchasing",
+      "description": "Support regional processors, remove invasive catfish from the Chesapeake Bay, and provide nutritious protein to families in need through food banks and other food distributors.",
+      "assistanceListingNumber": "10.196",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-196-applicant-eligibility",
+        "fed:req/agricultural-marketing-service/al-10-196-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/65a4f2efdd5a4fddbaeacadc3d1ed0f2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.196",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/agricultural-marketing-service/al-10-196-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-196-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-196-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Those who have the necessary technical knowledge and relationships to purchase and distribute invasive catfish harvested from the Chesapeake Bay."
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-196-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-196-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries will vary depending on the commodity and geographic regions on which the award focuses."
+    },
+    {
+      "id": "fed:channel/agricultural-marketing-service/al-10-196-phone",
+      "type": "Channel",
+      "identifier": "agricultural-marketing-service.al-10-196-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-260-9183.",
+      "ownedBy": [
+        "fed:org/agricultural-marketing-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/maritime-administration/al-20-803",
+      "type": "PublicService",
+      "identifier": "maritime-administration.al-20-803",
+      "title": "Maritime War Risk Insurance",
+      "description": "To provide war risk insurance to U.S.-flag and foreign vessels whenever it appears to the Secretary of Transportation that adequate insurance for waterborne commerce cannot be obtained on reasonable terms and conditions from commercial companies.",
+      "assistanceListingNumber": "20.803",
+      "competentAuthority": [
+        "fed:org/maritime-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/maritime-administration/al-20-803-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/46-usc-539",
+        "fed:law/pl-110-417"
+      ],
+      "source": [
+        "https://sam.gov/fal/f5d0b8317d004eb9b4949d57627e54c5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.803",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/maritime-administration",
+      "type": "PublicOrganisation",
+      "identifier": "maritime-administration",
+      "prefLabel": "MARITIME ADMINISTRATION",
+      "title": "MARITIME ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "maritime-administration"
+    },
+    {
+      "id": "fed:req/maritime-administration/al-20-803-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "maritime-administration.al-20-803-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All U.S. flag vessels, and certain foreign flag vessels meeting specific criteria as determined by the Maritime Administrator."
+    },
+    {
+      "id": "fed:law/46-usc-539",
+      "type": "LegalResource",
+      "uscCitation": "46 U.S.C. 539",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/46/539"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-417",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-417",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/417"
+      ]
+    }
+  ]
+}

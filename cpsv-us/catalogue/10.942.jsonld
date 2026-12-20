@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-942",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-942",
+      "title": "Conservation Innovation Grants (CIG)-Classic",
+      "description": "The purpose of CIG Classic is to stimulate the development and adoption of innovative conservation approaches and technologies in conjunction with agricultural production. CIG projects present innovations that result in the transfer of conservation technologies, management systems, and inventive approaches to agricultural producers, into technical manuals and guides and for practical use in the private sector.",
+      "assistanceListingNumber": "10.942",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-942-applicant-eligibility",
+        "fed:req/natural-resources-conservation-service/al-10-942-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/72994df9dc2645c782a1679e46f29cfa/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.942",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-942-website",
+        "fed:channel/natural-resources-conservation-service/al-10-942-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-942-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-942-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All non-foreign, non-Federal entities and individuals based in the United States for projects carried out in the United States. “Based in the United States” includes all 50 states, the District of Columbia, the Caribbean Area (Puerto Rico and the U.S. Virgin Islands), and the Pacific Islands Area (Guam, American Samoa, and the Commonwealth of the Northern Mariana Islands)."
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-942-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-942-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Agricultural producers whose land is involved in the project must be in compliance with highly erodible land and wetland conservation provisions and in compliance with the Adjusted Gross Income (AGI) payment limitations."
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-942-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-942-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nrcs.usda.gov/programs-initiatives/cig-conservation-innovation-grants",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-942-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-942-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-763-5221.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

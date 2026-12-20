@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-counterterrorism/al-19-701",
+      "type": "PublicService",
+      "identifier": "bureau-of-counterterrorism.al-19-701",
+      "title": "Global Counterterrorism Programs",
+      "description": "The Bureau of Counterterrorism (CT) builds foreign partner law enforcement capacity to prevent, disrupt, investigate, prosecute, and adjudicate terrorism, while bolstering the efforts of civilian government and civil society partners around the world to counter violent extremism.",
+      "assistanceListingNumber": "19.701",
+      "competentAuthority": [
+        "fed:org/bureau-of-counterterrorism"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-counterterrorism/al-19-701-applicant-eligibility",
+        "fed:req/bureau-of-counterterrorism/al-19-701-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e159e0a6b522458180e9466b1677d362/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.701",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-counterterrorism/al-19-701-website",
+        "fed:channel/bureau-of-counterterrorism/al-19-701-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-counterterrorism",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-counterterrorism",
+      "prefLabel": "Bureau of Counterterrorism",
+      "title": "Bureau of Counterterrorism",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-counterterrorism/al-19-701-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-counterterrorism.al-19-701-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Non-Government - General, Private nonprofit institution/organization (includes institutions of higher education and hospitals), Quasi-public nonprofit institution/organization, Public International Organizations, Other private institutions/organizations See Grants.Gov for individual program announcements"
+    },
+    {
+      "id": "fed:req/bureau-of-counterterrorism/al-19-701-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-counterterrorism.al-19-701-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "See Grants.Gov for individual program announcements"
+    },
+    {
+      "id": "fed:channel/bureau-of-counterterrorism/al-19-701-website",
+      "type": "Channel",
+      "identifier": "bureau-of-counterterrorism.al-19-701-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Portion of grants awarded to Public International Organizations (PIO); remainder see Grants.Gov for individual announcements",
+      "endpointURL": "https://www.state.gov/bureaus-offices/under-secretary-for-civilian-security-democracy-and-human-rights/bureau-of-counterterrorism/",
+      "ownedBy": [
+        "fed:org/bureau-of-counterterrorism"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-counterterrorism/al-19-701-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-counterterrorism.al-19-701-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2026344573.",
+      "ownedBy": [
+        "fed:org/bureau-of-counterterrorism"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-914",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-914",
+      "title": "HIV Emergency Relief Project Grants",
+      "description": "The purpose of this program is to provide direct financial assistance to an eligible metropolitan area (EMA) or a transitional grant area (TGA) that has been severely affected by the HIV epidemic. Grant funds assist eligible jurisdictions to develop or enhance access to a comprehensive, high quality, community-based care for people with HIV through the provision of grant funds. The goal is to provide optimal HIV care and treatment for people with HIV and improve their medical outcomes.",
+      "assistanceListingNumber": "93.914",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-914-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-914-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-300ff-11-300ff-20-and-300ff-121-sections-2601-2610-and-2693-of-the-phs-act"
+      ],
+      "source": [
+        "https://sam.gov/fal/108daae9be204c228b602ea7cfa5629e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.914",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-914-website",
+        "fed:channel/health-resources-and-services-administration/al-93-914-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-914-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-914-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are: State (includes District of Columbia, public institutions of higher education and hospitals), Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals, Public nonprofit institution/organization (includes institutions of higher education and hospitals), Other public institution/organization, Federally Recognized Indian Tribal Governments, U.S. Territories and possessions (includes institutions of higher education and hospitals), Private nonprofit institution/organization (includes institutions of higher education and hospitals) RWHAP Part A recipients that were classified as an EMA or as a TGA in fiscal year (FY) 2007 and continue to meet the statutory requirements are eligible to apply for these funds; new areas that meet the threshold requirements are also eligible. For an EMA, this is more than 2,000 cases of AIDS reported and confirmed during the most recent five calendar years, and for a TGA, this is at least 1,000, but fewer than 2,000 cases of AIDS reported and confirmed during the most recent period of five calendar years for which such data are available. Additionally, they must not have fallen below, for three consecutive years, the required incidence levels already specified AND required prevalence levels (cumulative total of living cases of AIDS reported to and confirmed by the Director of the Centers for Disease Control and Prevention (CDC) as of December 31 of the most recent calendar year for which such data are available). For an EMA, this is 3,000 living cases of AIDS, and for a TGA, this is 1,500 living cases of AIDS, except certain areas which have a cumulative total of at least 1,400 living cases of AIDS and which have no more than 5 percent of the total from formula grants awarded unobligated as of the end of the most recent fiscal year. Eligible metropolitan areas (EMA) with a population of 50,000 or more individuals for which the CDC has reported a cumulative total of more than 2,000 AIDS cases for the most recent period of 5 calendar years include: Atlanta, Georgia; Baltimore, Maryland; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Detroit, Michigan, Ft. Lauderdale, Florida; Houston, Texas; Los Angeles, California; Miami, Florida; Nassau/Suffolk Counties, New York; New Haven, Connecticut; New Orleans, Louisiana; New York, New York; Newark, New Jersey; Orlando, Florida; Philadelphia, Pennsylvania; Phoenix, Arizona; San Diego, California; San Francisco, California; San Juan, Puerto Rico; Tampa-St. Petersburg, Florida; Washington, DC; and West Palm Beach, Florida. Transitional Grant areas (TGA) with a population of 50,000 or more individuals for which the CDC has reported a cumulative total of at least 1,000, but not more than 1,999 AIDS cases for the more most recent five year period include: Austin, Texas; Baton Rouge, Louisiana; Bergen-Passaic, New Jersey; Charlotte, North Carolina; Cleveland, Ohio; Columbus, Ohio; Denver, Colorado; Fort Worth, Texas; Hartford, Connecticut; Indianapolis, Indiana; Jacksonville, Florida; Jersey City, New Jersey; Kansas City, Missouri; Las Vegas, Nevada; Memphis, Tennessee; Middlesex, New Jersey; Minneapolis, Minnesota; Nashville, Tennessee; Norfolk, Virginia; Oakland, California; Orange County, California; Portland, Oregon; Riverside-San Bernardino, California; Sacramento, California; St. Louis, Missouri; San Antonio, Texas; San Jose, California; and Seattle, Washington."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-914-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-914-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individual/Family, Physically Afflicted (e.g. TB, Arthritis, Heart Disease), Other Urban Individuals and families living with HIV disease."
+    },
+    {
+      "id": "fed:law/42-usc-300ff-11-300ff-20-and-300ff-121-sections-2601-2610-and-2693-of-the-phs-act",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 300ff-11, 300ff-20, and 300ff-121 (sections 2601–2610 and 2693 of the PHS Act)",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/300ff-11"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-914-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-914-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://ryanwhite.hrsa.gov/",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-914-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-914-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 443-1373.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-902",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-902",
+      "title": "Soil and Water Conservation",
+      "description": "Provide conservation technical assistance to private landowners, conservation districts, tribes, and other organizations through a national network of locally-respected, technically-skilled, professional conservationists and assist them in conserving, improving and sustaining our natural resources and environment. This is not a grant program; assistance is provided through expert technical advice and work products.",
+      "assistanceListingNumber": "10.902",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-902-applicant-eligibility",
+        "fed:req/natural-resources-conservation-service/al-10-902-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-590a-f"
+      ],
+      "source": [
+        "https://sam.gov/fal/cc339bfcd0fe4425b43ffcef0474c146/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.902",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-902-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-902-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The CTA Program is delivered to private individuals, groups of decision makers, tribes, units of governments, and non-governmental organizations in all 50 States, the District of Columbia, Puerto Rico, U.S. Virgin Islands, Guam, American Samoa, the Commonwealth of the Northern Mariana Islands, the Federated States of Micronesia, the Republic of Palau, and the Marshall Islands."
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-902-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-902-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public, State governments, and local governments."
+    },
+    {
+      "id": "fed:law/16-usc-590a-f",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 590a-f",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/590a-f"
+      ]
+    }
+  ]
+}

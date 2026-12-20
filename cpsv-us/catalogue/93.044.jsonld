@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-044",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-044",
+      "title": "Special Programs for the Aging, Title III, Part B, Grants for Supportive Services and Senior Centers",
+      "description": "To encourage State Agencies on Aging and Area Agencies on Aging to concentrate resources to develop and implement comprehensive and coordinated community-based systems of service for older individuals via Statewide planning, and area planning and provision of supportive services, including multipurpose senior centers. The objective of these services and centers is to maximize the informal support provided to older Americans to enable them to remain in their homes and communities. Providing transportation services, in-home services, and other support services, this program insures that elders receive the services they need to remain independent.",
+      "assistanceListingNumber": "93.044",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-044-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/316a3401c4af4ea09d5abe5a4bb58bc6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.044",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-044-website",
+        "fed:channel/administration-for-community-living-acl/al-93-044-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-044-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-044-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Only State and U.S. Territories which have State Agencies on Aging designated by the Governors are eligible to receive these grants."
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-044-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-044-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://acl.gov/",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-044-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-044-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-795-7342.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

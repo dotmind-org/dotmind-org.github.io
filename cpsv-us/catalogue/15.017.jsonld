@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-land-management/al-15-017",
+      "type": "PublicService",
+      "identifier": "bureau-of-land-management.al-15-017",
+      "title": "Eastern Nevada Conservation, Recreation and Development",
+      "description": "This program advances the Department of the Interior’s role as stewards of the public lands by cultivating community-based conservation and partnerships. This program provides support and guidance for carrying out the expenditure of appropriated funds generated from the sale of public lands in Lincoln and White Pine Counties in eastern Nevada. A primary goal of this program is to carry out the inventory, evaluation, protection, and management of unique archeological resources and also encompasses recreation improvements and wildlife habitat. The program will focus funded partnerships on key activities in support of the Department of the Interior's priorities.",
+      "assistanceListingNumber": "15.017",
+      "competentAuthority": [
+        "fed:org/bureau-of-land-management"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-land-management/al-15-017-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d2d1a10b001d4a14be5b33e4964147c1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.017",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-land-management/al-15-017-website",
+        "fed:channel/bureau-of-land-management/al-15-017-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-land-management",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-land-management",
+      "prefLabel": "Bureau of Land Management",
+      "title": "Bureau of Land Management",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "land-management-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-land-management/al-15-017-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-land-management.al-15-017-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State, Local, Public nonprofit institution/organization, Other public institution/organization, Federally Recognized Indian Tribal Governments, Private nonprofit institution/organization, Native American Organizations as described above."
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-017-website",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-017-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.blm.gov/programs/lands-and-realty/regional-information/nevada",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-017-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-017-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 775-861-6401.",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    }
+  ]
+}

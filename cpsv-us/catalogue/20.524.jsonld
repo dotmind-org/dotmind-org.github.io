@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-transit-administration/al-20-524",
+      "type": "PublicService",
+      "identifier": "federal-transit-administration.al-20-524",
+      "title": "Passenger Rail Investment and Improvement (PRIIA) Projects for Washington Metropolitan Area Transit Authority (WMATA)",
+      "description": "To assist in financing part of the capital and preventive maintenance projects included in the Capital Improvement Program approved by the Board of Directors of the Washington Metropolitan Area Transit Authority. The grants are used to address needed safety improvements including track repairs, train control systems, new rail cars, and escalator repairs.",
+      "assistanceListingNumber": "20.524",
+      "competentAuthority": [
+        "fed:org/federal-transit-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-transit-administration/al-20-524-applicant-eligibility",
+        "fed:req/federal-transit-administration/al-20-524-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/426eb7c00c4544949e5f0537129d80fe/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.524",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-transit-administration/al-20-524-website",
+        "fed:channel/federal-transit-administration/al-20-524-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-transit-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-transit-administration",
+      "prefLabel": "FEDERAL TRANSIT ADMINISTRATION",
+      "title": "FEDERAL TRANSIT ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-transit-administration"
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-524-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-524-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "PRIIA §601 was written as a WMATA-specific statutory authority, created in response to: -Safety findings by the NTSB -Aging capital infrastructure -Need for dedicated Federal capital support The law names WMATA directly as the sole eligible recipient of funds."
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-524-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-524-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "WMATA, transit riders, and general public."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-524-website",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-524-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.transit.dot.gov/",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-524-phone",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-524-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-366-9091.",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    }
+  ]
+}

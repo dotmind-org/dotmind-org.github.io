@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-communications-commission/al-32-011",
+      "type": "PublicService",
+      "identifier": "federal-communications-commission.al-32-011",
+      "title": "Affordable Connectivity Outreach Grant Program",
+      "description": "Millions of low-income households experience difficulty paying for broadband service needed to participate in 21st Century society, including for work, education, healthcare, and civic engagement. Addressing affordability is a critical component of closing the digital divide. On November 15, 2021, Infrastructure Investment and Jobs Act (Infrastructure Act) was enacted, providing $14.2 billion for the Affordable Connectivity Program (ACP). The ACP plays an integral role in helping to bridge the digital divide, which is an ongoing top priority for Congress and the Federal Communications Commission (FCC). To date, a significant number of qualifying households have not yet enrolled in the ACP. Recognizing the importance of outreach to eligible households, Congress expressly authorized the FCC to conduct outreach to encourage households to enroll in the ACP, including providing grants to outreach partners. The FCC establishes the Outreach Grant Program to provide eligible entities grant funds to conduct outreach in support of the ACP. Through this Outreach Grant Program, the FCC seeks to enlist partners around the country to help inform ACP-eligible households about the program in their local communities, and to provide those partners with the funding and resources needed to increase participation among those Americans most in need of affordable connectivity.",
+      "assistanceListingNumber": "32.011",
+      "competentAuthority": [
+        "fed:org/federal-communications-commission"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/federal-communications-commission/al-32-011-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/dae535c7c5ac4b98ae1b52b037f05dd0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=32.011",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-communications-commission/al-32-011-website",
+        "fed:channel/federal-communications-commission/al-32-011-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-communications-commission",
+      "type": "PublicOrganisation",
+      "identifier": "federal-communications-commission",
+      "prefLabel": "Federal Communications Commission",
+      "title": "Federal Communications Commission",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-communications-commission"
+    },
+    {
+      "id": "fed:req/federal-communications-commission/al-32-011-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-communications-commission.al-32-011-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Types of entities eligible to participate in the Outreach Grant Program include, but are not limited to: tribal governments and subdivisions thereof, as well as tribal organizations; state governments and subdivisions thereof; local governments and subdivisions thereof (including county, borough, municipality, city, town, township, parish, local public authority, special district, intrastate district, council of governments, and agencies or instrumentalities of multi-regional or intra-state or local government); public housing authorities; social service providers; education organizations such as schools and other institutions of higher education; workforce development training organizations; nonprofit organizations; community-based organizations; community anchor institutions; public service organizations; and consortia of listed entities."
+    },
+    {
+      "id": "fed:channel/federal-communications-commission/al-32-011-website",
+      "type": "Channel",
+      "identifier": "federal-communications-commission.al-32-011-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fcc.gov/fcc-establishes-affordable-connectivity-outreach-grant-program",
+      "ownedBy": [
+        "fed:org/federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-communications-commission/al-32-011-phone",
+      "type": "Channel",
+      "identifier": "federal-communications-commission.al-32-011-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 1-(888) 225 - 5322.",
+      "ownedBy": [
+        "fed:org/federal-communications-commission"
+      ]
+    }
+  ]
+}

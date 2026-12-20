@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-666",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-666",
+      "title": "Schools and Roads - Grants to Counties",
+      "description": "The objective of the Secure Rural Schools and Community Self-Determination Act is to provide stable and predictable payments to Counties containing National Forest System lands in order to offset revenue losses resulting from declines in timber receipts.",
+      "assistanceListingNumber": "10.666",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-666-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1010-1012"
+      ],
+      "source": [
+        "https://sam.gov/fal/ffbf1e95a8f34fff86bb5a6879727489/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.666",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-666-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-666-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are counties of the United States containing National Grassland or a Land Utilization Projects."
+    },
+    {
+      "id": "fed:law/7-usc-1010-1012",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1010-1012",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1010"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-036",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-036",
+      "title": "Cultural Antiquities Task Force",
+      "description": "An interagency body of U.S. federal law enforcement and other agencies, the Cultural Antiquities Task Force (CATF) supports projects and other activities intended to disrupt the illegal trafficking of cultural property from other countries into the United States.",
+      "assistanceListingNumber": "19.036",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-036-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-108-199"
+      ],
+      "source": [
+        "https://sam.gov/fal/16772986af6b41e6ba97cb9002a918ff/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.036",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/state-department/al-19-036-website",
+        "fed:channel/state-department/al-19-036-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-036-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-036-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Embassies must vet applicants for eligibility and ensure that the applicants are able to receive U.S. federal assistance. Cultural Property Agreement Implementation Grants (CPAIG) are open to U.S. embassies in countries with which the United States has a signed bilateral cultural property agreement or where emergency import restrictions on archaeological and ethnological material are in effect under the Convention on Cultural Property Implementation Act (19 U.S.C. 2601 et seq). The CATF may also fund projects at its discretion outside of the CPAIG framework in countries where cultural heritage is at risk from theft, looting, and trafficking."
+    },
+    {
+      "id": "fed:law/pl-108-199",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 108-199",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/108/public/199"
+      ]
+    },
+    {
+      "id": "fed:channel/state-department/al-19-036-website",
+      "type": "Channel",
+      "identifier": "state-department.al-19-036-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.state.gov/cultural-heritage-center/",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    },
+    {
+      "id": "fed:channel/state-department/al-19-036-phone",
+      "type": "Channel",
+      "identifier": "state-department.al-19-036-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 531-6590.",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    }
+  ]
+}

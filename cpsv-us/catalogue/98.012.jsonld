@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agency-for-international-development/al-98-012",
+      "type": "PublicService",
+      "identifier": "agency-for-international-development.al-98-012",
+      "title": "USAID Development Partnerships for University Cooperation and Development",
+      "description": "The purpose of the program is to support and advance the achievement of USAID's strategic objectives through the application of higher education resources, talents and expertise.",
+      "assistanceListingNumber": "98.012",
+      "competentAuthority": [
+        "fed:org/agency-for-international-development"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/agency-for-international-development/al-98-012-applicant-eligibility",
+        "fed:req/agency-for-international-development/al-98-012-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e5ba6709767b4078902418ec8781bc9c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=98.012",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/agency-for-international-development/al-98-012-website",
+        "fed:channel/agency-for-international-development/al-98-012-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/agency-for-international-development",
+      "type": "PublicOrganisation",
+      "identifier": "agency-for-international-development",
+      "prefLabel": "Agency for International Development",
+      "title": "Agency for International Development",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agency-for-international-development"
+    },
+    {
+      "id": "fed:req/agency-for-international-development/al-98-012-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agency-for-international-development.al-98-012-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "US institutions of higher education, including community colleges, are eligible to apply, subject to the terms of any solicitation. Solicitations and any additional eligibility requirements unique to the solicitation are published at www.HEDProgram.org/."
+    },
+    {
+      "id": "fed:req/agency-for-international-development/al-98-012-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agency-for-international-development.al-98-012-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "US institutions of higher education, including community colleges, are eligible to apply, subject to the terms of any solicitation. Solicitations and any additional eligibility requirements unique to the solicitation are published at www.HEDProgram.org/."
+    },
+    {
+      "id": "fed:channel/agency-for-international-development/al-98-012-website",
+      "type": "Channel",
+      "identifier": "agency-for-international-development.al-98-012-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Solicitations and respective application procedures are announced via the Higher Education for Development Office. (See www.HEDProgram.org/).",
+      "endpointURL": "http://www.usaid.gov",
+      "ownedBy": [
+        "fed:org/agency-for-international-development"
+      ]
+    },
+    {
+      "id": "fed:channel/agency-for-international-development/al-98-012-phone",
+      "type": "Channel",
+      "identifier": "agency-for-international-development.al-98-012-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-567-4688.",
+      "ownedBy": [
+        "fed:org/agency-for-international-development"
+      ]
+    }
+  ]
+}

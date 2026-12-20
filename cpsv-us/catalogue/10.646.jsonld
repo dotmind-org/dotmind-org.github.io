@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-646",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-646",
+      "title": "Summer Electronic Benefit Transfer Program for Children",
+      "description": "Summer EBT is a Federally-assisted program through which participating States and Indian Tribal Organizations provide EBT benefits to children who lose access to free and reduced price meals through the National School Lunch Program (NSLP) and School Breakfast Program (SBP) during the summer when school is not in session.",
+      "assistanceListingNumber": "10.646",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-646-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-646-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1762",
+        "fed:law/pl-117-328"
+      ],
+      "source": [
+        "https://sam.gov/fal/c0cafb647f9b410ebf05cd184872eb05/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.646",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-646-website",
+        "fed:channel/food-and-nutrition-service/al-10-646-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-646-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-646-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, including U.S. Territories and the District of Columbia, and Indian Tribal Organizations that administer the Special Supplemental Program for Women, Infants, and Children (WIC)."
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-646-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-646-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Children eligible for Summer EBT are those who are eligible for free or reduced price school meals. In some cases, children will be automatically enrolled based on administrative data available at the state level indicating eligibility for free or reduced price school meals. Those who cannot be identified through administrative data must apply for Summer EBT benefits and be determined eligible."
+    },
+    {
+      "id": "fed:law/42-usc-1762",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1762",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1762"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-646-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-646-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fns.usda.gov/sebt",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-646-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-646-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 703-346-4484.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

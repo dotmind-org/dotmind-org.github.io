@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/social-security-administration/al-96-020",
+      "type": "PublicService",
+      "identifier": "social-security-administration.al-96-020",
+      "title": "Special Benefits for Certain World War II Veterans",
+      "description": "To pay a special benefit to certain World War II veterans, who are eligible for Supplemental Security Income (SSI) benefits and meet other specified criteria for each month that they reside outside of the United States.",
+      "assistanceListingNumber": "96.020",
+      "competentAuthority": [
+        "fed:org/social-security-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/social-security-administration/al-96-020-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ae770dcda3c04f4ea09058538899b1ac/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=96.020",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/social-security-administration/al-96-020-website",
+        "fed:channel/social-security-administration/al-96-020-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/social-security-administration",
+      "type": "PublicOrganisation",
+      "identifier": "social-security-administration",
+      "prefLabel": "Social Security Administration",
+      "title": "Social Security Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "social-security-administration"
+    },
+    {
+      "id": "fed:req/social-security-administration/al-96-020-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "social-security-administration.al-96-020-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Age 65 or older on December 14, 1999; World War II veteran (including Filipino World War II veterans of organized guerrilla forces under U.S. auspices); eligible for SSI benefits for December 1999 and the month the SVB application was filed; and, have other benefit income less than 75 percent of the SSI federal benefit rate. For 2023, 75 percent of the SSI federal benefit rate is $685.50."
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-020-website",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-020-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: An application may be filed at any local Social Security office, the U.S. Embassy, 1201 Roxas Boulevard, Ermita 0930, Manila, and U.S. Embassies and consulates worldwide",
+      "endpointURL": "http://www.socialsecurity.gov",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-020-phone",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-020-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 410-966-0494.",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    }
+  ]
+}

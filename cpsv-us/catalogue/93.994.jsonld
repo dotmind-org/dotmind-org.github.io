@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-994",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-994",
+      "title": "Maternal and Child Health Services Block Grant to the States",
+      "description": "To enable States to improve the health and well-being of the Nation's mothers, children and families by supporting and promoting the development and coordination of systems of care for the maternal and child health population, particularly vulnerable populations who do not have access to adequate health care.",
+      "assistanceListingNumber": "93.994",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-994-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-994-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2974ca223ba4464c9859854b58db9a44/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.994",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-994-website",
+        "fed:channel/health-resources-and-services-administration/al-93-994-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-994-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-994-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Title V MCH Service Block Grants are limited to States and insular areas."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-994-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-994-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Mothers, infants, children, including CSHCN, and their families, particularly those of low-income."
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-994-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-994-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hrsa.gov",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-994-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-994-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 443-2170.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/defense-human-resources-activity/al-12-579",
+      "type": "PublicService",
+      "identifier": "defense-human-resources-activity.al-12-579",
+      "title": "Language Training Center",
+      "description": "The Language Training Center Program is a DOD-funded initiative that seeks to accelerate the development of foundational or higher-level expertise in critical and strategic languages and regional studies for DOD personnel (both military and civilian) by leveraging U.S. institutions of higher education to meet the existing and demonstrated training needs of DOD units, offices, or agencies.",
+      "assistanceListingNumber": "12.579",
+      "competentAuthority": [
+        "fed:org/defense-human-resources-activity"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/defense-human-resources-activity/al-12-579-applicant-eligibility",
+        "fed:req/defense-human-resources-activity/al-12-579-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-84"
+      ],
+      "source": [
+        "https://sam.gov/fal/d7b5be35536c433fa6f37ff7cda65a43/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.579",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/defense-human-resources-activity/al-12-579-website",
+        "fed:channel/defense-human-resources-activity/al-12-579-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/defense-human-resources-activity",
+      "type": "PublicOrganisation",
+      "identifier": "defense-human-resources-activity",
+      "prefLabel": "DEFENSE HUMAN RESOURCES ACTIVITY",
+      "title": "DEFENSE HUMAN RESOURCES ACTIVITY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/defense-human-resources-activity/al-12-579-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "defense-human-resources-activity.al-12-579-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any accredited U.S. institutions of higher education (defined in 20 U.S.C. 1001 of the Higher Education Act of 1965) is eligible for a grant. This includes 2- and 4-year colleges and universities, both public and private. Other organizations, associations, agencies, and foreign institutions may be included in proposals but may not be direct recipients of a grant. Federal government schools are not eligible. Applicants must demonstrate an institutional commitment to increasing the critical language and cross-cultural proficiency of DOD personnel as well as proven institutional capability to provide quality instruction in these subject areas."
+    },
+    {
+      "id": "fed:req/defense-human-resources-activity/al-12-579-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "defense-human-resources-activity.al-12-579-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "LTCs provide training for DoD total force, and provide opportunities to meet DoD total force language training needs, enabling the DoD workforce to be better prepared and equipped with the language, cultural and regional expertise necessary for foreign nation cooperation and operations."
+    },
+    {
+      "id": "fed:law/pl-111-84",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-84",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/84"
+      ]
+    },
+    {
+      "id": "fed:channel/defense-human-resources-activity/al-12-579-website",
+      "type": "Channel",
+      "identifier": "defense-human-resources-activity.al-12-579-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.dodltc.org",
+      "ownedBy": [
+        "fed:org/defense-human-resources-activity"
+      ]
+    },
+    {
+      "id": "fed:channel/defense-human-resources-activity/al-12-579-phone",
+      "type": "Channel",
+      "identifier": "defense-human-resources-activity.al-12-579-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 5719690638.",
+      "ownedBy": [
+        "fed:org/defense-human-resources-activity"
+      ]
+    }
+  ]
+}

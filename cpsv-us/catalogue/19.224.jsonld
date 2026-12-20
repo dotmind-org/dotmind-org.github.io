@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-international-security-and-nonproliferation/al-19-224",
+      "type": "PublicService",
+      "identifier": "bureau-of-international-security-and-nonproliferation.al-19-224",
+      "title": "Nonproliferation and Disarmament Fund",
+      "description": "The Office of the Nonproliferation and Disarmament Fund (NDF) provides a means for the U.S. Government to respond rapidly to nonproliferation and disarmament opportunities, circumstances or conditions that are unanticipated or unusually difficult, but of high priority. Activities include assistance worldwide for various nonproliferation and disarmament projects that involve (a) efforts to halt the spread of weapons of mass destruction, their delivery systems, and conventional weapons systems, and (b) the destruction of existing weapons, delivery systems, and production facilities.",
+      "assistanceListingNumber": "19.224",
+      "competentAuthority": [
+        "fed:org/bureau-of-international-security-and-nonproliferation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-international-security-and-nonproliferation/al-19-224-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3212fed40369451f9189ce594311769c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.224",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-international-security-and-nonproliferation/al-19-224-website",
+        "fed:channel/bureau-of-international-security-and-nonproliferation/al-19-224-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-international-security-and-nonproliferation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-international-security-and-nonproliferation",
+      "prefLabel": "BUREAU OF INTERNATIONAL SECURITY AND NONPROLIFERATION",
+      "title": "BUREAU OF INTERNATIONAL SECURITY AND NONPROLIFERATION",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-international-security-and-nonproliferation/al-19-224-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-international-security-and-nonproliferation.al-19-224-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All program grants must be related to and support nonproliferation and disarmament efforts to be eligible."
+    },
+    {
+      "id": "fed:channel/bureau-of-international-security-and-nonproliferation/al-19-224-website",
+      "type": "Channel",
+      "identifier": "bureau-of-international-security-and-nonproliferation.al-19-224-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.state.gov/bureaus-offices/under-secretary-for-arms-control-and-international-security-affairs/bureau-of-arms-control-and-nonproliferation/nonproliferation-and-disarmament-fund/",
+      "ownedBy": [
+        "fed:org/bureau-of-international-security-and-nonproliferation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-international-security-and-nonproliferation/al-19-224-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-international-security-and-nonproliferation.al-19-224-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 771-205-1703.",
+      "ownedBy": [
+        "fed:org/bureau-of-international-security-and-nonproliferation"
+      ]
+    }
+  ]
+}

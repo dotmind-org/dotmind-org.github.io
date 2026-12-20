@@ -1,0 +1,109 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-567",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-567",
+      "title": "Refugee and Entrant Assistance Voluntary Agency Programs",
+      "description": "The Voluntary Agencies Matching Grant Program was created in 1979 as an intensive case management program with the objective to fast-track new arrivals toward economic self-sufficiency within eight months (240 days) of program enrollment, without accessing public cash assistance.",
+      "assistanceListingNumber": "93.567",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-567-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-567-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-106-386",
+        "fed:law/pl-110-181"
+      ],
+      "source": [
+        "https://sam.gov/fal/c17708c049224528b876a2229641722c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.567",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-567-website",
+        "fed:channel/administration-for-children-and-families/al-93-567-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-567-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-567-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Nonprofit Organization, Not-for-Profit Organization, For-Profit Organization, Local, State."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-567-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-567-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Refugees, certain Amerasian immigrants from Vietnam, Cuban/Haitian entrants, asylees, victims of a severe form of trafficking, Iraqi and Afghan Special Immigrants and Afghan and Ukrainian Humanitarian Parolees as outlined in ORR PL 22-10 and ORR PL 22-13 are eligible for services."
+    },
+    {
+      "id": "fed:law/pl-106-386",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-386",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/386"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-181",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-181",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/181"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-567-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-567-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.gov/orr/programs",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-567-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-567-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 401-4825.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

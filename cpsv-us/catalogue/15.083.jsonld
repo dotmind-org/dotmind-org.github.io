@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/insular-affairs/al-15-083",
+      "type": "PublicService",
+      "identifier": "insular-affairs.al-15-083",
+      "title": "Capital Improvement Program",
+      "description": "The Office of Insular Affairs carries out the Secretary of the Interior's responsibilities for U.S.-affiliated insular areas. Capital Improvement Project (CIP) funds address a variety of infrastructure needs in the U.S. territories including critical infrastructure such as hospitals, schools, wastewater, and solid waste systems. Improvements to critical infrastructure not only benefit the current population and businesses but also lay the groundwork to attract new investment to the territories thereby promoting economic development.",
+      "assistanceListingNumber": "15.083",
+      "competentAuthority": [
+        "fed:org/insular-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/insular-affairs/al-15-083-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a74397329401420c9170524e8a9eddf1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.083",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/insular-affairs/al-15-083-website",
+        "fed:channel/insular-affairs/al-15-083-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/insular-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "insular-affairs",
+      "prefLabel": "INSULAR AFFAIRS",
+      "title": "INSULAR AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/insular-affairs/al-15-083-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "insular-affairs.al-15-083-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are the governments of the U.S. territories of American Samoa, the Commonwealth of the Northern Mariana Islands, Guam, and the U.S. Virgin Islands."
+    },
+    {
+      "id": "fed:channel/insular-affairs/al-15-083-website",
+      "type": "Channel",
+      "identifier": "insular-affairs.al-15-083-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Call letters will be issued to each Governor in the eligible territories for submission of high priority projects for the previously allotted funding. Government offices will submit proposals and applications accordingly. 2 CFR 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards apply to this program. The standard SF-424 forms are required for project grants",
+      "endpointURL": "http://www.doi.gov/oia",
+      "ownedBy": [
+        "fed:org/insular-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/insular-affairs/al-15-083-phone",
+      "type": "Channel",
+      "identifier": "insular-affairs.al-15-083-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-219-8536.",
+      "ownedBy": [
+        "fed:org/insular-affairs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agency-for-international-development/al-98-003",
+      "type": "PublicService",
+      "identifier": "agency-for-international-development.al-98-003",
+      "title": "Ocean Freight Reimbursement Program (OFR)",
+      "description": "Reimburses registered U.S. private voluntary organizations (PVOs) to ship commodities overseas for use in privately funded development and humanitarian assistance programs.",
+      "assistanceListingNumber": "98.003",
+      "competentAuthority": [
+        "fed:org/agency-for-international-development"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/agency-for-international-development/al-98-003-applicant-eligibility",
+        "fed:req/agency-for-international-development/al-98-003-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/6934250f659c4b408d31584d7a6a29a7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=98.003",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/agency-for-international-development/al-98-003-website",
+        "fed:channel/agency-for-international-development/al-98-003-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/agency-for-international-development",
+      "type": "PublicOrganisation",
+      "identifier": "agency-for-international-development",
+      "prefLabel": "Agency for International Development",
+      "title": "Agency for International Development",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agency-for-international-development"
+    },
+    {
+      "id": "fed:req/agency-for-international-development/al-98-003-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agency-for-international-development.al-98-003-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be a U.S. PVO registered with USAID's Office of Private and Voluntary Cooperation; receive at least 20 percent of its total annual financial support for its international programs from non-U.S. government sources; ship only those commodities and only to those countries approved by USAID; have staff or consignees in-country to ensure proper pick-up and distribution of commodities; and provide Duty-Free Certification with the application for each country to which commodities will be shipped."
+    },
+    {
+      "id": "fed:req/agency-for-international-development/al-98-003-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agency-for-international-development.al-98-003-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Registered PVOs in the United States, as well as people located in USAID eligible countries who are in need of humanitarian assistance or relief, benefit from these grants."
+    },
+    {
+      "id": "fed:channel/agency-for-international-development/al-98-003-website",
+      "type": "Channel",
+      "identifier": "agency-for-international-development.al-98-003-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: As specified in a published Request for Applications. This would include the applicant organization's name, address, contact person and information; project objectives; funding and budget; proposed partners; executive summary, organizational overview, program description, program management and structure; monitoring and consignee receiving distribution system.",
+      "endpointURL": "http://www.usaid.gov",
+      "ownedBy": [
+        "fed:org/agency-for-international-development"
+      ]
+    },
+    {
+      "id": "fed:channel/agency-for-international-development/al-98-003-phone",
+      "type": "Channel",
+      "identifier": "agency-for-international-development.al-98-003-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-916-2573.",
+      "ownedBy": [
+        "fed:org/agency-for-international-development"
+      ]
+    }
+  ]
+}

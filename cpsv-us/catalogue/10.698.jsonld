@@ -1,0 +1,77 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-698",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-698",
+      "title": "State & Private Forestry Cooperative Fire Assistance",
+      "description": "With respect to nonfederal forest and other rural lands to assist in the control of rural fires; prevention, control, suppression, and prescribed use of fires on non-federal forest lands and other non-federal lands; development and transfer of new and improved fire prevention, control, suppression and prescribed fire technologies; organization of shared fire suppression resources, and achievement of more efficient fire mitigation and protection for States and local communities; provision of financial, technical and related assistance to local rural fire fighting forces.",
+      "assistanceListingNumber": "10.698",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-698-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-2106a-c"
+      ],
+      "source": [
+        "https://sam.gov/fal/38bf371f5c7b40a5a94aa59b853ec1f8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.698",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-698-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-698-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-698-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Primary recipients are State Forestry agencies. non-profit organizations, tribal organizations, and educational institutions."
+    },
+    {
+      "id": "fed:law/16-usc-2106a-c",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2106a-c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2106a-c"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-698-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-698-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 603-312-8326.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

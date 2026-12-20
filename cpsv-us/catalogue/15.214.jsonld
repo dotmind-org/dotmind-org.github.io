@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-land-management/al-15-214",
+      "type": "PublicService",
+      "identifier": "bureau-of-land-management.al-15-214",
+      "title": "Non-Sale Disposals of Mineral Material",
+      "description": "To permit free use of certain mineral material from federally owned lands under the jurisdiction of the Bureau of Land Management by governmental units and nonprofit organizations.",
+      "assistanceListingNumber": "15.214",
+      "competentAuthority": [
+        "fed:org/bureau-of-land-management"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-land-management/al-15-214-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/af0494de07314dd88e6cff9d826d70a3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.214",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-land-management",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-land-management",
+      "prefLabel": "Bureau of Land Management",
+      "title": "Bureau of Land Management",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "land-management-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-land-management/al-15-214-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-land-management.al-15-214-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any Federal or State agency, unit, or subdivision, including municipalities, where material will be used for public project; or any nonprofit association or corporation. A free use permit will not be issued upon the determination that the applicant owns or control an adequate supply of suitable mineral materials that are readily available and can be mined in a manner which is economically and environmentally acceptable. Mineral material obtained under a free use permit may not be bartered or sold."
+    }
+  ]
+}

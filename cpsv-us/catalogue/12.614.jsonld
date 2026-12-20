@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-local-defense-community-cooperation/al-12-614",
+      "type": "PublicService",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-614",
+      "title": "Community Economic Adjustment Assistance for Advance Planning and Economic Diversification",
+      "description": "Assist State and local governments to lessen an area's dependence on defense expenditures by preparing economic diversification strategies, and contingency strategies and schematic land use plans for the potential redevelopment of a military installation prior to closure or realignment decisions.",
+      "assistanceListingNumber": "12.614",
+      "competentAuthority": [
+        "fed:org/office-of-local-defense-community-cooperation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-local-defense-community-cooperation/al-12-614-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/08d09925dd47470e9d5d6e4ce77d0b4b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.614",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-local-defense-community-cooperation/al-12-614-website",
+        "fed:channel/office-of-local-defense-community-cooperation/al-12-614-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-local-defense-community-cooperation",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-local-defense-community-cooperation",
+      "prefLabel": "OFFICE OF LOCAL DEFENSE COMMUNITY COOPERATION",
+      "title": "OFFICE OF LOCAL DEFENSE COMMUNITY COOPERATION",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-local-defense-community-cooperation/al-12-614-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-614-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants for this assistance are to contact the Office of Local Defense Community Cooperation and a Project Manager will be assigned to work with the applicant to determine eligibility for assistance under this program. States, counties, municipalities, other political subdivisions of a State, special purpose units of a State or local government, and tribal nations are eligible for this assistance if a substantial portion of the economic activity or population of the applicant's geographic area is dependent on defense expenditures. The Office of Local Defense Community Cooperation must determine, in consultation with the affected state or community, that a substantial portion of the economic activity or population of the geographic area subject to the planning under this program is dependent on Department of Defense (Defense) expenditures. For purposes of eligibility determination, an area is considered Defense-dependent if it can demonstrate: (1) Direct military and civilian employment totals at least one and a half times the national level of Defense employment as a percent of the total U.S. labor force or (2) Defense-related expenditures comprise at least one and a half times the Defense percent of gross domestic product. The National Defense Budget Estimates for FY2023 states that the 2021 Defense employment as a percent of total labor force is 1.4% and the 2021 Defense share of gross domestic product is 3.2%. One and half times the Defense employment as a percent of the total labor force is 2.1%, and one and half times the Defense percent of gross domestic product is 4.8%. Technical and financial assistance is structured through an assigned Project Manager working with a defense-dependent State and/or local government."
+    },
+    {
+      "id": "fed:channel/office-of-local-defense-community-cooperation/al-12-614-website",
+      "type": "Channel",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-614-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://oldcc.gov/our-programs/mission-realignment",
+      "ownedBy": [
+        "fed:org/office-of-local-defense-community-cooperation"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-local-defense-community-cooperation/al-12-614-phone",
+      "type": "Channel",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-614-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 697-2161.",
+      "ownedBy": [
+        "fed:org/office-of-local-defense-community-cooperation"
+      ]
+    }
+  ]
+}

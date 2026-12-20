@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-science-foundation/al-47-050",
+      "type": "PublicService",
+      "identifier": "national-science-foundation.al-47-050",
+      "title": "Geosciences",
+      "description": "To strengthen and enhance the national scientific enterprise through the expansion of fundamental knowledge and increased understanding of the integrated Earth system through the support of basic research in the atmospheric, earth, and ocean sciences.",
+      "assistanceListingNumber": "47.050",
+      "competentAuthority": [
+        "fed:org/national-science-foundation"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-science-foundation/al-47-050-applicant-eligibility",
+        "fed:req/national-science-foundation/al-47-050-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1862"
+      ],
+      "source": [
+        "https://sam.gov/fal/dab6688a781f41168cbee41a76601ca6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=47.050",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-science-foundation",
+      "type": "PublicOrganisation",
+      "identifier": "national-science-foundation",
+      "prefLabel": "National Science Foundation",
+      "title": "National Science Foundation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-science-foundation"
+    },
+    {
+      "id": "fed:req/national-science-foundation/al-47-050-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-science-foundation.al-47-050-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/national-science-foundation/al-47-050-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-science-foundation.al-47-050-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Specific Restrictions Determined at NOFO Level."
+    },
+    {
+      "id": "fed:law/42-usc-1862",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1862",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1862"
+      ]
+    }
+  ]
+}

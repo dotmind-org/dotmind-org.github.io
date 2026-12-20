@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-943",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-943",
+      "title": "Epidemiologic Research Studies of Acquired Immunodeficiency Syndrome (AIDS) and Human Immunodeficiency Virus (HIV) Infection in Selected Population Groups",
+      "description": "To support promising epidemiologic and implementation of science research in racial/ethnic minority communities disproportionately affected by HIV, while strengthening the capacity for conducting such research among investigators working in these communities.",
+      "assistanceListingNumber": "93.943",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-943-applicant-eligibility",
+        "fed:req/centers-for-disease-control-and-prevention/al-93-943-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/45a6be33b78046e8ba3d4f75236fc4fc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.943",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-943-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-943-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Reference posted NOFOs available on Grants.gov"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-943-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-943-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and local health agencies; private research organizations, public and private nonprofit organizations, for profit organizations; minority groups, including American Indian/Alaska Native tribal governments or tribal organizations located wholly or in part within their boundaries, and persons physically afflicted with AIDS/HIV infection."
+    }
+  ]
+}

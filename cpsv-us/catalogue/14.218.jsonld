@@ -1,0 +1,106 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-community-planning-and-development/al-14-218",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-218",
+      "title": "Community Development Block Grants/Entitlement Grants",
+      "description": "The primary objective of this program is the development of viable urban communities by providing decent housing, a suitable living environment, and expanding economic opportunities, principally for persons of low- and moderate-income. Each activity funded must meet one of the program's National Objectives by: Benefiting low- and moderate-income families; aiding in the prevention or elimination of slums or blight; or meeting other community development needs having a particular urgency because existing conditions pose a serious and immediate threat to the health or welfare of the community where other financial resources are not available.",
+      "assistanceListingNumber": "14.218",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-community-planning-and-development/al-14-218-applicant-eligibility",
+        "fed:req/assistant-secretary-for-community-planning-and-development/al-14-218-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-5301-5321",
+        "fed:law/pl-116-136"
+      ],
+      "source": [
+        "https://sam.gov/fal/119731e97d1d45049c49031370539efb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.218",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-218-website",
+        "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-218-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-community-planning-and-development",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-community-planning-and-development",
+      "prefLabel": "ASSISTANT SECRETARY FOR COMMUNITY PLANNING AND DEVELOPMENT",
+      "title": "ASSISTANT SECRETARY FOR COMMUNITY PLANNING AND DEVELOPMENT",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-community-planning-and-development/al-14-218-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-218-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Recipients are cities in Metropolitan Areas designated by OMB as a central city of the Metropolitan Area; principal cities of Metropolitan Areas with populations of less than 50,000; other cities over 50,000 in population in Metropolitan Areas; and qualified urban counties of at least 200,000 (excluding the population in entitlement cities located within the boundaries of such counties) are eligible to receive CDBG entitlement grants determined by a statutory formula."
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-community-planning-and-development/al-14-218-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-218-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The principal beneficiaries of CDBG funds are low- and moderate-income persons (generally defined as a member of a family having an income equal to or less than the Section 8 low income limit established by HUD). The recipient must certify that at least 70 percent of the grant funds received during a 1, 2, or 3-year period, that it designates, are expended for activities that will principally benefit low- and moderate-income persons."
+    },
+    {
+      "id": "fed:law/42-usc-5301-5321",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 5301-5321",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/5301"
+      ]
+    },
+    {
+      "id": "fed:law/pl-116-136",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-136",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/136"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-218-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-218-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hud.gov/hud-partners/community-cdbg",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-community-planning-and-development/al-14-218-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-community-planning-and-development.al-14-218-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-402-5716.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-community-planning-and-development"
+      ]
+    }
+  ]
+}

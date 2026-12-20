@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-325",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-325",
+      "title": "Paralysis Resource Center",
+      "description": "The Paralysis Resource Center (PRC) grant is awarded to the Christopher & Dana Reeve Foundation. The mission of the Christopher & Dana Reeve Foundation in carrying out the PRC activities aligns well with ACL’s mission and provides important new programmatic opportunities for persons with disabilities and older adults. The PRC provides comprehensive information for people living with spinal cord injury, paralysis and mobility-related disabilities and their families. Resources include information and referral by phone and email in multiple languages including English and Spanish; a peer and family support mentoring program; a military and veterans program; multicultural outreach services; free lending library; quality of life grants; and a national website. The mission of the National Limb Loss Resource Center, operated by the Amputee Coalition is to reach out to and empower people affected by limb loss to achieve their full potential through education, support, advocacy, and the promotion of limb loss prevention. The National Limb Loss Resource Center programs will use both traditional and innovative approaches to educate and inform people with limb loss, their family members, health care providers, policy makers, community members, and the general public about limb loss and limb difference. The Limb Loss Program will continue existing activities and programs that promote health, wellness and the adoption of healthy behaviors with the objective of preventing and/or reducing chronic conditions associated with limb loss.",
+      "assistanceListingNumber": "93.325",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-325-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ba79285643834e898d47d8b7d779142a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.325",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-325-website",
+        "fed:channel/administration-for-community-living-acl/al-93-325-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-325-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-325-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants will include public and private nonprofit entities, including universities, university-affiliated systems, not-for-profit medical centers, research institutions and rehabilitation hospitals, disability service groups such as advocacy and voluntary organizations, and independent living centers, and federally recognized Indian Tribal Governments."
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-325-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-325-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acl.gov",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-325-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-325-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-795-7401.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

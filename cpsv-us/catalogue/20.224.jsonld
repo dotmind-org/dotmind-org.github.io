@@ -1,0 +1,125 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-highway-administration/al-20-224",
+      "type": "PublicService",
+      "identifier": "federal-highway-administration.al-20-224",
+      "title": "Federal Lands Access Program",
+      "description": "The goal of the Federal Lands Access Program is to improve transportation facilities that provide access to, are adjacent to, or are located within Federal lands. The Access Program supplements State and local resources for public roads, transit systems, and other transportation facilities, with an emphasis on high-use recreation sites and economic generators. The program is designed to provide flexibility for a wide range of transportation projects in the 50 States, the District of Columbia, and Puerto Rico. A Programming Decisions Committee (PDC) within each State will make programming decisions and should develop a multi-year program of projects.",
+      "assistanceListingNumber": "20.224",
+      "competentAuthority": [
+        "fed:org/federal-highway-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-highway-administration/al-20-224-applicant-eligibility",
+        "fed:req/federal-highway-administration/al-20-224-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/23-usc-204",
+        "fed:law/pl-112-141",
+        "fed:law/pl-114-94",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/88fa0636dbee41d88c436ded49383ce1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.224",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-highway-administration/al-20-224-website",
+        "fed:channel/federal-highway-administration/al-20-224-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-highway-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-highway-administration",
+      "prefLabel": "FEDERAL HIGHWAY ADMINISTRATION",
+      "title": "FEDERAL HIGHWAY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-highway-administration"
+    },
+    {
+      "id": "fed:req/federal-highway-administration/al-20-224-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-highway-administration.al-20-224-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Only the owner of the affected transportation asset or assets may submit an application."
+    },
+    {
+      "id": "fed:req/federal-highway-administration/al-20-224-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-highway-administration.al-20-224-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State transportation departments, other State agencies, local agencies, and Federal agencies."
+    },
+    {
+      "id": "fed:law/23-usc-204",
+      "type": "LegalResource",
+      "uscCitation": "23 U.S.C. 204",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/23/204"
+      ]
+    },
+    {
+      "id": "fed:law/pl-112-141",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 112-141",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/112/public/141"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-94",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-94",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/94"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-highway-administration/al-20-224-website",
+      "type": "Channel",
+      "identifier": "federal-highway-administration.al-20-224-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://highways.dot.gov/federal-lands/flap",
+      "ownedBy": [
+        "fed:org/federal-highway-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-highway-administration/al-20-224-phone",
+      "type": "Channel",
+      "identifier": "federal-highway-administration.al-20-224-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 720 963-3562.",
+      "ownedBy": [
+        "fed:org/federal-highway-administration"
+      ]
+    }
+  ]
+}

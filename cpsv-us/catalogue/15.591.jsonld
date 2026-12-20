@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-591",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-591",
+      "title": "WaterSMART Desalination Construction Program",
+      "description": "The Desalination Construction Program provides up to 25 percent cost-shared financial assistance for entities to plan, design, and/or construct ocean or brackish water desalination facilities. Desalination projects help communities to diversify their water supply portfolio by providing new sources of local water supply.",
+      "assistanceListingNumber": "15.591",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-591-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-591-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-114-320"
+      ],
+      "source": [
+        "https://sam.gov/fal/2a47e0aac23b4ad7befe944fec1889b3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.591",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-591-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-591-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include States, departments of a State, subdivisions of a State, or public agencies organized pursuant to a state law located within Arizona, California, Colorado, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Texas, Utah, Washington, and Wyoming."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-591-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-591-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Anyone in the general public that benefits from the additional drought resistant water source created, States, departments of a State, subdivisions of a State, or public agencies organized pursuant to a state law previously described in applicant eligibility."
+    },
+    {
+      "id": "fed:law/pl-114-320",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-320",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/320"
+      ],
+      "description": "Water Desalination Act of 1996, as amended by section 4009(a) of Title III, Subtitle J of the WIIN Act, P.L. 114-322"
+    }
+  ]
+}

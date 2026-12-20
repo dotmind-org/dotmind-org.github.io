@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-highway-administration/al-20-298",
+      "type": "PublicService",
+      "identifier": "federal-highway-administration.al-20-298",
+      "title": "Territorial and Puerto Rico Highway Program",
+      "description": "This is allocation of funds for a highway program in the Commonwealth of Puerto Rico. It also continues to allocate funds to assist the governments of the U.S. territories (American Samoa, the Commonwealth of the Northern Mariana Islands, Guam, and the U.S. Virgin Islands) in constructing and improving a system of arterial and collector highways and necessary inter-island connectors. This Assistance Listing 20.298 created in August 2025 was included in the previous ALN 20.205, please refer to former ALN 20.205 for FY24 and FY25 financial obligations. The new Assistance Listing 20.298 will be utilized by DOT at the start of FY 2026.",
+      "assistanceListingNumber": "20.298",
+      "competentAuthority": [
+        "fed:org/federal-highway-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-highway-administration/al-20-298-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2fc96b658076455eb9d816ce953299bb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.298",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-highway-administration/al-20-298-website",
+        "fed:channel/federal-highway-administration/al-20-298-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-highway-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-highway-administration",
+      "prefLabel": "FEDERAL HIGHWAY ADMINISTRATION",
+      "title": "FEDERAL HIGHWAY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-highway-administration"
+    },
+    {
+      "id": "fed:req/federal-highway-administration/al-20-298-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-highway-administration.al-20-298-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Territorial, U.S. Territory (or Possession) Government (including freely-associated states)."
+    },
+    {
+      "id": "fed:channel/federal-highway-administration/al-20-298-website",
+      "type": "Channel",
+      "identifier": "federal-highway-administration.al-20-298-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fhwa.dot.gov/infrastructure-investment-and-jobs-act/territorial_puerto_rico_hp_fact_sheet.cfm",
+      "ownedBy": [
+        "fed:org/federal-highway-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-highway-administration/al-20-298-phone",
+      "type": "Channel",
+      "identifier": "federal-highway-administration.al-20-298-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023665880.",
+      "ownedBy": [
+        "fed:org/federal-highway-administration"
+      ]
+    }
+  ]
+}

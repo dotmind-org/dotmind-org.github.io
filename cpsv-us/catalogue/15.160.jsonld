@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-160",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-160",
+      "title": "BIA Wildland Urban Interface Community Fire Assistance",
+      "description": "To implement the National Fire Plan and assist communities at risk from catastrophic wildland fires by providing assistance in the following areas: Provide community programs that develop local capability including; assessment and planning, mitigation activities, and community and homeowner education and action; plan and implement hazardous fuels reduction activities, including the training, monitoring or maintenance associated with such hazardous fuels reduction activities, on federal land, or on adjacent nonfederal land for activities that mitigate the threat of catastrophic fire to communities and natural resources in high risk areas; enhance local and small business employment opportunities for rural communities; enhance the knowledge and fire protection capability of rural fire districts by providing assistance in education and training; assist with the prevention and detection of wildfires to reduce the risk and impact to communities and their values.",
+      "assistanceListingNumber": "15.160",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-160-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-160-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/fe0018927eaf41e7850bcc554fe71bc2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.160",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-160-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-160-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-160-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-160-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States and local governments at risk as published in the Federal Register, Indian Tribes, public and private education institutions, nonprofit organizations, and rural fire departments serving a community with a population of 10,000 or less in the wildland/urban interface."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-160-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-160-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States and local governments at risk as published in the Federal Register, Indian Tribes, public and private education institutions, nonprofit organizations, and rural fire departments serving a community with a population of 10,000 or less in the wildland/urban interface."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-160-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-160-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.bia.gov/bia/ots/dwfm",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-160-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-160-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7033906343.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

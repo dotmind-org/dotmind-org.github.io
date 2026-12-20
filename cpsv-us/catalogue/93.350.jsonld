@@ -1,0 +1,102 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-350",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-350",
+      "title": "National Center for Advancing Translational Sciences",
+      "description": "NCATS' mission is to turn research observations into health solutions through translational science. We work to develop or enhance the development, testing, and implementation of diagnostics and therapeutics for a wide range of diseases and conditions. Key approaches include understanding what’s similar across diseases to spur multiple treatments at a time, developing models that better predict a person’s reaction to treatment, enhancing clinical trials so results more accurately reflect the patient population, and leveraging real-world data and data science approaches to address public health needs. Facilitating these approaches are our robust partnerships with other government agencies, including other NIH institutes, centers, and offices; industry; academia; nonprofit organizations; and patients, patient advocates, and other communities. NCATS' vision is to bring more treatments for all people more quickly.",
+      "assistanceListingNumber": "93.350",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-350-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-106-554",
+        "fed:law/pl-114-255"
+      ],
+      "source": [
+        "https://sam.gov/fal/eadc4693906b4426824877c939932535/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.350",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-350-website",
+        "fed:channel/national-institutes-of-health/al-93-350-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-350-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-350-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "See above."
+    },
+    {
+      "id": "fed:law/pl-106-554",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-554",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/554"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-255",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-255",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/255"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-350-website",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-350-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.ncats.nih.gov",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-350-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-350-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-594-8966.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

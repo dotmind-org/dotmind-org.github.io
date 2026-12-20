@@ -1,0 +1,43 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-187",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-187",
+      "title": "Undergraduate Scholarship Program for Individuals from Disadvantaged Backgrounds",
+      "description": "To provide service-conditioned scholarships to individuals from financially disadvantaged backgrounds who agree to pursue undergraduate education at accredited institutions. Individuals must pursue a course of academic study that prepares them for professions needed by the National Institutes of Health (NIH). NIH expects to facilitate interest of these individuals in pursuing careers in the biomedical/biobehavioral sciences at the NIH.",
+      "assistanceListingNumber": "93.187",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-187-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/526d2ded9c7c42e7a6112108f1bb3e62/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.187",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-187-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-187-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An eligible applicant must be (1) A U.S. citizen, national, or permanent resident; (2) enrolled or accepted for enrollment as a full-time student at an accredited undergraduate institution (4 year school) of higher education; (3) from a financially disadvantaged background as determined by the Secretary of Health and Human Services; (4) in good academic standing (minimum GPA of 3.3 or be in the top 5 percent) with his/her educational institution; and (5) submit an application to participate in the Undergraduate Scholarship (UGS) Program; (6) agree to serve as a full-time NIH employee for not less than 10 consecutive weeks of each year during which the individual is attending the educational institution and receiving a scholarship; (7) agree to serve as a full-time NIH employee for 12 months for each academic year during which the scholarship was provided, not later than 60 days after obtaining his or her academic degree, unless a service deferment is granted."
+    }
+  ]
+}

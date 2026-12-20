@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-benefits-administration/al-64-031",
+      "type": "PublicService",
+      "identifier": "veterans-benefits-administration.al-64-031",
+      "title": "Life Insurance for Veterans - Direct Payments for Insurance",
+      "description": "To provide direct insurance payments, including advance payments disbursed as loans, to Veterans and their beneficiaries for claims based on death or other qualifying circumstances. Payments may be authorized for United States Government Life Insurance (USGLI), National Service Life Insurance (NSLI), and Veterans Mortgage Life Insurance (VMLI). 38 U.S.C. 1901-1963; 38 U.S.C. 2106.",
+      "assistanceListingNumber": "64.031",
+      "competentAuthority": [
+        "fed:org/veterans-benefits-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/insurance"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/veterans-benefits-administration/al-64-031-applicant-eligibility",
+        "fed:req/veterans-benefits-administration/al-64-031-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/38-usc-1903-1941"
+      ],
+      "source": [
+        "https://sam.gov/fal/1a00939139ac45758fd1926a4234719e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.031",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/veterans-benefits-administration/al-64-031-website",
+        "fed:channel/veterans-benefits-administration/al-64-031-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/veterans-benefits-administration",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-benefits-administration",
+      "prefLabel": "Veterans Benefits Administration",
+      "title": "Veterans Benefits Administration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/veterans-benefits-administration/al-64-031-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-benefits-administration.al-64-031-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Veterans currently insured under USGLI, NSLI, or VMLI. Payment cannot be made if it causes the insurance proceeds to revert back to a State (as in cases where there are no permissible heirs to pay). 38 U.S.C. 1950; 38 U.S.C. 1917(d)."
+    },
+    {
+      "id": "fed:req/veterans-benefits-administration/al-64-031-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-benefits-administration.al-64-031-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Payment may be made on a claim to a designated beneficiary, a representative of the estate, a minor or incompetent, or another designee filing for benefits. 38 U.S.C. 1917. A beneficiary may assign all or a portion of his or her share of the insurance to a restricted class of the insured's relatives. 38 U.S.C. 1918(b). Payments may also be made to the policyholder for loan or dividend amounts. 38 CFR 8.11(b); 38 CFR 6.14; 38 CFR 8.10; 38 CFR 6.11."
+    },
+    {
+      "id": "fed:law/38-usc-1903-1941",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 1903-1941",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/1903"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-031-website",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-031-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.benefits.va.gov/INSURANCE/index.asp",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-031-phone",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-031-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 215-842-2000.",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    }
+  ]
+}

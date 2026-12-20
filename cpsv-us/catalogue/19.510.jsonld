@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-population-refugees-and-migration/al-19-510",
+      "type": "PublicService",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-510",
+      "title": "U.S. Refugee Admissions Program",
+      "description": "Reception and Placement program objectives include: (1) arranging for refugees' placement by ensuring that approved refugees are sponsored and offered appropriate assistance upon arrival in the United States; (2) providing refugees with basic necessities and core services during their initial resettlement period in the United States; and (3) promoting refugee self-sufficiency through employment as soon as possible after arrival in the United States in coordination with other refugee service and assistance programs.",
+      "assistanceListingNumber": "19.510",
+      "competentAuthority": [
+        "fed:org/bureau-of-population-refugees-and-migration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-510-applicant-eligibility",
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-510-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5c2db432fb7e4bda9fb440d3e3199af6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.510",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-population-refugees-and-migration/al-19-510-website",
+        "fed:channel/bureau-of-population-refugees-and-migration/al-19-510-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-population-refugees-and-migration",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-population-refugees-and-migration",
+      "prefLabel": "Bureau of Population, Refugees, and Migration",
+      "title": "Bureau of Population, Refugees, and Migration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-510-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-510-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "private non-profit organizations"
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-510-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-510-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Refugees approved under the U.S. Refugee Admissions Program will benefit."
+    },
+    {
+      "id": "fed:channel/bureau-of-population-refugees-and-migration/al-19-510-website",
+      "type": "Channel",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-510-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.state.gov/bureaus-offices/under-secretary-for-civilian-security-democracy-and-human-rights/bureau-of-population-refugees-and-migration/",
+      "ownedBy": [
+        "fed:org/bureau-of-population-refugees-and-migration"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-population-refugees-and-migration/al-19-510-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-510-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 771-204-4835.",
+      "ownedBy": [
+        "fed:org/bureau-of-population-refugees-and-migration"
+      ]
+    }
+  ]
+}

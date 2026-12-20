@@ -1,0 +1,116 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/treas-departmental-offices/al-21-027",
+      "type": "PublicService",
+      "identifier": "treas-departmental-offices.al-21-027",
+      "title": "CORONAVIRUS STATE AND LOCAL FISCAL RECOVERY FUNDS",
+      "description": "Sections 602 and 603 of the Social Security Act as added by section 9901 of the American Rescue Plan Act of 2021 (the “Act”), Pub. L. No. 117-2 (Mar. 11, 2021) authorizes the Coronavirus State Fiscal Recovery Fund (CSFRF) and Coronavirus Local Fiscal Recovery Fund (CLFRF) respectively (referred to as the “Coronavirus State and Local Fiscal Recovery Funds” or “SLFRF”), which provides $350 billion in total funding to Treasury to make payments generally to States (defined to include the District of Columbia), U.S. Territories (defined to include, Puerto Rico, U.S. Virgin Islands, Guam, Northern Mariana Islands, and American Samoa), Indian Tribes, Metropolitan cities, Counties, and Nonentitlement units of local government to respond to the COVID-19 public health emergency or its negative economic impact, including to provide assistance to households, small business, nonprofits, and impacted industries, such as tourism, travel, and hospitality; respond to workers performing essential work during the COVID-19 pandemic by providing premium pay to eligible workers of the State, territory, Tribal government, metropolitan city, county, or nonentitlement units of local government performing essential work or by providing grants to eligible employers that have eligible workers; provide government services, to the extent of the reduction of revenue due to COVID-19 relative to revenues collected in the most recent full fiscal year of the State, territory, tribal government, metropolitan city, county, or nonentitlement units of local government; or make necessary investments in water, sewer, or broadband infrastructure. The Consolidated Appropriations Act, 2023 (Pub. L. No. 117–328 (Dec. 29, 2022)) amended sections 602 and 603 of the Social Security Act to authorize recipients also to use SLFRF funds to provide emergency relief from natural disasters or the negative economic impacts of natural disasters, including temporary emergency housing, food assistance, financial assistance for lost wages, or other immediate needs; and for certain infrastructure projects eligible under 26 programs administered by the Department of Transportation (Surface Transportation projects) and under title I of the Housing and Community Development Act of 1974 (Title I projects). No new awards are being made but existing projects are still active.",
+      "assistanceListingNumber": "21.027",
+      "competentAuthority": [
+        "fed:org/treas-departmental-offices"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/treas-departmental-offices/al-21-027-applicant-eligibility",
+        "fed:req/treas-departmental-offices/al-21-027-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-802-and-803",
+        "fed:law/pl-117-2",
+        "fed:law/pl-117-328"
+      ],
+      "source": [
+        "https://sam.gov/fal/cf8da3c2ea494ed59c4ce0345356e049/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=21.027",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/treas-departmental-offices/al-21-027-website",
+        "fed:channel/treas-departmental-offices/al-21-027-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/treas-departmental-offices",
+      "type": "PublicOrganisation",
+      "identifier": "treas-departmental-offices",
+      "prefLabel": "DEPARTMENTAL OFFICES",
+      "title": "DEPARTMENTAL OFFICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/treas-departmental-offices/al-21-027-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "treas-departmental-offices.al-21-027-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States (defined to include the District of Columbia), U.S. Territories (Puerto Rico, U.S. Virgin Islands, Guam, Northern Mariana Islands, and American Samoa), Tribal governments, Metropolitan cities, nonentitlement units of local government (through states) and Counties"
+    },
+    {
+      "id": "fed:req/treas-departmental-offices/al-21-027-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "treas-departmental-offices.al-21-027-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individual/Family, Small business, Public nonprofit institution/organization, Private nonprofit institution/organization"
+    },
+    {
+      "id": "fed:law/42-usc-802-and-803",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 802 and 803",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/802"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/2"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:channel/treas-departmental-offices/al-21-027-website",
+      "type": "Channel",
+      "identifier": "treas-departmental-offices.al-21-027-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Not Applicable. No new awards will be made in FY 2026.",
+      "endpointURL": "https://home.treasury.gov/policy-issues/coronavirus/assistance-for-state-local-and-tribal-governments/state-and-local-fiscal-recovery-funds",
+      "ownedBy": [
+        "fed:org/treas-departmental-offices"
+      ]
+    },
+    {
+      "id": "fed:channel/treas-departmental-offices/al-21-027-phone",
+      "type": "Channel",
+      "identifier": "treas-departmental-offices.al-21-027-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-622-2000.",
+      "ownedBy": [
+        "fed:org/treas-departmental-offices"
+      ]
+    }
+  ]
+}

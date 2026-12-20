@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-964",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-964",
+      "title": "Emergency Relief Program",
+      "description": "ERP provides financial assistance to producers for losses to crops, trees, bushes, and vines due to wildfires, hurricanes, floods, derechos, excessive heat, winter storms, freeze (including a polar vortex), smoke exposure, excessive moisture, qualifying drought, and related conditions occurring in calendar years 2020 and 2021. Losses due to drought are only eligible for assistance if any area within the county in which the loss occurred was rated by the U.S. Drought Monitor as having a D2 (severe drought) for eight consecutive weeks or a D3 (extreme drought) or higher level of drought intensity for any period of time during the calendar year. This program is authorized by the Extending Government Funding and Delivering Emergency Assistance Act (Pub. L. 117-43). ERP will be administered in two phases. Phase 1 uses a streamlined process with pre-filled application forms when the data needed to calculate a payment is already on file with FSA or USDA’s Risk Management Agency (RMA) as a result of the producer previously receiving a crop insurance indemnity under certain crop insurance policies or a payment through FSA’s Noninsured Crop Disaster Assistance Program (NAP). Phase 2 uses a producer’s decrease in allowable gross revenue as an approximation of a producer’s crop losses due to qualifying disaster events, which reflects losses in both production and quality and captures a producer’s loss regardless of whether the loss occurs before harvest or after harvest while the crop is in storage, further streamlining the delivery of assistance.",
+      "assistanceListingNumber": "10.964",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-964-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-43"
+      ],
+      "source": [
+        "https://sam.gov/fal/34347b3f4c914339836229150362440c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.964",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-964-website",
+        "fed:channel/farm-service-agency/al-10-964-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-964-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-964-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Nonprofit Organization, For-Profit Organization, Small Business Person, Land/Property Owner."
+    },
+    {
+      "id": "fed:law/pl-117-43",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-43",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/43"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-964-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-964-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/programs-and-services/emergency-relief/index",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-964-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-964-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2029231585.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

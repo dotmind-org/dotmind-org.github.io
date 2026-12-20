@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-benefits-administration/al-64-110",
+      "type": "PublicService",
+      "identifier": "veterans-benefits-administration.al-64-110",
+      "title": "Veterans Dependency and Indemnity Compensation for Service-Connected Death",
+      "description": "To compensate surviving spouses, children and parents for the death of any Service member who died while on active duty, active duty for training, or inactive duty training, OR any Veteran who: died from an injury or disease deemed to be related to military service, OR died from a non-service related injury or disease, but was receiving, or was entitled to receive, VA Compensation for a service-connected disability or disabilities that was rated as totally disabling: for at least 10 years immediately preceding death, OR since the Veteran's release from active duty and for at least five years immediately preceding death, OR for at least one year before death if the Veteran was a former prisoner of war who died after September 30, 1999.",
+      "assistanceListingNumber": "64.110",
+      "competentAuthority": [
+        "fed:org/veterans-benefits-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/veterans-benefits-administration/al-64-110-applicant-eligibility",
+        "fed:req/veterans-benefits-administration/al-64-110-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/38-usc-1121-1318"
+      ],
+      "source": [
+        "https://sam.gov/fal/3d427eca59824aff949ca5f726765142/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.110",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/veterans-benefits-administration/al-64-110-website",
+        "fed:channel/veterans-benefits-administration/al-64-110-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/veterans-benefits-administration",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-benefits-administration",
+      "prefLabel": "Veterans Benefits Administration",
+      "title": "Veterans Benefits Administration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/veterans-benefits-administration/al-64-110-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-benefits-administration.al-64-110-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Dependency and Indemnity Compensation (DIC) is payable to an unremarried surviving spouse, unmarried children and dependent parent or parents of the deceased Veteran who died before January 1, 1957, because of a service-connected disability. For deaths on or after January 1, 1957, DIC is payable to an unremarried surviving spouse, unmarried children, and dependent parent or parents of the deceased Veteran. DIC is a tax-free monetary benefit paid to eligible survivors of a military servicemember who died in the line of duty or eligible survivors of a Veteran who: • died from an injury or disease deemed to be related to military service, OR • died from a non-service-related injury or disease, but was receiving, or was entitled to receive, VA Compensation for a service-connected disability or disabilities that was rated as totally disabling: o for at least 10 years immediately preceding death, OR o since the Veteran's release from active duty and for at least five years immediately preceding death, OR o for at least one year before death if the Veteran was a former prisoner of war who died after September 30, 1999. The surviving parent(s) must have an income below a limit established by law, 38 U.S. Code § 5312. Effective December 2025, surviving spouses who receive DIC and have one or more children under age 18 will receive an additional $421.00 each month for eligible child for the first two years following the Veteran’s death, as well as another additional $359 per month as a transitional benefit for the first two years after the Veteran’s death. Only one monthly child supplement payment is made, regardless of the number of minor children on the surviving spouse’s award. This increased rate applies only to months \"occurring\" during the two-year period beginning on the date entitlement to DIC began. It ceases on the first month beginning after the expiration of the two-year period or the month in which all of the surviving spouse's children have attained the age of 18, or are removed from the award, whichever is earlier. A surviving spouse who remarries after age 57 retains eligibility for DIC."
+    },
+    {
+      "id": "fed:req/veterans-benefits-administration/al-64-110-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-benefits-administration.al-64-110-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Surviving spouses, children and parents of deceased Veterans."
+    },
+    {
+      "id": "fed:law/38-usc-1121-1318",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 1121-1318",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/1121"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-110-website",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-110-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.va.gov/disability/dependency-indemnity-compensation/",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-110-phone",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-110-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (800) 827-1000.",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,1482 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CPSV-US extension vocabulary</title><link rel="alternate" type="text/turtle" href="/cpsv-us/cpsv-us.ttl"><link rel="alternate" type="application/ld+json" href="/cpsv-us/cpsv-us.jsonld"><style>body{font:16px/1.5 system-ui,sans-serif;max-width:60rem;margin:2rem auto;padding:0 1rem;color:#1b1b1b}
-h1{font-size:1.8rem}h2{margin-top:2.2rem;border-bottom:1px solid #ddd}h3{margin-bottom:.2rem}
-code{background:#f3f3f3;padding:0 .2em;border-radius:3px}table{border-collapse:collapse;width:100%}
-td,th{border:1px solid #ddd;padding:.35rem .5rem;text-align:left;vertical-align:top}
-.term{margin:1.4rem 0}.meta{color:#555;font-size:.9rem}nav a{margin-right:1rem}</style></head><body><nav><a href="/cpsv-us/">CPSV-US extension vocabulary</a><a href="/cpsv-us/vocab/">Controlled vocabularies</a></nav><h1>CPSV-US extension vocabulary</h1><p>US federal extensions to the Core Public Service Vocabulary Application Profile (CPSV-AP) 3.2.0.</p><p class="meta">Namespace <code>https://w3id.org/cpsv-us#</code> · preferred prefix <code>cpsvus</code> · version 0.3.0</p><p>CPSV-US is a profile of the EU's <a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/">CPSV-AP 3.2.0</a> for describing US federal public services for people, catalogues and AI agents. Also published here: <a href="/cpsv-us/vocab/">controlled vocabularies</a> (<code>usv:</code>), <a href="/cpsv-us/context.jsonld">JSON-LD context</a>, <a href="/cpsv-us/schema.json">JSON Schema</a>, SHACL shapes for the <a href="/cpsv-us/shapes.ttl">full</a> and <a href="/cpsv-us/shapes-draft.ttl">draft</a> profiles.</p><h2>Classes</h2><div class="term" id="Representation"><h3>Representation</h3><p class="meta"><code>https://w3id.org/cpsv-us#Representation</code></p><p>A way in which someone other than the beneficiary may act on their behalf for a public service: an appointed representative, a representative payee, a power of attorney, a third-party designee and so on. Agents acting for a person need this to know whether, and how, delegation is legally recognised.</p><p class="meta"></p></div><h2>Object properties</h2><div class="term" id="acceptsRepresentation"><h3>accepts representation</h3><p class="meta"><code>https://w3id.org/cpsv-us#acceptsRepresentation</code></p><p>A way of acting for the beneficiary (one of the service&#x27;s Representations) that this channel accepts. A Representation of type software-agent must be accepted by at least one API channel: that channel is where the competent authority allows delegated software access.</p><p class="meta">Domain: <code>m8g:Channel</code> · Range: <code>cpsvus:Representation</code></p></div><div class="term" id="allowedValue"><h3>allowed value</h3><p class="meta"><code>https://w3id.org/cpsv-us#allowedValue</code></p><p>A value the variable is compared with by the &#x27;in&#x27; and &#x27;not-in&#x27; operators, for example country:USA or usv:citizenship-status/us-citizen.</p><p class="meta">Domain: <code>m8g:Constraint</code></p></div><div class="term" id="allowsRepresentation"><h3>allows representation</h3><p class="meta"><code>https://w3id.org/cpsv-us#allowsRepresentation</code></p><p>A recognised way for someone else to act on the beneficiary&#x27;s behalf for this service.</p><p class="meta">Domain: <code>cpsv:PublicService</code> · Range: <code>cpsvus:Representation</code></p></div><div class="term" id="apiSpecification"><h3>API specification</h3><p class="meta"><code>https://w3id.org/cpsv-us#apiSpecification</code></p><p>A machine-readable description of an API channel: an OpenAPI document for an OpenAPI channel, or the Agent Card of an A2A channel. MCP servers describe themselves at run time, so an MCP channel may leave this out.</p><p class="meta">Domain: <code>m8g:Channel</code></p></div><div class="term" id="authorizationForm"><h3>authorization form</h3><p class="meta"><code>https://w3id.org/cpsv-us#authorizationForm</code></p><p>The evidence (usually a form) that establishes the representation.</p><p class="meta">Domain: <code>cpsvus:Representation</code> · Range: <code>m8g:Evidence</code></p></div><div class="term" id="combination"><h3>combination</h3><p class="meta"><code>https://w3id.org/cpsv-us#combination</code></p><p>Whether a criterion is met when all of its sub-requirements (m8g:hasRequirement) are met, or when any one is. Values come from the cpsv-us combination scheme; all-of when absent.</p><p class="meta">Domain: <code>m8g:Criterion</code> · Range: <code>skos:Concept</code></p></div><div class="term" id="computableRule"><h3>computable rule</h3><p class="meta"><code>https://w3id.org/cpsv-us#computableRule</code></p><p>An executable encoding of the rule (rules as code), for example an OpenFisca or Catala module, or an API that evaluates it.</p><p class="meta">Domain: <code>cpsv:Rule</code></p></div><div class="term" id="deliveryModel"><h3>delivery model</h3><p class="meta"><code>https://w3id.org/cpsv-us#deliveryModel</code></p><p>Who actually delivers the service to the public: the federal agency directly, a state, a tribe, a grantee or a contractor. Values come from the cpsv-us delivery-model scheme.</p><p class="meta">Domain: <code>cpsv:PublicService</code> · Range: <code>skos:Concept</code></p></div><div class="term" id="identityAssurance"><h3>identity assurance level</h3><p class="meta"><code>https://w3id.org/cpsv-us#identityAssurance</code></p><p>The NIST SP 800-63 identity assurance level (IAL) the channel requires.</p><p class="meta">Domain: <code>m8g:Channel</code> · Range: <code>skos:Concept</code></p></div><div class="term" id="identityProvider"><h3>identity provider</h3><p class="meta"><code>https://w3id.org/cpsv-us#identityProvider</code></p><p>A credential service the user must sign in with to use the channel, such as Login.gov or ID.me.</p><p class="meta">Domain: <code>m8g:Channel</code> · Range: <code>skos:Concept</code></p></div><div class="term" id="operator"><h3>operator</h3><p class="meta"><code>https://w3id.org/cpsv-us#operator</code></p><p>How a constraint compares its information concept&#x27;s variable with the threshold or the allowed values. Values come from the cpsv-us comparison-operator scheme.</p><p class="meta">Domain: <code>m8g:Constraint</code> · Range: <code>skos:Concept</code></p></div><div class="term" id="representativeType"><h3>representative type</h3><p class="meta"><code>https://w3id.org/cpsv-us#representativeType</code></p><p></p><p class="meta">Domain: <code>cpsvus:Representation</code> · Range: <code>skos:Concept</code></p></div><div class="term" id="serviceKind"><h3>service kind</h3><p class="meta"><code>https://w3id.org/cpsv-us#serviceKind</code></p><p>What the service does for the user (benefit, licence, identifier, filing...). Values come from the cpsv-us service-kind scheme.</p><p class="meta">Domain: <code>cpsv:PublicService</code> · Range: <code>skos:Concept</code></p></div><div class="term" id="usaGovPage"><h3>USA.gov page</h3><p class="meta"><code>https://w3id.org/cpsv-us#usaGovPage</code></p><p>The USA.gov or USAGov en Español page describing the service, if any.</p><p class="meta">Domain: <code>cpsv:PublicService</code></p></div><h2>Datatype properties</h2><div class="term" id="assistanceListingNumber"><h3>Assistance Listing number</h3><p class="meta"><code>https://w3id.org/cpsv-us#assistanceListingNumber</code></p><p>The SAM.gov Assistance Listing number (formerly CFDA number), in the form NN.NNN.</p><p class="meta">Domain: <code>cpsv:PublicService</code> · Range: <code>xsd:string</code></p></div><div class="term" id="cfrCitation"><h3>CFR citation</h3><p class="meta"><code>https://w3id.org/cpsv-us#cfrCitation</code></p><p>A citation to the Code of Federal Regulations, e.g. &#x27;22 CFR Part 51&#x27;.</p><p class="meta">Domain: <code>eli:LegalResource</code> · Range: <code>xsd:string</code></p></div><div class="term" id="endpointURL"><h3>endpoint URL</h3><p class="meta"><code>https://w3id.org/cpsv-us#endpointURL</code></p><p>Where the channel is reached: the start page of an online channel or the base URL of an API channel.</p><p class="meta">Domain: <code>m8g:Channel</code> · Range: <code>xsd:anyURI</code></p></div><div class="term" id="federalRegisterAgency"><h3>Federal Register agency slug</h3><p class="meta"><code>https://w3id.org/cpsv-us#federalRegisterAgency</code></p><p>The agency&#x27;s slug in the Federal Register API (federalregister.gov/api/v1/agencies), e.g. &#x27;social-security-administration&#x27;.</p><p class="meta">Domain: <code>m8g:PublicOrganisation</code> · Range: <code>xsd:string</code></p></div><div class="term" id="formNumber"><h3>form number</h3><p class="meta"><code>https://w3id.org/cpsv-us#formNumber</code></p><p>The agency&#x27;s form number, as printed on the form (e.g. DS-82, SS-4, SSA-1696).</p><p class="meta">Range: <code>xsd:string</code></p></div><div class="term" id="lastVerified"><h3>last verified</h3><p class="meta"><code>https://w3id.org/cpsv-us#lastVerified</code></p><p>The date on which the description was last checked against its authoritative sources (dct:source). Agents should treat stale descriptions with care.</p><p class="meta">Domain: <code>cpsv:PublicService</code> · Range: <code>xsd:date</code></p></div><div class="term" id="ombControlNumber"><h3>OMB control number</h3><p class="meta"><code>https://w3id.org/cpsv-us#ombControlNumber</code></p><p>The Paperwork Reduction Act control number of the information collection, in the form NNNN-NNNN.</p><p class="meta">Range: <code>xsd:string</code></p></div><div class="term" id="protocolVersion"><h3>protocol version</h3><p class="meta"><code>https://w3id.org/cpsv-us#protocolVersion</code></p><p>A revision of the channel&#x27;s API standard (dct:conformsTo) that the endpoint supports, written as that standard writes it: &quot;2026-07-28&quot; for MCP, &quot;1.0&quot; for A2A, &quot;3.1.1&quot; for OpenAPI. Repeat for each supported revision.</p><p class="meta">Domain: <code>m8g:Channel</code> · Range: <code>xsd:string</code></p></div><div class="term" id="providedByHISP"><h3>provided by a High Impact Service Provider</h3><p class="meta"><code>https://w3id.org/cpsv-us#providedByHISP</code></p><p>True when the competent authority is designated by OMB as a High Impact Service Provider under Circular A-11 Section 280.</p><p class="meta">Domain: <code>cpsv:PublicService</code> · Range: <code>xsd:boolean</code></p></div><div class="term" id="publicLaw"><h3>Public Law number</h3><p class="meta"><code>https://w3id.org/cpsv-us#publicLaw</code></p><p>A Public Law number, e.g. &#x27;Pub. L. 116-103&#x27;.</p><p class="meta">Domain: <code>eli:LegalResource</code> · Range: <code>xsd:string</code></p></div><div class="term" id="threshold"><h3>threshold</h3><p class="meta"><code>https://w3id.org/cpsv-us#threshold</code></p><p>The number a constraint compares the variable with, in the unit fixed by the variable&#x27;s definition (for example 62 for age in years).</p><p class="meta">Domain: <code>m8g:Constraint</code> · Range: <code>xsd:decimal</code></p></div><div class="term" id="uscCitation"><h3>U.S. Code citation</h3><p class="meta"><code>https://w3id.org/cpsv-us#uscCitation</code></p><p>A citation to the United States Code, e.g. &#x27;26 U.S.C. 6109&#x27;.</p><p class="meta">Domain: <code>eli:LegalResource</code> · Range: <code>xsd:string</code></p></div><p class="meta">Also available as: <a href="/cpsv-us/cpsv-us.ttl">turtle</a> · <a href="/cpsv-us/cpsv-us.jsonld">ld+json</a></p></body></html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CPSV-US 0.3.0 — Specification</title><link rel="alternate" type="text/turtle" href="/cpsv-us/cpsv-us.ttl"><link rel="alternate" type="application/ld+json" href="/cpsv-us/cpsv-us.jsonld"><link rel="stylesheet" href="/cpsv-us/style.css"></head><body><header class="site"><div class="bar"><a class="brand" href="/cpsv-us/">CPSV-US 0.3.0</a><nav><a href="/cpsv-us/" class=on>Specification</a><a href="/cpsv-us/ontology.html">Extension terms</a><a href="/cpsv-us/vocab/">Vocabularies</a><a href="/cpsv-us/examples/">Examples</a><a href="/cpsv-us/catalogue/">Catalogue</a><a href="/cpsv-us/#downloads">Downloads</a></nav></div></header><div class="wrap"><div class="doc"><aside class="toc"><h2>Contents</h2><ol><li><a href="#sec-1">1. Purpose</a></li><li><a href="#sec-2">2. Relationship to CPSV-AP</a></li><li><a href="#sec-3">3. Namespaces</a></li><li><a href="#sec-4">4. Model overview</a></li><li><a href="#sec-5">5. Classes and obligations</a><ol><li><a href="#sec-5.1">5.1 PublicService (cpsv:PublicService)</a></li><li><a href="#sec-5.2">5.2 PublicOrganisation (m8g:PublicOrganisation)</a></li><li><a href="#sec-5.3">5.3 Channel (m8g:Channel)</a></li><li><a href="#sec-5.4">5.4 Cost (m8g:Cost)</a></li><li><a href="#sec-5.5">5.5 Requirement, Rule, Evidence, Output</a></li><li><a href="#sec-5.6">5.6 LegalResource (eli:LegalResource)</a></li><li><a href="#sec-5.7">5.7 Representation (cpsvus:Representation) — new</a></li><li><a href="#sec-5.8">5.8 Events</a></li><li><a href="#sec-5.9">5.9 Draft descriptions — new</a></li><li><a href="#sec-5.10">5.10 Structured eligibility — new</a></li></ol></li><li><a href="#sec-6">6. Extension terms</a></li><li><a href="#sec-7">7. Controlled vocabularies</a></li><li><a href="#sec-8">8. Identifiers</a></li><li><a href="#sec-9">9. Provenance and freshness</a></li><li><a href="#sec-10">10. Source systems</a></li><li><a href="#sec-11">11. Serialisations and validation</a></li><li><a href="#sec-12">12. Open issues</a></li><li><a href="#entities">Appendix A. Entity reference</a></li><li><a href="#terms">Appendix B. Extension terms</a></li><li><a href="#examples">Appendix C. Examples</a></li><li><a href="#downloads">Appendix D. Downloads</a></li><li><a href="#history">Appendix E. Change history</a></li></ol></aside><main><p class="meta">Specification · Draft</p><h1>Core Public Service Vocabulary, US profile (CPSV-US)</h1><p class="lede">A data model for describing US federal public services so that people, catalogues and AI agents can find them, check eligibility and know how to use them.</p><dl class="header"><dt>Version</dt><dd>0.3.0 (draft, in progress)</dd><dt>Last release</dt><dd>2026-12-20</dd><dt>Profile of</dt><dd><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/">CPSV-AP 3.2.0</a> (SEMIC, European Commission). Every CPSV-US description is also a valid CPSV-AP description.</dd><dt>Namespace</dt><dd><code>https://w3id.org/cpsv-us#</code> (<code>cpsvus</code>), vocabularies <code>https://w3id.org/cpsv-us/vocab/</code> (<code>usv</code>)</dd><dt>Artefacts</dt><dd><a href="/cpsv-us/cpsv-us.ttl">ontology</a> · <a href="/cpsv-us/vocab/">vocabularies</a> · <a href="/cpsv-us/shapes.ttl">SHACL</a> · <a href="/cpsv-us/context.jsonld">JSON-LD context</a> · <a href="/cpsv-us/schema.json">JSON Schema</a> · <a href="/cpsv-us/cpsv-us-0.3.0.zip">all (zip)</a></dd><dt>Change history</dt><dd><a href="#history">Appendix E</a></dd></dl><h2 id="sec-1">1. Purpose<a class="self" href="#sec-1" aria-label="Link to this section">#</a></h2>
+<p>CPSV-US is a data model for describing US federal public services in a form
+that both people and software agents can use. A CPSV-US description answers:</p>
+<ul>
+<li><strong>What</strong> the service is and what it produces.</li>
+<li><strong>Who</strong> is responsible for it and who it is for.</li>
+<li><strong>Whether</strong> someone qualifies (requirements and rules) and <strong>what they need</strong> (forms and evidence).</li>
+<li><strong>How</strong> to use it: channels, costs, processing times, identity requirements.</li>
+<li><strong>Who else</strong> may act for the user (representatives, designees, payees).</li>
+<li><strong>Why</strong> it exists: the statutes and regulations behind it.</li>
+<li><strong>How fresh</strong> the description is and where it came from.</li>
+</ul>
+<h2 id="sec-2">2. Relationship to CPSV-AP<a class="self" href="#sec-2" aria-label="Link to this section">#</a></h2>
+<p>CPSV-US is an application profile of CPSV-AP 3.2.0, the EU standard for
+public service descriptions:</p>
+<ol>
+<li>CPSV-US reuses CPSV-AP classes and properties unchanged, with their IRIs.</li>
+<li>A conformant CPSV-US description <strong>must also conform to CPSV-AP 3.2.0</strong>
+(the vendored CPSV-AP SHACL shapes).</li>
+<li>CPSV-US adds a small set of US-specific terms in its own namespace
+(section <a href="#sec-6">6</a>) and tightens some obligations (section <a href="#sec-5">5</a>).</li>
+<li>CPSV-US uses US controlled vocabularies where CPSV-AP points to EU ones
+(section <a href="#sec-7">7</a>). It keeps the EU Publications Office authority tables for
+country, language and currency, so data stays exchangeable with EU catalogues.</li>
+</ol>
+<p>In short, any CPSV-US document is a valid CPSV-AP document plus some extra US fields.</p>
+<h2 id="sec-3">3. Namespaces<a class="self" href="#sec-3" aria-label="Link to this section">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Prefix</th>
+<th>Namespace</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>cpsv</code></td>
+<td><code>http://purl.org/vocab/cpsv#</code></td>
+<td>CPSV core (PublicService, Rule, hasInput, produces, follows)</td>
+</tr>
+<tr>
+<td><code>m8g</code></td>
+<td><code>http://data.europa.eu/m8g/</code></td>
+<td>Core Vocabularies (Channel, Cost, Evidence, Requirement, events…)</td>
+</tr>
+<tr>
+<td><code>eli</code></td>
+<td><code>http://data.europa.eu/eli/ontology#</code></td>
+<td>LegalResource</td>
+</tr>
+<tr>
+<td><code>dct</code>, <code>dcat</code>, <code>foaf</code>, <code>skos</code>, <code>adms</code></td>
+<td>standard W3C / DCMI</td>
+<td></td>
+</tr>
+<tr>
+<td><code>cpsvus</code></td>
+<td><code>https://w3id.org/cpsv-us#</code></td>
+<td>CPSV-US extension terms</td>
+</tr>
+<tr>
+<td><code>usv</code></td>
+<td><code>https://w3id.org/cpsv-us/vocab/</code></td>
+<td>CPSV-US controlled vocabularies</td>
+</tr>
+<tr>
+<td><code>fed</code></td>
+<td><code>https://w3id.org/cpsv-us/id/</code></td>
+<td>Identifiers for federal services and related resources described in this repository</td>
+</tr>
+<tr>
+<td><code>country</code>, <code>lang</code>, <code>cur</code></td>
+<td><code>http://publications.europa.eu/resource/authority/{country,language,currency}/</code></td>
+<td>EU authority tables</td>
+</tr>
+</tbody>
+</table>
+<p>CPSV-US IRIs use the permanent identifier <code>https://w3id.org/cpsv-us</code>, which
+redirects to the published documents with content negotiation (Turtle,
+JSON-LD or HTML; see <code>publish/README.md</code>). The JSON-LD context is
+<code>https://w3id.org/cpsv-us/context.jsonld</code>, the SHACL shapes namespace is
+<code>https://w3id.org/cpsv-us/shapes#</code>. Version 0.2.0 moved these from the
+provisional <code>dotmind.org</code> namespaces used in 0.1.0; the terms are unchanged.
+Until the w3id.org redirect is registered, the IRIs do not resolve yet.</p>
+<h2 id="sec-4">4. Model overview<a class="self" href="#sec-4" aria-label="Link to this section">#</a></h2>
+<figure><div class="diagram"><svg width="1604pt" height="1860pt"
+ viewBox="0.00 0.00 1604.00 1860.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 1845.4)">
+<title>cpsvus</title>
+<polygon fill="white" stroke="none" points="-14.4,14.4 -14.4,-1845.4 1590.03,-1845.4 1590.03,14.4 -14.4,14.4"/>
+<!-- PublicService -->
+<g id="node1" class="node">
+<title>PublicService</title>
+<g id="a_node1"><a xlink:href="#entity-PublicService" xlink:title="PublicService">
+<polygon fill="#e7f0fb" stroke="none" points="560.12,-1801 560.12,-1830 769.12,-1830 769.12,-1801 560.12,-1801"/>
+<text xml:space="preserve" text-anchor="start" x="623" y="-1818.45" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#1b1b1b">cpsv:PublicService</text>
+<text xml:space="preserve" text-anchor="start" x="620" y="-1806.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#1b1b1b">PublicService</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1788.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">audience</text>
+<text xml:space="preserve" text-anchor="start" x="608.38" y="-1788.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : usv:audience [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1767.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">deliveryModel</text>
+<text xml:space="preserve" text-anchor="start" x="633.88" y="-1767.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : usv:delivery&#45;model [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1747" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">description</text>
+<text xml:space="preserve" text-anchor="start" x="618.12" y="-1747" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1726.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">identifier</text>
+<text xml:space="preserve" text-anchor="start" x="607.62" y="-1726.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : Literal [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1705.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">lastVerified</text>
+<text xml:space="preserve" text-anchor="start" x="618.88" y="-1705.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : date [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1684.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">serviceKind</text>
+<text xml:space="preserve" text-anchor="start" x="621.12" y="-1684.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : usv:service&#45;kind [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1664" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">source</text>
+<text xml:space="preserve" text-anchor="start" x="596.38" y="-1664" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : IRI [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1643.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">title</text>
+<text xml:space="preserve" text-anchor="start" x="583.62" y="-1643.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1622.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">assistanceListingNumber</text>
+<text xml:space="preserve" text-anchor="start" x="687.12" y="-1622.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : string [0..1]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1601.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">category</text>
+<text xml:space="preserve" text-anchor="start" x="606.88" y="-1601.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : skos:Concept [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1581" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">keyword</text>
+<text xml:space="preserve" text-anchor="start" x="605.38" y="-1581" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1560.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">language</text>
+<text xml:space="preserve" text-anchor="start" x="609.12" y="-1560.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : dct:LinguisticSystem [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1539.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">processingTime</text>
+<text xml:space="preserve" text-anchor="start" x="641.38" y="-1539.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : duration [0..1]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1518.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">providedByHISP</text>
+<text xml:space="preserve" text-anchor="start" x="642.12" y="-1518.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : boolean [0..1]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1498" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">spatial</text>
+<text xml:space="preserve" text-anchor="start" x="597.12" y="-1498" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : dct:Location [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1477.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">status</text>
+<text xml:space="preserve" text-anchor="start" x="594.12" y="-1477.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : skos:Concept [0..1]</text>
+<text xml:space="preserve" text-anchor="start" x="564.12" y="-1456.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">usaGovPage</text>
+<text xml:space="preserve" text-anchor="start" x="624.12" y="-1456.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : IRI [0..*]</text>
+<polygon fill="#71767a" stroke="#71767a" points="559.12,-1801 559.12,-1801 770.12,-1801 770.12,-1801 559.12,-1801"/>
+<polygon fill="none" stroke="#71767a" points="559.12,-1447.25 559.12,-1831 770.12,-1831 770.12,-1447.25 559.12,-1447.25"/>
+</a>
+</g>
+</g>
+<!-- PublicService&#45;&gt;PublicService -->
+<g id="edge10" class="edge">
+<title>PublicService&#45;&gt;PublicService</title>
+<path fill="none" stroke="#555555" d="M769.67,-1657C783.19,-1653.9 792.12,-1647.94 792.12,-1639.12 792.12,-1632.17 786.56,-1626.99 777.57,-1623.6"/>
+<polygon fill="#555555" stroke="#555555" points="778.52,-1621.32 771.12,-1621.68 777.13,-1626.02 778.52,-1621.32"/>
+<text xml:space="preserve" text-anchor="middle" x="836.38" y="-1636.2" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">relatedServices 0..*</text>
+</g>
+<!-- PublicService&#45;&gt;PublicService -->
+<g id="edge13" class="edge">
+<title>PublicService&#45;&gt;PublicService</title>
+<path fill="none" stroke="#555555" d="M770.03,-1679.03C826.02,-1683.6 880.62,-1670.3 880.62,-1639.12 880.62,-1609.48 831.22,-1595.99 778.22,-1598.68"/>
+<polygon fill="#555555" stroke="#555555" points="778.36,-1596.21 771.54,-1599.12 778.69,-1601.1 778.36,-1596.21"/>
+<text xml:space="preserve" text-anchor="middle" x="925.25" y="-1636.2" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">requiresService 0..*</text>
+</g>
+<!-- PublicOrganisation -->
+<g id="node2" class="node">
+<title>PublicOrganisation</title>
+<g id="a_node2"><a xlink:href="#entity-PublicOrganisation" xlink:title="PublicOrganisation">
+<polygon fill="#e7f0fb" stroke="none" points="80.5,-890.25 80.5,-919.25 264.75,-919.25 264.75,-890.25 80.5,-890.25"/>
+<text xml:space="preserve" text-anchor="start" x="118.62" y="-907.7" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#1b1b1b">m8g:PublicOrganisation</text>
+<text xml:space="preserve" text-anchor="start" x="109.25" y="-895.85" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#1b1b1b">PublicOrganisation</text>
+<text xml:space="preserve" text-anchor="start" x="84.5" y="-877.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">identifier</text>
+<text xml:space="preserve" text-anchor="start" x="128" y="-877.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : Literal [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="84.5" y="-857" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">prefLabel</text>
+<text xml:space="preserve" text-anchor="start" x="130.25" y="-857" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="84.5" y="-836.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">spatial</text>
+<text xml:space="preserve" text-anchor="start" x="117.5" y="-836.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : dct:Location [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="84.5" y="-815.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">title</text>
+<text xml:space="preserve" text-anchor="start" x="104" y="-815.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="84.5" y="-794.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">federalRegisterAgency</text>
+<text xml:space="preserve" text-anchor="start" x="195.5" y="-794.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : string [0..1]</text>
+<polygon fill="#71767a" stroke="#71767a" points="79.5,-890.25 79.5,-890.25 265.75,-890.25 265.75,-890.25 79.5,-890.25"/>
+<polygon fill="none" stroke="#71767a" points="79.5,-785.5 79.5,-920.25 265.75,-920.25 265.75,-785.5 79.5,-785.5"/>
+</a>
+</g>
+</g>
+<!-- PublicService&#45;&gt;PublicOrganisation -->
+<g id="edge2" class="edge">
+<title>PublicService&#45;&gt;PublicOrganisation</title>
+<path fill="none" stroke="#555555" d="M559.34,-1606.77C415.2,-1556.95 165.63,-1443.99 89.62,-1241.25 50.1,-1135.81 95.07,-1006.8 132.64,-927.49"/>
+<polygon fill="#555555" stroke="#555555" points="134.77,-928.71 135.59,-921.34 130.35,-926.59 134.77,-928.71"/>
+<text xml:space="preserve" text-anchor="middle" x="145.12" y="-1232.7" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">competentAuthority 1..*</text>
+</g>
+<!-- Channel -->
+<g id="node3" class="node">
+<title>Channel</title>
+<g id="a_node3"><a xlink:href="#entity-Channel" xlink:title="Channel">
+<polygon fill="#e7f0fb" stroke="none" points="261.62,-1180 261.62,-1209 485.62,-1209 485.62,-1180 261.62,-1180"/>
+<text xml:space="preserve" text-anchor="start" x="343.25" y="-1197.45" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#1b1b1b">m8g:Channel</text>
+<text xml:space="preserve" text-anchor="start" x="346.62" y="-1185.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#1b1b1b">Channel</text>
+<text xml:space="preserve" text-anchor="start" x="265.62" y="-1167.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">category</text>
+<text xml:space="preserve" text-anchor="start" x="308.38" y="-1167.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : usv:channel&#45;type [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="265.62" y="-1146.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">identifier</text>
+<text xml:space="preserve" text-anchor="start" x="309.12" y="-1146.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : Literal [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="265.62" y="-1126" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">apiSpecification</text>
+<text xml:space="preserve" text-anchor="start" x="342.88" y="-1126" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : IRI [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="265.62" y="-1105.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">conformsTo</text>
+<text xml:space="preserve" text-anchor="start" x="321.88" y="-1105.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : usv:api&#45;standard [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="265.62" y="-1084.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">description</text>
+<text xml:space="preserve" text-anchor="start" x="319.62" y="-1084.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="265.62" y="-1063.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">endpointURL</text>
+<text xml:space="preserve" text-anchor="start" x="327.88" y="-1063.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : anyURI [0..1]</text>
+<text xml:space="preserve" text-anchor="start" x="265.62" y="-1043" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">identityAssurance</text>
+<text xml:space="preserve" text-anchor="start" x="353.38" y="-1043" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : usv:ial [0..1]</text>
+<text xml:space="preserve" text-anchor="start" x="265.62" y="-1022.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">identityProvider</text>
+<text xml:space="preserve" text-anchor="start" x="343.62" y="-1022.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : usv:identity&#45;provider [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="265.62" y="-1001.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">processingTime</text>
+<text xml:space="preserve" text-anchor="start" x="342.88" y="-1001.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : duration [0..1]</text>
+<text xml:space="preserve" text-anchor="start" x="265.62" y="-980.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">protocolVersion</text>
+<text xml:space="preserve" text-anchor="start" x="341.38" y="-980.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : string [0..*]</text>
+<polygon fill="#71767a" stroke="#71767a" points="260.62,-1180 260.62,-1180 486.62,-1180 486.62,-1180 260.62,-1180"/>
+<polygon fill="none" stroke="#71767a" points="260.62,-971.5 260.62,-1210 486.62,-1210 486.62,-971.5 260.62,-971.5"/>
+</a>
+</g>
+</g>
+<!-- PublicService&#45;&gt;Channel -->
+<g id="edge1" class="edge">
+<title>PublicService&#45;&gt;Channel</title>
+<path fill="none" stroke="#555555" d="M559.3,-1541.09C520.52,-1499.92 479.74,-1449.18 453.62,-1396 420.46,-1328.48 440.11,-1302.66 420.62,-1230 419.54,-1225.97 418.41,-1221.89 417.23,-1217.78"/>
+<polygon fill="#555555" stroke="#555555" points="419.65,-1217.33 415.34,-1211.29 414.95,-1218.7 419.65,-1217.33"/>
+<text xml:space="preserve" text-anchor="middle" x="483.62" y="-1325.7" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">channels 1..*</text>
+</g>
+<!-- Cost -->
+<g id="node4" class="node">
+<title>Cost</title>
+<g id="a_node4"><a xlink:href="#entity-Cost" xlink:title="Cost">
+<polygon fill="#f0f0f0" stroke="none" points="236.62,-1355.62 236.62,-1384.62 388.62,-1384.62 388.62,-1355.62 236.62,-1355.62"/>
+<text xml:space="preserve" text-anchor="start" x="290.88" y="-1373.08" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#1b1b1b">m8g:Cost</text>
+<text xml:space="preserve" text-anchor="start" x="297.25" y="-1361.23" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#1b1b1b">Cost</text>
+<text xml:space="preserve" text-anchor="start" x="240.62" y="-1343.12" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">currency</text>
+<text xml:space="preserve" text-anchor="start" x="282.62" y="-1343.12" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : skos:Concept [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="240.62" y="-1322.38" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">identifier</text>
+<text xml:space="preserve" text-anchor="start" x="284.12" y="-1322.38" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : Literal [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="240.62" y="-1301.62" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">value</text>
+<text xml:space="preserve" text-anchor="start" x="267.62" y="-1301.62" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : double [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="240.62" y="-1280.88" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">description</text>
+<text xml:space="preserve" text-anchor="start" x="294.62" y="-1280.88" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [0..*]</text>
+<polygon fill="#71767a" stroke="#71767a" points="235.62,-1355.62 235.62,-1355.62 389.62,-1355.62 389.62,-1355.62 235.62,-1355.62"/>
+<polygon fill="none" stroke="#71767a" points="235.62,-1271.62 235.62,-1385.62 389.62,-1385.62 389.62,-1271.62 235.62,-1271.62"/>
+</a>
+</g>
+</g>
+<!-- PublicService&#45;&gt;Cost -->
+<g id="edge4" class="edge">
+<title>PublicService&#45;&gt;Cost</title>
+<path fill="none" stroke="#555555" d="M559.32,-1574.19C501.48,-1535.98 430.76,-1483.92 376.88,-1427.25 366.85,-1416.7 357.4,-1404.41 348.98,-1392.16"/>
+<polygon fill="#555555" stroke="#555555" points="351.21,-1391.08 345.27,-1386.64 347.14,-1393.81 351.21,-1391.08"/>
+<text xml:space="preserve" text-anchor="middle" x="398.25" y="-1418.7" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">costs 0..*</text>
+</g>
+<!-- Requirement -->
+<g id="node5" class="node">
+<title>Requirement</title>
+<g id="a_node5"><a xlink:href="#entity-Requirement" xlink:title="Requirement">
+<polygon fill="#e7f0fb" stroke="none" points="506.62,-435.25 506.62,-464.25 658.62,-464.25 658.62,-435.25 506.62,-435.25"/>
+<text xml:space="preserve" text-anchor="start" x="541.38" y="-452.7" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#1b1b1b">m8g:Requirement</text>
+<text xml:space="preserve" text-anchor="start" x="539.12" y="-440.85" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#1b1b1b">Requirement</text>
+<text xml:space="preserve" text-anchor="start" x="510.62" y="-422.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">identifier</text>
+<text xml:space="preserve" text-anchor="start" x="554.12" y="-422.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : Literal [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="510.62" y="-402" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">title</text>
+<text xml:space="preserve" text-anchor="start" x="530.12" y="-402" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="510.62" y="-381.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">category</text>
+<text xml:space="preserve" text-anchor="start" x="553.38" y="-381.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : skos:Concept [0..*]</text>
+<polygon fill="#71767a" stroke="#71767a" points="505.62,-435.25 505.62,-435.25 659.62,-435.25 659.62,-435.25 505.62,-435.25"/>
+<polygon fill="none" stroke="#71767a" points="505.62,-372 505.62,-465.25 659.62,-465.25 659.62,-372 505.62,-372"/>
+</a>
+</g>
+</g>
+<!-- PublicService&#45;&gt;Requirement -->
+<g id="edge12" class="edge">
+<title>PublicService&#45;&gt;Requirement</title>
+<path fill="none" stroke="#555555" d="M707.78,-1447.28C713.61,-1408.54 717.62,-1367.94 717.62,-1329.62 717.62,-1329.62 717.62,-1329.62 717.62,-944.88 717.62,-893.37 681.9,-530.67 657.62,-485.25 655.05,-480.43 651.97,-475.8 648.54,-471.39"/>
+<polygon fill="#555555" stroke="#555555" points="650.63,-470.07 644.27,-466.25 646.86,-473.2 650.63,-470.07"/>
+<text xml:space="preserve" text-anchor="middle" x="757.75" y="-942.95" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">requirements 0..*</text>
+</g>
+<!-- Rule -->
+<g id="node9" class="node">
+<title>Rule</title>
+<g id="a_node9"><a xlink:href="#entity-Rule" xlink:title="Rule">
+<polygon fill="#f0f0f0" stroke="none" points="487.12,-290.75 487.12,-319.75 678.12,-319.75 678.12,-290.75 487.12,-290.75"/>
+<text xml:space="preserve" text-anchor="start" x="561.25" y="-308.2" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#1b1b1b">cpsv:Rule</text>
+<text xml:space="preserve" text-anchor="start" x="568" y="-296.35" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#1b1b1b">Rule</text>
+<text xml:space="preserve" text-anchor="start" x="491.12" y="-278.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">description</text>
+<text xml:space="preserve" text-anchor="start" x="545.12" y="-278.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="491.12" y="-257.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">identifier</text>
+<text xml:space="preserve" text-anchor="start" x="534.62" y="-257.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : Literal [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="491.12" y="-236.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">title</text>
+<text xml:space="preserve" text-anchor="start" x="510.62" y="-236.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="491.12" y="-216" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">category</text>
+<text xml:space="preserve" text-anchor="start" x="533.88" y="-216" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : skos:Concept [0..1]</text>
+<text xml:space="preserve" text-anchor="start" x="491.12" y="-195.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">computableRule</text>
+<text xml:space="preserve" text-anchor="start" x="570.62" y="-195.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : IRI [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="491.12" y="-174.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">language</text>
+<text xml:space="preserve" text-anchor="start" x="536.12" y="-174.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : dct:LinguisticSystem [0..*]</text>
+<polygon fill="#71767a" stroke="#71767a" points="486.12,-290.75 486.12,-290.75 679.12,-290.75 679.12,-290.75 486.12,-290.75"/>
+<polygon fill="none" stroke="#71767a" points="486.12,-165.25 486.12,-320.75 679.12,-320.75 679.12,-165.25 486.12,-165.25"/>
+</a>
+</g>
+</g>
+<!-- PublicService&#45;&gt;Rule -->
+<g id="edge14" class="edge">
+<title>PublicService&#45;&gt;Rule</title>
+<path fill="none" stroke="#555555" d="M725.96,-1447.32C803.72,-1203.82 929.04,-805.43 939.62,-734.25 963.32,-574.98 1028.66,-501.99 933.62,-372 877,-294.55 768.62,-263.87 687.21,-251.76"/>
+<polygon fill="#555555" stroke="#555555" points="687.69,-249.36 680.42,-250.8 687,-254.21 687.69,-249.36"/>
+<text xml:space="preserve" text-anchor="middle" x="948.08" y="-849.95" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">rules 0..*</text>
+</g>
+<!-- Evidence -->
+<g id="node10" class="node">
+<title>Evidence</title>
+<g id="a_node10"><a xlink:href="#entity-Evidence" xlink:title="Evidence">
+<polygon fill="#f0f0f0" stroke="none" points="246.38,-704.25 246.38,-733.25 438.88,-733.25 438.88,-704.25 246.38,-704.25"/>
+<text xml:space="preserve" text-anchor="start" x="310" y="-721.7" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#1b1b1b">m8g:Evidence</text>
+<text xml:space="preserve" text-anchor="start" x="313" y="-709.85" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#1b1b1b">Evidence</text>
+<text xml:space="preserve" text-anchor="start" x="250.38" y="-691.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">identifier</text>
+<text xml:space="preserve" text-anchor="start" x="293.88" y="-691.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : Literal [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="250.38" y="-671" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">title</text>
+<text xml:space="preserve" text-anchor="start" x="269.88" y="-671" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="250.38" y="-650.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">category</text>
+<text xml:space="preserve" text-anchor="start" x="293.12" y="-650.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : skos:Concept [0..1]</text>
+<text xml:space="preserve" text-anchor="start" x="250.38" y="-629.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">conformsTo</text>
+<text xml:space="preserve" text-anchor="start" x="306.62" y="-629.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : m8g:EvidenceType [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="250.38" y="-608.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">description</text>
+<text xml:space="preserve" text-anchor="start" x="304.38" y="-608.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="250.38" y="-588" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">formNumber</text>
+<text xml:space="preserve" text-anchor="start" x="312.62" y="-588" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : string [0..1]</text>
+<text xml:space="preserve" text-anchor="start" x="250.38" y="-567.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">language</text>
+<text xml:space="preserve" text-anchor="start" x="295.38" y="-567.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : dct:LinguisticSystem [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="250.38" y="-546.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">ombControlNumber</text>
+<text xml:space="preserve" text-anchor="start" x="346.38" y="-546.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : string [0..1]</text>
+<text xml:space="preserve" text-anchor="start" x="250.38" y="-525.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">page</text>
+<text xml:space="preserve" text-anchor="start" x="274.38" y="-525.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : foaf:Document [0..*]</text>
+<polygon fill="#71767a" stroke="#71767a" points="245.38,-704.25 245.38,-704.25 439.88,-704.25 439.88,-704.25 245.38,-704.25"/>
+<polygon fill="none" stroke="#71767a" points="245.38,-516.5 245.38,-734.25 439.88,-734.25 439.88,-516.5 245.38,-516.5"/>
+</a>
+</g>
+</g>
+<!-- PublicService&#45;&gt;Evidence -->
+<g id="edge7" class="edge">
+<title>PublicService&#45;&gt;Evidence</title>
+<path fill="none" stroke="#555555" d="M594.79,-1447.35C570.65,-1374.07 545.87,-1289.05 530.62,-1210 524.93,-1180.48 529.46,-962.84 509.62,-940.25 481.16,-907.83 445.63,-950.26 414.62,-920.25 407.83,-913.67 385.88,-821.45 367.99,-742.04"/>
+<polygon fill="#555555" stroke="#555555" points="370.42,-741.68 366.49,-735.39 365.64,-742.75 370.42,-741.68"/>
+<text xml:space="preserve" text-anchor="middle" x="554.62" y="-1087.83" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">inputs 0..*</text>
+</g>
+<!-- Output -->
+<g id="node11" class="node">
+<title>Output</title>
+<g id="a_node11"><a xlink:href="#entity-Output" xlink:title="Output">
+<polygon fill="#f0f0f0" stroke="none" points="799.12,-1366 799.12,-1395 990.12,-1395 990.12,-1366 799.12,-1366"/>
+<text xml:space="preserve" text-anchor="start" x="866.5" y="-1383.45" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#1b1b1b">m8g:Output</text>
+<text xml:space="preserve" text-anchor="start" x="871" y="-1371.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#1b1b1b">Output</text>
+<text xml:space="preserve" text-anchor="start" x="803.12" y="-1353.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">identifier</text>
+<text xml:space="preserve" text-anchor="start" x="846.62" y="-1353.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : Literal [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="803.12" y="-1332.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">title</text>
+<text xml:space="preserve" text-anchor="start" x="822.62" y="-1332.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="803.12" y="-1312" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">category</text>
+<text xml:space="preserve" text-anchor="start" x="845.88" y="-1312" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : skos:Concept [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="803.12" y="-1291.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">description</text>
+<text xml:space="preserve" text-anchor="start" x="857.12" y="-1291.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="803.12" y="-1270.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">language</text>
+<text xml:space="preserve" text-anchor="start" x="848.12" y="-1270.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : dct:LinguisticSystem [0..*]</text>
+<polygon fill="#71767a" stroke="#71767a" points="798.12,-1366 798.12,-1366 991.12,-1366 991.12,-1366 798.12,-1366"/>
+<polygon fill="none" stroke="#71767a" points="798.12,-1261.25 798.12,-1396 991.12,-1396 991.12,-1261.25 798.12,-1261.25"/>
+</a>
+</g>
+</g>
+<!-- PublicService&#45;&gt;Output -->
+<g id="edge9" class="edge">
+<title>PublicService&#45;&gt;Output</title>
+<path fill="none" stroke="#555555" d="M769.86,-1496.97C794.18,-1464.36 819.07,-1430.97 840.17,-1402.67"/>
+<polygon fill="#555555" stroke="#555555" points="842.04,-1404.26 844.26,-1397.18 838.11,-1401.33 842.04,-1404.26"/>
+<text xml:space="preserve" text-anchor="middle" x="854.04" y="-1418.7" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">outputs 0..*</text>
+</g>
+<!-- LegalResource -->
+<g id="node12" class="node">
+<title>LegalResource</title>
+<g id="a_node12"><a xlink:href="#entity-LegalResource" xlink:title="LegalResource">
+<polygon fill="#f0f0f0" stroke="none" points="1,-84 1,-113 128.25,-113 128.25,-84 1,-84"/>
+<text xml:space="preserve" text-anchor="start" x="26" y="-101.45" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#1b1b1b">eli:LegalResource</text>
+<text xml:space="preserve" text-anchor="start" x="15.5" y="-89.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#1b1b1b">LegalResource</text>
+<text xml:space="preserve" text-anchor="start" x="5" y="-71.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">page</text>
+<text xml:space="preserve" text-anchor="start" x="29" y="-71.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : IRI [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="5" y="-50.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">cfrCitation</text>
+<text xml:space="preserve" text-anchor="start" x="56" y="-50.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : string [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="5" y="-30" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">publicLaw</text>
+<text xml:space="preserve" text-anchor="start" x="53.75" y="-30" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : string [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="5" y="-9.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">uscCitation</text>
+<text xml:space="preserve" text-anchor="start" x="59.75" y="-9.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : string [0..*]</text>
+<polygon fill="#71767a" stroke="#71767a" points="0,-84 0,-84 129.25,-84 129.25,-84 0,-84"/>
+<polygon fill="none" stroke="#71767a" points="0,0 0,-114 129.25,-114 129.25,0 0,0"/>
+</a>
+</g>
+</g>
+<!-- PublicService&#45;&gt;LegalResource -->
+<g id="edge8" class="edge">
+<title>PublicService&#45;&gt;LegalResource</title>
+<path fill="none" stroke="#555555" d="M559.27,-1632.39C382.57,-1616.48 45.62,-1556.41 45.62,-1329.62 45.62,-1329.62 45.62,-1329.62 45.62,-242 45.62,-202.01 50.12,-157.39 54.74,-122.11"/>
+<polygon fill="#555555" stroke="#555555" points="57.15,-122.57 55.65,-115.31 52.29,-121.92 57.15,-122.57"/>
+<text xml:space="preserve" text-anchor="middle" x="88.75" y="-756.95" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">legalResources 0..*</text>
+</g>
+<!-- Representation -->
+<g id="node13" class="node">
+<title>Representation</title>
+<g id="a_node13"><a xlink:href="#entity-Representation" xlink:title="Representation">
+<polygon fill="#1a4480" stroke="none" points="426.88,-859.12 426.88,-888.12 682.38,-888.12 682.38,-859.12 426.88,-859.12"/>
+<text xml:space="preserve" text-anchor="start" x="529.88" y="-876.58" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#ffffff">«CPSV&#45;US»</text>
+<text xml:space="preserve" text-anchor="start" x="502.5" y="-864.73" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#ffffff">Representation</text>
+<text xml:space="preserve" text-anchor="start" x="430.88" y="-846.62" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">description</text>
+<text xml:space="preserve" text-anchor="start" x="484.88" y="-846.62" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : Literal [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="430.88" y="-825.88" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">representativeType</text>
+<text xml:space="preserve" text-anchor="start" x="524.62" y="-825.88" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : usv:representative&#45;type [1..1]</text>
+<polygon fill="#71767a" stroke="#71767a" points="425.88,-859.12 425.88,-859.12 683.38,-859.12 683.38,-859.12 425.88,-859.12"/>
+<polygon fill="none" stroke="#71767a" points="425.88,-816.62 425.88,-889.12 683.38,-889.12 683.38,-816.62 425.88,-816.62"/>
+</a>
+</g>
+</g>
+<!-- PublicService&#45;&gt;Representation -->
+<g id="edge11" class="edge">
+<title>PublicService&#45;&gt;Representation</title>
+<path fill="none" stroke="#555555" d="M640.53,-1447.4C632.35,-1382.05 623.24,-1308.46 615.12,-1241.25 600.66,-1121.42 605.11,-1090.28 583.62,-971.5 579.13,-946.63 572.46,-919.2 566.66,-897.08"/>
+<polygon fill="#555555" stroke="#555555" points="569.03,-896.48 564.87,-890.35 564.3,-897.74 569.03,-896.48"/>
+<text xml:space="preserve" text-anchor="middle" x="657.88" y="-1232.7" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">representation 0..*</text>
+</g>
+<!-- LifeEvent -->
+<g id="node14" class="node">
+<title>LifeEvent</title>
+<g id="a_node14"><a xlink:href="#entity-LifeEvent" xlink:title="LifeEvent">
+<polygon fill="#f0f0f0" stroke="none" points="1014.5,-1355.62 1014.5,-1384.62 1168.75,-1384.62 1168.75,-1355.62 1014.5,-1355.62"/>
+<text xml:space="preserve" text-anchor="start" x="1058.62" y="-1373.08" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#1b1b1b">m8g:LifeEvent</text>
+<text xml:space="preserve" text-anchor="start" x="1060.12" y="-1361.23" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#1b1b1b">LifeEvent</text>
+<text xml:space="preserve" text-anchor="start" x="1018.5" y="-1343.12" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">category</text>
+<text xml:space="preserve" text-anchor="start" x="1061.25" y="-1343.12" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : usv:life&#45;event [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="1018.5" y="-1322.38" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">identifier</text>
+<text xml:space="preserve" text-anchor="start" x="1062" y="-1322.38" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : Literal [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="1018.5" y="-1301.62" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">title</text>
+<text xml:space="preserve" text-anchor="start" x="1038" y="-1301.62" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="1018.5" y="-1280.88" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">description</text>
+<text xml:space="preserve" text-anchor="start" x="1072.5" y="-1280.88" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [0..*]</text>
+<polygon fill="#71767a" stroke="#71767a" points="1013.5,-1355.62 1013.5,-1355.62 1169.75,-1355.62 1169.75,-1355.62 1013.5,-1355.62"/>
+<polygon fill="none" stroke="#71767a" points="1013.5,-1271.62 1013.5,-1385.62 1169.75,-1385.62 1169.75,-1271.62 1013.5,-1271.62"/>
+</a>
+</g>
+</g>
+<!-- PublicService&#45;&gt;LifeEvent -->
+<g id="edge5" class="edge">
+<title>PublicService&#45;&gt;LifeEvent</title>
+<path fill="none" stroke="#555555" d="M770.05,-1563.39C836.92,-1515.79 925.12,-1452.65 1002.62,-1396 1005.11,-1394.19 1007.62,-1392.34 1010.16,-1390.48"/>
+<polygon fill="#555555" stroke="#555555" points="1011.52,-1392.52 1015.7,-1386.4 1008.61,-1388.58 1011.52,-1392.52"/>
+<text xml:space="preserve" text-anchor="middle" x="990.93" y="-1418.7" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">events 0..*</text>
+</g>
+<!-- BusinessEvent -->
+<g id="node15" class="node">
+<title>BusinessEvent</title>
+<g id="a_node15"><a xlink:href="#entity-BusinessEvent" xlink:title="BusinessEvent">
+<polygon fill="#f0f0f0" stroke="none" points="1193,-1355.62 1193,-1384.62 1374.25,-1384.62 1374.25,-1355.62 1193,-1355.62"/>
+<text xml:space="preserve" text-anchor="start" x="1239" y="-1373.08" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#1b1b1b">m8g:BusinessEvent</text>
+<text xml:space="preserve" text-anchor="start" x="1234.5" y="-1361.23" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#1b1b1b">BusinessEvent</text>
+<text xml:space="preserve" text-anchor="start" x="1197" y="-1343.12" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">category</text>
+<text xml:space="preserve" text-anchor="start" x="1239.75" y="-1343.12" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : usv:business&#45;event [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="1197" y="-1322.38" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">identifier</text>
+<text xml:space="preserve" text-anchor="start" x="1240.5" y="-1322.38" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : Literal [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="1197" y="-1301.62" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">title</text>
+<text xml:space="preserve" text-anchor="start" x="1216.5" y="-1301.62" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [1..*]</text>
+<text xml:space="preserve" text-anchor="start" x="1197" y="-1280.88" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">description</text>
+<text xml:space="preserve" text-anchor="start" x="1251" y="-1280.88" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : text [0..*]</text>
+<polygon fill="#71767a" stroke="#71767a" points="1192,-1355.62 1192,-1355.62 1375.25,-1355.62 1375.25,-1355.62 1192,-1355.62"/>
+<polygon fill="none" stroke="#71767a" points="1192,-1271.62 1192,-1385.62 1375.25,-1385.62 1375.25,-1271.62 1192,-1271.62"/>
+</a>
+</g>
+</g>
+<!-- PublicService&#45;&gt;BusinessEvent -->
+<g id="edge6" class="edge">
+<title>PublicService&#45;&gt;BusinessEvent</title>
+<path fill="none" stroke="#555555" d="M769.95,-1593.65C875.69,-1547.86 1042.32,-1472.56 1180.62,-1396 1184.25,-1393.99 1187.93,-1391.9 1191.62,-1389.76"/>
+<polygon fill="#555555" stroke="#555555" points="1192.64,-1392 1197.43,-1386.34 1190.15,-1387.78 1192.64,-1392"/>
+<text xml:space="preserve" text-anchor="middle" x="1164.77" y="-1418.7" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">events 0..*</text>
+</g>
+<!-- ContactPoint -->
+<g id="node16" class="node">
+<title>ContactPoint</title>
+<g id="a_node16"><a xlink:href="#entity-ContactPoint" xlink:title="ContactPoint">
+<polygon fill="#f0f0f0" stroke="none" points="1398.62,-1324.5 1398.62,-1353.5 1574.62,-1353.5 1574.62,-1324.5 1398.62,-1324.5"/>
+<text xml:space="preserve" text-anchor="start" x="1445.75" y="-1341.95" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#1b1b1b">m8g:ContactPoint</text>
+<text xml:space="preserve" text-anchor="start" x="1442.75" y="-1330.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#1b1b1b">ContactPoint</text>
+<text xml:space="preserve" text-anchor="start" x="1402.62" y="-1312" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1b1b1b">contactPage</text>
+<text xml:space="preserve" text-anchor="start" x="1461.88" y="-1312" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : foaf:Document [0..*]</text>
+<polygon fill="#71767a" stroke="#71767a" points="1397.62,-1324.5 1397.62,-1324.5 1575.62,-1324.5 1575.62,-1324.5 1397.62,-1324.5"/>
+<polygon fill="none" stroke="#71767a" points="1397.62,-1302.75 1397.62,-1354.5 1575.62,-1354.5 1575.62,-1302.75 1397.62,-1302.75"/>
+</a>
+</g>
+</g>
+<!-- PublicService&#45;&gt;ContactPoint -->
+<g id="edge3" class="edge">
+<title>PublicService&#45;&gt;ContactPoint</title>
+<path fill="none" stroke="#555555" d="M769.92,-1612.15C913.6,-1574.65 1177.14,-1498.43 1386.62,-1396 1407.61,-1385.74 1429.4,-1371.73 1447.26,-1359.23"/>
+<polygon fill="#555555" stroke="#555555" points="1448.62,-1361.27 1452.91,-1355.22 1445.79,-1357.27 1448.62,-1361.27"/>
+<text xml:space="preserve" text-anchor="middle" x="1371.28" y="-1418.7" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">contactPoints 0..*</text>
+</g>
+<!-- Channel&#45;&gt;PublicOrganisation -->
+<g id="edge17" class="edge">
+<title>Channel&#45;&gt;PublicOrganisation</title>
+<path fill="none" stroke="#555555" d="M260.9,-985.13C250.71,-974.12 240.86,-962.8 231.88,-951.5 225.8,-943.86 219.87,-935.55 214.26,-927.11"/>
+<polygon fill="#555555" stroke="#555555" points="216.33,-925.79 210.45,-921.27 212.22,-928.47 216.33,-925.79"/>
+<text xml:space="preserve" text-anchor="middle" x="262.25" y="-942.95" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">ownedBy 0..*</text>
+</g>
+<!-- Channel&#45;&gt;Evidence -->
+<g id="edge16" class="edge">
+<title>Channel&#45;&gt;Evidence</title>
+<path fill="none" stroke="#555555" d="M336.5,-971.6C332.41,-954.52 328.91,-937.04 326.62,-920.25 318.7,-861.98 321.13,-796.71 326.21,-742.5"/>
+<polygon fill="#555555" stroke="#555555" points="328.63,-742.96 326.87,-735.75 323.75,-742.48 328.63,-742.96"/>
+<text xml:space="preserve" text-anchor="middle" x="350.62" y="-849.95" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">inputs 0..*</text>
+</g>
+<!-- Channel&#45;&gt;Representation -->
+<g id="edge15" class="edge">
+<title>Channel&#45;&gt;Representation</title>
+<path fill="none" stroke="#555555" d="M449.9,-971.74C457.68,-960.92 465.66,-950.27 473.62,-940.25 485.93,-924.76 500.44,-908.71 513.75,-894.7"/>
+<polygon fill="#555555" stroke="#555555" points="515.25,-896.68 518.32,-889.93 511.71,-893.29 515.25,-896.68"/>
+<text xml:space="preserve" text-anchor="middle" x="535.12" y="-942.95" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">acceptsRepresentation 0..*</text>
+</g>
+<!-- Cost&#45;&gt;PublicOrganisation -->
+<g id="edge18" class="edge">
+<title>Cost&#45;&gt;PublicOrganisation</title>
+<path fill="none" stroke="#555555" d="M249.64,-1271.77C218.21,-1243.57 186.39,-1214.38 184.38,-1210 142.94,-1119.84 148.82,-1002.85 158.98,-928.05"/>
+<polygon fill="#555555" stroke="#555555" points="161.35,-928.81 159.9,-921.54 156.5,-928.13 161.35,-928.81"/>
+<text xml:space="preserve" text-anchor="middle" x="217" y="-1087.83" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">definedBy 0..*</text>
+</g>
+<!-- Cost&#45;&gt;Channel -->
+<g id="edge19" class="edge">
+<title>Cost&#45;&gt;Channel</title>
+<path fill="none" stroke="#555555" d="M309.02,-1271.71C309.2,-1257.95 310.3,-1243.35 313.12,-1230 313.99,-1225.94 314.97,-1221.85 316.06,-1217.76"/>
+<polygon fill="#555555" stroke="#555555" points="318.33,-1218.73 317.88,-1211.33 313.62,-1217.4 318.33,-1218.73"/>
+<text xml:space="preserve" text-anchor="middle" x="366.38" y="-1232.7" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">ifAccessedThrough 0..1</text>
+</g>
+<!-- Requirement&#45;&gt;Rule -->
+<g id="edge20" class="edge">
+<title>Requirement&#45;&gt;Rule</title>
+<path fill="none" stroke="#555555" d="M582.62,-372.01C582.62,-358.7 582.62,-343.71 582.62,-328.79"/>
+<polygon fill="#555555" stroke="#555555" points="585.08,-329.04 582.63,-322.04 580.18,-329.04 585.08,-329.04"/>
+<text xml:space="preserve" text-anchor="middle" x="604.38" y="-343.45" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">fulfils 0..*</text>
+</g>
+<!-- Requirement&#45;&gt;Evidence -->
+<g id="edge21" class="edge">
+<title>Requirement&#45;&gt;Evidence</title>
+<path fill="none" stroke="#555555" d="M505.76,-424.19C419.68,-431.1 288.16,-447.64 257.38,-485.25 251.38,-492.57 248.41,-500.35 247.76,-508.34"/>
+<polygon fill="#555555" stroke="#555555" points="245.31,-508.27 247.87,-515.23 250.21,-508.19 245.31,-508.27"/>
+<text xml:space="preserve" text-anchor="middle" x="312.5" y="-487.95" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">supportingEvidence 0..*</text>
+</g>
+<!-- Criterion -->
+<g id="node6" class="node">
+<title>Criterion</title>
+<g id="a_node6"><a xlink:href="#entity-Criterion" xlink:title="Criterion">
+<polygon fill="#f0f0f0" stroke="none" points="463.38,-621.25 463.38,-650.25 649.88,-650.25 649.88,-621.25 463.38,-621.25"/>
+<text xml:space="preserve" text-anchor="start" x="525.5" y="-638.7" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#1b1b1b">m8g:Criterion</text>
+<text xml:space="preserve" text-anchor="start" x="527" y="-626.85" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#1b1b1b">Criterion</text>
+<text xml:space="preserve" text-anchor="start" x="467.38" y="-608.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">combination</text>
+<text xml:space="preserve" text-anchor="start" x="528.12" y="-608.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : usv:combination [0..1]</text>
+<polygon fill="#71767a" stroke="#71767a" points="462.38,-621.25 462.38,-621.25 650.88,-621.25 650.88,-621.25 462.38,-621.25"/>
+<polygon fill="none" stroke="#71767a" points="462.38,-599.5 462.38,-651.25 650.88,-651.25 650.88,-599.5 462.38,-599.5"/>
+</a>
+</g>
+</g>
+<!-- Criterion&#45;&gt;Requirement -->
+<g id="edge22" class="edge">
+<title>Criterion&#45;&gt;Requirement</title>
+<path fill="none" stroke="#555555" d="M547.68,-599.74C538.78,-571.53 528,-524.19 539.62,-485.25 540.92,-480.93 542.59,-476.62 544.53,-472.41"/>
+<polygon fill="#555555" stroke="#555555" points="546.66,-473.63 547.61,-466.28 542.28,-471.44 546.66,-473.63"/>
+<text xml:space="preserve" text-anchor="middle" x="589.12" y="-487.95" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">subRequirements 1..*</text>
+</g>
+<!-- Criterion&#45;&gt;Requirement -->
+<g id="edge23" class="edge">
+<title>Criterion&#45;&gt;Requirement</title>
+<path fill="none" stroke="#555555" d="M578.97,-599.67C599.28,-575.41 627.83,-536.34 639.62,-496.5 641.76,-489.29 641.36,-482.22 639.25,-475.47"/>
+<polygon fill="none" stroke="#555555" points="642.53,-474.25 635.26,-466.54 636.14,-477.1 642.53,-474.25"/>
+</g>
+<!-- Constraint -->
+<g id="node7" class="node">
+<title>Constraint</title>
+<g id="a_node7"><a xlink:href="#entity-Constraint" xlink:title="Constraint">
+<polygon fill="#f0f0f0" stroke="none" points="719.5,-642 719.5,-671 927.75,-671 927.75,-642 719.5,-642"/>
+<text xml:space="preserve" text-anchor="start" x="788.38" y="-659.45" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#1b1b1b">m8g:Constraint</text>
+<text xml:space="preserve" text-anchor="start" x="788" y="-647.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#1b1b1b">Constraint</text>
+<text xml:space="preserve" text-anchor="start" x="723.5" y="-629.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">operator</text>
+<text xml:space="preserve" text-anchor="start" x="764.75" y="-629.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : usv:comparison&#45;operator [1..1]</text>
+<text xml:space="preserve" text-anchor="start" x="723.5" y="-608.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">allowedValue</text>
+<text xml:space="preserve" text-anchor="start" x="788.75" y="-608.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : IRI [0..*]</text>
+<text xml:space="preserve" text-anchor="start" x="723.5" y="-588" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">threshold</text>
+<text xml:space="preserve" text-anchor="start" x="769.25" y="-588" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : decimal [0..1]</text>
+<polygon fill="#71767a" stroke="#71767a" points="718.5,-642 718.5,-642 928.75,-642 928.75,-642 718.5,-642"/>
+<polygon fill="none" stroke="#71767a" points="718.5,-578.75 718.5,-672 928.75,-672 928.75,-578.75 718.5,-578.75"/>
+</a>
+</g>
+</g>
+<!-- Constraint&#45;&gt;Requirement -->
+<g id="edge25" class="edge">
+<title>Constraint&#45;&gt;Requirement</title>
+<path fill="none" stroke="#555555" d="M790.52,-579.05C767.73,-549.91 735.54,-512.53 701.62,-485.25 691.57,-477.16 680.38,-469.54 669,-462.54"/>
+<polygon fill="none" stroke="#555555" points="671.1,-459.72 660.72,-457.6 667.51,-465.73 671.1,-459.72"/>
+</g>
+<!-- InformationConcept -->
+<g id="node8" class="node">
+<title>InformationConcept</title>
+<g id="a_node8"><a xlink:href="#entity-InformationConcept" xlink:title="InformationConcept">
+<polygon fill="#f0f0f0" stroke="none" points="725.5,-414.5 725.5,-443.5 921.75,-443.5 921.75,-414.5 725.5,-414.5"/>
+<text xml:space="preserve" text-anchor="start" x="766.62" y="-431.95" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#1b1b1b">m8g:InformationConcept</text>
+<text xml:space="preserve" text-anchor="start" x="756.5" y="-420.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#1b1b1b">InformationConcept</text>
+<text xml:space="preserve" text-anchor="start" x="729.5" y="-402" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1a4480">category</text>
+<text xml:space="preserve" text-anchor="start" x="772.25" y="-402" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#71767a"> : usv:eligibility&#45;variable [1..1]</text>
+<polygon fill="#71767a" stroke="#71767a" points="724.5,-414.5 724.5,-414.5 922.75,-414.5 922.75,-414.5 724.5,-414.5"/>
+<polygon fill="none" stroke="#71767a" points="724.5,-392.75 724.5,-444.5 922.75,-444.5 922.75,-392.75 724.5,-392.75"/>
+</a>
+</g>
+</g>
+<!-- Constraint&#45;&gt;InformationConcept -->
+<g id="edge24" class="edge">
+<title>Constraint&#45;&gt;InformationConcept</title>
+<path fill="none" stroke="#555555" d="M823.62,-578.93C823.62,-540.7 823.62,-486.94 823.62,-452.69"/>
+<polygon fill="#555555" stroke="#555555" points="826.08,-452.94 823.63,-445.94 821.18,-452.94 826.08,-452.94"/>
+<text xml:space="preserve" text-anchor="middle" x="857.38" y="-487.95" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">constrains 1..1</text>
+</g>
+<!-- Rule&#45;&gt;LegalResource -->
+<g id="edge26" class="edge">
+<title>Rule&#45;&gt;LegalResource</title>
+<path fill="none" stroke="#555555" d="M486.41,-207.82C385.2,-171.87 228.22,-116.11 137.03,-83.72"/>
+<polygon fill="#555555" stroke="#555555" points="138.07,-81.49 130.65,-81.45 136.43,-86.1 138.07,-81.49"/>
+<text xml:space="preserve" text-anchor="middle" x="344.47" y="-136.7" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">implements 1..*</text>
+</g>
+<!-- Evidence&#45;&gt;Requirement -->
+<g id="edge27" class="edge">
+<title>Evidence&#45;&gt;Requirement</title>
+<path fill="none" stroke="#555555" d="M387.22,-516.76C394.95,-505.19 403.8,-494.34 413.88,-485.25 437.55,-463.89 468.95,-449.15 498.25,-439.14"/>
+<polygon fill="#555555" stroke="#555555" points="498.73,-441.57 504.61,-437.05 497.19,-436.91 498.73,-441.57"/>
+<text xml:space="preserve" text-anchor="middle" x="472.75" y="-487.95" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">supportsRequirement 0..*</text>
+</g>
+<!-- Representation&#45;&gt;Evidence -->
+<g id="edge28" class="edge">
+<title>Representation&#45;&gt;Evidence</title>
+<path fill="none" stroke="#555555" d="M521.5,-816.64C500.76,-794.58 472.8,-764.84 445.15,-735.43"/>
+<polygon fill="#555555" stroke="#555555" points="447.25,-734.08 440.67,-730.66 443.68,-737.44 447.25,-734.08"/>
+<text xml:space="preserve" text-anchor="middle" x="518.24" y="-756.95" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#333333">authorizationForm 0..*</text>
+</g>
+</g>
+</svg>
+</div><figcaption>Figure 1. CPSV-US classes and the properties that have a JSON term, generated from the shapes and the JSON-LD context. Dark blue: classes and properties added by CPSV-US. Hollow arrows: sub-class of. Select a class to see its properties in <a href="#entities">Appendix A</a>. <a href="/cpsv-us/diagram.svg">Open the diagram (SVG)</a>.</figcaption></figure>
+<h2 id="sec-5">5. Classes and obligations<a class="self" href="#sec-5" aria-label="Link to this section">#</a></h2>
+<p>JSON terms are the names used with the CPSV-US JSON-LD context
+(<code>context/cpsv-us.jsonld</code>). <strong>M</strong> = mandatory, <strong>R</strong> = recommended,
+<strong>O</strong> = optional. Items marked <strong>US</strong> are stricter than CPSV-AP or new in CPSV-US.</p>
+<h3 id="sec-5.1">5.1 PublicService (<a href="#entity-PublicService"><code>cpsv:PublicService</code></a>)<a class="self" href="#sec-5.1" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>JSON term</th>
+<th>Property</th>
+<th>Range</th>
+<th>Obl.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>identifier</code></td>
+<td><code>dct:identifier</code></td>
+<td>string</td>
+<td><span class="ob ob-M" title="Mandatory">M</span></td>
+</tr>
+<tr>
+<td><code>title</code></td>
+<td><code>dct:title</code></td>
+<td>text</td>
+<td><span class="ob ob-M" title="Mandatory">M</span></td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td><code>dct:description</code></td>
+<td>text</td>
+<td><span class="ob ob-M" title="Mandatory">M</span></td>
+</tr>
+<tr>
+<td><code>competentAuthority</code></td>
+<td><code>m8g:hasCompetentAuthority</code></td>
+<td>PublicOrganisation</td>
+<td><span class="ob ob-M" title="Mandatory">M</span></td>
+</tr>
+<tr>
+<td><code>serviceKind</code></td>
+<td><a href="#serviceKind"><code>cpsvus:serviceKind</code></a></td>
+<td><a href="/cpsv-us/vocab/service-kind.html"><code>usv:service-kind</code></a></td>
+<td><span class="ob ob-M" title="Mandatory">M</span> (US)</td>
+</tr>
+<tr>
+<td><code>deliveryModel</code></td>
+<td><a href="#deliveryModel"><code>cpsvus:deliveryModel</code></a></td>
+<td><a href="/cpsv-us/vocab/delivery-model.html"><code>usv:delivery-model</code></a></td>
+<td><span class="ob ob-M" title="Mandatory">M</span> (US)</td>
+</tr>
+<tr>
+<td><code>audience</code></td>
+<td><code>dct:audience</code></td>
+<td><a href="/cpsv-us/vocab/audience.html"><code>usv:audience</code></a></td>
+<td><span class="ob ob-M" title="Mandatory">M</span> (US)</td>
+</tr>
+<tr>
+<td><code>channels</code></td>
+<td><code>m8g:hasChannel</code></td>
+<td>Channel</td>
+<td><span class="ob ob-M" title="Mandatory">M</span> (US)</td>
+</tr>
+<tr>
+<td><code>source</code></td>
+<td><code>dct:source</code></td>
+<td>IRI</td>
+<td><span class="ob ob-M" title="Mandatory">M</span> (US)</td>
+</tr>
+<tr>
+<td><code>lastVerified</code></td>
+<td><a href="#lastVerified"><code>cpsvus:lastVerified</code></a></td>
+<td>xsd:date</td>
+<td><span class="ob ob-M" title="Mandatory">M</span> (US)</td>
+</tr>
+<tr>
+<td><code>assistanceListingNumber</code></td>
+<td><a href="#assistanceListingNumber"><code>cpsvus:assistanceListingNumber</code></a></td>
+<td><code>NN.NNN</code></td>
+<td><span class="ob ob-R" title="Recommended">R</span> where one exists (US)</td>
+</tr>
+<tr>
+<td><code>requirements</code></td>
+<td><code>m8g:holdsRequirement</code></td>
+<td>Requirement</td>
+<td><span class="ob ob-R" title="Recommended">R</span></td>
+</tr>
+<tr>
+<td><code>rules</code></td>
+<td><code>cpsv:follows</code></td>
+<td>Rule</td>
+<td><span class="ob ob-R" title="Recommended">R</span></td>
+</tr>
+<tr>
+<td><code>inputs</code></td>
+<td><code>cpsv:hasInput</code></td>
+<td>Evidence</td>
+<td><span class="ob ob-R" title="Recommended">R</span></td>
+</tr>
+<tr>
+<td><code>outputs</code></td>
+<td><code>cpsv:produces</code></td>
+<td>Output</td>
+<td><span class="ob ob-R" title="Recommended">R</span></td>
+</tr>
+<tr>
+<td><code>costs</code></td>
+<td><code>m8g:hasCost</code></td>
+<td>Cost</td>
+<td><span class="ob ob-R" title="Recommended">R</span> (state 0 for free services)</td>
+</tr>
+<tr>
+<td><code>legalResources</code></td>
+<td><code>m8g:hasLegalResource</code></td>
+<td>LegalResource</td>
+<td><span class="ob ob-R" title="Recommended">R</span></td>
+</tr>
+<tr>
+<td><code>events</code></td>
+<td><code>m8g:isGroupedBy</code></td>
+<td>LifeEvent / BusinessEvent</td>
+<td><span class="ob ob-R" title="Recommended">R</span></td>
+</tr>
+<tr>
+<td><code>representation</code></td>
+<td><a href="#allowsRepresentation"><code>cpsvus:allowsRepresentation</code></a></td>
+<td>Representation</td>
+<td><span class="ob ob-R" title="Recommended">R</span> (US)</td>
+</tr>
+<tr>
+<td><code>providedByHISP</code></td>
+<td><a href="#providedByHISP"><code>cpsvus:providedByHISP</code></a></td>
+<td>boolean</td>
+<td><span class="ob ob-O" title="Optional">O</span> (US)</td>
+</tr>
+<tr>
+<td><code>usaGovPage</code></td>
+<td><a href="#usaGovPage"><code>cpsvus:usaGovPage</code></a></td>
+<td>IRI</td>
+<td><span class="ob ob-O" title="Optional">O</span> (US)</td>
+</tr>
+<tr>
+<td><code>keyword</code>, <code>spatial</code>, <code>language</code>, <code>processingTime</code>, <code>status</code>, <code>contactPoints</code>, <code>relatedServices</code>, <code>requiresService</code></td>
+<td>as CPSV-AP</td>
+<td></td>
+<td><span class="ob ob-O" title="Optional">O</span></td>
+</tr>
+</tbody>
+</table>
+<p>A full description must not have <code>status</code> <a href="/cpsv-us/vocab/record-status.html#draft"><code>usv:record-status/draft</code></a>; that value
+marks a draft, which follows the draft profile in section <a href="#sec-5.9">5.9</a> instead.</p>
+<h3 id="sec-5.2">5.2 PublicOrganisation (<a href="#entity-PublicOrganisation"><code>m8g:PublicOrganisation</code></a>)<a class="self" href="#sec-5.2" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>JSON term</th>
+<th>Property</th>
+<th>Obl.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>identifier</code>, <code>title</code>, <code>prefLabel</code></td>
+<td><code>dct:identifier</code>, <code>dct:title</code>, <code>skos:prefLabel</code></td>
+<td><span class="ob ob-M" title="Mandatory">M</span></td>
+</tr>
+<tr>
+<td><code>spatial</code></td>
+<td><code>dct:spatial</code> (normally <code>country:USA</code>)</td>
+<td><span class="ob ob-M" title="Mandatory">M</span></td>
+</tr>
+<tr>
+<td><code>federalRegisterAgency</code></td>
+<td><a href="#federalRegisterAgency"><code>cpsvus:federalRegisterAgency</code></a>, the Federal Register API agency slug</td>
+<td><span class="ob ob-R" title="Recommended">R</span> (US)</td>
+</tr>
+<tr>
+<td><code>page</code></td>
+<td><code>foaf:page</code></td>
+<td><span class="ob ob-O" title="Optional">O</span></td>
+</tr>
+</tbody>
+</table>
+<h3 id="sec-5.3">5.3 Channel (<a href="#entity-Channel"><code>m8g:Channel</code></a>)<a class="self" href="#sec-5.3" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>JSON term</th>
+<th>Property</th>
+<th>Obl.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>identifier</code></td>
+<td><code>dct:identifier</code></td>
+<td><span class="ob ob-M" title="Mandatory">M</span></td>
+</tr>
+<tr>
+<td><code>category</code></td>
+<td><code>dct:type</code>, exactly one from <a href="/cpsv-us/vocab/channel-type.html"><code>usv:channel-type</code></a></td>
+<td><span class="ob ob-M" title="Mandatory">M</span> (US)</td>
+</tr>
+<tr>
+<td><code>endpointURL</code></td>
+<td><a href="#endpointURL"><code>cpsvus:endpointURL</code></a></td>
+<td><span class="ob ob-M" title="Mandatory">M</span> for online and API channels (US)</td>
+</tr>
+<tr>
+<td><code>conformsTo</code></td>
+<td><code>dct:conformsTo</code>, from <a href="/cpsv-us/vocab/api-standard.html"><code>usv:api-standard</code></a></td>
+<td><span class="ob ob-M" title="Mandatory">M</span> for API channels (US)</td>
+</tr>
+<tr>
+<td><code>apiSpecification</code></td>
+<td><a href="#apiSpecification"><code>cpsvus:apiSpecification</code></a>: the OpenAPI document or A2A Agent Card</td>
+<td><span class="ob ob-M" title="Mandatory">M</span> for OpenAPI and A2A channels (US)</td>
+</tr>
+<tr>
+<td><code>protocolVersion</code></td>
+<td><a href="#protocolVersion"><code>cpsvus:protocolVersion</code></a>, a supported revision of the standard</td>
+<td><span class="ob ob-R" title="Recommended">R</span> for API channels (US)</td>
+</tr>
+<tr>
+<td><code>acceptsRepresentation</code></td>
+<td><a href="#acceptsRepresentation"><code>cpsvus:acceptsRepresentation</code></a> → Representation</td>
+<td><span class="ob ob-O" title="Optional">O</span> (US); see 5.3.1</td>
+</tr>
+<tr>
+<td><code>identityProvider</code></td>
+<td><a href="#identityProvider"><code>cpsvus:identityProvider</code></a></td>
+<td><span class="ob ob-R" title="Recommended">R</span> when sign-in is required (US)</td>
+</tr>
+<tr>
+<td><code>identityAssurance</code></td>
+<td><a href="#identityAssurance"><code>cpsvus:identityAssurance</code></a> (<a href="/cpsv-us/vocab/ial.html#1"><code>usv:ial/1..3</code></a>)</td>
+<td><span class="ob ob-O" title="Optional">O</span> (US)</td>
+</tr>
+<tr>
+<td><code>processingTime</code>, <code>inputs</code>, <code>ownedBy</code>, <code>description</code></td>
+<td>as CPSV-AP</td>
+<td><span class="ob ob-O" title="Optional">O</span></td>
+</tr>
+</tbody>
+</table>
+<h4 id="sec-5.3.1">5.3.1 Agent channels<a class="self" href="#sec-5.3.1" aria-label="Link to this section">#</a></h4>
+<p>An agent channel is an API channel (<a href="/cpsv-us/vocab/channel-type.html#api"><code>usv:channel-type/api</code></a>) that software,
+including AI agents, can call. It is described with these fields:</p>
+<ul>
+<li><code>endpointURL</code>: where the agent connects. For MCP this is the server's MCP
+endpoint.</li>
+<li><code>conformsTo</code>: the standard it speaks, from <a href="/cpsv-us/vocab/api-standard.html"><code>usv:api-standard</code></a>:
+<ul>
+<li><code>openapi</code>: an HTTP API described by an OpenAPI document. <code>apiSpecification</code>
+links the document.</li>
+<li><code>mcp</code>: a remote Model Context Protocol server. MCP servers describe their
+tools, resources and supported revisions at run time (<code>server/discover</code>
+and <code>tools/list</code> in revision 2026-07-28), so there is no static document
+to link and <code>apiSpecification</code> is optional.</li>
+<li><code>a2a</code>: an Agent2Agent agent. <code>apiSpecification</code> links its Agent Card,
+normally <code>https://{domain}/.well-known/agent-card.json</code> (A2A 1.0).</li>
+</ul>
+</li>
+<li><code>protocolVersion</code>: each revision the endpoint supports, written as the
+standard writes it (<code>2026-07-28</code> for MCP, <code>1.0</code> for A2A, <code>3.1.1</code> for
+OpenAPI). It lets an agent skip endpoints it cannot talk to before
+connecting.</li>
+<li><code>identityProvider</code> and <code>identityAssurance</code>: as for any channel, the sign-in
+the agent's user must complete. How tokens are obtained is left to the
+standard: MCP authorization, for example, uses OAuth 2.1 and is discoverable
+from the endpoint.</li>
+<li><code>acceptsRepresentation</code>: which of the service's Representations (<a href="#sec-5.7">5.7</a>) the
+channel accepts, which is how delegated consent is expressed. An agent acting
+for a person checks that the channel accepts a Representation that covers
+its own case. That is <code>software-agent</code> for software acting on the user's own
+sign-in and consent, or for example <code>appointed-representative</code> for an
+accredited representative's tool.</li>
+</ul>
+<p>A <code>software-agent</code> Representation must be accepted by at least one API
+channel. This is how CPSV-US records that the competent authority explicitly
+allows delegated software access (<a href="#sec-5.7">5.7</a>). A website that an agent could drive
+does not count.</p>
+<p><code>dct:conformsTo</code> is the Dublin Core property CPSV-AP already uses elsewhere,
+so only <code>protocolVersion</code> and <code>acceptsRepresentation</code> are new terms. No
+verified federal service publishes an agent channel yet. The only fixture is
+fictional and lives in <code>tests/valid/</code>, not <code>examples/</code>.</p>
+<h3 id="sec-5.4">5.4 Cost (<a href="#entity-Cost"><code>m8g:Cost</code></a>)<a class="self" href="#sec-5.4" aria-label="Link to this section">#</a></h3>
+<p><code>identifier</code> M, <code>value</code> M (≥ 0), <code>currency</code> M (<code>cur:USD</code>), <code>definedBy</code>,
+<code>ifAccessedThrough</code> and <code>description</code> O. A free service states a cost of 0
+rather than leaving costs out, so agents can tell &quot;free&quot; apart from &quot;unknown&quot;.</p>
+<h3 id="sec-5.5">5.5 Requirement, Rule, Evidence, Output<a class="self" href="#sec-5.5" aria-label="Link to this section">#</a></h3>
+<p>As CPSV-AP, plus:</p>
+<ul>
+<li><strong>Rule</strong> must name at least one <code>implements</code> LegalResource (US) and may link
+<code>computableRule</code>: an executable encoding such as an OpenFisca or Catala module
+or an evaluation API.</li>
+<li><strong>Evidence</strong> may carry <code>formNumber</code> (e.g. <code>SS-4</code>) and <code>ombControlNumber</code>
+(Paperwork Reduction Act number, <code>NNNN-NNNN</code>).</li>
+</ul>
+<h3 id="sec-5.6">5.6 LegalResource (<a href="#entity-LegalResource"><code>eli:LegalResource</code></a>)<a class="self" href="#sec-5.6" aria-label="Link to this section">#</a></h3>
+<p>At least one of <code>uscCitation</code>, <code>cfrCitation</code> or <code>publicLaw</code> (US), and at least
+one <code>page</code> linking the text on govinfo.gov or ecfr.gov (US).</p>
+<h3 id="sec-5.7">5.7 Representation (<a href="#Representation"><code>cpsvus:Representation</code></a>) — new<a class="self" href="#sec-5.7" aria-label="Link to this section">#</a></h3>
+<p>A recognised way for someone else to act for the beneficiary.</p>
+<table>
+<thead>
+<tr>
+<th>JSON term</th>
+<th>Property</th>
+<th>Obl.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>representativeType</code></td>
+<td><a href="#representativeType"><code>cpsvus:representativeType</code></a> (<a href="/cpsv-us/vocab/representative-type.html"><code>usv:representative-type</code></a>)</td>
+<td><span class="ob ob-M" title="Mandatory">M</span></td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td><code>dct:description</code></td>
+<td><span class="ob ob-M" title="Mandatory">M</span></td>
+</tr>
+<tr>
+<td><code>authorizationForm</code></td>
+<td><a href="#authorizationForm"><code>cpsvus:authorizationForm</code></a> → Evidence</td>
+<td><span class="ob ob-R" title="Recommended">R</span></td>
+</tr>
+</tbody>
+</table>
+<p>This matters most for agents. Delegated access works only where the law
+recognises it, and the form that establishes it is the thing an agent's
+principal has to sign. The <code>software-agent</code> type is reserved for services
+whose competent authority explicitly allows delegated software access. It is
+never to be inferred from the mere existence of an online channel. A
+<code>software-agent</code> Representation must be accepted (<code>acceptsRepresentation</code>) by
+at least one API channel of the service (<a href="#sec-5.3.1">5.3.1</a>).</p>
+<h3 id="sec-5.8">5.8 Events<a class="self" href="#sec-5.8" aria-label="Link to this section">#</a></h3>
+<p><code>LifeEvent</code> and <code>BusinessEvent</code> are as CPSV-AP, with <code>category</code> (<code>dct:type</code>)
+taken from <a href="/cpsv-us/vocab/life-event.html"><code>usv:life-event</code></a> or <a href="/cpsv-us/vocab/business-event.html"><code>usv:business-event</code></a>.</p>
+<h3 id="sec-5.9">5.9 Draft descriptions — new<a class="self" href="#sec-5.9" aria-label="Link to this section">#</a></h3>
+<p>Some descriptions are generated in bulk from source systems, such as the
+SAM.gov importer (<code>scripts/import_sam.py</code>). Those sources cannot say how to
+apply or who delivers the service without guessing, so their output cannot meet
+the mandatory fields above. CPSV-US therefore has two conformance levels:</p>
+<ul>
+<li><strong>Full</strong> (sections <a href="#sec-5.1">5.1</a>–5.8): every mandatory field, including <code>lastVerified</code>.
+The examples and every reviewed description use this level.</li>
+<li><strong>Draft</strong>: a machine-generated description that nobody has verified yet.</li>
+</ul>
+<p>A draft <code>PublicService</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Obl.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>status</code> is <a href="/cpsv-us/vocab/record-status.html#draft"><code>usv:record-status/draft</code></a></td>
+<td><span class="ob ob-M" title="Mandatory">M</span></td>
+</tr>
+<tr>
+<td><code>lastVerified</code> is absent</td>
+<td><span class="ob ob-M" title="Mandatory">M</span> (nothing has been verified)</td>
+</tr>
+<tr>
+<td><code>identifier</code>, <code>title</code>, <code>description</code>, <code>competentAuthority</code></td>
+<td><span class="ob ob-M" title="Mandatory">M</span> (as CPSV-AP)</td>
+</tr>
+<tr>
+<td><code>source</code> cites the source record</td>
+<td><span class="ob ob-M" title="Mandatory">M</span></td>
+</tr>
+<tr>
+<td><code>assistanceListingNumber</code></td>
+<td><span class="ob ob-M" title="Mandatory">M</span> (drafts currently come only from SAM.gov)</td>
+</tr>
+<tr>
+<td><code>serviceKind</code>, <code>deliveryModel</code>, <code>audience</code>, <code>channels</code></td>
+<td><span class="ob ob-O" title="Optional">O</span> (checked against their schemes when present)</td>
+</tr>
+</tbody>
+</table>
+<p>Everything else is unchanged: every other CPSV-US shape (channels, costs,
+legal resources, organisations, representation…) and every CPSV-AP 3.2.0
+shape still applies. A draft is always valid CPSV-AP.</p>
+<p>Drafts are validated with <code>shapes/cpsv-us-draft.shacl.ttl</code>, loaded together
+with <code>shapes/cpsv-us.shacl.ttl</code>. It deactivates the full <code>PublicServiceShape</code>
+(<code>sh:deactivated</code>) and adds <code>DraftPublicServiceShape</code>. The JSON Schema has a
+matching <code>DraftPublicService</code> definition. Run <code>python scripts/validate.py --draft</code>.</p>
+<p>To promote a draft, a reviewer checks it against the agency's own sources,
+adds the missing mandatory fields, sets <code>lastVerified</code> and removes <code>status</code>.
+The description must then pass the full profile.</p>
+<p>Agents and catalogues should not present a draft as authoritative. Its facts
+are only as good as the cited source record.</p>
+<h4 id="sam-gov-assistance-listings-mapping">SAM.gov Assistance Listings mapping<a class="self" href="#sam-gov-assistance-listings-mapping" aria-label="Link to this section">#</a></h4>
+<p><code>scripts/import_sam.py</code> writes one draft per active listing to
+<code>data/federal/{number}.jsonld</code>. It reads SAM.gov listing records from either:</p>
+<ul>
+<li><strong>the Federal Program Inventory extract</strong> (default for this repository, no
+key needed): OMB's <a href="https://github.com/EOP-OMB/federal-program-inventory">Federal Program Inventory</a>
+publishes SAM.gov's full records for all active listings, with SAM.gov's
+organisation records and code dictionary, in <code>data_processing/extracted/</code>.
+<code>--fetch-fpi</code> downloads them pinned to a commit, which each draft cites in
+<code>source</code>. These records use SAM.gov's internal format and older code lists,
+and the importer converts them to the API's shape;</li>
+<li><strong>the public API</strong>, <code>https://api.sam.gov/assistance-listings/v1/search</code>,
+with a SAM.gov public API key in <code>SAM_API_KEY</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>SAM.gov field</th>
+<th>CPSV-US</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>assistanceListingId</code></td>
+<td><code>assistanceListingNumber</code>; IRI <code>fed:service/{org}/al-{NN-NNN}</code></td>
+</tr>
+<tr>
+<td><code>title</code></td>
+<td><code>title</code></td>
+</tr>
+<tr>
+<td><code>overview.objective</code> (else <code>overview.assistanceListingDescription</code>)</td>
+<td><code>description</code></td>
+</tr>
+<tr>
+<td><code>federalOrganization.agency</code> (else <code>.department</code>); in FPI records the owning organisation (department, agency or office)</td>
+<td><code>competentAuthority</code> → <code>PublicOrganisation</code> <code>fed:org/{org}</code>; <code>federalRegisterAgency</code> when the name matches a Federal Register agency (<code>--resolve-agencies</code>): exactly after normalisation, or as the same words in another order when only one agency has them and its parent is the listing's department</td>
+</tr>
+<tr>
+<td><code>financialInformation.obligations[].assistanceType.code</code></td>
+<td><code>serviceKind</code>: F001, F002 → grant; F003, F004 → loan; F005 → insurance; F006, F007 → benefit; N003, N004 → information. Older codes by group: formula and project grants → grant; direct payments → benefit; direct and guaranteed loans → loan; insurance → insurance; advisory services and technical information → information. Other codes are left unmapped</td>
+</tr>
+<tr>
+<td><code>criteriaForApplying.applicant.types[].code</code></td>
+<td><code>audience</code>: individual, business, nonprofit, state/local and tribal government types (current and older code lists). &quot;Unrestricted&quot;, general public, federal, foreign and &quot;Other&quot; are left unmapped</td>
+</tr>
+<tr>
+<td><code>criteriaForApplying.applicant.description</code>, <code>.beneficiary.description</code></td>
+<td><code>Requirement</code> &quot;Applicant eligibility&quot; / &quot;Beneficiary eligibility&quot;, text in <code>description</code></td>
+</tr>
+<tr>
+<td><code>authorizations.list[].USC</code></td>
+<td><code>LegalResource</code> with <code>uscCitation</code> (<code>{title} U.S.C. {section}</code>), <code>page</code> = govinfo link service for the section, or for the first section of a range (<code>1381-1383f</code> → <code>1381</code>)</td>
+</tr>
+<tr>
+<td><code>authorizations.list[].publicLaw</code></td>
+<td><code>LegalResource</code> with <code>publicLaw</code> (<code>Pub. L. {congress}-{number}</code>), <code>page</code> = govinfo link service. govinfo's Public Laws start with the 104th Congress, so older laws are listed in the report instead</td>
+</tr>
+<tr>
+<td><code>programId</code></td>
+<td><code>source</code>: <code>https://sam.gov/fal/{programId}/view</code>, plus the API query URL</td>
+</tr>
+</tbody>
+</table>
+<p><code>{org}</code> is always the SAM.gov name normalised the way the Federal Register
+writes it, whether or not the agency was resolved, so identifiers do not change
+when the Federal Register list is unavailable
+(<code>DEPARTMENT OF AGRICULTURE</code> → <code>agriculture-department</code>). When two
+organisations in different departments share a name, the department's short
+name is prefixed (<code>doi-departmental-offices</code>, <code>treas-departmental-offices</code>).
+Listing numbers that are not <code>NN.NNN</code> (such as NIH's <code>93.AGC</code>) are skipped. Acts, executive orders and Statutes at Large citations without a
+U.S.C. or Public Law citation are not mapped, because a <code>LegalResource</code> needs
+one of <code>uscCitation</code>, <code>cfrCitation</code> or <code>publicLaw</code>. The importer lists them, and
+every other unmapped value, in its report (<code>--report</code>) for the reviewer.
+Contacts, financial figures, deadlines and compliance data are not imported.
+The importer never overwrites a file that is no longer a draft.</p>
+<h4 id="sec-5.9.1">5.9.1 Full descriptions verified against SAM.gov<a class="self" href="#sec-5.9.1" aria-label="Link to this section">#</a></h4>
+<p>The importer's <code>--promote DATE</code> mode turns a listing into a full description,
+without <code>status</code>, when SAM.gov itself states everything the full profile
+requires:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>From SAM.gov</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>serviceKind</code>, <code>audience</code></td>
+<td>As for drafts. A listing with neither mapped stays a draft</td>
+</tr>
+<tr>
+<td><code>channels</code></td>
+<td>An online channel for the listing's programme website (<code>programWebPage</code>, unless it is empty or a sam.gov placeholder), and a phone channel for the first headquarters contact telephone. The listing's application procedure text is quoted in the channel description. Contact names and e-mail addresses are not used</td>
+</tr>
+<tr>
+<td><code>deliveryModel</code></td>
+<td><code>federal-direct</code>. A listing describes assistance the agency itself gives its applicants (states, organisations or people), whoever later passes it on</td>
+</tr>
+<tr>
+<td><code>lastVerified</code></td>
+<td><code>DATE</code>: the date of the SAM.gov data the description was generated from, not the date anyone checked an agency site</td>
+</tr>
+<tr>
+<td><code>source</code></td>
+<td>Only the SAM.gov listing, the API query and the data snapshot</td>
+</tr>
+</tbody>
+</table>
+<p>&quot;Verified&quot; therefore means something narrower for these descriptions: every
+fact matches the SAM.gov Assistance Listing, which agencies maintain, as of
+<code>lastVerified</code>. SAM.gov text can lag the agency's own pages by years, so a
+programme website may have moved and a contact number may have changed.
+Consumers can tell these descriptions apart because every <code>source</code> is a
+SAM.gov or snapshot URL. A description that a person has checked against the
+agency's own pages cites those pages too, and the importer never overwrites
+it. The importer does overwrite SAM.gov-derived descriptions when the data is
+refreshed.</p>
+<h3 id="sec-5.10">5.10 Structured eligibility — new<a class="self" href="#sec-5.10" aria-label="Link to this section">#</a></h3>
+<p>A plain <code>Requirement</code> states a condition in words. To let software prescreen
+someone, CPSV-US uses the EU Core Criterion and Core Evidence Vocabulary
+(CCCEV 2.1.0), whose classes share CPSV-AP's <code>m8g:</code> namespace and are kinds of
+<code>Requirement</code>, plus four small US terms for the comparison itself:</p>
+<table>
+<thead>
+<tr>
+<th>Class (JSON <code>type</code>)</th>
+<th>Use</th>
+<th>Key properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Constraint</code> (<a href="#entity-Constraint"><code>m8g:Constraint</code></a>)</td>
+<td>One machine-checkable condition, e.g. &quot;age ≥ 62&quot;</td>
+<td><code>constrains</code> (<code>m8g:constrains</code>) exactly one InformationConcept, M; <code>operator</code> (<a href="#operator"><code>cpsvus:operator</code></a>, <a href="/cpsv-us/vocab/comparison-operator.html"><code>usv:comparison-operator</code></a>), M; <code>threshold</code> (<a href="#threshold"><code>cpsvus:threshold</code></a>, number) for <code>eq</code>, <code>ne</code>, <code>lt</code>, <code>le</code>, <code>gt</code>, <code>ge</code>; <code>allowedValue</code> (<a href="#allowedValue"><code>cpsvus:allowedValue</code></a>, IRIs) for <code>in</code>, <code>not-in</code></td>
+</tr>
+<tr>
+<td><code>InformationConcept</code> (<a href="#entity-InformationConcept"><code>m8g:InformationConcept</code></a>)</td>
+<td>The fact being tested</td>
+<td><code>category</code> (<code>dct:type</code>) exactly one <a href="/cpsv-us/vocab/eligibility-variable.html"><code>usv:eligibility-variable</code></a>, M (US); <code>prefLabel</code>; <code>expectedValue</code> (<code>m8g:expressionOfExpectedValue</code>), a readable form such as <code>age &gt;= 62</code>, R</td>
+</tr>
+<tr>
+<td><code>Criterion</code> (<a href="#entity-Criterion"><code>m8g:Criterion</code></a>)</td>
+<td>A combination of requirements</td>
+<td><code>subRequirements</code> (<code>m8g:hasRequirement</code>), M; <code>combination</code> (<a href="#combination"><code>cpsvus:combination</code></a>, <a href="/cpsv-us/vocab/combination.html"><code>usv:combination</code></a>): <code>all-of</code> (default) or <code>any-of</code></td>
+</tr>
+</tbody>
+</table>
+<p>All three keep CPSV-AP's Requirement obligations (<code>identifier</code>, <code>title</code>),
+and a <code>Constraint</code> or <code>Criterion</code> can sit in a service's <code>requirements</code>
+like any other requirement. Each eligibility variable fixes its unit and
+value space in its definition: <code>age</code> in completed years,
+<code>household-income-percent-fpg</code> as a percentage of the HHS poverty guideline,
+<code>country-of-residence</code> as an EU country IRI, <code>citizenship-status</code> as a
+<a href="/cpsv-us/vocab/citizenship-status.html"><code>usv:citizenship-status</code></a> concept.</p>
+<p>Evaluation is three-valued. A constraint is met or not met when the fact is
+known and undetermined when it is not; a text-only requirement is always
+undetermined; <code>all-of</code> fails if any part fails, <code>any-of</code> succeeds if any part
+succeeds, and otherwise an undetermined part leaves the whole undetermined.
+A service's <code>requirements</code> combine with <code>all-of</code>. <code>scripts/prescreen.py</code> is a
+reference evaluator. Prescreening never replaces the competent authority's
+determination.</p>
+<pre><code class="language-json">{ &quot;id&quot;: &quot;fed:req/ssa/age-62&quot;, &quot;type&quot;: &quot;Constraint&quot;, &quot;identifier&quot;: &quot;ssa.age-62&quot;,
+  &quot;title&quot;: &quot;Age 62 or older&quot;, &quot;constrains&quot;: [&quot;fed:concept/ssa/age&quot;],
+  &quot;operator&quot;: &quot;usv:comparison-operator/ge&quot;, &quot;threshold&quot;: 62 },
+{ &quot;id&quot;: &quot;fed:concept/ssa/age&quot;, &quot;type&quot;: &quot;InformationConcept&quot;, &quot;identifier&quot;: &quot;ssa.age&quot;,
+  &quot;prefLabel&quot;: &quot;Claimant's age&quot;, &quot;category&quot;: [&quot;usv:eligibility-variable/age&quot;],
+  &quot;expectedValue&quot;: &quot;age &gt;= 62&quot; }
+</code></pre>
+<p>Encode only what the legal source states. Conditions that depend on
+judgement or on data an applicant cannot easily state (insured status, for
+example) stay as text-only requirements, or link a <code>computableRule</code>.</p>
+<h2 id="sec-6">6. Extension terms<a class="self" href="#sec-6" aria-label="Link to this section">#</a></h2>
+<p>Defined in <code>ontology/cpsv-us.ttl</code>:</p>
+<p><code>assistanceListingNumber</code>, <code>serviceKind</code>, <code>deliveryModel</code>, <code>providedByHISP</code>,
+<code>usaGovPage</code>, <code>allowsRepresentation</code>, <code>lastVerified</code>, <code>endpointURL</code>,
+<code>apiSpecification</code>, <code>identityProvider</code>, <code>identityAssurance</code>, <code>formNumber</code>,
+<code>ombControlNumber</code>, <code>uscCitation</code>, <code>cfrCitation</code>, <code>publicLaw</code>,
+<code>computableRule</code>, <code>federalRegisterAgency</code>, <code>representativeType</code>,
+<code>authorizationForm</code>, <code>operator</code>, <code>threshold</code>, <code>allowedValue</code>, <code>combination</code>,
+<code>protocolVersion</code>, <code>acceptsRepresentation</code>, and the class <code>Representation</code>.
+<code>conformsTo</code> reuses <code>dct:conformsTo</code>.</p>
+<h2 id="sec-7">7. Controlled vocabularies<a class="self" href="#sec-7" aria-label="Link to this section">#</a></h2>
+<p>Defined as SKOS concept schemes in <code>vocab/cpsv-us-vocab.ttl</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Scheme</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/cpsv-us/vocab/life-event.html"><code>usv:life-event</code></a></td>
+<td>Starts with the five life experiences OMB designated in 2022 under EO 14058 (approaching retirement, recovering from a disaster, having a child, transitioning from military service, facing a financial shock), plus common federal touchpoints</td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/business-event.html"><code>usv:business-event</code></a></td>
+<td>Starting, hiring, trading, contracting, closing</td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/service-kind.html"><code>usv:service-kind</code></a></td>
+<td>Benefit, insurance, grant, loan, licence/permit, identifier, document issuance, filing, records request, inspection, information</td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/delivery-model.html"><code>usv:delivery-model</code></a></td>
+<td>Federal-direct, state-administered, tribal-administered, grantee-delivered, contractor-delivered</td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/audience.html"><code>usv:audience</code></a></td>
+<td>Individuals, businesses, nonprofits, state/local and tribal governments</td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/channel-type.html"><code>usv:channel-type</code></a></td>
+<td>Online, API, phone, mail, fax, in person, email</td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/api-standard.html"><code>usv:api-standard</code></a></td>
+<td>What an API channel speaks: OpenAPI, Model Context Protocol, Agent2Agent (section <a href="#sec-5.3.1">5.3.1</a>)</td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/ial.html"><code>usv:ial</code></a></td>
+<td>NIST SP 800-63 identity assurance levels</td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/identity-provider.html"><code>usv:identity-provider</code></a></td>
+<td>Login.gov, ID.me, agency-specific account</td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/representative-type.html"><code>usv:representative-type</code></a></td>
+<td>Appointed representative, power of attorney, representative payee, third-party designee, software agent</td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/eligibility-variable.html"><code>usv:eligibility-variable</code></a></td>
+<td>Variables a <code>Constraint</code> can test: age, household income as % of the federal poverty guideline, country of residence, citizenship status (section <a href="#sec-5.10">5.10</a>)</td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/citizenship-status.html"><code>usv:citizenship-status</code></a></td>
+<td>U.S. citizen, U.S. national, lawful permanent resident, qualified alien, defined by their 8 U.S.C. sections</td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/comparison-operator.html"><code>usv:comparison-operator</code></a></td>
+<td><code>eq</code>, <code>ne</code>, <code>lt</code>, <code>le</code>, <code>gt</code>, <code>ge</code>, <code>in</code>, <code>not-in</code></td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/combination.html"><code>usv:combination</code></a></td>
+<td><code>all-of</code>, <code>any-of</code></td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/record-status.html"><code>usv:record-status</code></a></td>
+<td>Editorial status of a description, used as <code>status</code> (<code>adms:status</code>). <code>draft</code> marks a machine-generated, unverified description (section <a href="#sec-5.9">5.9</a>)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Links to EU code lists.</strong> CPSV-AP 3.2.0 recommends EU code lists from the
+Publications Office for event and channel types. The <code>usv:</code> schemes keep US
+concepts but link to those lists with SKOS mapping properties, so a CPSV-AP
+consumer can relate the two:</p>
+<table>
+<thead>
+<tr>
+<th><code>usv:</code> scheme</th>
+<th>EU code list</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/cpsv-us/vocab/life-event.html"><code>usv:life-event</code></a></td>
+<td>Life Events, <code>http://data.europa.eu/ox8/life-event/LE</code></td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/business-event.html"><code>usv:business-event</code></a></td>
+<td>Business Events, <code>http://data.europa.eu/m58/business-event/BE</code></td>
+</tr>
+<tr>
+<td><a href="/cpsv-us/vocab/channel-type.html"><code>usv:channel-type</code></a></td>
+<td>Europass communication channel type, <code>http://data.europa.eu/snb/com-channel/25831c2</code></td>
+</tr>
+</tbody>
+</table>
+<p>Concepts use <code>skos:closeMatch</code> where the meanings are close, <code>skos:broadMatch</code>
+where the EU concept is broader (recovering from a disaster → facing an
+emergency; going to college → studying) and <code>skos:relatedMatch</code> for an
+associated concept (leaving military service ↔ going into military service).
+Concepts without a counterpart have no link: facing a financial shock, living
+with a disability, traveling abroad, importing or exporting, and API channels.
+The links were checked against the Publications Office SPARQL endpoint on
+2026-12-20.</p>
+<p><code>deliveryModel</code> matters for federally funded, state-run programmes (SNAP,
+Medicaid, unemployment insurance). A federal description of these should say
+<code>state-administered</code> and point to state descriptions through <code>relatedServices</code>.
+That keeps this federal profile compatible with future state profiles
+(for example <code>cpsv-us-de</code>).</p>
+<h2 id="sec-8">8. Identifiers<a class="self" href="#sec-8" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Service IRIs: <code>fed:service/{agency}/{slug}</code>. Related resources use
+<code>fed:{kind}/{agency}/{slug}</code> (<code>kind</code> = <code>channel</code>, <code>cost</code>, <code>evidence</code>,
+<code>output</code>, <code>req</code>, <code>rule</code>, <code>representation</code>, <code>concept</code>).</li>
+<li>Organisations: <code>fed:org/{slug}</code>. Shared resources (events, laws) have no
+agency segment: <code>fed:event/{slug}</code>, <code>fed:law/{citation-slug}</code>.</li>
+<li><code>identifier</code> repeats the path as <code>{agency}.{slug}</code>, so plain-JSON consumers
+get a stable key.</li>
+</ul>
+<h2 id="sec-9">9. Provenance and freshness<a class="self" href="#sec-9" aria-label="Link to this section">#</a></h2>
+<p>Fees, processing times and eligibility details change. Every service must
+cite at least one authoritative <code>source</code> and a <code>lastVerified</code> date. For
+descriptions generated from SAM.gov, <code>lastVerified</code> is the date of the SAM.gov
+data (section <a href="#sec-5.9.1">5.9.1</a>). Consumers,
+agents especially, should treat a description older than 180 days as
+unverified for fees and processing times.</p>
+<h2 id="sec-10">10. Source systems<a class="self" href="#sec-10" aria-label="Link to this section">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Feeds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SAM.gov Assistance Listings (formerly CFDA), via the public API or the Federal Program Inventory extract</td>
+<td>Draft <code>PublicService</code> descriptions for assistance programmes (<code>scripts/import_sam.py</code>, section <a href="#sec-5.9">5.9</a>): number, title, objective, agency, eligibility text, authorising statutes</td>
+</tr>
+<tr>
+<td>Federal Register API, agencies endpoint</td>
+<td><code>PublicOrganisation.federalRegisterAgency</code>, agency hierarchy</td>
+</tr>
+<tr>
+<td>eCFR API / govinfo.gov</td>
+<td><code>LegalResource</code> pages and citations</td>
+</tr>
+<tr>
+<td>RegInfo.gov PRA inventory</td>
+<td><code>Evidence.ombControlNumber</code> and form numbers</td>
+</tr>
+<tr>
+<td>Performance.gov HISP list and life experiences</td>
+<td><code>providedByHISP</code>, <a href="/cpsv-us/vocab/life-event.html"><code>usv:life-event</code></a></td>
+</tr>
+<tr>
+<td>USA.gov benefit finder and A–Z index</td>
+<td><code>usaGovPage</code>, cross-checks of coverage</td>
+</tr>
+<tr>
+<td>Agency web pages (travel.state.gov, irs.gov, ssa.gov…)</td>
+<td>Channels, costs, processing times; always cited in <code>source</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="sec-11">11. Serialisations and validation<a class="self" href="#sec-11" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><strong>JSON-LD</strong> with <code>context/cpsv-us.jsonld</code> is the authoring format (see <code>examples/</code>).</li>
+<li><strong>JSON Schema</strong> (<code>schema/cpsv-us.schema.json</code>) checks authoring structure and term names.</li>
+<li><strong>SHACL</strong>: <code>vendor/cpsv-ap-3.2.0/cpsv-ap-SHACL.ttl</code> (EU conformance) and
+<code>shapes/cpsv-us.shacl.ttl</code> (US layer), validated with RDFS inference over
+<code>ontology/alignment.ttl</code> and the vocabularies.</li>
+<li><code>python scripts/validate.py [files]</code> runs all three; <code>--draft</code> uses the draft
+profile (section <a href="#sec-5.9">5.9</a>) for the US layer. <code>python scripts/run_tests.py</code> also
+checks that <code>tests/valid/</code> (fictional fixtures) passes, that the cases in
+<code>tests/invalid/</code> and <code>tests/invalid-draft/</code> are rejected, validates <code>data/federal/</code>, and runs the importer's unit tests
+against saved API responses in <code>tests/fixtures/</code>.</li>
+</ul>
+<h2 id="sec-12">12. Open issues<a class="self" href="#sec-12" aria-label="Link to this section">#</a></h2>
+<ol>
+<li><strong>Namespace.</strong> Moved to <code>https://w3id.org/cpsv-us</code> in 0.2.0. Still to do:
+host the site built by <code>scripts/build_site.py</code> (GitHub Pages needs the
+repository to be public or a paid plan), register the redirect in
+<code>publish/w3id/.htaccess</code> with w3id.org, and decide how <code>fed:</code> identifiers
+(<code>https://w3id.org/cpsv-us/id/…</code>) resolve.</li>
+<li><strong>Structured eligibility.</strong> Built on CCCEV 2.1 (section <a href="#sec-5.10">5.10</a>) with four
+variables. Still to do: more variables (state of residence needs a US
+state code list; household size, disability, veteran status), evidence
+types per constraint (CCCEV <code>EvidenceTypeList</code>), and encoding the existing
+examples' requirements where the law states them precisely.</li>
+<li><strong>SAM.gov importer.</strong> Built (<code>scripts/import_sam.py</code>, draft profile in
+section <a href="#sec-5.9">5.9</a>). <code>data/federal/</code> holds drafts for all 2,655 active listings
+with <code>NN.NNN</code> numbers, from the Federal Program Inventory extract of
+2026-12-14. Still to do: review drafts and promote them; decide how to cite
+Statutes at Large, acts and executive orders that have no U.S.C. or Public
+Law citation (most listings have some). Federal Register agency slugs are
+set for 2,081 drafts (113 agencies, list fetched 2026-12-20). About 570
+drafts name offices that the Federal Register does not list separately,
+such as the Office of Elementary and Secondary Education; those keep no
+slug rather than borrowing their department's.
+2,082 listings are full descriptions verified against SAM.gov data of
+2026-12-14 (section <a href="#sec-5.9.1">5.9.1</a>). 4 are checked against agency sites (96.001,
+96.002, 96.006, 64.109). 569 stay drafts, mostly because SAM.gov lists only
+applicant types with no audience mapping (&quot;Unrestricted&quot;, general public,
+federal). Still to do: check the largest programmes against agency sites.</li>
+<li><strong>State profiles.</strong> Define how <code>cpsv-us-{state}</code> extends this profile and
+links back to federal programmes.</li>
+<li><strong>Agent channels.</strong> Settled in 0.3.0 (section <a href="#sec-5.3.1">5.3.1</a>): <code>conformsTo</code>,
+<code>protocolVersion</code> and <code>acceptsRepresentation</code>. Still open: a way to state
+which MCP tools or OpenAPI operations map to which steps of a service, if
+agencies start publishing such channels.</li>
+<li><strong>EU code list alignment.</strong> Done in 0.3.0 for life events, business events
+and channel types (section <a href="#sec-7">7</a>). Still open: service kinds, audiences and
+COFOG (<code>functions of government</code>), which CPSV-AP also recommends.</li>
+</ol>
+<h2 id="entities">Appendix A. Entity reference<a class="self" href="#entities" aria-label="Link to this section">#</a></h2><p>Generated from the CPSV-AP 3.2.0 SHACL shapes, the CPSV-US shapes and the JSON-LD context. For each class it lists every property the shapes constrain, with the cardinality that validation enforces when both layers apply. <span class="tag tag-us">US</span> marks a property that CPSV-US adds or constrains further. Conditional rules (for example, an <code>endpointURL</code> only for online and API channels) are given in the sections above. Properties without a JSON term are allowed but must be written with their full IRI.</p><p><a href="#entity-PublicService">PublicService</a> · <a href="#entity-PublicOrganisation">PublicOrganisation</a> · <a href="#entity-Channel">Channel</a> · <a href="#entity-Cost">Cost</a> · <a href="#entity-Requirement">Requirement</a> · <a href="#entity-Criterion">Criterion</a> · <a href="#entity-Constraint">Constraint</a> · <a href="#entity-InformationConcept">InformationConcept</a> · <a href="#entity-Rule">Rule</a> · <a href="#entity-Evidence">Evidence</a> · <a href="#entity-Output">Output</a> · <a href="#entity-LegalResource">LegalResource</a> · <a href="#entity-Representation">Representation</a> · <a href="#entity-LifeEvent">LifeEvent</a> · <a href="#entity-BusinessEvent">BusinessEvent</a> · <a href="#entity-ContactPoint">ContactPoint</a> · <a href="#entity-Catalogue">Catalogue</a></p><section class="entity" id="entity-PublicService"><h3>PublicService <span class="iri"><a href="#entity-PublicService"><code>cpsv:PublicService</code></a></span></h3><p class="meta"><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService">Definition in CPSV-AP 3.2.0</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="PublicService.audience"><td><code>audience</code> <span class="tag tag-us">US</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.addressee"><code>dct:audience</code></a></td><td>concept from <a href="/cpsv-us/vocab/audience.html"><code>usv:audience</code></a></td><td><span class="ob ob-M">1..*</span></td><td>The target recipient of the Public Service.</td></tr><tr id="PublicService.channels"><td><code>channels</code> <span class="tag tag-us">US</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.haschannel"><code>m8g:hasChannel</code></a></td><td><a href="#entity-Channel">Channel</a></td><td><span class="ob ob-M">1..*</span></td><td>It links the Public Service to any Channel through which an Agent provides, uses or otherwise interacts with the Public Service, such as an online service, phone number or office.<br><span class="meta">A CPSV-US service must say how it can be reached (at least one Channel).</span></td></tr><tr id="PublicService.competentAuthority"><td><code>competentAuthority</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.hascompetentauthority"><code>m8g:hasCompetentAuthority</code></a></td><td><a href="#entity-PublicOrganisation">PublicOrganisation</a></td><td><span class="ob ob-M">1..*</span></td><td>It links a Public Service to a Public Organization, which is the responsible Agent for the delivery of the Public Service.</td></tr><tr id="PublicService.deliveryModel"><td><code>deliveryModel</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#deliveryModel"><code>cpsvus:deliveryModel</code></a></td><td>concept from <a href="/cpsv-us/vocab/delivery-model.html"><code>usv:delivery-model</code></a></td><td><span class="ob ob-M">1..1</span></td><td>Who actually delivers the service to the public: the federal agency directly, a state, a tribe, a grantee or a contractor. Values come from the cpsv-us delivery-model scheme.</td></tr><tr id="PublicService.description"><td><code>description</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.description"><code>dct:description</code></a></td><td><code>rdf:langString</code></td><td><span class="ob ob-M">1..*</span></td><td>A free text Description of the Public Service.</td></tr><tr id="PublicService.identifier"><td><code>identifier</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.identifier"><code>dct:identifier</code></a></td><td></td><td><span class="ob ob-M">1..1</span></td><td>A formally-issued Identifier for the Public Service.</td></tr><tr id="PublicService.lastVerified"><td><code>lastVerified</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#lastVerified"><code>cpsvus:lastVerified</code></a></td><td><code>xsd:date</code></td><td><span class="ob ob-M">1..1</span></td><td>The date on which the description was last checked against its authoritative sources (dct:source). Agents should treat stale descriptions with care.<br><span class="meta">A CPSV-US service must say when it was last verified (exactly one xsd:date).</span></td></tr><tr id="PublicService.serviceKind"><td><code>serviceKind</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#serviceKind"><code>cpsvus:serviceKind</code></a></td><td>concept from <a href="/cpsv-us/vocab/service-kind.html"><code>usv:service-kind</code></a></td><td><span class="ob ob-M">1..*</span></td><td>What the service does for the user (benefit, licence, identifier, filing...). Values come from the cpsv-us service-kind scheme.</td></tr><tr id="PublicService.source"><td><code>source</code> <span class="tag tag-us">US</span></td><td><code>dct:source</code></td><td>IRI</td><td><span class="ob ob-M">1..*</span></td><td><br><span class="meta">A CPSV-US service must cite at least one authoritative source URL.</span></td></tr><tr id="PublicService.title"><td><code>title</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.name"><code>dct:title</code></a></td><td><code>rdf:langString</code></td><td><span class="ob ob-M">1..*</span></td><td>The official Name of the Public Service.</td></tr><tr id="PublicService.assistanceListingNumber"><td><code>assistanceListingNumber</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#assistanceListingNumber"><code>cpsvus:assistanceListingNumber</code></a></td><td><code>xsd:string</code></td><td>0..1</td><td>The SAM.gov Assistance Listing number (formerly CFDA number), in the form NN.NNN.<br><span class="meta">Pattern ^[0-9]{2}\.[0-9]{3}$</span><br><span class="meta">Assistance Listing numbers look like 96.002.</span></td></tr><tr id="PublicService.category"><td><code>category</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.functionsofgovernment"><code>dct:type</code></a></td><td><code>skos:Concept</code></td><td>0..*</td><td>The purpose of a government activity, which the public service is intended for.</td></tr><tr id="PublicService.contactPoints"><td><code>contactPoints</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.contactpoint"><code>m8g:contactPoint</code></a></td><td><a href="#entity-ContactPoint">ContactPoint</a></td><td>0..*</td><td>The main contact information of the resource.</td></tr><tr id="PublicService.costs"><td><code>costs</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.hascost"><code>m8g:hasCost</code></a></td><td><a href="#entity-Cost">Cost</a></td><td>0..*</td><td>It indicates the costs related to the execution of a Public Service for the citizen or business related to the execution of the particular Public Service.</td></tr><tr id="PublicService.events"><td><code>events</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.isgroupedby"><code>m8g:isGroupedBy</code></a></td><td><code>m8g:Event</code></td><td>0..*</td><td>It links the Public Service to the Event class.</td></tr><tr id="PublicService.inputs"><td><code>inputs</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.hasinput"><code>cpsv:hasInput</code></a></td><td><a href="#entity-Evidence">Evidence</a></td><td>0..*</td><td>It links a Public Service to one or more instances of the Evidence class.</td></tr><tr id="PublicService.keyword"><td><code>keyword</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.keyword"><code>dcat:keyword</code></a></td><td><code>rdf:langString</code></td><td>0..*</td><td>A keyword, term or phrase to describe the Public Service.</td></tr><tr id="PublicService.language"><td><code>language</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.language"><code>dct:language</code></a></td><td><code>dct:LinguisticSystem</code></td><td>0..*</td><td>The language(s) in which the Public Service is available.</td></tr><tr id="PublicService.legalResources"><td><code>legalResources</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.haslegalresource"><code>m8g:hasLegalResource</code></a></td><td><a href="#entity-LegalResource">LegalResource</a></td><td>0..*</td><td>It indicates the Legal Resource (e.g. legislation) to which the Public Service relates, operates or has its legal basis.</td></tr><tr id="PublicService.outputs"><td><code>outputs</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.produces"><code>cpsv:produces</code></a></td><td><a href="#entity-Output">Output</a></td><td>0..*</td><td>It links a Public Service to one or more instances of the Output class, describing the actual result of executing a given Public Service.</td></tr><tr id="PublicService.processingTime"><td><code>processingTime</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.processingtime"><code>m8g:processingTime</code></a></td><td><code>xsd:duration</code></td><td>0..1</td><td>The (estimated) time needed for executing a Public Service. The actual information is provided using the ISO8601 syntax for durations. </td></tr><tr id="PublicService.providedByHISP"><td><code>providedByHISP</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#providedByHISP"><code>cpsvus:providedByHISP</code></a></td><td><code>xsd:boolean</code></td><td>0..1</td><td>True when the competent authority is designated by OMB as a High Impact Service Provider under Circular A-11 Section 280.</td></tr><tr id="PublicService.relatedServices"><td><code>relatedServices</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.relatedservice"><code>m8g:relatedService</code></a></td><td><a href="#entity-PublicService">PublicService</a></td><td>0..*</td><td>A Public Service related to the particular instance of the Public Service class.</td></tr><tr id="PublicService.representation"><td><code>representation</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#allowsRepresentation"><code>cpsvus:allowsRepresentation</code></a></td><td><a href="#entity-Representation">Representation</a></td><td>0..*</td><td>A recognised way for someone else to act on the beneficiary&#x27;s behalf for this service.</td></tr><tr id="PublicService.requirements"><td><code>requirements</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.holdsrequirement"><code>m8g:holdsRequirement</code></a></td><td><a href="#entity-Requirement">Requirement</a></td><td>0..*</td><td>It links a Public Service to a class that describes the Requirement.</td></tr><tr id="PublicService.requiresService"><td><code>requiresService</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.requires"><code>dct:requires</code></a></td><td><a href="#entity-PublicService">PublicService</a></td><td>0..*</td><td>The way a Public Service makes use of other Public Services.</td></tr><tr id="PublicService.rules"><td><code>rules</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.follows"><code>cpsv:follows</code></a></td><td><a href="#entity-Rule">Rule</a></td><td>0..*</td><td>It links a Public Service to the Rule(s) under which it operates.</td></tr><tr id="PublicService.spatial"><td><code>spatial</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.spatial"><code>dct:spatial</code></a></td><td><code>dct:Location</code></td><td>0..*</td><td>A Public Service is likely to be available only within a given area, typically the area covered by a particular public authority.</td></tr><tr id="PublicService.status"><td><code>status</code> <span class="tag tag-us">US</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.status"><code>adms:status</code></a></td><td><code>skos:Concept</code></td><td>0..1</td><td>It indicates whether a Public Service is active, inactive, under development etc. according to a controlled vocabulary.<br><span class="meta">This description is a draft (status record-status/draft). Validate it with the draft profile (validate.py --draft); it is not a conformant CPSV-US description until reviewed.</span></td></tr><tr id="PublicService.usaGovPage"><td><code>usaGovPage</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#usaGovPage"><code>cpsvus:usaGovPage</code></a></td><td>IRI</td><td>0..*</td><td>The USA.gov or USAGov en Español page describing the service, if any.</td></tr><tr id="PublicService.m8g:hasInputType"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.hasinputtype"><code>m8g:hasInputType</code></a></td><td><code>m8g:EvidenceType</code></td><td>0..*</td><td>It links a Public Service to one or more instances of the EvidenceType class. </td></tr><tr id="PublicService.m8g:hasParticipation"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.hasparticipation"><code>m8g:hasParticipation</code></a></td><td><code>m8g:Participation</code></td><td>0..*</td><td>The way how a resource is organized.</td></tr><tr id="PublicService.m8g:isClassifiedBy"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.isclassifiedby"><code>m8g:isClassifiedBy</code></a></td><td><code>skos:Concept</code></td><td>0..*</td><td>It allows to classify the Public Service with any Concept other than those already foreseen and defined explicitly in  the CPSV-AP (Thematic Area, Sector, etc.).</td></tr><tr id="PublicService.dct:isPartOf"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.ispartof"><code>dct:isPartOf</code></a></td><td><a href="#entity-Catalogue">Catalogue</a></td><td>0..*</td><td>A related resource in which the described resource is physically or logically included.</td></tr><tr id="PublicService.m8g:sector"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.sector"><code>m8g:sector</code></a></td><td><code>skos:Concept</code></td><td>0..*</td><td>The industry or sector a Public Service relates to, or is intended for.</td></tr><tr id="PublicService.m8g:thematicArea"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicService.thematicarea"><code>m8g:thematicArea</code></a></td><td><code>skos:Concept</code></td><td>0..*</td><td>The Thematic Area of a Public Service.</td></tr></table></section><section class="entity" id="entity-PublicOrganisation"><h3>PublicOrganisation <span class="iri"><a href="#entity-PublicOrganisation"><code>m8g:PublicOrganisation</code></a></span></h3><p class="meta"><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicOrganization">Definition in CPSV-AP 3.2.0</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="PublicOrganisation.identifier"><td><code>identifier</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Agent.identifier"><code>dct:identifier</code></a></td><td></td><td><span class="ob ob-M">1..1</span></td><td>An Identifier for the Agent.</td></tr><tr id="PublicOrganisation.prefLabel"><td><code>prefLabel</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicOrganization.preferredlabel"><code>skos:prefLabel</code></a></td><td><code>rdf:langString</code></td><td><span class="ob ob-M">1..*</span></td><td>A preferred label is used to provide the primary, legally recognised name of the Public Organization, as defined in the ORG Ontology.</td></tr><tr id="PublicOrganisation.spatial"><td><code>spatial</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#PublicOrganization.spatial"><code>dct:spatial</code></a></td><td><code>dct:Location</code></td><td><span class="ob ob-M">1..*</span></td><td>It links an Organization to the Administrative Region(s) that it covers.</td></tr><tr id="PublicOrganisation.title"><td><code>title</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Agent.name"><code>dct:title</code></a></td><td><code>rdf:langString</code></td><td><span class="ob ob-M">1..*</span></td><td>The noun given to the Agent.</td></tr><tr id="PublicOrganisation.federalRegisterAgency"><td><code>federalRegisterAgency</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#federalRegisterAgency"><code>cpsvus:federalRegisterAgency</code></a></td><td><code>xsd:string</code></td><td>0..1</td><td>The agency&#x27;s slug in the Federal Register API (federalregister.gov/api/v1/agencies), e.g. &#x27;social-security-administration&#x27;.<br><span class="meta">Pattern ^[a-z0-9-]+$</span></td></tr><tr id="PublicOrganisation.locn:address"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Agent.address"><code>locn:address</code></a></td><td><code>locn:Address</code></td><td>0..*</td><td>An Address related to an Agent. Asserting the address relationship implies that the Agent has an Address.</td></tr><tr id="PublicOrganisation.m8g:participates"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Agent.participates"><code>m8g:participates</code></a></td><td><code>m8g:Participation</code></td><td>0..*</td><td>The participation in which an Agent is involved.</td></tr></table></section><section class="entity" id="entity-Channel"><h3>Channel <span class="iri"><a href="#entity-Channel"><code>m8g:Channel</code></a></span></h3><p class="meta"><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Channel">Definition in CPSV-AP 3.2.0</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="Channel.category"><td><code>category</code> <span class="tag tag-us">US</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Channel.type"><code>dct:type</code></a></td><td>concept from <a href="/cpsv-us/vocab/channel-type.html"><code>usv:channel-type</code></a></td><td><span class="ob ob-M">1..1</span></td><td>The type of Channel as defined in a controlled vocabulary.<br><span class="meta">Each channel needs exactly one channel type from the cpsv-us channel-type scheme.</span></td></tr><tr id="Channel.identifier"><td><code>identifier</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Channel.identifier"><code>dct:identifier</code></a></td><td></td><td><span class="ob ob-M">1..1</span></td><td>An Identifier for the Channel.</td></tr><tr id="Channel.acceptsRepresentation"><td><code>acceptsRepresentation</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#acceptsRepresentation"><code>cpsvus:acceptsRepresentation</code></a></td><td><a href="#entity-Representation">Representation</a></td><td>0..*</td><td>A way of acting for the beneficiary (one of the service&#x27;s Representations) that this channel accepts. A Representation of type software-agent must be accepted by at least one API channel: that channel is where the competent authority allows delegated software access.<br><span class="meta">acceptsRepresentation must point at a Representation.</span></td></tr><tr id="Channel.apiSpecification"><td><code>apiSpecification</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#apiSpecification"><code>cpsvus:apiSpecification</code></a></td><td>IRI</td><td>0..*</td><td>A machine-readable description of an API channel: an OpenAPI document for an OpenAPI channel, or the Agent Card of an A2A channel. MCP servers describe themselves at run time, so an MCP channel may leave this out.</td></tr><tr id="Channel.conformsTo"><td><code>conformsTo</code> <span class="tag tag-us">US</span></td><td><code>dct:conformsTo</code></td><td>concept from <a href="/cpsv-us/vocab/api-standard.html"><code>usv:api-standard</code></a></td><td>0..*</td><td></td></tr><tr id="Channel.description"><td><code>description</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Channel.description"><code>dct:description</code></a></td><td><code>rdf:langString</code></td><td>0..*</td><td>A free text description of the Channel, for example to describe conditions when to use it.</td></tr><tr id="Channel.endpointURL"><td><code>endpointURL</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#endpointURL"><code>cpsvus:endpointURL</code></a></td><td><code>xsd:anyURI</code></td><td>0..1</td><td>Where the channel is reached: the start page of an online channel or the base URL of an API channel.</td></tr><tr id="Channel.identityAssurance"><td><code>identityAssurance</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#identityAssurance"><code>cpsvus:identityAssurance</code></a></td><td>concept from <a href="/cpsv-us/vocab/ial.html"><code>usv:ial</code></a></td><td>0..1</td><td>The NIST SP 800-63 identity assurance level (IAL) the channel requires.</td></tr><tr id="Channel.identityProvider"><td><code>identityProvider</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#identityProvider"><code>cpsvus:identityProvider</code></a></td><td>concept from <a href="/cpsv-us/vocab/identity-provider.html"><code>usv:identity-provider</code></a></td><td>0..*</td><td>A credential service the user must sign in with to use the channel, such as Login.gov or ID.me.</td></tr><tr id="Channel.inputs"><td><code>inputs</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Channel.hasinput"><code>cpsv:hasInput</code></a></td><td><a href="#entity-Evidence">Evidence</a></td><td>0..*</td><td>The property links a Public Service directly to one or more pieces of Evidence.</td></tr><tr id="Channel.ownedBy"><td><code>ownedBy</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Channel.ownedby"><code>m8g:ownedBy</code></a></td><td><code>org:Organization</code></td><td>0..*</td><td>The owner of a specific Channel through which a Public Service is being delivered.</td></tr><tr id="Channel.processingTime"><td><code>processingTime</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Channel.processingtime"><code>m8g:processingTime</code></a></td><td><code>xsd:duration</code></td><td>0..1</td><td>The (estimated) time needed for executing a Public Service which may depend on the Channel chosen.</td></tr><tr id="Channel.protocolVersion"><td><code>protocolVersion</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#protocolVersion"><code>cpsvus:protocolVersion</code></a></td><td><code>xsd:string</code></td><td>0..*</td><td>A revision of the channel&#x27;s API standard (dct:conformsTo) that the endpoint supports, written as that standard writes it: &quot;2026-07-28&quot; for MCP, &quot;1.0&quot; for A2A, &quot;3.1.1&quot; for OpenAPI. Repeat for each supported revision.</td></tr><tr id="Channel.m8g:specialOpeningHoursSpecification"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Channel.availabilityrestriction"><code>m8g:specialOpeningHoursSpecification</code></a></td><td><code>time:TemporalEntity</code></td><td>0..*</td><td>A time during which the resource is not available.</td></tr><tr id="Channel.m8g:openingHours"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Channel.openinghours"><code>m8g:openingHours</code></a></td><td><code>time:TemporalEntity</code></td><td>0..*</td><td>A time at which the resource is normally available.</td></tr></table></section><section class="entity" id="entity-Cost"><h3>Cost <span class="iri"><a href="#entity-Cost"><code>m8g:Cost</code></a></span></h3><p class="meta"><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Cost">Definition in CPSV-AP 3.2.0</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="Cost.currency"><td><code>currency</code> <span class="tag tag-us">US</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Cost.currency"><code>m8g:currency</code></a></td><td><code>skos:Concept</code></td><td><span class="ob ob-M">1..1</span></td><td>The currency in which the Cost needs to be paid and the value of the Cost is expressed.<br><span class="meta">Each cost needs a currency (normally currency:USD).</span></td></tr><tr id="Cost.identifier"><td><code>identifier</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Cost.identifier"><code>dct:identifier</code></a></td><td></td><td><span class="ob ob-M">1..1</span></td><td>An Identifier for the Cost.</td></tr><tr id="Cost.value"><td><code>value</code> <span class="tag tag-us">US</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Cost.hasvalue"><code>m8g:hasValue</code></a></td><td><code>xsd:double</code></td><td><span class="ob ob-M">1..1</span></td><td>A numeric value indicating the amount of the Cost.<br><span class="meta">Each cost needs exactly one non-negative value (use 0 for free services).</span></td></tr><tr id="Cost.definedBy"><td><code>definedBy</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Cost.isdefinedby"><code>m8g:isDefinedBy</code></a></td><td><code>org:Organization</code></td><td>0..*</td><td>It links the Cost class to one or more instances of the Organization class.</td></tr><tr id="Cost.description"><td><code>description</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Cost.description"><code>dct:description</code></a></td><td><code>rdf:langString</code></td><td>0..*</td><td>A free text description of the Cost.</td></tr><tr id="Cost.ifAccessedThrough"><td><code>ifAccessedThrough</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Cost.ifaccessedthrough"><code>m8g:ifAccessedThrough</code></a></td><td><a href="#entity-Channel">Channel</a></td><td>0..1</td><td>The costs created by the use of different Channels.</td></tr></table></section><section class="entity" id="entity-Requirement"><h3>Requirement <span class="iri"><a href="#entity-Requirement"><code>m8g:Requirement</code></a></span></h3><p class="meta"><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Requirement">Definition in CPSV-AP 3.2.0</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="Requirement.identifier"><td><code>identifier</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Requirement.identifier"><code>dct:identifier</code></a></td><td></td><td><span class="ob ob-M">1..1</span></td><td>Unambiguous reference to a Requirement.</td></tr><tr id="Requirement.title"><td><code>title</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Requirement.name"><code>dct:title</code></a></td><td><code>rdf:langString</code></td><td><span class="ob ob-M">1..*</span></td><td>Name of the Requirement.</td></tr><tr id="Requirement.category"><td><code>category</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Requirement.type"><code>dct:type</code></a></td><td><code>skos:Concept</code></td><td>0..*</td><td>Category to which the Requirement belongs.</td></tr><tr id="Requirement.fulfils"><td><code>fulfils</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Requirement.fulfils"><code>m8g:fulfils</code></a></td><td><a href="#entity-Rule">Rule</a></td><td>0..*</td><td>The Rules that the requirements fulfils.</td></tr><tr id="Requirement.supportingEvidence"><td><code>supportingEvidence</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Requirement.hassupportingevidence"><code>m8g:hasSupportingEvidence</code></a></td><td><a href="#entity-Evidence">Evidence</a></td><td>0..*</td><td>Evidence that supplies information, proof or support for the Requirement.</td></tr></table></section><section class="entity" id="entity-Criterion"><h3>Criterion <span class="iri"><a href="#entity-Criterion"><code>m8g:Criterion</code></a></span></h3><p class="meta">Sub-class of <a href="#entity-Requirement">Requirement</a>: its properties apply as well. Not covered by the CPSV-AP 3.2.0 shapes (CCCEV 2.1 class); see <a href="#sec-5.10">section 5.10</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="Criterion.subRequirements"><td><code>subRequirements</code> <span class="tag tag-us">US</span></td><td><code>m8g:hasRequirement</code></td><td><a href="#entity-Requirement">Requirement</a></td><td><span class="ob ob-M">1..*</span></td><td><br><span class="meta">A criterion must list its sub-requirements (subRequirements).</span></td></tr><tr id="Criterion.combination"><td><code>combination</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#combination"><code>cpsvus:combination</code></a></td><td>concept from <a href="/cpsv-us/vocab/combination.html"><code>usv:combination</code></a></td><td>0..1</td><td>Whether a criterion is met when all of its sub-requirements (m8g:hasRequirement) are met, or when any one is. Values come from the cpsv-us combination scheme; all-of when absent.</td></tr></table></section><section class="entity" id="entity-Constraint"><h3>Constraint <span class="iri"><a href="#entity-Constraint"><code>m8g:Constraint</code></a></span></h3><p class="meta">Sub-class of <a href="#entity-Requirement">Requirement</a>: its properties apply as well. Not covered by the CPSV-AP 3.2.0 shapes (CCCEV 2.1 class); see <a href="#sec-5.10">section 5.10</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="Constraint.constrains"><td><code>constrains</code> <span class="tag tag-us">US</span></td><td><code>m8g:constrains</code></td><td><a href="#entity-InformationConcept">InformationConcept</a></td><td><span class="ob ob-M">1..1</span></td><td><br><span class="meta">A constraint must constrain exactly one information concept.</span></td></tr><tr id="Constraint.operator"><td><code>operator</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#operator"><code>cpsvus:operator</code></a></td><td>concept from <a href="/cpsv-us/vocab/comparison-operator.html"><code>usv:comparison-operator</code></a></td><td><span class="ob ob-M">1..1</span></td><td>How a constraint compares its information concept&#x27;s variable with the threshold or the allowed values. Values come from the cpsv-us comparison-operator scheme.<br><span class="meta">A constraint needs exactly one operator from the cpsv-us comparison-operator scheme.</span></td></tr><tr id="Constraint.allowedValue"><td><code>allowedValue</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#allowedValue"><code>cpsvus:allowedValue</code></a></td><td>IRI</td><td>0..*</td><td>A value the variable is compared with by the &#x27;in&#x27; and &#x27;not-in&#x27; operators, for example country:USA or usv:citizenship-status/us-citizen.</td></tr><tr id="Constraint.threshold"><td><code>threshold</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#threshold"><code>cpsvus:threshold</code></a></td><td><code>xsd:decimal</code></td><td>0..1</td><td>The number a constraint compares the variable with, in the unit fixed by the variable&#x27;s definition (for example 62 for age in years).</td></tr></table></section><section class="entity" id="entity-InformationConcept"><h3>InformationConcept <span class="iri"><a href="#entity-InformationConcept"><code>m8g:InformationConcept</code></a></span></h3><p class="meta">Not covered by the CPSV-AP 3.2.0 shapes (CCCEV 2.1 class); see <a href="#sec-5.10">section 5.10</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="InformationConcept.category"><td><code>category</code> <span class="tag tag-us">US</span></td><td><code>dct:type</code></td><td>concept from <a href="/cpsv-us/vocab/eligibility-variable.html"><code>usv:eligibility-variable</code></a></td><td><span class="ob ob-M">1..1</span></td><td><br><span class="meta">An information concept needs exactly one variable from the cpsv-us eligibility-variable scheme (category).</span></td></tr></table></section><section class="entity" id="entity-Rule"><h3>Rule <span class="iri"><a href="#entity-Rule"><code>cpsv:Rule</code></a></span></h3><p class="meta"><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Rule">Definition in CPSV-AP 3.2.0</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="Rule.description"><td><code>description</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Rule.description"><code>dct:description</code></a></td><td><code>rdf:langString</code></td><td><span class="ob ob-M">1..*</span></td><td>A free text Description of the Rule.</td></tr><tr id="Rule.identifier"><td><code>identifier</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Rule.identifier"><code>dct:identifier</code></a></td><td></td><td><span class="ob ob-M">1..1</span></td><td>An Identifier for the Rule.</td></tr><tr id="Rule.implements"><td><code>implements</code> <span class="tag tag-us">US</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Rule.implements"><code>cpsv:implements</code></a></td><td><a href="#entity-LegalResource">LegalResource</a></td><td><span class="ob ob-M">1..*</span></td><td>It links a Rule to relevant legislation or policy documents i.e.
+the Legal Resource under which the Rules are being defined.<br><span class="meta">A rule should name the legal resource it implements.</span></td></tr><tr id="Rule.title"><td><code>title</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Rule.name"><code>dct:title</code></a></td><td><code>rdf:langString</code></td><td><span class="ob ob-M">1..*</span></td><td>The Name of the Rule.</td></tr><tr id="Rule.category"><td><code>category</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Rule.type"><code>dct:type</code></a></td><td><code>skos:Concept</code></td><td>0..1</td><td>Type of Rule.</td></tr><tr id="Rule.computableRule"><td><code>computableRule</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#computableRule"><code>cpsvus:computableRule</code></a></td><td>IRI</td><td>0..*</td><td>An executable encoding of the rule (rules as code), for example an OpenFisca or Catala module, or an API that evaluates it.</td></tr><tr id="Rule.language"><td><code>language</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Rule.language"><code>dct:language</code></a></td><td><code>dct:LinguisticSystem</code></td><td>0..*</td><td>The language(s) in which the Rule is available.</td></tr></table></section><section class="entity" id="entity-Evidence"><h3>Evidence <span class="iri"><a href="#entity-Evidence"><code>m8g:Evidence</code></a></span></h3><p class="meta"><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Evidence">Definition in CPSV-AP 3.2.0</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="Evidence.identifier"><td><code>identifier</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Evidence.identifier"><code>dct:identifier</code></a></td><td></td><td><span class="ob ob-M">1..1</span></td><td>An Identifier for the piece of Evidence.</td></tr><tr id="Evidence.title"><td><code>title</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Evidence.name"><code>dct:title</code></a></td><td><code>rdf:langString</code></td><td><span class="ob ob-M">1..*</span></td><td>The official Name of the piece of Evidence.</td></tr><tr id="Evidence.category"><td><code>category</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Evidence.type"><code>dct:type</code></a></td><td><code>skos:Concept</code></td><td>0..1</td><td>The type of Evidence as described in a controlled vocabulary.</td></tr><tr id="Evidence.conformsTo"><td><code>conformsTo</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Evidence.isconformantto"><code>dct:conformsTo</code></a></td><td><code>m8g:EvidenceType</code></td><td>0..*</td><td>Evidence Type that specifies characteristics of the Evidence.</td></tr><tr id="Evidence.description"><td><code>description</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Evidence.description"><code>dct:description</code></a></td><td><code>rdf:langString</code></td><td>0..*</td><td>A free text Description of the piece of Evidence.</td></tr><tr id="Evidence.formNumber"><td><code>formNumber</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#formNumber"><code>cpsvus:formNumber</code></a></td><td><code>xsd:string</code></td><td>0..1</td><td>The agency&#x27;s form number, as printed on the form (e.g. DS-82, SS-4, SSA-1696).</td></tr><tr id="Evidence.language"><td><code>language</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Evidence.language"><code>dct:language</code></a></td><td><code>dct:LinguisticSystem</code></td><td>0..*</td><td>The language(s) of the piece of Evidence.</td></tr><tr id="Evidence.ombControlNumber"><td><code>ombControlNumber</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#ombControlNumber"><code>cpsvus:ombControlNumber</code></a></td><td><code>xsd:string</code></td><td>0..1</td><td>The Paperwork Reduction Act control number of the information collection, in the form NNNN-NNNN.<br><span class="meta">Pattern ^[0-9]{4}-[0-9]{4}$</span><br><span class="meta">OMB control numbers look like 1545-0003.</span></td></tr><tr id="Evidence.page"><td><code>page</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Evidence.relateddocumentation"><code>foaf:page</code></a></td><td><code>foaf:Document</code></td><td>0..*</td><td>The documentation that contains information.</td></tr><tr id="Evidence.supportsRequirement"><td><code>supportsRequirement</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Evidence.supportsrequirement"><code>m8g:supportsRequirement</code></a></td><td><a href="#entity-Requirement">Requirement</a></td><td>0..*</td><td>Requirement for which the Evidence provides proof.</td></tr><tr id="Evidence.dct:isPartOf"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Evidence.ispartof"><code>dct:isPartOf</code></a></td><td><a href="#entity-Catalogue">Catalogue</a></td><td>0..*</td><td>A related resource in which the described resource is physically or logically included.</td></tr></table></section><section class="entity" id="entity-Output"><h3>Output <span class="iri"><a href="#entity-Output"><code>m8g:Output</code></a></span></h3><p class="meta"><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Output">Definition in CPSV-AP 3.2.0</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="Output.identifier"><td><code>identifier</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Output.identifier"><code>dct:identifier</code></a></td><td></td><td><span class="ob ob-M">1..1</span></td><td>An Identifier for the Output.</td></tr><tr id="Output.title"><td><code>title</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Output.name"><code>dct:title</code></a></td><td><code>rdf:langString</code></td><td><span class="ob ob-M">1..*</span></td><td>The official Name of the Output.</td></tr><tr id="Output.category"><td><code>category</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Output.type"><code>dct:type</code></a></td><td><code>skos:Concept</code></td><td>0..*</td><td>The type of Output as defined in a controlled vocabulary.</td></tr><tr id="Output.description"><td><code>description</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Output.description"><code>dct:description</code></a></td><td><code>rdf:langString</code></td><td>0..*</td><td>A free text Description of the Output.</td></tr><tr id="Output.language"><td><code>language</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Output.language"><code>dct:language</code></a></td><td><code>dct:LinguisticSystem</code></td><td>0..*</td><td>The language(s) in which the Output is available. </td></tr><tr id="Output.dct:isPartOf"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Output.ispartof"><code>dct:isPartOf</code></a></td><td><a href="#entity-Catalogue">Catalogue</a></td><td>0..*</td><td>A related resource in which the described resource is physically or logically included.</td></tr></table></section><section class="entity" id="entity-LegalResource"><h3>LegalResource <span class="iri"><a href="#entity-LegalResource"><code>eli:LegalResource</code></a></span></h3><p class="meta"><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#LegalResource">Definition in CPSV-AP 3.2.0</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="LegalResource.page"><td><code>page</code> <span class="tag tag-us">US</span></td><td><code>foaf:page</code></td><td>IRI</td><td><span class="ob ob-M">1..*</span></td><td><br><span class="meta">A legal resource must link to its text (govinfo.gov, ecfr.gov...).</span></td></tr><tr id="LegalResource.cfrCitation"><td><code>cfrCitation</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#cfrCitation"><code>cpsvus:cfrCitation</code></a></td><td><code>xsd:string</code></td><td>0..*</td><td>A citation to the Code of Federal Regulations, e.g. &#x27;22 CFR Part 51&#x27;.</td></tr><tr id="LegalResource.publicLaw"><td><code>publicLaw</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#publicLaw"><code>cpsvus:publicLaw</code></a></td><td><code>xsd:string</code></td><td>0..*</td><td>A Public Law number, e.g. &#x27;Pub. L. 116-103&#x27;.</td></tr><tr id="LegalResource.uscCitation"><td><code>uscCitation</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#uscCitation"><code>cpsvus:uscCitation</code></a></td><td><code>xsd:string</code></td><td>0..*</td><td>A citation to the United States Code, e.g. &#x27;26 U.S.C. 6109&#x27;.</td></tr><tr id="LegalResource.dct:relation"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#LegalResource.related"><code>dct:relation</code></a></td><td><a href="#entity-LegalResource">LegalResource</a></td><td>0..*</td><td>Another instance of the Legal Resource class that is related to the particular Legal Resource being described.</td></tr></table></section><section class="entity" id="entity-Representation"><h3>Representation <span class="tag tag-us">CPSV-US</span><span class="iri"><a href="#Representation"><code>cpsvus:Representation</code></a></span></h3><p>A way in which someone other than the beneficiary may act on their behalf for a public service: an appointed representative, a representative payee, a power of attorney, a third-party designee and so on. Agents acting for a person need this to know whether, and how, delegation is legally recognised.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="Representation.description"><td><code>description</code> <span class="tag tag-us">US</span></td><td><code>dct:description</code></td><td></td><td><span class="ob ob-M">1..*</span></td><td></td></tr><tr id="Representation.representativeType"><td><code>representativeType</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#representativeType"><code>cpsvus:representativeType</code></a></td><td>concept from <a href="/cpsv-us/vocab/representative-type.html"><code>usv:representative-type</code></a></td><td><span class="ob ob-M">1..1</span></td><td></td></tr><tr id="Representation.authorizationForm"><td><code>authorizationForm</code> <span class="tag tag-us">US</span></td><td><a href="/cpsv-us/ontology.html#authorizationForm"><code>cpsvus:authorizationForm</code></a></td><td><a href="#entity-Evidence">Evidence</a></td><td>0..*</td><td>The evidence (usually a form) that establishes the representation.</td></tr></table></section><section class="entity" id="entity-LifeEvent"><h3>LifeEvent <span class="iri"><a href="#entity-LifeEvent"><code>m8g:LifeEvent</code></a></span></h3><p class="meta"><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#LifeEvent">Definition in CPSV-AP 3.2.0</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="LifeEvent.category"><td><code>category</code> <span class="tag tag-us">US</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#LifeEvent.type"><code>dct:type</code></a></td><td>concept from <a href="/cpsv-us/vocab/life-event.html"><code>usv:life-event</code></a></td><td><span class="ob ob-M">1..*</span></td><td>It links an Event to a controlled vocabulary of event types.</td></tr><tr id="LifeEvent.identifier"><td><code>identifier</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Event.identifier"><code>dct:identifier</code></a></td><td></td><td><span class="ob ob-M">1..1</span></td><td>An Identifier for the Event.</td></tr><tr id="LifeEvent.title"><td><code>title</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Event.name"><code>dct:title</code></a></td><td><code>rdf:langString</code></td><td><span class="ob ob-M">1..*</span></td><td>The Name (or title) of the Event.</td></tr><tr id="LifeEvent.description"><td><code>description</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Event.description"><code>dct:description</code></a></td><td><code>rdf:langString</code></td><td>0..*</td><td>A free text description of the Event.</td></tr><tr id="LifeEvent.m8g:hasRelatedService"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Event.hasrelatedservice"><code>m8g:hasRelatedService</code></a></td><td><a href="#entity-PublicService">PublicService</a></td><td>0..*</td><td>The Public Service related to the Event.</td></tr></table></section><section class="entity" id="entity-BusinessEvent"><h3>BusinessEvent <span class="iri"><a href="#entity-BusinessEvent"><code>m8g:BusinessEvent</code></a></span></h3><p class="meta"><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#BusinessEvent">Definition in CPSV-AP 3.2.0</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="BusinessEvent.category"><td><code>category</code> <span class="tag tag-us">US</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#BusinessEvent.type"><code>dct:type</code></a></td><td>concept from <a href="/cpsv-us/vocab/business-event.html"><code>usv:business-event</code></a></td><td><span class="ob ob-M">1..*</span></td><td>It links an Event to a controlled vocabulary of event types.</td></tr><tr id="BusinessEvent.identifier"><td><code>identifier</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Event.identifier"><code>dct:identifier</code></a></td><td></td><td><span class="ob ob-M">1..1</span></td><td>An Identifier for the Event.</td></tr><tr id="BusinessEvent.title"><td><code>title</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Event.name"><code>dct:title</code></a></td><td><code>rdf:langString</code></td><td><span class="ob ob-M">1..*</span></td><td>The Name (or title) of the Event.</td></tr><tr id="BusinessEvent.description"><td><code>description</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Event.description"><code>dct:description</code></a></td><td><code>rdf:langString</code></td><td>0..*</td><td>A free text description of the Event.</td></tr><tr id="BusinessEvent.m8g:hasRelatedService"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Event.hasrelatedservice"><code>m8g:hasRelatedService</code></a></td><td><a href="#entity-PublicService">PublicService</a></td><td>0..*</td><td>The Public Service related to the Event.</td></tr></table></section><section class="entity" id="entity-ContactPoint"><h3>ContactPoint <span class="iri"><a href="#entity-ContactPoint"><code>m8g:ContactPoint</code></a></span></h3><p class="meta"><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#ContactPoint">Definition in CPSV-AP 3.2.0</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="ContactPoint.contactPage"><td><code>contactPage</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#ContactPoint.contactpage"><code>m8g:contactPage</code></a></td><td><code>foaf:Document</code></td><td>0..*</td><td>A web page that could be used to reach out the Contact Point.</td></tr><tr id="ContactPoint.m8g:specialOpeningHoursSpecification"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#ContactPoint.availabilityrestriction"><code>m8g:specialOpeningHoursSpecification</code></a></td><td><code>time:TemporalEntity</code></td><td>0..*</td><td>A time during which the resource is not available.</td></tr><tr id="ContactPoint.m8g:openingHours"><td><span class="meta">—</span></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#ContactPoint.openinghours"><code>m8g:openingHours</code></a></td><td><code>time:TemporalEntity</code></td><td>0..*</td><td>A time at which the the resource is normally available.</td></tr></table></section><section class="entity" id="entity-Catalogue"><h3>Catalogue <span class="iri"><code>dcat:Dataset</code></span></h3><p class="meta"><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Dataset">Definition in CPSV-AP 3.2.0</a>.</p><table><tr><th>JSON term</th><th>Property</th><th>Range</th><th>Card.</th><th>Definition</th></tr><tr id="Catalogue.description"><td><code>description</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Dataset.description"><code>dct:description</code></a></td><td><code>rdf:langString</code></td><td><span class="ob ob-M">1..*</span></td><td>A free-text account of the Dataset. This property can be repeated for parallel language versions of the description.</td></tr><tr id="Catalogue.publisher"><td><code>publisher</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Dataset.publisher"><code>dct:publisher</code></a></td><td><code>foaf:Agent</code></td><td><span class="ob ob-M">1..1</span></td><td>The Publisher of the Dataset, i.e. an entity  (organisation) responsible for making the Dataset available.</td></tr><tr id="Catalogue.title"><td><code>title</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Dataset.title"><code>dct:title</code></a></td><td><code>rdf:langString</code></td><td><span class="ob ob-M">1..*</span></td><td>A name given to the Dataset.</td></tr><tr id="Catalogue.landingPage"><td><code>landingPage</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Dataset.landingpage"><code>dcat:landingPage</code></a></td><td><code>foaf:Document</code></td><td>0..*</td><td>A web page that provides access to the Dataset, its Distributions and/or additional information.</td></tr><tr id="Catalogue.services"><td><code>services</code></td><td><a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/#Dataset.haspart"><code>dct:hasPart</code></a></td><td><a href="#entity-PublicService">PublicService</a></td><td>0..*</td><td>A related resource that is included either physically or logically in the described resource.</td></tr></table></section><h2 id="terms">Appendix B. Extension terms<a class="self" href="#terms" aria-label="Link to this section">#</a></h2><p>All terms in the <code>cpsvus:</code> namespace <code>https://w3id.org/cpsv-us#</code>. Each term IRI resolves to this table; the <a href="/cpsv-us/ontology.html">extension vocabulary page</a> has the full definitions, also as Turtle and JSON-LD.</p><table><tr><th>Term</th><th>Kind</th><th>Definition</th><th>Domain</th><th>Range</th></tr><tr id="Representation"><td><a href="/cpsv-us/ontology.html#Representation"><code>cpsvus:Representation</code></a></td><td>Class</td><td>A way in which someone other than the beneficiary may act on their behalf for a public service: an appointed representative, a representative payee, a power of attorney, a third-party designee and so on. Agents acting for a person need this to know whether, and how, delegation is legally recognised.</td><td></td><td></td></tr><tr id="acceptsRepresentation"><td><a href="/cpsv-us/ontology.html#acceptsRepresentation"><code>cpsvus:acceptsRepresentation</code></a></td><td>Object property</td><td>A way of acting for the beneficiary (one of the service&#x27;s Representations) that this channel accepts. A Representation of type software-agent must be accepted by at least one API channel: that channel is where the competent authority allows delegated software access.</td><td><a href="#entity-Channel"><code>m8g:Channel</code></a></td><td><a href="#Representation"><code>cpsvus:Representation</code></a></td></tr><tr id="allowedValue"><td><a href="/cpsv-us/ontology.html#allowedValue"><code>cpsvus:allowedValue</code></a></td><td>Object property</td><td>A value the variable is compared with by the &#x27;in&#x27; and &#x27;not-in&#x27; operators, for example country:USA or usv:citizenship-status/us-citizen.</td><td><a href="#entity-Constraint"><code>m8g:Constraint</code></a></td><td></td></tr><tr id="allowsRepresentation"><td><a href="/cpsv-us/ontology.html#allowsRepresentation"><code>cpsvus:allowsRepresentation</code></a></td><td>Object property</td><td>A recognised way for someone else to act on the beneficiary&#x27;s behalf for this service.</td><td><a href="#entity-PublicService"><code>cpsv:PublicService</code></a></td><td><a href="#Representation"><code>cpsvus:Representation</code></a></td></tr><tr id="apiSpecification"><td><a href="/cpsv-us/ontology.html#apiSpecification"><code>cpsvus:apiSpecification</code></a></td><td>Object property</td><td>A machine-readable description of an API channel: an OpenAPI document for an OpenAPI channel, or the Agent Card of an A2A channel. MCP servers describe themselves at run time, so an MCP channel may leave this out.</td><td><a href="#entity-Channel"><code>m8g:Channel</code></a></td><td></td></tr><tr id="authorizationForm"><td><a href="/cpsv-us/ontology.html#authorizationForm"><code>cpsvus:authorizationForm</code></a></td><td>Object property</td><td>The evidence (usually a form) that establishes the representation.</td><td><a href="#Representation"><code>cpsvus:Representation</code></a></td><td><a href="#entity-Evidence"><code>m8g:Evidence</code></a></td></tr><tr id="combination"><td><a href="/cpsv-us/ontology.html#combination"><code>cpsvus:combination</code></a></td><td>Object property</td><td>Whether a criterion is met when all of its sub-requirements (m8g:hasRequirement) are met, or when any one is. Values come from the cpsv-us combination scheme; all-of when absent.</td><td><a href="#entity-Criterion"><code>m8g:Criterion</code></a></td><td><code>skos:Concept</code></td></tr><tr id="computableRule"><td><a href="/cpsv-us/ontology.html#computableRule"><code>cpsvus:computableRule</code></a></td><td>Object property</td><td>An executable encoding of the rule (rules as code), for example an OpenFisca or Catala module, or an API that evaluates it.</td><td><a href="#entity-Rule"><code>cpsv:Rule</code></a></td><td></td></tr><tr id="deliveryModel"><td><a href="/cpsv-us/ontology.html#deliveryModel"><code>cpsvus:deliveryModel</code></a></td><td>Object property</td><td>Who actually delivers the service to the public: the federal agency directly, a state, a tribe, a grantee or a contractor. Values come from the cpsv-us delivery-model scheme.</td><td><a href="#entity-PublicService"><code>cpsv:PublicService</code></a></td><td><code>skos:Concept</code></td></tr><tr id="identityAssurance"><td><a href="/cpsv-us/ontology.html#identityAssurance"><code>cpsvus:identityAssurance</code></a></td><td>Object property</td><td>The NIST SP 800-63 identity assurance level (IAL) the channel requires.</td><td><a href="#entity-Channel"><code>m8g:Channel</code></a></td><td><code>skos:Concept</code></td></tr><tr id="identityProvider"><td><a href="/cpsv-us/ontology.html#identityProvider"><code>cpsvus:identityProvider</code></a></td><td>Object property</td><td>A credential service the user must sign in with to use the channel, such as Login.gov or ID.me.</td><td><a href="#entity-Channel"><code>m8g:Channel</code></a></td><td><code>skos:Concept</code></td></tr><tr id="operator"><td><a href="/cpsv-us/ontology.html#operator"><code>cpsvus:operator</code></a></td><td>Object property</td><td>How a constraint compares its information concept&#x27;s variable with the threshold or the allowed values. Values come from the cpsv-us comparison-operator scheme.</td><td><a href="#entity-Constraint"><code>m8g:Constraint</code></a></td><td><code>skos:Concept</code></td></tr><tr id="representativeType"><td><a href="/cpsv-us/ontology.html#representativeType"><code>cpsvus:representativeType</code></a></td><td>Object property</td><td></td><td><a href="#Representation"><code>cpsvus:Representation</code></a></td><td><code>skos:Concept</code></td></tr><tr id="serviceKind"><td><a href="/cpsv-us/ontology.html#serviceKind"><code>cpsvus:serviceKind</code></a></td><td>Object property</td><td>What the service does for the user (benefit, licence, identifier, filing...). Values come from the cpsv-us service-kind scheme.</td><td><a href="#entity-PublicService"><code>cpsv:PublicService</code></a></td><td><code>skos:Concept</code></td></tr><tr id="usaGovPage"><td><a href="/cpsv-us/ontology.html#usaGovPage"><code>cpsvus:usaGovPage</code></a></td><td>Object property</td><td>The USA.gov or USAGov en Español page describing the service, if any.</td><td><a href="#entity-PublicService"><code>cpsv:PublicService</code></a></td><td></td></tr><tr id="assistanceListingNumber"><td><a href="/cpsv-us/ontology.html#assistanceListingNumber"><code>cpsvus:assistanceListingNumber</code></a></td><td>Datatype property</td><td>The SAM.gov Assistance Listing number (formerly CFDA number), in the form NN.NNN.</td><td><a href="#entity-PublicService"><code>cpsv:PublicService</code></a></td><td><code>xsd:string</code></td></tr><tr id="cfrCitation"><td><a href="/cpsv-us/ontology.html#cfrCitation"><code>cpsvus:cfrCitation</code></a></td><td>Datatype property</td><td>A citation to the Code of Federal Regulations, e.g. &#x27;22 CFR Part 51&#x27;.</td><td><a href="#entity-LegalResource"><code>eli:LegalResource</code></a></td><td><code>xsd:string</code></td></tr><tr id="endpointURL"><td><a href="/cpsv-us/ontology.html#endpointURL"><code>cpsvus:endpointURL</code></a></td><td>Datatype property</td><td>Where the channel is reached: the start page of an online channel or the base URL of an API channel.</td><td><a href="#entity-Channel"><code>m8g:Channel</code></a></td><td><code>xsd:anyURI</code></td></tr><tr id="federalRegisterAgency"><td><a href="/cpsv-us/ontology.html#federalRegisterAgency"><code>cpsvus:federalRegisterAgency</code></a></td><td>Datatype property</td><td>The agency&#x27;s slug in the Federal Register API (federalregister.gov/api/v1/agencies), e.g. &#x27;social-security-administration&#x27;.</td><td><a href="#entity-PublicOrganisation"><code>m8g:PublicOrganisation</code></a></td><td><code>xsd:string</code></td></tr><tr id="formNumber"><td><a href="/cpsv-us/ontology.html#formNumber"><code>cpsvus:formNumber</code></a></td><td>Datatype property</td><td>The agency&#x27;s form number, as printed on the form (e.g. DS-82, SS-4, SSA-1696).</td><td></td><td><code>xsd:string</code></td></tr><tr id="lastVerified"><td><a href="/cpsv-us/ontology.html#lastVerified"><code>cpsvus:lastVerified</code></a></td><td>Datatype property</td><td>The date on which the description was last checked against its authoritative sources (dct:source). Agents should treat stale descriptions with care.</td><td><a href="#entity-PublicService"><code>cpsv:PublicService</code></a></td><td><code>xsd:date</code></td></tr><tr id="ombControlNumber"><td><a href="/cpsv-us/ontology.html#ombControlNumber"><code>cpsvus:ombControlNumber</code></a></td><td>Datatype property</td><td>The Paperwork Reduction Act control number of the information collection, in the form NNNN-NNNN.</td><td></td><td><code>xsd:string</code></td></tr><tr id="protocolVersion"><td><a href="/cpsv-us/ontology.html#protocolVersion"><code>cpsvus:protocolVersion</code></a></td><td>Datatype property</td><td>A revision of the channel&#x27;s API standard (dct:conformsTo) that the endpoint supports, written as that standard writes it: &quot;2026-07-28&quot; for MCP, &quot;1.0&quot; for A2A, &quot;3.1.1&quot; for OpenAPI. Repeat for each supported revision.</td><td><a href="#entity-Channel"><code>m8g:Channel</code></a></td><td><code>xsd:string</code></td></tr><tr id="providedByHISP"><td><a href="/cpsv-us/ontology.html#providedByHISP"><code>cpsvus:providedByHISP</code></a></td><td>Datatype property</td><td>True when the competent authority is designated by OMB as a High Impact Service Provider under Circular A-11 Section 280.</td><td><a href="#entity-PublicService"><code>cpsv:PublicService</code></a></td><td><code>xsd:boolean</code></td></tr><tr id="publicLaw"><td><a href="/cpsv-us/ontology.html#publicLaw"><code>cpsvus:publicLaw</code></a></td><td>Datatype property</td><td>A Public Law number, e.g. &#x27;Pub. L. 116-103&#x27;.</td><td><a href="#entity-LegalResource"><code>eli:LegalResource</code></a></td><td><code>xsd:string</code></td></tr><tr id="threshold"><td><a href="/cpsv-us/ontology.html#threshold"><code>cpsvus:threshold</code></a></td><td>Datatype property</td><td>The number a constraint compares the variable with, in the unit fixed by the variable&#x27;s definition (for example 62 for age in years).</td><td><a href="#entity-Constraint"><code>m8g:Constraint</code></a></td><td><code>xsd:decimal</code></td></tr><tr id="uscCitation"><td><a href="/cpsv-us/ontology.html#uscCitation"><code>cpsvus:uscCitation</code></a></td><td>Datatype property</td><td>A citation to the United States Code, e.g. &#x27;26 U.S.C. 6109&#x27;.</td><td><a href="#entity-LegalResource"><code>eli:LegalResource</code></a></td><td><code>xsd:string</code></td></tr></table><h2 id="examples">Appendix C. Examples<a class="self" href="#examples" aria-label="Link to this section">#</a></h2><p>Complete descriptions of real federal services, each valid against the full profile. More in the <a href="/cpsv-us/catalogue/">catalogue</a> of Assistance Listings.</p><ul><li><a href="/cpsv-us/examples/ein-application.html">Apply for an Employer Identification Number (EIN)</a> <span class="meta">(Internal Revenue Service) · <a href="/cpsv-us/examples/ein-application.jsonld">JSON-LD</a></span></li><li><a href="/cpsv-us/examples/passport-renewal.html">Renew an adult U.S. passport</a> <span class="meta">(U.S. Department of State, Bureau of Consular Affairs) · <a href="/cpsv-us/examples/passport-renewal.jsonld">JSON-LD</a></span></li><li><a href="/cpsv-us/examples/ssa-retirement.html">Apply for Social Security retirement benefits</a> <span class="meta">(Social Security Administration) · <a href="/cpsv-us/examples/ssa-retirement.jsonld">JSON-LD</a></span></li></ul><h2 id="downloads">Appendix D. Downloads<a class="self" href="#downloads" aria-label="Link to this section">#</a></h2><p>A conformant description passes three checks: the CPSV-US JSON Schema, the <a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/">CPSV-AP 3.2.0</a> SHACL shapes (<a href="https://github.com/SEMICeu/CPSV-AP/tree/master/releases/3.2.0">published by SEMIC</a>) and the CPSV-US shapes, with RDFS inference over the vocabularies.</p><p><a href="/cpsv-us/cpsv-us-0.3.0.zip"><strong>Download all artefacts</strong></a> (zip: ontology, vocabularies, shapes, context, schema, diagram and examples).</p><table><tr><th>Artefact</th><th>File</th><th>Format</th></tr><tr><td>Specification (this page)</td><td><a href="/cpsv-us/">index.html</a></td><td>HTML</td></tr><tr><td>Extension vocabulary (ontology)</td><td><a href="/cpsv-us/cpsv-us.ttl">cpsv-us.ttl</a></td><td>Turtle</td></tr><tr><td>Extension vocabulary (ontology)</td><td><a href="/cpsv-us/cpsv-us.jsonld">cpsv-us.jsonld</a></td><td>JSON-LD</td></tr><tr><td>Controlled vocabularies, all schemes</td><td><a href="/cpsv-us/vocab/all.ttl">all.ttl</a></td><td>Turtle</td></tr><tr><td>Controlled vocabularies, all schemes</td><td><a href="/cpsv-us/vocab/all.jsonld">all.jsonld</a></td><td>JSON-LD</td></tr><tr><td>SHACL shapes, full profile</td><td><a href="/cpsv-us/shapes.ttl">shapes.ttl</a></td><td>Turtle</td></tr><tr><td>SHACL shapes, draft profile (section <a href="#sec-5.9">5.9</a>)</td><td><a href="/cpsv-us/shapes-draft.ttl">shapes-draft.ttl</a></td><td>Turtle</td></tr><tr><td>JSON-LD context</td><td><a href="/cpsv-us/context.jsonld">context.jsonld</a></td><td>JSON-LD</td></tr><tr><td>JSON Schema</td><td><a href="/cpsv-us/schema.json">schema.json</a></td><td>JSON</td></tr><tr><td>Class diagram</td><td><a href="/cpsv-us/diagram.svg">diagram.svg</a></td><td>SVG</td></tr><tr><td>Catalogue index (one row per Assistance Listing)</td><td><a href="/cpsv-us/catalogue/catalogue.csv">catalogue.csv</a></td><td>CSV</td></tr><tr><td>Catalogue index (one row per Assistance Listing)</td><td><a href="/cpsv-us/catalogue/catalogue.json">catalogue.json</a></td><td>JSON</td></tr></table><h2 id="history">Appendix E. Change history<a class="self" href="#history" aria-label="Link to this section">#</a></h2><h3 id="v0.3.0">0.3.0 <span class="meta">in progress</span></h3>
+<ul>
+<li><strong>Agent channels</strong> (SPEC §<a href="#sec-5.3.1">5.3.1</a>). API channels state the standard they speak
+with <code>dct:conformsTo</code> from the new <a href="/cpsv-us/vocab/api-standard.html"><code>usv:api-standard</code></a> scheme (OpenAPI, Model
+Context Protocol, Agent2Agent). OpenAPI and A2A channels link their document
+or Agent Card with <code>apiSpecification</code>. New terms <code>protocolVersion</code> and
+<code>acceptsRepresentation</code>. A <code>software-agent</code> Representation must be accepted by
+an API channel.</li>
+<li><strong>EU code lists</strong> (SPEC §<a href="#sec-7">7</a>). <a href="/cpsv-us/vocab/life-event.html"><code>usv:life-event</code></a>, <a href="/cpsv-us/vocab/business-event.html"><code>usv:business-event</code></a> and
+<a href="/cpsv-us/vocab/channel-type.html"><code>usv:channel-type</code></a> link to the Publications Office Life Events, Business
+Events and Europass channel type lists with SKOS mapping properties.</li>
+<li><strong>SAM.gov catalogue</strong> (SPEC §<a href="#sec-5.9.1">5.9.1</a>). 2,082 Assistance Listings are full
+descriptions verified against SAM.gov data of 2026-12-14
+(<code>import_sam.py --promote</code>); 569 stay drafts. Four programmes (96.001, 96.002,
+96.006, 64.109) are checked against agency sites. Federal Register agency
+slugs are set for 2,081 listings.</li>
+<li><strong>Specification site.</strong> The published site renders this specification with
+entity reference tables, a generated class diagram, the examples, the
+catalogue and downloadable artefacts.</li>
+</ul>
+<h3 id="v0.2.0">0.2.0 <span class="meta">2026-12-20</span></h3>
+<ul>
+<li><strong>Permanent namespace.</strong> All IRIs move from the provisional <code>dotmind.org</code>
+namespaces to <code>https://w3id.org/cpsv-us</code>: extension terms (<code>#</code>),
+controlled vocabularies (<code>/vocab/</code>), shapes (<code>/shapes#</code>), identifiers
+(<code>/id/</code>), the JSON-LD context and the JSON Schema. Terms are unchanged.</li>
+<li><strong>Structured eligibility</strong> (SPEC §<a href="#sec-5.10">5.10</a>) on CCCEV 2.1: <code>Constraint</code>,
+<code>InformationConcept</code> and <code>Criterion</code>, with the new terms <code>operator</code>,
+<code>threshold</code>, <code>allowedValue</code> and <code>combination</code> and the schemes
+<a href="/cpsv-us/vocab/eligibility-variable.html"><code>usv:eligibility-variable</code></a>, <a href="/cpsv-us/vocab/citizenship-status.html"><code>usv:citizenship-status</code></a>,
+<a href="/cpsv-us/vocab/comparison-operator.html"><code>usv:comparison-operator</code></a> and <a href="/cpsv-us/vocab/combination.html"><code>usv:combination</code></a>. <code>scripts/prescreen.py</code> is a
+reference evaluator.</li>
+<li><strong>Draft profile</strong> (SPEC §<a href="#sec-5.9">5.9</a>) for machine-generated descriptions, with
+<code>shapes/cpsv-us-draft.shacl.ttl</code>, the <a href="/cpsv-us/vocab/record-status.html"><code>usv:record-status</code></a> scheme and the
+SAM.gov Assistance Listings importer. Drafts for all 2,655 active listings.</li>
+<li>Static site generator for the namespace documents.</li>
+</ul>
+<h3 id="v0.1.0">0.1.0 <span class="meta">2026-12-19</span></h3>
+<ul>
+<li>First draft: US federal profile of CPSV-AP 3.2.0. Specification, JSON-LD
+context, extension ontology, SKOS vocabularies, SHACL shapes layered on the
+CPSV-AP 3.2.0 shapes, JSON Schema, and three validated examples (passport
+renewal, EIN application, Social Security retirement).</li>
+</ul>
+</main></div></div><footer class="site"><div class="wrap">Also available as: <a href="/cpsv-us/cpsv-us.ttl">cpsv-us.ttl</a> · <a href="/cpsv-us/cpsv-us.jsonld">cpsv-us.jsonld</a> · CPSV-US is a profile of <a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/">CPSV-AP 3.2.0</a> (© European Union, CC BY 4.0). Generated from the CPSV-US source files.</div></footer></body></html>

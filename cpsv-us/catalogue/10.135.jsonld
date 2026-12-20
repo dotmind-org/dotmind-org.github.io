@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-135",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-135",
+      "title": "Supplemental Dairy Margin Coverage",
+      "description": "Supplemental Dairy Margin Coverage (Supplemental DMC) is a program enhancement to Dairy Margin Coverage which allows small and mid-size dairy operations the opportunity to establish a supplemental production history in addition to an already established production history. By increasing the dairy operations production history through supplemental, will allow the dairy operation to cover a higher percentage of their milk production and marketing risks. DMC offers a protection plan which provides payments to dairy operations when the difference between the all-milk price and the average feed cost fall below a certain, producer selected, dollar amount. Producers will be eligible for a basic level of margin protection for a small administrative fee and be able to purchase higher coverage with a fee.",
+      "assistanceListingNumber": "10.135",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/insurance"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-135-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-260"
+      ],
+      "source": [
+        "https://sam.gov/fal/72605fddc36b46268726643fdd93c8e9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.135",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-135-website",
+        "fed:channel/farm-service-agency/al-10-135-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-135-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-135-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Unrestricted by Entity Type, Unrestricted by Individual Type."
+    },
+    {
+      "id": "fed:law/pl-116-260",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-260",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/260"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-135-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-135-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/resources/programs/dairy-margin-coverage-program-dmc",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-135-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-135-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-9011.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

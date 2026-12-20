@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-634",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-634",
+      "title": "State Wildlife Grants",
+      "description": "The primary purpose of the State Wildlife Grant (SWG) Program is to help State, Territory, and District of Columbia fish and wildlife agencies design and implement strategic, proactive conservation programs. Formula SWG Program funds, pooled with recipient matching resources, enable these recipients to identify, study, and conserve species deemed most in need of conservation. Competitive SWG Program funds and matching resources typically support large-scale conservation projects involving many partners. Proactive approaches to species conservation help grant recipients, the U.S. Fish and Wildlife Service, and other conservation partners avoid more prescriptive Federal regulatory requirements associated with listing under the Endangered Species Act. A core principle of the SWG Program is the utilization of effective partnerships demonstrating cooperation and leveraging of resources to achieve shared conservation goals benefiting recipient-identified species of greatest conservation need.",
+      "assistanceListingNumber": "15.634",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-634-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-634-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/275e5646cf8b4944a610dff92313f909/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.634",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-634-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-634-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-634-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-634-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Agencies from the 50 States, the District of Columbia, the Commonwealths of Puerto Rico and the Northern Mariana Islands, and the Territories of Guam, the U.S. Virgin Islands, and American Samoa with primary responsibility for fish and wildlife conservation may submit grant proposals for formula or competitive project grants to the U.S. Fish and Wildlife Service if they maintain a current, Service-approved State Wildlife Action Plan. The four regional Associations of Fish and Wildlife Agencies (NEAFWA, SEAFWA, MAFWA, and WAFWA) are eligible for competitive project grants at the discretion of recipient State fish and wildlife agencies."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-634-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-634-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General Public (While direct participation is limited to fish and wildlife agencies, the public will ultimately benefit from these wildlife conservation measures.)"
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-634-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-634-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: For application requirements, see the Funding Opportunity Announcement in GrantSolutions or Grants.gov.",
+      "endpointURL": "https://www.fws.gov/program/state-wildlife-grants",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-634-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-634-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 720-498-0335.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

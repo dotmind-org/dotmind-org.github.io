@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/maritime-administration/al-20-807",
+      "type": "PublicService",
+      "identifier": "maritime-administration.al-20-807",
+      "title": "U.S. Merchant Marine Academy",
+      "description": "The USMMA is a Federal Service Academy and an accredited institution of higher education to provide instruction to individuals to prepare them for service in the Merchant Marine of the Unites States. USMMA provides undergraduate educational programs leading to a Bachelor of Science degree and a U.S. Coast Guard (USCG) Merchant Mariner Credential with an officer endorsement.",
+      "assistanceListingNumber": "20.807",
+      "competentAuthority": [
+        "fed:org/maritime-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/maritime-administration/al-20-807-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/aa425b35621a4507970e62c253c035a0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.807",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/maritime-administration/al-20-807-website",
+        "fed:channel/maritime-administration/al-20-807-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/maritime-administration",
+      "type": "PublicOrganisation",
+      "identifier": "maritime-administration",
+      "prefLabel": "MARITIME ADMINISTRATION",
+      "title": "MARITIME ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "maritime-administration"
+    },
+    {
+      "id": "fed:req/maritime-administration/al-20-807-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "maritime-administration.al-20-807-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "High school graduates who are U.S. citizens and international students in accordance with legislation."
+    },
+    {
+      "id": "fed:channel/maritime-administration/al-20-807-website",
+      "type": "Channel",
+      "identifier": "maritime-administration.al-20-807-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.dot.gov",
+      "ownedBy": [
+        "fed:org/maritime-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/maritime-administration/al-20-807-phone",
+      "type": "Channel",
+      "identifier": "maritime-administration.al-20-807-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 516-726-5641.",
+      "ownedBy": [
+        "fed:org/maritime-administration"
+      ]
+    }
+  ]
+}

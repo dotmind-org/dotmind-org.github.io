@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-664",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-664",
+      "title": "Fish and Wildlife Coordination and Assistance",
+      "description": "The FWS established this assistance listing to be used: 1) temporarily by new financial assistance programs for awards needing to be issued immediately and before a standalone assistance listing can be established, and 2) to assign to awards providing support for ad hoc activities and projects unrelated to any other FWS assistance listing. Activities under this program support the conservation of the Nation’s natural resources and may include congressionally directed, externally funded, unsolicited, or ad hoc support for land management, research, data collection and analysis, training, award competitions, fellowships, contributions to intergovernmental and multinational councils, committees, and working groups, and emergency response activities.",
+      "assistanceListingNumber": "15.664",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-664-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-664-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a1fb9d56514b42468e21435ac0521535/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.664",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-664-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-664-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-664-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-664-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligibility varies by opportunity and is limited to the entity(ies) designated by the authorizing legislation."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-664-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-664-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The general public benefits from the conservation and environmental efforts as identified by the authorizing legislation."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-664-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-664-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fws.gov/",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-664-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-664-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703)358-2701.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

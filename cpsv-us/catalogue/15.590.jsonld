@@ -1,0 +1,74 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-590",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-590",
+      "title": "WaterSMART Drought Response Program",
+      "description": "The Drought Response Program provides cost-shared financial assistance for entities to develop or update comprehensive drought contingency plans that include drought monitoring, vulnerability assessments, mitigation and response actions, an operational and administrative framework, and a plan update process.",
+      "assistanceListingNumber": "15.590",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-590-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-590-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/266282f436ef42cfa2e8d0d33b0f127a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.590",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-590-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-590-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-590-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include States, Tribes, irrigation districts, water districts, or other organizations with water or power delivery authority located within Arizona, California, Colorado, Hawaii, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Texas, Wyoming, Utah, Washington, America Samoa, Guam, the Northern Mariana Islands, or the U.S. Virgin Islands."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-590-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-590-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public, entities with water or power delivery authority, state, county, and local governmental entities, and Tribes located in eligible states and territories previously described in applicant eligibility."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-590-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-590-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 303-445-2881.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

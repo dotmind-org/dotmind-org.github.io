@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-056",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-056",
+      "title": "Farm Storage Facility Loans",
+      "description": "The Farm Storage Facility Loan (FSFL) Program provides low-interest financing for producers to build, upgrade, or acquire farm storage and handling facilities, storage and handling equipment and trucks. The following commodities are eligible for on-farm storage, drying and handling equipment: corn, grain sorghum, rice, soybeans, oats, peanuts, wheat, barley, or minor oilseeds harvested as whole grain; corn, grain sorghum, wheat, oats or barley harvested as other-than-whole grain; pulse crops (lentils, chickpeas and dry peas); hay; honey; renewable biomass; fruits (includes nuts) and vegetables - cold storage facilities; aquaculture (excluding systems that maintain live animals through uptake and discharge of water); floriculture; hops; milk; rye; meat and poultry (unprocessed); eggs; cheese, butter and yogurt. The loan must be approved by the local FSA state or county committee before any site preparation, construction, and/or acquisition can be started. All loan requests are subject to an environmental evaluation. Accepting delivery of equipment, starting any site preparation, or construction before loan approval, may impede the successful completion of an environmental evaluation and may adversely affect loan eligibility.",
+      "assistanceListingNumber": "10.056",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-056-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-110-234"
+      ],
+      "source": [
+        "https://sam.gov/fal/b210a8d28b7a43e0ba48bf9766d87802/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.056",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-056-website",
+        "fed:channel/farm-service-agency/al-10-056-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-056-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-056-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An eligible FSFL borrower is any person who, as landowner, landlord, operator, producer, tenant, leaseholder, or sharecropper: (1) Has a satisfactory credit history and demonstrates an ability to repay the debt arising under this program using a financial statement acceptable to CCC prepared within 90 days of the date of application; (2) has no delinquent Federal debt defined by the Debt Collection Improvement Act of 1996 at the time of loan disbursement; (3) is a producer of a facility loan commodity as defined by CCC; (4) demonstrates a need for storage capacity as defined by CCC; (5) provides proof of crop insurance offered under the Federal Crop Insurance Program for crops of economic significance on all farms operated by the borrower in the county where the storage facility is located; (6) is in compliance with USDA provisions for highly erodible land and wetlands provisions according to 7 CFR Part 12; (7) demonstrates compliance with any applicable local zoning, land use, and building codes for the applicable farm storage facility structures; (8) provides proof of flood insurance if CCC determines such insurance is necessary to protect the interests of CCC, and proof of all peril structural insurance, to CCC annually; (9) demonstrates compliance with the National Environmental Policy Act regulations at 40 CFR, Parts 1500- 1508; and (10) has not been convicted under Federal or State law of a controlled substance violation under 7 CFR Part 718."
+    },
+    {
+      "id": "fed:law/pl-110-234",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-234",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/234"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-056-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-056-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/resources/programs/farm-storage-facility-loan-fsfl-program",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-056-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-056-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027200448.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

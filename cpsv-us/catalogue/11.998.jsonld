@@ -1,0 +1,76 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-998",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-998",
+      "title": "Office of Response and Restoration",
+      "description": "To support efforts aimed at preparing for, evaluating, and responding to threats to coastal environments, including oil and chemical spills, releases from hazardous waste sites, and marine debris.",
+      "assistanceListingNumber": "11.998",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-998-applicant-eligibility",
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-998-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-5131",
+        "fed:law/6-usc-753"
+      ],
+      "source": [
+        "https://sam.gov/fal/a98ed3488fab4d64b0364f561e77712c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.998",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-998-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-998-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants for assistance typically include 1) state and local governments including public universities and colleges; 2) U.S. territorial agencies and organizations; 3) federally and State-recognized Indian Tribal governments; 4) private universities and colleges; 5) private / commercial for-profit organizations; and 6) nonprofit research and conservation organizations."
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-998-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-998-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "This program benefits Federal, State, and interstate marine resource conservation and management agencies; U.S. Territories and Freely Associated States; U.S. and foreign commercial and recreational fishing industries; conservation organizations, academic institutions; international and Indian Tribal treaties; private and public research groups; consumers; and the general public."
+    },
+    {
+      "id": "fed:law/42-usc-5131",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 5131",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/5131"
+      ],
+      "description": "42 U.S.C. § 5131 — Federal and State disaster preparedness programs. Authorizes the President to establish and maintain a comprehensive national disaster preparedness program that integrates federal, state, local, tribal, and territorial efforts. It directs the federal government to support preparedness through planning, training, exercises, and coordination across all levels of government and with the private sector. The statute emphasizes developing and evaluating emergency plans for mitigation, response, recovery, and rehabilitation; improving warning systems and emergency communications; applying science and technology to preparedness; and providing technical assistance to states to strengthen their disaster preparedness capabilities."
+    },
+    {
+      "id": "fed:law/6-usc-753",
+      "type": "LegalResource",
+      "uscCitation": "6 U.S.C. 753",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/6/753"
+      ],
+      "description": "6 U.S.C. § 753 — Federal preparedness. This section directs the President to ensure that each federal agency with responsibilities under the National Response Plan has the operational capability needed to meet national preparedness goals. It requires agencies to have trained personnel, appropriate structures and resources, and to comply with the National Incident Management System. Agencies must develop and exercise operational plans—including crisis planning for natural disasters, terrorism, and other emergencies—with coordinated procedures that address evacuation, public health support, search and rescue, infrastructure protection, and other response elements. It also includes provisions for mission assignments and annual compliance certification to Congress."
+    }
+  ]
+}

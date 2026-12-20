@@ -1,0 +1,64 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-us-global-aids-coordinator/al-19-029",
+      "type": "PublicService",
+      "identifier": "office-of-us-global-aids-coordinator.al-19-029",
+      "title": "The U.S. President's Emergency Plan for AIDS Relief Programs",
+      "description": "The Office of the U.S. Global AIDS Coordinator is responsible for coordinating and overseeing the U.S. global response to HIV/AIDS through the U.S. President's Plan for Emergency AIDS Relief (PEPFAR). The objective of this program is to provide support in achieving the HIV/AIDS care, treatment, and prevention goals of PEPFAR as detailed in the PEPFAR Blueprint.",
+      "assistanceListingNumber": "19.029",
+      "competentAuthority": [
+        "fed:org/office-of-us-global-aids-coordinator"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/office-of-us-global-aids-coordinator/al-19-029-applicant-eligibility",
+        "fed:req/office-of-us-global-aids-coordinator/al-19-029-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-108-25"
+      ],
+      "source": [
+        "https://sam.gov/fal/d14c49da013445b6b51cc01fc7eebff6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.029",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/office-of-us-global-aids-coordinator",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-us-global-aids-coordinator",
+      "prefLabel": "Office of U.S. Global Aids Coordinator",
+      "title": "Office of U.S. Global Aids Coordinator",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-us-global-aids-coordinator/al-19-029-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-us-global-aids-coordinator.al-19-029-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Please visit grants.gov for specific program announcements."
+    },
+    {
+      "id": "fed:req/office-of-us-global-aids-coordinator/al-19-029-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-us-global-aids-coordinator.al-19-029-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Please visit grants.gov for specific program announcements."
+    },
+    {
+      "id": "fed:law/pl-108-25",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 108-25",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/108/public/25"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/appalachian-regional-commission/al-23-003",
+      "type": "PublicService",
+      "identifier": "appalachian-regional-commission.al-23-003",
+      "title": "Appalachian Development Highway System",
+      "description": "To provide a highway system which, in conjunction with other federally-aided highways, will open up areas with development potential within Appalachia where commerce and communication have been inhibited by lack of adequate access.",
+      "assistanceListingNumber": "23.003",
+      "competentAuthority": [
+        "fed:org/appalachian-regional-commission"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/appalachian-regional-commission/al-23-003-applicant-eligibility",
+        "fed:req/appalachian-regional-commission/al-23-003-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/bea53abb49edfebe5d99787cd3b550cf/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=23.003",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/appalachian-regional-commission/al-23-003-website",
+        "fed:channel/appalachian-regional-commission/al-23-003-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/appalachian-regional-commission",
+      "type": "PublicOrganisation",
+      "identifier": "appalachian-regional-commission",
+      "prefLabel": "Appalachian Regional Commission",
+      "title": "Appalachian Regional Commission",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "appalachian-regional-commission"
+    },
+    {
+      "id": "fed:req/appalachian-regional-commission/al-23-003-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "appalachian-regional-commission.al-23-003-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State governments only are eligible for development highways within their Appalachian portions."
+    },
+    {
+      "id": "fed:req/appalachian-regional-commission/al-23-003-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "appalachian-regional-commission.al-23-003-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States"
+    },
+    {
+      "id": "fed:channel/appalachian-regional-commission/al-23-003-website",
+      "type": "Channel",
+      "identifier": "appalachian-regional-commission.al-23-003-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The ARC has established a corridor system. The Appalachian State office designated by the State Member submits an application for construction within this system to the Commission for consideration. ARC must concur in detailed highway locations and construction centerlines. Upon such approval, State highway departments may submit plans to implement projects to the State-level office of Federal Highway Administration.",
+      "endpointURL": "http://www.arc.gov",
+      "ownedBy": [
+        "fed:org/appalachian-regional-commission"
+      ]
+    },
+    {
+      "id": "fed:channel/appalachian-regional-commission/al-23-003-phone",
+      "type": "Channel",
+      "identifier": "appalachian-regional-commission.al-23-003-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-884-7668.",
+      "ownedBy": [
+        "fed:org/appalachian-regional-commission"
+      ]
+    }
+  ]
+}

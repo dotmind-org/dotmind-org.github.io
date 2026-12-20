@@ -1,0 +1,51 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-archives-and-records-administration/al-89-001",
+      "type": "PublicService",
+      "identifier": "national-archives-and-records-administration.al-89-001",
+      "title": "National Archives Reference Services Historical Research",
+      "description": "Objectives: To provide professional reference service to members of the general public and employees of the Federal government who are conducting research in Federal records or in historical materials in Presidential Libraries; provide advice and information to the public through conferences, workshops and other outreach activities on the availability and use of Federal records and publications in NARA's custody.",
+      "assistanceListingNumber": "89.001",
+      "competentAuthority": [
+        "fed:org/national-archives-and-records-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "requirements": [
+        "fed:req/national-archives-and-records-administration/al-89-001-applicant-eligibility",
+        "fed:req/national-archives-and-records-administration/al-89-001-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3b05800c36035c8c4f17adeb2a788e12/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=89.001",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-archives-and-records-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-archives-and-records-administration",
+      "prefLabel": "National Archives and Records Administration",
+      "title": "National Archives and Records Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-archives-and-records-administration"
+    },
+    {
+      "id": "fed:req/national-archives-and-records-administration/al-89-001-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-archives-and-records-administration.al-89-001-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Anyone (general public)."
+    },
+    {
+      "id": "fed:req/national-archives-and-records-administration/al-89-001-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-archives-and-records-administration.al-89-001-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Anyone (general public)."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-044",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-044",
+      "title": "Veterans Outreach Program",
+      "description": "In accordance with Public Law 110-186, the organizations will provide information on small business ownership to service members and military spouses by facilitating and instructing the U.S. Small Business Administration’s “Introduction to Entrepreneurship” known as “Boots to Business” which is a course offered within the Department of Defense Transition Assistance Program (TAP). Additionally, these organizations will provide counseling, training, technical and financial skill development, comprehensive business assessments and mentoring to veteran, service disabled veteran, active duty, Reserve, Guard, and military spouse/survivor entrepreneurs and small business owners interested in starting new or expanding/diversifying established small businesses.",
+      "assistanceListingNumber": "59.044",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-044-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-044-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f57c7ecc049d45a3b7aedbd5466b6ddb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.044",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-044-website",
+        "fed:channel/small-business-administration/al-59-044-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-044-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-044-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants may be education institutions, private businesses, veterans’ nonprofit community-based organizations, and Federal, State, local and tribal government agencies."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-044-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-044-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "First beneficiaries are eligible veterans, active duty service members, Guard & Reserve members and military spouses who seek to start and manage a small business; second beneficiaries are all others."
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-044-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-044-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov/ovbd",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-044-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-044-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-205-6157.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

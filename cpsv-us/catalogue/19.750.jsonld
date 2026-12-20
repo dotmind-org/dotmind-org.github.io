@@ -1,0 +1,84 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-western-hemisphere-affairs/al-19-750",
+      "type": "PublicService",
+      "identifier": "bureau-of-western-hemisphere-affairs.al-19-750",
+      "title": "Bureau of Western Hemisphere Affairs Assistance Coordination (WHA/AC) Grant Programs",
+      "description": "Support the foreign assistance goals and objectives of the Department of State, Bureau of Western Hemisphere Affairs (WHA), as delineated in the FY Bureau Strategic and Resource Plan and other strategic planning documents. This program is for all grant awards for the entire fiscal year funded through State/WHA.",
+      "assistanceListingNumber": "19.750",
+      "competentAuthority": [
+        "fed:org/bureau-of-western-hemisphere-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-western-hemisphere-affairs/al-19-750-applicant-eligibility",
+        "fed:req/bureau-of-western-hemisphere-affairs/al-19-750-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-110-161"
+      ],
+      "source": [
+        "https://sam.gov/fal/b9477d2c2ede46d4ab05a3dfcc00f1dc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.750",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-western-hemisphere-affairs/al-19-750-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-western-hemisphere-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-western-hemisphere-affairs",
+      "prefLabel": "Bureau of Western Hemisphere Affairs",
+      "title": "Bureau of Western Hemisphere Affairs",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-western-hemisphere-affairs/al-19-750-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-western-hemisphere-affairs.al-19-750-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Uses of assistance vary according to the individual award. Please see www.grants.gov for specific announcement."
+    },
+    {
+      "id": "fed:req/bureau-of-western-hemisphere-affairs/al-19-750-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-western-hemisphere-affairs.al-19-750-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "U.S. Department of State, Bureau of Western Hemisphere Affairs Assistance Coordination Office (WHA/AC), issues grants to domestic entities that implement programs in WHA countries. Primary beneficiaries are residents of any community abroad where program activities are taking place. See www.grants.gov for specific announcement. See www.grants.gov for individual application."
+    },
+    {
+      "id": "fed:law/pl-110-161",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-161",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/161"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-western-hemisphere-affairs/al-19-750-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-western-hemisphere-affairs.al-19-750-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202 3227933.",
+      "ownedBy": [
+        "fed:org/bureau-of-western-hemisphere-affairs"
+      ]
+    }
+  ]
+}

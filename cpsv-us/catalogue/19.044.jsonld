@@ -1,0 +1,83 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-population-refugees-and-migration/al-19-044",
+      "type": "PublicService",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-044",
+      "title": "Refugee Resettlement",
+      "description": "The purpose of the United States Refugee Admissions Program, and the overseas Resettlement Support Centers (RSCs), which implement various stages of refugee processing, is to assist the Bureau in preparing the necessary casework for persons eligible for interview by United States Citizenship and Immigration Services (USCIS) of the Department of Homeland Security (DHS) under the USRAP and, for those approved, to provide assistance in completing the additional requirements for refugee admission under Section 207 of the Immigration and Nationality Act. In addition, the RSCs forward the necessary data on all DHS-approved cases to the Refugee Processing Center (RPC) for distribution to the DHS / Office of Refugee Resettlement (ORR) according to procedures established by the Bureau",
+      "assistanceListingNumber": "19.044",
+      "competentAuthority": [
+        "fed:org/bureau-of-population-refugees-and-migration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-044-applicant-eligibility",
+        "fed:req/bureau-of-population-refugees-and-migration/al-19-044-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-2601"
+      ],
+      "source": [
+        "https://sam.gov/fal/34e381d86473431a8afb8f6dba78e4c6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.044",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-population-refugees-and-migration/al-19-044-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-population-refugees-and-migration",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-population-refugees-and-migration",
+      "prefLabel": "Bureau of Population, Refugees, and Migration",
+      "title": "Bureau of Population, Refugees, and Migration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-044-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-044-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: International Organization, Nonprofit Organization."
+    },
+    {
+      "id": "fed:req/bureau-of-population-refugees-and-migration/al-19-044-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-044-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Refugees approved under the U.S. Refugee Admissions Program will benefit."
+    },
+    {
+      "id": "fed:law/22-usc-2601",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 2601",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/2601"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-population-refugees-and-migration/al-19-044-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-population-refugees-and-migration.al-19-044-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 771-2044835.",
+      "ownedBy": [
+        "fed:org/bureau-of-population-refugees-and-migration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-109",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-109",
+      "title": "Livestock Forage Disaster Program",
+      "description": "LFP provides compensation to eligible livestock producers that have suffered grazing losses for covered livestock on land that is native or improved pastureland with permanent vegetative cover or is planted specifically for grazing. It also provides compensation to eligible livestock producers that have suffered grazing losses on rangeland managed by a federal agency if the eligible livestock producer is prohibited by the federal agency from grazing the normal permitted livestock on the managed rangeland due to a qualifying fire.",
+      "assistanceListingNumber": "10.109",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-109-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-115-334"
+      ],
+      "source": [
+        "https://sam.gov/fal/fca63c354de04d1a88fd69e93115a40a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.109",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-109-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-109-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible for benefits, an individual or legal entity must be a citizen of the United States (U.S.); Resident alien; Partnership of citizens of the U.S.; or Corporation, limited liability corporation, Indian tribe or tribal organization, as defined in the Indian Self-Determination and Education Assistance Act (25 U.S.C. 5304), or other farm organization structure organized under State law. An eligible livestock producer must own, cash or share lease, or be a contract grower of covered livestock during the 60 calendar days before the beginning date of a qualifying drought or fire; provide pastureland or grazing land for covered livestock, including cash-rented pastureland or grazing land that is either physically located in a country affected by a qualifying drought during the normal grazing period for the county, or rangeland managed by a federal agency and the eligible livestock producer is prohibited from grazing the normally permitted livestock because of a qualifying fire."
+    },
+    {
+      "id": "fed:law/pl-115-334",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 115-334",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/115/public/334"
+      ]
+    }
+  ]
+}

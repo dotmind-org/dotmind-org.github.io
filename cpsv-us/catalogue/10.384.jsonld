@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-384",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-384",
+      "title": "Indigenous Animals Harvesting and Meat Processing Grant Program",
+      "description": "This program will provide funds to Tribal governments as defined by the Federally Recognized Indian Tribe List Act (List Act) of 1994 (Pub. L. No. 103-454), their wholly owned arms and instrumentalities, or joint or multi tribal government entities. These funds will address needs for local animal protein processing capacity in Tribal communities and indigenous foods supply chains.",
+      "assistanceListingNumber": "10.384",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-384-applicant-eligibility",
+        "fed:req/rural-business-cooperative-service/al-10-384-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/6864de62267847df9c4dde7ba51dbb97/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.384",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-384-website",
+        "fed:channel/rural-business-cooperative-service/al-10-384-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-384-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-384-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Federally Recognized Indian/Native American/Alaska Native Tribal Government."
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-384-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-384-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Tribal governments as defined by the Federally Recognized Indian Tribe List Act (List Act) of 1994 (Pub. L. No. 103-454), their wholly owned arms and instrumentalities, and joint or multi tribal government are eligible to apply. Processing businesses owned by non-Tribal-governmental entities, including individual Tribal members, are not eligible for this program."
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-384-website",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-384-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rd.usda.gov/programs-services/business-programs",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-384-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-384-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 413-253-4329.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

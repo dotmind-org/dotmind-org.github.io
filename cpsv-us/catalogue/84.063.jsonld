@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-federal-student-aid/al-84-063",
+      "type": "PublicService",
+      "identifier": "office-of-federal-student-aid.al-84-063",
+      "title": "Federal Pell Grant Program",
+      "description": "To provide eligible undergraduate postsecondary students who have demonstrated financial need with grant assistance to help meet educational expenses.",
+      "assistanceListingNumber": "84.063",
+      "competentAuthority": [
+        "fed:org/office-of-federal-student-aid"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/office-of-federal-student-aid/al-84-063-applicant-eligibility",
+        "fed:req/office-of-federal-student-aid/al-84-063-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/45996fe0b3104e4ebb9be390cf383c3f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.063",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-federal-student-aid/al-84-063-website",
+        "fed:channel/office-of-federal-student-aid/al-84-063-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-federal-student-aid",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-federal-student-aid",
+      "prefLabel": "Office of Federal Student Aid",
+      "title": "Office of Federal Student Aid",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-federal-student-aid/al-84-063-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-federal-student-aid.al-84-063-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Undergraduate students and students pursuing a teaching certificate enrolled as regular students in an eligible program at an eligible institution of higher education and making satisfactory academic progress. The applicants must be U.S. citizens or eligible noncitizens and have a high school diploma (or its equivalent); or, for students enrolled prior to July 1, 2012, a demonstrated ability to benefit from the program offered; or, have successfully completed six credits."
+    },
+    {
+      "id": "fed:req/office-of-federal-student-aid/al-84-063-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-federal-student-aid.al-84-063-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Undergraduate students and students pursuing a teaching certificate that are U.S. citizens or eligible noncitizens and meet financial need criteria. Students must be: regular students in an eligible program and enrolled in institutions of higher education, making satisfactory academic progress. Incarcerated students, except those incarcerated in local penal facilities, are ineligible. Students must sign a statement of educational purpose, not owe a refund on a Title IV grant, and not be in default on a Title IV loan. Eligible males that are at least 18 years old and born after December 31, 1959, can receive aid only if they have registered with the Selective Service."
+    },
+    {
+      "id": "fed:channel/office-of-federal-student-aid/al-84-063-website",
+      "type": "Channel",
+      "identifier": "office-of-federal-student-aid.al-84-063-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Student completes a \"Free Application for Federal Student Aid\" and submits it to the agency specified on the form. Students may apply using a paper application, an electronic application, or via the Internet. The Department of Education calculates the student's financial eligibility for assistance and the agency to which the student sent the application returns a notification to the student of his or her eligibility for assistance. The student submits this notification to the institution of his or her choice in order to have his or her award calculated.",
+      "endpointURL": "http://www.ifap.ed.gov",
+      "ownedBy": [
+        "fed:org/office-of-federal-student-aid"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-federal-student-aid/al-84-063-phone",
+      "type": "Channel",
+      "identifier": "office-of-federal-student-aid.al-84-063-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (800) 433-3243.",
+      "ownedBy": [
+        "fed:org/office-of-federal-student-aid"
+      ]
+    }
+  ]
+}

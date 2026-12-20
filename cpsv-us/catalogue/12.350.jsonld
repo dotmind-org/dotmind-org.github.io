@@ -1,0 +1,53 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/defense-health-agency-dha/al-12-350",
+      "type": "PublicService",
+      "identifier": "defense-health-agency-dha.al-12-350",
+      "title": "Department of Defense HIV/AIDS Prevention Program",
+      "description": "To train and assist selected foreign militaries in establishing and implementing HIV/AIDS prevention, care, and treatment programs for their military personnel and dependents.",
+      "assistanceListingNumber": "12.350",
+      "competentAuthority": [
+        "fed:org/defense-health-agency-dha"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/defense-health-agency-dha/al-12-350-applicant-eligibility",
+        "fed:req/defense-health-agency-dha/al-12-350-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0d3b825383004515a624d713c60e3e04/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.350",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/defense-health-agency-dha",
+      "type": "PublicOrganisation",
+      "identifier": "defense-health-agency-dha",
+      "prefLabel": "DEFENSE HEALTH AGENCY (DHA)",
+      "title": "DEFENSE HEALTH AGENCY (DHA)",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/defense-health-agency-dha/al-12-350-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "defense-health-agency-dha.al-12-350-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All responsible sources from academia, industry, and non-governmental organizations may apply. No awards will be made directly to foreign military establishments. All applicants must demonstrate the active support of the in-country military and the DoD representative in the corresponding U.S. Embassy in the planning and submission of their applications."
+    },
+    {
+      "id": "fed:req/defense-health-agency-dha/al-12-350-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "defense-health-agency-dha.al-12-350-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Affected individuals in countries identified in each NOFO."
+    }
+  ]
+}

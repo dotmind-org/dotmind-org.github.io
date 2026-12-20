@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-933",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-933",
+      "title": "Wetland Mitigation Banking Program",
+      "description": "The Wetland Mitigation Banking Program supports the establishment and development of agricultural wetland mitigation banks to make credits available to producers. These credits help producers meet their wetland conservation compliance responsibilities to maintain eligibility for many USDA programs administered by the FSA and NRCS, and maintain eligibility for the Federal crop insurance premium subsidy administered by the USDA Risk Management Agency.",
+      "assistanceListingNumber": "10.933",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-933-applicant-eligibility",
+        "fed:req/natural-resources-conservation-service/al-10-933-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7fb79454211446bb89f87b0ac1c0b3f1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.933",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-933-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-933-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Proposals will be accepted from applicants in any of the 50 States, the District of Columbia, the Caribbean Area (Puerto Rico and the U.S. Virgin Islands), and the Pacific Islands Area (Guam, American Samoa, and the Commonwealth of the Northern Mariana Islands). NRCS will accept proposals from eligible entities that include federally recognized Native American tribal governments; state and local units of government; for-profit entities; nonprofits with or without a 501(c)(3) status with the IRS other than institutions of higher education; private institutions of higher education; and public and State-controlled institutions of higher education."
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-933-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-933-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Mitigation banks established through this program are for the explicit and sole purpose of assisting agricultural producers with wetland conservation compliance, also known as Swampbuster compliance, through other USDA programs."
+    }
+  ]
+}

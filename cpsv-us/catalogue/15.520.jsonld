@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-520",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-520",
+      "title": "Lewis and Clark Rural Water System",
+      "description": "To provide safe and adequate municipal, rural, and industrial water supplies, mitigation of wetland areas and water conservation for the Lewis and Clark Rural Water System member entities located in southeastern South Dakota, southwestern Minnesota, and northwestern Iowa.",
+      "assistanceListingNumber": "15.520",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-520-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-520-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/053317151f0942bd917851f99e7e96b8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.520",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-520-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-520-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Lewis and Clark Rural Water Supply System, Inc., and its member entities (rural water systems and municipalities the meet the requirements for membership in the Lewis and Clark Rural Water Supply System, Inc.)."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-520-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-520-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Fifteen communities and 5 rural water systems in Lake, McCook, Minnehaha, Turner, Lincoln, Clay, and Union Counties, in southeastern South Dakota; Rock and Nobles Counties, in Southwestern Minnesota; and Lyon, Sioux, Osceola, O'Brien Dickinson, and Clay Counties, in northwestern Iowa."
+    }
+  ]
+}

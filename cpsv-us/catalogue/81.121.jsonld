@@ -1,0 +1,120 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-121",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-121",
+      "title": "Nuclear Energy Research, Development and Demonstration",
+      "description": "The Department of Energy (DOE) promotes nuclear energy as a resource capable of meeting the nation's energy, environmental, and national security needs by resolving technical, cost, safety, security, and proliferation resistance through research, development and demonstration at our national laboratories, universities and colleges, and U.S. industry. Our financial assistance programs play a key role in helping the DOE accomplish its mission of leading the nation's investment in the development and exploration of advanced nuclear technology and its underlying sciences. With this financial assistance, DOE strives to stimulate nuclear science and engineering education through support of advanced research and by training the next generation nuclear energy workforce, while seeking to align the nuclear energy research being conducted at U.S. colleges and universities with DOE’s mission and goals.",
+      "assistanceListingNumber": "81.121",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/individual",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-121-applicant-eligibility",
+        "fed:req/energy-department/al-81-121-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-2051",
+        "fed:law/42-usc-5817",
+        "fed:law/42-usc-7101"
+      ],
+      "source": [
+        "https://sam.gov/fal/3166ebfe4f1847c387675e202918e3fc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.121",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-121-website",
+        "fed:channel/energy-department/al-81-121-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-121-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-121-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federal, State, local governments, universities, consortia, nonprofit institutions, commercial corporations, and individuals may apply."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-121-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-121-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Any individual, partnership, corporation, association, joint venture, institution of higher education, or nonprofit organization will benefit."
+    },
+    {
+      "id": "fed:law/42-usc-2051",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 2051",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/2051"
+      ]
+    },
+    {
+      "id": "fed:law/42-usc-5817",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 5817",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/5817"
+      ]
+    },
+    {
+      "id": "fed:law/42-usc-7101",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 7101",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/7101"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-121-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-121-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: DOE solicitations (FOAs) set forth award procedures. Refer to the individual FOAs published on Grants.gov and NEUP.gov. For additional information, see the DOE, Office of Nuclear Energy website at http://energy.gov/ne/office-nuclear-energy. Applications are submitted through Grants.gov or NEUP.gov as directed in the individual FOA.",
+      "endpointURL": "https://www.energy.gov/ne/office-nuclear-energy",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-121-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-121-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 903-7991.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

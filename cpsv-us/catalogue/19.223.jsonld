@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-223",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-223",
+      "title": "South Sudan and Sudan Assistance Program",
+      "description": "The goal of the Sudan and South Sudan Assistance Program is to advance U.S. interests tied to support a Sudan and South Sudan which are at peace with themselves and their neighbors.",
+      "assistanceListingNumber": "19.223",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-223-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/bd30d65d046f447c803d40f5ed30f90b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.223",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/state-department/al-19-223-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-223-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-223-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Foreign Non-Government Nonprofit Organization, Foreign Non-Government Not-for-Profit Organization, Foreign Non-Governmental For-Profit Organization, International Organization, Nonprofit Organization, For-Profit Organization, Not-for-Profit Organization."
+    },
+    {
+      "id": "fed:channel/state-department/al-19-223-phone",
+      "type": "Channel",
+      "identifier": "state-department.al-19-223-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 213 6671.",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    }
+  ]
+}

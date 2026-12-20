@@ -1,0 +1,108 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/consumer-product-safety-commission/al-87-002",
+      "type": "PublicService",
+      "identifier": "consumer-product-safety-commission.al-87-002",
+      "title": "Virginia Graeme Baker Pool and Spa Safety",
+      "description": "To reduce the number of drowning and drain entrapment-related injuries and deaths of children associated with pools and spas by providing assistance for prevention education and safety standard enforcement.",
+      "assistanceListingNumber": "87.002",
+      "competentAuthority": [
+        "fed:org/consumer-product-safety-commission"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/consumer-product-safety-commission/al-87-002-applicant-eligibility",
+        "fed:req/consumer-product-safety-commission/al-87-002-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-8004-8005",
+        "fed:law/pl-110-140"
+      ],
+      "source": [
+        "https://sam.gov/fal/2c72e3311cc64ab182c4b675315d11cb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=87.002",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/consumer-product-safety-commission/al-87-002-website",
+        "fed:channel/consumer-product-safety-commission/al-87-002-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/consumer-product-safety-commission",
+      "type": "PublicOrganisation",
+      "identifier": "consumer-product-safety-commission",
+      "prefLabel": "CONSUMER PRODUCT SAFETY COMMISSION",
+      "title": "CONSUMER PRODUCT SAFETY COMMISSION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "consumer-product-safety-commission"
+    },
+    {
+      "id": "fed:req/consumer-product-safety-commission/al-87-002-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "consumer-product-safety-commission.al-87-002-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "A. Eligible Applicants are entities that fall within one of the three definitions below. Eligible applicants can contract with other entities, including civic organizations, to achieve some aspects of their proposal. 1. The 50 states, the District of Columbia, the Commonwealth of Puerto Rico, the U.S. Virgin Islands, the Commonwealth of the Northern Mariana Islands, American Samoa, Guam, the Federated States of Micronesia, the Republic of the Marshall Islands, Midway Island, Wake Island, Kingman Reef, Johnston Island and Canal Zone. 2. Local Governments- political subdivisions of a state, which may include a county, municipality, city, town, township, local public authority, school district, special district, intrastate district, council of governments, or any agency or instrumentality of a local government. 3. Indian Tribes- any Indian tribe, band, nation, or other organized group or community, including any Alaska Native village or regional or village corporation as defined in or established pursuant to the Alaska Native Claims Settlement Act (85 Stat. 688) [43 U.S.C. 1601 et seq.], which is recognized as eligible for the special programs and services provided by the United States to Indians because of their status as Indians."
+    },
+    {
+      "id": "fed:req/consumer-product-safety-commission/al-87-002-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "consumer-product-safety-commission.al-87-002-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "A. Eligible Applicants are entities that fall within one of the three definitions below. Eligible applicants can contract with other entities, including civic organizations, to achieve some aspects of their proposal. 1. The 50 states, the District of Columbia, the Commonwealth of Puerto Rico, the U.S. Virgin Islands, the Commonwealth of the Northern Mariana Islands, American Samoa, Guam, the Federated States of Micronesia, the Republic of the Marshall Islands, Midway Island, Wake Island, Kingman Reef, Johnston Island and Canal Zone. 2. Local Governments- political subdivisions of a state, which may include a county, municipality, city, town, township, local public authority, school district, special district, intrastate district, council of governments, or any agency or instrumentality of a local government. 3. Indian Tribes- any Indian tribe, band, nation, or other organized group or community, including any Alaska Native village or regional or village corporation as defined in or established pursuant to the Alaska Native Claims Settlement Act (85 Stat. 688) [43 U.S.C. 1601 et seq.], which is recognized as eligible for the special programs and services provided by the United States to Indians because of their status as Indians. State, local, U.S. Territories/Possessions, Consumers"
+    },
+    {
+      "id": "fed:law/15-usc-8004-8005",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 8004-8005",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/8004"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-140",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-140",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/140"
+      ]
+    },
+    {
+      "id": "fed:channel/consumer-product-safety-commission/al-87-002-website",
+      "type": "Channel",
+      "identifier": "consumer-product-safety-commission.al-87-002-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.poolsafely.gov/",
+      "ownedBy": [
+        "fed:org/consumer-product-safety-commission"
+      ]
+    },
+    {
+      "id": "fed:channel/consumer-product-safety-commission/al-87-002-phone",
+      "type": "Channel",
+      "identifier": "consumer-product-safety-commission.al-87-002-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 504-7043.",
+      "ownedBy": [
+        "fed:org/consumer-product-safety-commission"
+      ]
+    }
+  ]
+}

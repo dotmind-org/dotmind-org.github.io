@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-682",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-682",
+      "title": "National Forest Foundation",
+      "description": "The purposes of the National Forest Foundation are to encourage, accept, and administer private gifts of money, and of real and personal property for the benefit of, or in connection with, the activities and services of the Forest Service of the Department of Agriculture; undertake and conduct activities that further the purposes for which units of the National Forest System are established and are administered and that are consistent with approved forest plans; and undertake, conduct and encourage educational, technical and other assistance, and other activities that support the multiple use, research, cooperative forestry and other programs administered by the Forest Service.",
+      "assistanceListingNumber": "10.682",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-682-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-583j"
+      ],
+      "source": [
+        "https://sam.gov/fal/9161603dec1c447e9bbedb675e44fb8c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.682",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-682-website",
+        "fed:channel/forest-service/al-10-682-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-682-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-682-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Program is authorized for the National Forest Foundation under National Forest Foundation Act."
+    },
+    {
+      "id": "fed:law/16-usc-583j",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 583j",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/583j"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-682-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-682-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fs.usda.gov",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-682-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-682-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 347-514-1105.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

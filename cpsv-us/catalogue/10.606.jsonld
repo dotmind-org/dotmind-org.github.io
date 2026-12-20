@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-606",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-606",
+      "title": "Food for Progress",
+      "description": "In order to use the food resources of the United States more effectively in support of developing countries, and countries that are emerging democracies that have made commitments to introduce or expand free enterprise elements in their agricultural economies through changes in commodity pricing, marketing, input availability, distribution, and private sector involvement, Food for Progress (FFPr) furnishes agricultural commodities to those countries, which are then sold. The proceeds from those sales is used to provide technical assistance intended to improve agricultural productivity in those countries, and to expand trade of agricultural products to, from, and within those countries. Program effectiveness is tracked against 24 standard indicators relating to increased agricultural productivity, improved land and water resource quality, use of financial services, institutional capacity, leverage of private sector resources, post-harvest infrastructure, and expansion of agricultural trade.",
+      "assistanceListingNumber": "10.606",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-606-applicant-eligibility",
+        "fed:req/foreign-agricultural-service/al-10-606-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1736o"
+      ],
+      "source": [
+        "https://sam.gov/fal/76da4a681eaf4f6dbbbfa231386e7e84/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.606",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/foreign-agricultural-service/al-10-606-website",
+        "fed:channel/foreign-agricultural-service/al-10-606-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-606-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-606-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An intergovernmental organization, a private voluntary organization, a nonprofit agricultural organization or cooperative, a nongovernmental organization, a college or university in the United States (as defined by the National Agricultural Research, Extension, and Teaching Act of 1977), or any other private entity."
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-606-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-606-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The Food for Progress programs focuses on developing countries and emerging democracies that are committed to introducing or expanding free enterprise in their agricultural economies."
+    },
+    {
+      "id": "fed:law/7-usc-1736o",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1736o",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1736o"
+      ]
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-606-website",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-606-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fas.usda.gov/programs/food-progress/",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-606-phone",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-606-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-2637.",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    }
+  ]
+}

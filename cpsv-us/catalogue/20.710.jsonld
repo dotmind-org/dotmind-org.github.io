@@ -1,0 +1,128 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/pipeline-and-hazardous-materials-safety-administration/al-20-710",
+      "type": "PublicService",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-710",
+      "title": "Technical Assistance Grants",
+      "description": "Advancement of pipeline safety through the funding of local communities and organizations for technical assistance related to pipeline safety issues. Technical assistance is defined as engineering, research, and other scientific analysis of pipeline safety issues, including the promotion of public participation on technical pipeline safety issues.",
+      "assistanceListingNumber": "20.710",
+      "competentAuthority": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/pipeline-and-hazardous-materials-safety-administration/al-20-710-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-60130",
+        "fed:law/pl-107-355",
+        "fed:law/pl-109-468",
+        "fed:law/pl-112-90",
+        "fed:law/pl-114-183"
+      ],
+      "source": [
+        "https://sam.gov/fal/30d274baffb94f99b6ff6dd3dbb95f58/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.710",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-710-website",
+        "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-710-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/pipeline-and-hazardous-materials-safety-administration",
+      "type": "PublicOrganisation",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration",
+      "prefLabel": "Pipeline and Hazardous Materials Safety Administration",
+      "title": "Pipeline and Hazardous Materials Safety Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "pipeline-and-hazardous-materials-safety-administration"
+    },
+    {
+      "id": "fed:req/pipeline-and-hazardous-materials-safety-administration/al-20-710-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-710-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include cities, towns, villages, counties, parishes, townships, and similar governmental subdivisions, or consortiums of such subdivisions; Indian Tribes; and groups of individuals (not including for-profit entities) with proposed projects relating to the safety of pipeline facilities in local communities, other than facilities regulated under Public Law 93-153 (43 U.S.C. § 1651 et seq.). States, universities, and for-profit entities are not eligible for the TAG program."
+    },
+    {
+      "id": "fed:law/49-usc-60130",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 60130",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/60130"
+      ]
+    },
+    {
+      "id": "fed:law/pl-107-355",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 107-355",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/107/public/355"
+      ]
+    },
+    {
+      "id": "fed:law/pl-109-468",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-468",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/468"
+      ]
+    },
+    {
+      "id": "fed:law/pl-112-90",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 112-90",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/112/public/90"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-183",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-183",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/183"
+      ]
+    },
+    {
+      "id": "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-710-website",
+      "type": "Channel",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-710-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.phmsa.dot.gov/grants/pipeline/technical-assistance-grants-tag",
+      "ownedBy": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-710-phone",
+      "type": "Channel",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-710-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-713-7913.",
+      "ownedBy": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ]
+    }
+  ]
+}

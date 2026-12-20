@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/assistant-secretary-for-public-and-indian-housing/al-14-889",
+      "type": "PublicService",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-889",
+      "title": "Choice Neighborhoods Implementation Grants",
+      "description": "Choice Neighborhoods Implementation Grants provide funds to implement comprehensive plans for community revitalization centered on redeveloping severely distressed public housing and/or HUD-assisted housing. The program aims to transform neighborhoods of poverty into viable mixed-income neighborhoods by revitalizing a target housing projects and catalyzing critical improvements in the neighborhood, including commercial and retail development, recreational amenities, social services and improved educational opportunities.",
+      "assistanceListingNumber": "14.889",
+      "competentAuthority": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-889-applicant-eligibility",
+        "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-889-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/c021fa5ff6b5403e8df5d6d76f20dbb7/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=14.889",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-889-website",
+        "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-889-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/assistant-secretary-for-public-and-indian-housing",
+      "type": "PublicOrganisation",
+      "identifier": "assistant-secretary-for-public-and-indian-housing",
+      "prefLabel": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "title": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-889-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-889-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For Choice Neighborhoods Implementation Grants, the local government of jurisdiction must be either the Lead Applicant or Co-Applicant. The Lead Applicant can be either a Public Housing Agency (PHA), local government, or tribal entity. A Co-Applicant can be a local government, PHA, tribal entity, or the owner of the target HUD-assisted housing (e.g., nonprofit or for-profit developer)."
+    },
+    {
+      "id": "fed:req/assistant-secretary-for-public-and-indian-housing/al-14-889-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-889-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "For Choice Neighborhoods Implementation Grants, the ultimate beneficiaries are residents of the severely distressed public and/or assisted housing projects and residents of the surrounding community."
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-889-website",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-889-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Notice of Funding Opportunities (NOFO) for this listing will be posted on Grants.gov (opens in new window)(opens in new window). OMB Circular No. A-102 applies to this program. OMB Circular No. A-110 applies to this program. As established in the NOFO, the application is a series of narrative exhibits and attachments. Applications must be submitted through the grants.gov portal.",
+      "endpointURL": "http://www.hud.gov/cn/",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    },
+    {
+      "id": "fed:channel/assistant-secretary-for-public-and-indian-housing/al-14-889-phone",
+      "type": "Channel",
+      "identifier": "assistant-secretary-for-public-and-indian-housing.al-14-889-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 402-4190.",
+      "ownedBy": [
+        "fed:org/assistant-secretary-for-public-and-indian-housing"
+      ]
+    }
+  ]
+}

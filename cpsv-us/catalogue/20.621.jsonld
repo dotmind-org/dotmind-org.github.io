@@ -1,0 +1,84 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-highway-traffic-safety-administration/al-20-621",
+      "type": "PublicService",
+      "identifier": "national-highway-traffic-safety-administration.al-20-621",
+      "title": "State Process for Informing Consumers of Recalls",
+      "description": "The objective is to support States in developing a methodology for determining open recalls on motor vehicles, informing owners and lessees of the open recalls at the time of registration, and evaluating through the analysis of completed recalls the performance of the notification program.",
+      "assistanceListingNumber": "20.621",
+      "competentAuthority": [
+        "fed:org/national-highway-traffic-safety-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-highway-traffic-safety-administration/al-20-621-applicant-eligibility",
+        "fed:req/national-highway-traffic-safety-administration/al-20-621-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/8b80536f58c04ac4a91cfa57a196e18e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.621",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-highway-traffic-safety-administration/al-20-621-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-highway-traffic-safety-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-highway-traffic-safety-administration",
+      "prefLabel": "NATIONAL HIGHWAY TRAFFIC SAFETY ADMINISTRATION",
+      "title": "NATIONAL HIGHWAY TRAFFIC SAFETY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-highway-traffic-safety-administration"
+    },
+    {
+      "id": "fed:req/national-highway-traffic-safety-administration/al-20-621-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-highway-traffic-safety-administration.al-20-621-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The state agency responsible for registering motor vehicles within the state."
+    },
+    {
+      "id": "fed:req/national-highway-traffic-safety-administration/al-20-621-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-highway-traffic-safety-administration.al-20-621-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: U.S. State Government (including the District of Columbia), U.S. Territory (or Possession) Government (including freely-associated states)."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/national-highway-traffic-safety-administration/al-20-621-phone",
+      "type": "Channel",
+      "identifier": "national-highway-traffic-safety-administration.al-20-621-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023663989.",
+      "ownedBy": [
+        "fed:org/national-highway-traffic-safety-administration"
+      ]
+    }
+  ]
+}

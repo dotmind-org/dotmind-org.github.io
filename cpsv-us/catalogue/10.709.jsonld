@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-709",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-709",
+      "title": "Cost Reimbursable Agreements",
+      "description": "To increase participation by partners in Agricultural rangeland and forestry research activities, agricultural formal teaching activities, and agricultural extension services.",
+      "assistanceListingNumber": "10.709",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-709-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-3319a"
+      ],
+      "source": [
+        "https://sam.gov/fal/d7127df4f8c045cb819918bc4b54a2f2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.709",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-709-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-709-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: State, Other."
+    },
+    {
+      "id": "fed:law/7-usc-3319a",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3319a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3319a"
+      ]
+    }
+  ]
+}

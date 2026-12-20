@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-669",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-669",
+      "title": "Child Abuse and Neglect State Grants",
+      "description": "This program assists States in the support and improvement of their child protective services systems.",
+      "assistanceListingNumber": "93.669",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-669-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-669-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-5101-et-seq"
+      ],
+      "source": [
+        "https://sam.gov/fal/2b4349634f324ceda2d6df411b5a210c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.669",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-669-website",
+        "fed:channel/administration-for-children-and-families/al-93-669-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-669-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-669-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This includes States, the District of Columbia, Puerto Rico, Guam, the U.S. Virgin Islands, American Samoa, and the Northern Mariana Islands."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-669-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-669-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "This program targets abused and neglected children and their families. There are no eligibility requirements."
+    },
+    {
+      "id": "fed:law/42-usc-5101-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 5101 et seq.",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/5101"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-669-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-669-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://acf.gov/cb/grant-funding/child-abuse-prevention-and-treatment-act-capta-state-grants",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-669-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-669-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2022057941.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

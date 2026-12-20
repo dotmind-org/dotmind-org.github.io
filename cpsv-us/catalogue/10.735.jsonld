@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-735",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-735",
+      "title": "Reforestation of Non-Federal Mined Land",
+      "description": "Emphasis on expanding existing partnerships and the creation of new ones to initiate the reforestation of non-Federal mined land across the U.S. Increases in forestation procedures within these environmentally sensitive areas will be the basis for measuring performance.",
+      "assistanceListingNumber": "10.735",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-735-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/680475199152403ebc02272c6a395346/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.735",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-735-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-735-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-735-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State forestry or equivalent State agencies including Puerto Rico, the United States Virgin Islands, the Commonwealth of the Northern Marana Islands, American Samoa, Guam, the Trust Territory of the Pacific Islands, and territories and possessions of the United States may be eligible. Local Public nonprofit institution/organization (includes institutions of higher education), Other private institutions/organizations."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ],
+      "description": "Infrastructure Investment and Jobs Act Section 40803(c)(18)"
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-735-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-735-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 4142677030.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

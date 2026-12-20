@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-441",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-441",
+      "title": "ECA – American Spaces",
+      "description": "As authorized by the Fulbright-Hays Act, American Spaces are key touchpoints for millions of people globally, building connections between the United States and communities worldwide. With over 700 locations in 140 countries, American Spaces are managed by U.S. embassies, often in partnership with local institutions. American Spaces are strategically aligned to U.S. foreign policy and national security goals. They showcase American excellence and reflect the American spirit to international audiences. Through their engagement with foreign audiences, American Spaces support U.S. interests, foster a greater understanding of the United States, and offer opportunities for the United States to connect with aspiring leaders. The Office of American Spaces and Educational Advising provides centralized oversight, strategic direction, funding, training and programming resources to ECA-funded American Spaces, while U.S. embassies and consulates implement the programming to engage foreign audiences in support of U.S. national interests. The Director of ECA/P/AS leads the American Spaces strategy, under the direction of the Deputy Assistant Secretary for ECA for Preservation and Global Platforms. ECA coordinates with other Department bureaus (R/PPR, regional PD offices, GPA, OBO, DS, and DT, among others) as appropriate to ensure that all interests are met.",
+      "assistanceListingNumber": "19.441",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-441-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f7579065c8844d10892dad2b0a12ae71/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.441",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/state-department/al-19-441-website",
+        "fed:channel/state-department/al-19-441-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-441-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-441-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Nonprofit Organization."
+    },
+    {
+      "id": "fed:channel/state-department/al-19-441-website",
+      "type": "Channel",
+      "identifier": "state-department.al-19-441-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://eca.state.gov/programs-and-initiatives/initiatives/office-american-spaces",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    },
+    {
+      "id": "fed:channel/state-department/al-19-441-phone",
+      "type": "Channel",
+      "identifier": "state-department.al-19-441-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-632-2846.",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    }
+  ]
+}

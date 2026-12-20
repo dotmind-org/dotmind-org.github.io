@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-067",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-067",
+      "title": "Homeland Security Grant Program",
+      "description": "The objective of the HSGP is to fund SLTT efforts to prevent terrorism and prepare the Nation for threats and hazards that pose the greatest risk to the security of the United States. HSGP consists of three components: the State Homeland Security Program (SHSP), Urban Area Security Initiative (UASI), and Operation Stonegarden (OPSG). SHSP supports state, local, tribal, and territorial preparedness activities in efforts to build, sustain, and deliver the capabilities necessary to prevent, prepare for, protect against, mitigate, and respond to acts of terrorism. UASI assists high-threat, high-density Urban Areas in efforts to build, sustain, and deliver the capabilities necessary to prevent, prepare for, protect against, mitigate, and respond to acts of terrorism. OPSG supports enhanced cooperation and coordination among Customs and Border Protection (CBP), United States Border Patrol (USBP), and federal, state, local, tribal, and territorial law enforcement agencies. OPSG provides funding to support joint efforts to secure the United States’ borders along routes of ingress from international borders to include travel corridors in states bordering Mexico and Canada as well as states and territories with international water borders. DHS/FEMA will award SHSP and UASI funds based on DHS/FEMA’s relative risk methodology pursuant to the Homeland Security Act of 2002, as amended.",
+      "assistanceListingNumber": "97.067",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-067-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-067-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/be4650fa7a9b4daab48e110588be6d89/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.067",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-067-website",
+        "fed:channel/federal-emergency-management-agency/al-97-067-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-067-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-067-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State (includes District of Columbia, public institutions of higher education and hospitals), Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals, U.S. Territories and possessions (includes institutions of higher education and hospitals) The State Administrative Agency (SAA) is the only entity eligible to submit HSGP applications to DHS/FEMA, including those applications submitted on behalf of UASI and OPSG applicants."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-067-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-067-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "U.S. Territories, State, Local, Tribal"
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-067-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-067-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Registering and applying for an award under the HSGP is a multi-step process and requires time to complete. Eligible applicants should consult the HSGP NOFO for specific steps of the HSGP application procedure.",
+      "endpointURL": "http://www.fema.gov/",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-067-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-067-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 18003686498.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

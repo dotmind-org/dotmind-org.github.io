@@ -1,0 +1,82 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/social-security-administration/al-96-012",
+      "type": "PublicService",
+      "identifier": "social-security-administration.al-96-012",
+      "title": "Interventional Cooperative Agreement Program",
+      "description": "(1) To conduct social, economic, and demographic research on topics important to the Social Security Old Age, Survivors and Disability Insurance and Supplemental Security Income (SSI) programs and the current and future well-being of their beneficiaries; (2) to develop and carry out experiments and research demonstration projects to determine the efficacy of: (a) alternative ways of rehabilitating beneficiaries and encouraging their return to work; and (b) modifying conditions applicable to such beneficiaries including: (i) early referral for rehabilitation services; and (ii) greater use of employers and others in the rehabilitation and placement process.",
+      "assistanceListingNumber": "96.012",
+      "competentAuthority": [
+        "fed:org/social-security-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/social-security-administration/al-96-012-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0e257a4cf03b4321b09799107cdca47c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=96.012",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/social-security-administration/al-96-012-website",
+        "fed:channel/social-security-administration/al-96-012-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/social-security-administration",
+      "type": "PublicOrganisation",
+      "identifier": "social-security-administration",
+      "prefLabel": "Social Security Administration",
+      "title": "Social Security Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "social-security-administration"
+    },
+    {
+      "id": "fed:req/social-security-administration/al-96-012-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "social-security-administration.al-96-012-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants applying for grant funds may include research organizations, associations of research organizations, State and local governments, educational institutions, hospitals, public and private organizations, and nonprofit and profit organizations. Private individuals are not eligible to apply. Profit organizations may apply with the understanding that no grant funds may be paid as profit to grant recipients. Profit is considered any amount in excess of the allowable costs of the grant recipient. A profit organization is a corporation or other legal entity that is organized or operated for the profit or benefit of its shareholders or other owners and must be distinguishable or legally separable from that of an individual acting on his/her own behalf."
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-012-website",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-012-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.ssa.gov/oag/grants/ssagrant_current.ht",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-012-phone",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-012-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 410-965-9469.",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    }
+  ]
+}

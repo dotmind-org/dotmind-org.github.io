@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/millennium-challenge-corporation/al-85-002",
+      "type": "PublicService",
+      "identifier": "millennium-challenge-corporation.al-85-002",
+      "title": "MCC Foreign Assistance for Overseas Programs",
+      "description": "To provide United States assistance for global development through the Millennium Challenge Corporation; to provide such assistance in a manner that promotes economic growth and the elimination of extreme poverty and strengthens good governance, economic freedom, and investments in people.",
+      "assistanceListingNumber": "85.002",
+      "competentAuthority": [
+        "fed:org/millennium-challenge-corporation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/millennium-challenge-corporation/al-85-002-applicant-eligibility",
+        "fed:req/millennium-challenge-corporation/al-85-002-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-7701"
+      ],
+      "source": [
+        "https://sam.gov/fal/ceebb81914dd4c57a9705dc0cf0daca0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=85.002",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/millennium-challenge-corporation/al-85-002-website",
+        "fed:channel/millennium-challenge-corporation/al-85-002-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/millennium-challenge-corporation",
+      "type": "PublicOrganisation",
+      "identifier": "millennium-challenge-corporation",
+      "prefLabel": "Millennium Challenge Corporation",
+      "title": "Millennium Challenge Corporation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "millennium-challenge-corporation"
+    },
+    {
+      "id": "fed:req/millennium-challenge-corporation/al-85-002-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "millennium-challenge-corporation.al-85-002-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All applicants must be legally recognized organizational entities under applicable law. In order to be eligible to receive U.S. Government funding, organizations must meet certain requirements."
+    },
+    {
+      "id": "fed:req/millennium-challenge-corporation/al-85-002-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "millennium-challenge-corporation.al-85-002-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries are non-federal entities, foreign governments, foreign public or private institutions or organizations, or foreign individuals."
+    },
+    {
+      "id": "fed:law/22-usc-7701",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 7701",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/7701"
+      ]
+    },
+    {
+      "id": "fed:channel/millennium-challenge-corporation/al-85-002-website",
+      "type": "Channel",
+      "identifier": "millennium-challenge-corporation.al-85-002-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applications are submitted in response to specific announcements (Requests for Applications or Annual Program Statements) synopsized and published on the Grants.gov. Each announcement provides specific additional instructions regarding the contents of the narrative description of the activity, budget justification and other required information.",
+      "endpointURL": "http://www.mcc.gov",
+      "ownedBy": [
+        "fed:org/millennium-challenge-corporation"
+      ]
+    },
+    {
+      "id": "fed:channel/millennium-challenge-corporation/al-85-002-phone",
+      "type": "Channel",
+      "identifier": "millennium-challenge-corporation.al-85-002-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 521-3584.",
+      "ownedBy": [
+        "fed:org/millennium-challenge-corporation"
+      ]
+    }
+  ]
+}

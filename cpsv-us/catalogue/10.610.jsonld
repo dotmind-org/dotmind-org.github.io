@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-610",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-610",
+      "title": "Export Guarantee Program",
+      "description": "The U.S. Department of Agriculture's (USDA) Export Credit guarantee Program (GSM-102) provides credit guarantees to encourage financing of commercial exports of U.S. agricultural products, while providing competitive credit terms to buyers. By reducing financial risk to lenders, credit guarantees encourage exports to buyers in countries, mainly developing countries that have sufficient financial strength to have foreign exchange available for scheduled payments. The program guarantees credit extended by the private banking sector in the U.S. (or, less commonly, by the U.S. exporter) to approved foreign banks using dollar-denominated, irrevocable letters of credit for purchases of U.S. food and agricultural products by foreign buyers. USDA's Foreign Agricultural Service (FAS) administers the program on behalf of the Commodity Credit Corporation (CCC), which issues the credit guarantees. GSM 102 covers credit terms of up to three years; maximum terms may vary by country.",
+      "assistanceListingNumber": "10.610",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-610-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-714"
+      ],
+      "source": [
+        "https://sam.gov/fal/b70283ba4c4d41c3bc5e882a191d3823/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.610",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-610-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-610-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Export Credit guarantee Program (GSM-102) provides credit guarantees to encourage financing of commercial exports of U.S. agricultural products, while providing competitive credit terms to buyers. By reducing financial risk to lenders, credit guarantees encourage exports to buyers in countries, mainly developing countries, that have sufficient financial strength to have foreign exchange available for scheduled payments. This Program provides guarantees to lenders."
+    },
+    {
+      "id": "fed:law/15-usc-714",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 714",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/714"
+      ]
+    }
+  ]
+}

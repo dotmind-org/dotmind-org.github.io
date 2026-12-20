@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-040",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-040",
+      "title": "Chemical Stockpile Emergency Preparedness Program",
+      "description": "The objective is to enhance emergency preparedness capabilities of the States and local communities at the two U.S. Army chemical weapons stockpile storage facilities. The program’s purpose is to assist States and local communities in efforts to improve their capacity to plan for and respond to accidents associated with the storage and ultimate disposal of chemical warfare materials. Lastly, the program support chemical stockpile emergency preparedness program (CSEPP) recipients in meeting sustainability and closeout objectives for their projects within established guidance timelines.",
+      "assistanceListingNumber": "97.040",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-040-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-040-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/50-usc-1521"
+      ],
+      "source": [
+        "https://sam.gov/fal/89938ecebd17416fb368f50a21e925da/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.040",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-040-website",
+        "fed:channel/federal-emergency-management-agency/al-97-040-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-040-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-040-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applications are accepted only from the State of Colorado and the Commonwealth of Kentucky. These eligible States host the U.S. Army stockpiles of unitary chemical warfare agent as bulk chemicals and munitions. Local governments are eligible to participate as subrecipients under their State's application."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-040-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-040-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State, local and tribal governments, and general public."
+    },
+    {
+      "id": "fed:law/50-usc-1521",
+      "type": "LegalResource",
+      "uscCitation": "50 U.S.C. 1521",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/50/1521"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-040-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-040-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 C.F.R. Part 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards applies to this program. Application procedures and other relevant application information are contained in the CSEPP NOFO . https://www.grants.gov/web/grants/view-opportunity.html?oppId=324302",
+      "endpointURL": "http://www.fema.dhs.gov",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-040-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-040-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 716-8503.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

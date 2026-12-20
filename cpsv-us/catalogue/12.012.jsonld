@@ -1,0 +1,76 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-012",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-012",
+      "title": "Management of Undersirable Plants on Federal Lands, 7 U.S.C. 2814",
+      "description": "The purpose of the cooperative agreement is to manage undesirable plants on Federal Lands. The goal is to facilitate interagency coordination between state and federal governments, which is the only way to affect undesirable plant control on a watershed or ecosystem scale.",
+      "assistanceListingNumber": "12.012",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-012-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-2814"
+      ],
+      "source": [
+        "https://sam.gov/fal/4fbde574fae44ad5a6bf377777ded7f1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.012",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-army/al-12-012-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-012-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-012-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State department of agriculture or other state agency or political subdivision thereof, responsible for the administration or implementation of undesirable plants laws of a state."
+    },
+    {
+      "id": "fed:law/7-usc-2814",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 2814",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/2814"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-012-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-012-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-316-0638.",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    }
+  ]
+}

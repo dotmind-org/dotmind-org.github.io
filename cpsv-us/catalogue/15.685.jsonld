@@ -1,0 +1,82 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-685",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-685",
+      "title": "National Fish Passage",
+      "description": "To restore native fish and other aquatic species to self-sustaining levels by reconnecting habitat that barriers have fragmented, where such reconnection would not result in a net negative ecological effect such as providing increased habitat to aquatic nuisance species. Fish passage projects restore unimpeded flows and fish movement by removing barriers or providing ways for aquatic species to bypass them; such projects also provide public safety and economic benefits for human communities. The program works on a voluntary basis and provides financial support and technical assistance to Federal, State, local, and tribal agencies, as well as private partners and stakeholders.",
+      "assistanceListingNumber": "15.685",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-685-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/6a2dda8beb5a444282904ace814993f0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.685",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-685-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-685-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-685-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-685-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Entities must be willing and able to implement program projects collaboratively with the Service."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-685-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-685-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: To apply for National Fish Passage Program assistance, applicants should visit www.Grants.gov and see the posted Notice of Funding Opportunity for application procedures and requirements. Applicants should contact their regional fish passage coordinator for additional information, https://www.fws.gov/program/national-fish-passage/contact-us.",
+      "endpointURL": "https://www.fws.gov/program/national-fish-passage",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-685-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-685-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (503) 704-7508.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/education-department/al-84-428",
+      "type": "PublicService",
+      "identifier": "education-department.al-84-428",
+      "title": "Augustus F. Hawkins Centers of Excellence—Teacher Preparation and Development",
+      "description": "This program focuses on the various aspects of the teacher preparation pipeline, including the recruitment, preparation, support, placement, and retention of teachers for and in high-need local education agencies (LEAs) to support underserved students.",
+      "assistanceListingNumber": "84.428",
+      "competentAuthority": [
+        "fed:org/education-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/education-department/al-84-428-applicant-eligibility",
+        "fed:req/education-department/al-84-428-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e8a547662a79401693b6a96a7f62e0f2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.428",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/education-department/al-84-428-website",
+        "fed:channel/education-department/al-84-428-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/education-department",
+      "type": "PublicOrganisation",
+      "identifier": "education-department",
+      "prefLabel": "Department of Education",
+      "title": "Department of Education",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "education-department"
+    },
+    {
+      "id": "fed:req/education-department/al-84-428-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-428-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible institutions (as articulated under section 241(1) of the HEA) under the Hawkins Program include—(i) An IHE that has a qualified teacher preparation program that is—(A) a part B institution (as defined in section 322 of the HEA); (B) a Hispanic-serving institution (as defined in section 502 of the HEA); (C) a Tribal College or University (as defined in section 316 of the HEA); (D) an Alaska Native-serving institution (as defined in section 317(b) of the HEA); (E) A Native Hawaiian-serving institution (as defined in section 317(b) of the HEA); (F) a Predominantly Black Institution (as defined in section 318 of the HEA); (G) an Asian American and Native American Pacific Islander-serving institution (as defined in section 320(b) of the HEA); or (H) a Native American-serving, nontribal institution (as defined in section 319 of the HEA); (ii) A consortium of institutions described in paragraph (i); or (iii) An institution described in paragraph (i), or a consortium described in paragraph (ii), in partnership with any other IHE, but only if the center of excellence established is located at an institution described in paragraph (i)."
+    },
+    {
+      "id": "fed:req/education-department/al-84-428-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-428-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: State, Local, Public nonprofit institution/organization, Private nonprofit institution/organization, U.S. Territories, Education Professional, Student/Trainee, Graduate Student, Black, Other Non-White, Other Urban, Suburban, Rural."
+    },
+    {
+      "id": "fed:channel/education-department/al-84-428-website",
+      "type": "Channel",
+      "identifier": "education-department.al-84-428-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The Department requires submission of grant applications through Grants.gov, an Internet-based electronic system, unless the applicant has grounds for a waiver. A detailed description of the system is included in the application package. The application process can be time consuming if an applicant has not used it before. The applicant should allow ample time to submit the electronic application by the deadline. We suggest that the applicant submit its application several days before the deadline date. Grants.gov is accessible through its portal page at: https://grants.gov.",
+      "endpointURL": "https://www2.ed.gov/programs/afhce/index.html",
+      "ownedBy": [
+        "fed:org/education-department"
+      ]
+    },
+    {
+      "id": "fed:channel/education-department/al-84-428-phone",
+      "type": "Channel",
+      "identifier": "education-department.al-84-428-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-7907.",
+      "ownedBy": [
+        "fed:org/education-department"
+      ]
+    }
+  ]
+}

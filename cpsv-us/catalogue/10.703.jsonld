@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-703",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-703",
+      "title": "Cooperative Fire Protection Agreement",
+      "description": "To allow reciprocal agreements with fire organizations (as defined in 42 USC 1856) for mutual aid in furnishing fire protection. furthermore, to improve efficiency by facilitating the coordination and exchange of personnel, equipment, supplies, services, and funds among the parties in sustaining wildland fire management activities, such as prevention, preparedness, communication and education, fuels treatment and hazard mitigation, fire planning, response strategies, tactics and alternatives, suppression and post-fire rehabilitation and restoration.",
+      "assistanceListingNumber": "10.703",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-703-applicant-eligibility",
+        "fed:req/forest-service/al-10-703-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1856a"
+      ],
+      "source": [
+        "https://sam.gov/fal/44e505bf047f4ae493a345eb7bfe837c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.703",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-703-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-703-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Forest Service may enter into Cooperative Fire Protection Agreements with a “fire organization.” The term “fire organization” means any governmental entity or public or private corporation or association maintaining fire protection facilities within the United States, its Territories and possessions, and any governmental entity or public or private corporation or association which maintains fire protection facilities in any foreign country in the vicinity of any installation of the United States. The Forest Service is charged with the duty of providing fire protection for any property of the United States and is authorized to enter into a reciprocal agreement, with any fire organization maintaining fire protection facilities in the vicinity of such property, for mutual aid in furnishing fire protection for such property and for other property for which such organization normally provides fire protection."
+    },
+    {
+      "id": "fed:req/forest-service/al-10-703-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-703-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: State, Local, Land/Property Owner, Federally Recognized Indian/Native American/Alaska Native Tribal Government, U.S. Federal Government."
+    },
+    {
+      "id": "fed:law/42-usc-1856a",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1856a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1856a"
+      ]
+    }
+  ]
+}

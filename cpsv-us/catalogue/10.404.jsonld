@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-404",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-404",
+      "title": "Emergency Loans",
+      "description": "The Farm Service Agency (FSA) offers direct and guaranteed loans to farmers and ranchers to promote, build, and sustain family farms for a thriving agricultural economy. The goal of FSA’s farm loan program is to provide supervised credit and management assistance to eligible farmers to become owners or operators, or both, of family farms or to continue such operations when credit is not available elsewhere.",
+      "assistanceListingNumber": "10.404",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-404-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1961"
+      ],
+      "source": [
+        "https://sam.gov/fal/f8c59624bd84488fa9bb2620940b6e0d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.404",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-404-website",
+        "fed:channel/farm-service-agency/al-10-404-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-404-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-404-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "General Eligibility for Emergency Loans Emergency loans may be made to farmers and ranchers who: I. Own or operate land located in a county declared by the President or designated by the Secretary of Agriculture as a primary disaster area or quarantine area. All counties contiguous to the declared, designated, or quarantined primary counties also are eligible for emergency loans. A disaster designation by the FSA Administrator authorizes emergency loan assistance for physical losses only in the designated and contiguous counties; II. Are established family farm operators and have sufficient farming or ranching experience; III. Are citizens or permanent residents of the United States; IV. Have suffered at least a 30 percent loss in crop production or a physical loss to livestock, livestock products, real estate, or chattel property; V. Have an acceptable credit history; VI. Are unable to receive credit from commercial sources; VII. Can provide collateral to secure the loan; and VIII. Have repayment ability"
+    },
+    {
+      "id": "fed:law/7-usc-1961",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1961",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1961"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-404-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-404-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fsa.usda.gov/programs-and-services/farm-loan-programs/index",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-404-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-404-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-5847.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-585",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-585",
+      "title": "Emergency Drought Relief for Tribes",
+      "description": "EDRT provides assistance to eligible Tribes that are impacted by the operation of Reclamation water projects with near-term drought relief projects and activities and assists eligible Tribes to develop, manage and protect their water and related resources to mitigate the adverse impacts of drought meeting one or more of the following: mitigate drought impacts, increase drought resiliency, reduce reliance on declining water sources, increase the efficiency of water deliveries, mitigate the loss of water and related Tribal trust resources, or address drinking water shortages.",
+      "assistanceListingNumber": "15.585",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-585-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-585-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1af78cdecd14474788d03cbee401e157/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.585",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-585-website",
+        "fed:channel/bureau-of-reclamation/al-15-585-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-585-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-585-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be considered for this program, applicants will meet all the following eligibility requirements: • The Tribe must be a federally recognized Indian Tribe or Tribal organization, as defined in 25 U.S.C. Section 5304, Federally recognized Indian Tribes or Tribal organizations as defined in 25 U.S.C. 5304. Located in the 17 Western States identified in the Reclamation Act of June 17, 1902, as amended and supplemented: Arizona, California, Colorado, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Texas, Utah, Washington, and Wyoming. • The Tribe must be located in one or more of the 17 western states identified in the Reclamation Act of June 17, 1902, as amended and supplemented, and • The proposed project must provide near-term drought relief actions to mitigate drought impacts for Indian Tribes that are impacted by the operation of a Reclamation water."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-585-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-585-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Federally Recognized Indian Tribal Governments, Native American Organizations."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-585-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-585-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Tribes can apply for this funding opportunity through www.grants.gov and simpler.grants.gov, under funding announcement R25AS0029, and can submit email applications to dronofo@usbr.gov or paper copy applications, see NOFO for details www.usbr.gov/native/programs/TAPprogram.",
+      "endpointURL": "https://www.usbr.gov/native/",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-585-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-585-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3034453373.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

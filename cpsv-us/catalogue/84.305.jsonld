@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/institute-of-education-sciences/al-84-305",
+      "type": "PublicService",
+      "identifier": "institute-of-education-sciences.al-84-305",
+      "title": "Education Research, Development and Dissemination",
+      "description": "To support research activities that improve the quality of education and, thereby, increase student academic achievement, reduce the achievement gap between high-performing and low-performing students, and increase access to and completion of postsecondary education.",
+      "assistanceListingNumber": "84.305",
+      "competentAuthority": [
+        "fed:org/institute-of-education-sciences"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/institute-of-education-sciences/al-84-305-applicant-eligibility",
+        "fed:req/institute-of-education-sciences/al-84-305-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f4b3f22ef0a040189d572a28a0962d2b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.305",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/institute-of-education-sciences/al-84-305-website",
+        "fed:channel/institute-of-education-sciences/al-84-305-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/institute-of-education-sciences",
+      "type": "PublicOrganisation",
+      "identifier": "institute-of-education-sciences",
+      "prefLabel": "Institute of Education Sciences",
+      "title": "Institute of Education Sciences",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/institute-of-education-sciences/al-84-305-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "institute-of-education-sciences.al-84-305-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants that have the ability and capacity to conduct scientifically valid research are eligible to apply. Eligible applicants include, but are not limited to, non-profit and for-profit organizations and public and private agencies and institutions, such as colleges and universities. SBIR contract awards are limited to eligible small businesses."
+    },
+    {
+      "id": "fed:req/institute-of-education-sciences/al-84-305-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "institute-of-education-sciences.al-84-305-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Institutions and individuals involved with education will benefit."
+    },
+    {
+      "id": "fed:channel/institute-of-education-sciences/al-84-305-website",
+      "type": "Channel",
+      "identifier": "institute-of-education-sciences.al-84-305-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Grant competitions are announced in the Federal Register and on the agency website (http://ies.ed.gov/funding/). Standard Form 424 (\"Application for Federal Assistance\"), an application narrative, and required certifications must be submitted by the deadline specified in the Federal Register. The Requests for Application grant notices (available on http://ies.ed.gov/funding) describe the substantive requirements for applications and provide information on how to prepare and submit applications electronically through Grants.gov. The Application Packages provide all of the required forms and are available on http://www.grants.gov. Letters of Intent are encouraged but not required. Grant applications to Institute of Education Sciences (IES) competitions must be submitted via the Grants.gov government-wide portal that allows potential applicants to find grant opportunities and apply for grants. The Grants.gov registration process can take several weeks. Interested applicants should begin the registration process well in advance of application deadlines. Individuals planning to submit an application on behalf of their organization must ensure that (1) their institution/organization is registered with Grants.gov and (2) they register themselves as Authorized Organizational Representatives (AORs) well before the competition deadline. Grants.gov registration information can be found at http://www.grants.gov/web/grants/applicants/apply-for-grants.html. The Department provides a forecast of contract opportunities on its website at http://www2.ed.gov/fund/contract/find/forecast.html and posts solicitations on the Federal Business Opportunity website (www.fbo.gov). Vendors may view a synopsis, download a solicitation, and register to receive notification of modifications to existing notices.",
+      "endpointURL": "http://ies.ed.gov/ncer",
+      "ownedBy": [
+        "fed:org/institute-of-education-sciences"
+      ]
+    },
+    {
+      "id": "fed:channel/institute-of-education-sciences/al-84-305-phone",
+      "type": "Channel",
+      "identifier": "institute-of-education-sciences.al-84-305-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 245-7833.",
+      "ownedBy": [
+        "fed:org/institute-of-education-sciences"
+      ]
+    }
+  ]
+}

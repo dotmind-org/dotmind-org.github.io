@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-908",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-908",
+      "title": "Nurse Corps Loan Repayment Program",
+      "description": "The Nurse Corps Loan Repayment Program (Nurse Corps LRP) provides loan repayment assistance to professional registered nurses (RN), including advanced practice registered nurses (APRNs), in return for a commitment to work full-time in eligible health care facilities with a critical shortage of nurses or serve as a nurse faculty in an eligible school of nursing. Nurse Corps LRP decreases the economic barriers associated with pursuing careers at Critical Shortage Facilities or in academic school of nursing.",
+      "assistanceListingNumber": "93.908",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-908-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-908-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c0af36ee61ff44eb821312d06fa63bc6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.908",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-908-website",
+        "fed:channel/health-resources-and-services-administration/al-93-908-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-908-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-908-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Individuals who satisfy the following criteria are eligible to apply: (1) have received a bachelor’s degree, a master’s degree, an associate degree, a diploma, or a doctoral degree in nursing; (2) have outstanding qualifying educational loans leading to a degree or diploma in nursing; (3) a U.S. citizen (either U.S. born or naturalized), U.S., national or a lawful permanent resident of the United States; (4) employed full-time (32 hours or more per week) at a critical shortage facility (CSF) or employed as a full-time nurse faculty member at an accredited, public or private school of nursing; (5) have completed the nursing education program for which the loan balance applies; (6) have a current, full, permanent, unencumbered, unrestricted license in the State in which they intend to practice or be authorized to practice in the State under the Nurse Licensure Compact; and (7) submit a complete application, including a signed contract to work full-time as a registered or advanced practice nurse for 2 years at an eligible health care facility with a critical shortage of nurses or an accredited, eligible school of nursing. Federally Recognized Indian Tribal Government and Native American Organizations may apply if they are otherwise eligible."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-908-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-908-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries include registered nurses who have received a diploma, an associate degree, a baccalaureate degree or a graduate degree in nursing from an accredited school of nursing."
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-908-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-908-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://bhw.hrsa.gov/loansscholarships/nursecorps/lrp",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-908-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-908-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3014434122.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

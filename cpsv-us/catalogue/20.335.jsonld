@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-railroad-administration/al-20-335",
+      "type": "PublicService",
+      "identifier": "federal-railroad-administration.al-20-335",
+      "title": "State-Amtrak Intercity Passenger Rail Committee",
+      "description": "To provide financial assistance for the State-Amtrak Intercity Passenger Rail Committee (SAIPRC) which will promote mutual cooperation and planning on State-supported Amtrak services and to further implement section 209 of the Passenger Rail Investment and Improvement Act of 2008 (49 U.S.C. § 24712). SAIPRC’s mission is to promote innovative practices and investments that support a vibrant and efficient State and national passenger rail network to meet the growing needs of the traveling public and encourage economic growth. The funding is intended to meet the directives set forth by Congress in the statute and, in doing so, to improve passenger rail in support of improved mobility in passenger rail corridors and economic growth across the country.",
+      "assistanceListingNumber": "20.335",
+      "competentAuthority": [
+        "fed:org/federal-railroad-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-railroad-administration/al-20-335-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7291c9e5e2bf4fcf9e73ee52e556e47f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.335",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-railroad-administration/al-20-335-website",
+        "fed:channel/federal-railroad-administration/al-20-335-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-railroad-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-railroad-administration",
+      "prefLabel": "FEDERAL RAILROAD ADMINISTRATION",
+      "title": "FEDERAL RAILROAD ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-railroad-administration"
+    },
+    {
+      "id": "fed:req/federal-railroad-administration/al-20-335-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-railroad-administration.al-20-335-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State governments (includes District of Columbia); Regional and Local governments (excludes institutions of higher education and hospitals); For-profit organizations, such as railroads."
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-335-website",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-335-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fra.dot.gov/",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-railroad-administration/al-20-335-phone",
+      "type": "Channel",
+      "identifier": "federal-railroad-administration.al-20-335-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023089789.",
+      "ownedBy": [
+        "fed:org/federal-railroad-administration"
+      ]
+    }
+  ]
+}

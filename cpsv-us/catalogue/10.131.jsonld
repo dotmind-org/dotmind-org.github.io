@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-131",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-131",
+      "title": "Seafood Trade Relief Program (STRP)",
+      "description": "STRP provides payments to eligible commercial fishermen of seafood commodities that have been identified as having been impacted by trade actions of foreign governments resulting in the loss of exports. Payments are for the purpose of expanding or aiding in the expansion of domestic markets for U.S. caught and sold seafood.",
+      "assistanceListingNumber": "10.131",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-131-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ef0c7a4b257d4cf58ee88526d6a0b79f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.131",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-131-website",
+        "fed:channel/farm-service-agency/al-10-131-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-131-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-131-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "U.S. commercial fisherman who hold a valid federal or state license or permit to commercially catch seafood, and such marine species are brought to shore and sold or transferred to another party that must be a legally permitted or licensed seafood dealer."
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-131-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-131-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.farmers.gov/manage/seafood",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-131-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-131-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-0448.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

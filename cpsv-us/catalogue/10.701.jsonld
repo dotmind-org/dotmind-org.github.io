@@ -1,0 +1,58 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-701",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-701",
+      "title": "Stewardship Agreements",
+      "description": "Stewardship End Result Contracting authorizes use of contracts and agreements to help achieve land management goals while meeting local and rural community needs, including contributing to the sustainability of rural communities and providing a continuing source of local income and employment. It focuses on the “end result” ecosystem benefits and outcomes, rather than on what's removed from the land.",
+      "assistanceListingNumber": "10.701",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-701-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-6591c"
+      ],
+      "source": [
+        "https://sam.gov/fal/07b35b28202a415c8cfe42313edc355d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.701",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-701-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-701-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Forest Service may enter into stewardship agreements with any entity that has the ability to either perform the work or contract it out. This can include, state and local governments, Federally recognized tribes and non-profit organizations. Appropriate Stewardship Activities include (but are not limited to): Road and trail maintenance or obliteration to restore or maintain water quality; Soil productivity, habitat for wildlife and fisheries or other resource values; Setting of prescribed fires to reduce wildfire hazards, improve the composition, structure, condition, and health of forest stands, or to improve wildlife habitat; Removing vegetation or other activities to promote healthy forest stands, reduce wildfire hazards, or achieve other land management objectives; Watershed restoration and maintenance; Restoration and maintenance of wildlife and fish habitat; Control of noxious and exotic weeds and reestablishment of native plant species."
+    },
+    {
+      "id": "fed:law/16-usc-6591c",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 6591c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/6591c"
+      ]
+    }
+  ]
+}

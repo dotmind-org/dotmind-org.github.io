@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/va-health-administration-center/al-64-054",
+      "type": "PublicService",
+      "identifier": "va-health-administration-center.al-64-054",
+      "title": "Research and Development",
+      "description": "In accordance with the provisions of Title 38 U.S.C. 7303, this part sets forth the mechanism for VA medical facilities to submit applications for VA employees to conduct research for the purpose of improving Veterans’ health and well-being. Investigator-initiated research proposals is the foundation to achieving the Office of Research and Development (ORD) mission to discover knowledge, develop VA researchers and health care leaders, and create innovations that advance health care for our Veterans.",
+      "assistanceListingNumber": "64.054",
+      "competentAuthority": [
+        "fed:org/va-health-administration-center"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/va-health-administration-center/al-64-054-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/38-usc-7303",
+        "fed:law/pl-108-170"
+      ],
+      "source": [
+        "https://sam.gov/fal/73e05ca19ca24944a72feb4fdbd0c519/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.054",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/va-health-administration-center",
+      "type": "PublicOrganisation",
+      "identifier": "va-health-administration-center",
+      "prefLabel": "VA Health Administration Center",
+      "title": "VA Health Administration Center",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/va-health-administration-center/al-64-054-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "va-health-administration-center.al-64-054-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Principal Investigator (PI) and any Co-Principal Investigator (Co-PI) must have employment status of at least 25 hours per week (5/8ths) and activities that demonstrate a primary professional commitment to VA, including research, patient care, teaching, committee work, etc.. The eligibility of each prospective PI (and Co-PI) must be established prior to the funding of a research proposal."
+    },
+    {
+      "id": "fed:law/38-usc-7303",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 7303",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/7303"
+      ]
+    },
+    {
+      "id": "fed:law/pl-108-170",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 108-170",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/108/public/170"
+      ]
+    }
+  ]
+}

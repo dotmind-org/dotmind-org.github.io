@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-406",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-406",
+      "title": "National Park Service Centennial Challenge",
+      "description": "BEGINNING 3/4/2025 DO NOT USE THIS ASSISTANCE LISTING - EFFORTS UNDERWAY TO ARCHIVE/RETIRE The National Park Centennial Initiative is an effort to prepare national parks for another century of conservation, preservation, and public enjoyment. Project efforts will improve parks and serve all Americans. Since 2015, the National Park Service has leveraged more than $88 million in funding from Congress through the Centennial Challenge program to attract more than $119 million from partner organizations to support hundreds of projects across the country. These projects reduce the maintenance backlog, improve visitor services, support outreach to new audiences, and strengthen partnerships to reinvigorate national parks and forge connections to new communities.",
+      "assistanceListingNumber": "15.406",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-406-applicant-eligibility",
+        "fed:req/national-park-service/al-15-406-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1f9d239b8bd64d17bee4a03cc0bdf43a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.406",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-park-service/al-15-406-website",
+        "fed:channel/national-park-service/al-15-406-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-406-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-406-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Non-federal partners may include state agencies, Tribes, local governments, non-governmental organizations, private companies, and private individuals. Non-federal partners are expected to match NPS Centennial Challenge Cost Share funds at or above 1:1 for their respective projects."
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-406-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-406-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and local governments, private, public, profit, nonprofit organizations and institutions who are positioned to contribute at least 50 percent of the value of projects included in the list of approved Centennial Challenge projects."
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-406-website",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-406-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applications will be considered via an internal NPS system, PMIS. Interested parties should work with an NPS office to submit a project proposal.",
+      "endpointURL": "https://www.nps.gov/subjects/centennial/nps-centennial-challenge-projects.htm",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-406-phone",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-406-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023542172.",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    }
+  ]
+}

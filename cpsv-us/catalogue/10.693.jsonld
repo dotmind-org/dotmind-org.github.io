@@ -1,0 +1,59 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-693",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-693",
+      "title": "Watershed Restoration and Enhancement Agreement Authority",
+      "description": "To enter into agreements with willing participants for the protection, restoration, and enhancement of aquatic and wildlife habitat and other resources on public or private land and for the reduction of risk from natural disaster where public safety is threatened that benefit these resources within the watershed.",
+      "assistanceListingNumber": "10.693",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-693-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1011a"
+      ],
+      "source": [
+        "https://sam.gov/fal/d94db93b2f7946118a8c10b66bf5c2d9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.693",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-693-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-693-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private landowners, State, local or Tribal governments or other public entities, educational institutions or private nonprofit entities."
+    },
+    {
+      "id": "fed:law/16-usc-1011a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1011a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1011a"
+      ]
+    }
+  ]
+}

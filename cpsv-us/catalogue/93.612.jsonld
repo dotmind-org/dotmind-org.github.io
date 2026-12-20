@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-612",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-612",
+      "title": "Native American Programs",
+      "description": "The purpose of the Native American program is to promote economic and social self-sufficiency for American Indians, Alaska Natives, Native Hawaiians, and Native American Pacific Islanders from American Samoa, Guam, and the Commonwealth of the Northern Mariana Islands. The program supports the principle that social and economic development are interrelated and essential for the development of thriving Native communities. The Administration for Native Americans (ANA) is interested in supporting community-driven projects designed to grow local economies, increase the capacity of tribal governments, strengthen families, preserve Native cultures, and increase self-sufficiency and community well-being. ANA may offer special initiatives to meet emerging needs in Native communities. ANA funding is meant for projects that identify direct, measurable outcomes which will be achieved within the proposed project period.",
+      "assistanceListingNumber": "93.612",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-612-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/9e930c7c4ebb4ce1b3885051673516c2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.612",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-612-website",
+        "fed:channel/administration-for-children-and-families/al-93-612-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-612-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-612-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Per 45 CFR 1336.33(a)(1)-(2): Federally-recognized Indian Tribes, as recognized by the Bureau of Indian Affairs; Consortia of Indian Tribes; Incorporated non-federally recognized Tribes; Incorporated nonprofit multi-purpose community-based Indian organizations; (including Urban Indian Organizations as defined by 25 USC 1603(29)); Urban Centers; Native Community Development Financial Institutions as defined by 42 USC 2991(b); Alaska Native villages as defined in the Alaska Native Claims Settlement Act (ANSCA) and/or nonprofit village consortia; Nonprofit native organizations in Alaska with village specific projects; Incorporated non-profit Alaska Native multi-purpose community-based organizations; Non-profit Alaska Native Regional Corporations/Associations in Alaska with village-specific projects; Non-profit Alaska Native community entities or tribal governing bodies (Indian Reorganization Act) as recognized by the Bureau of Indian Affairs; Public and nonprofit private agencies serving Native Hawaiians; National or regional incorporated nonprofit Native American organizations with Native American community-specific objectives; Public and nonprofit private agencies serving Native peoples from Guam, American Samoa, or the Commonwealth of the Northern Mariana Islands; Tribal Colleges and Universities, and colleges and universities located in Hawaii, Guam, American Samoa, or the Commonwealth of the Northern Mariana Islands which serve Native American Pacific Islanders are eligible for funding. Applications from individuals (including sole proprietorships) and foreign entities are not eligible."
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-612-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-612-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.hhs.gov/ana",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-612-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-612-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 0000000000.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

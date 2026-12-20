@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-046",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-046",
+      "title": "Microloan Program",
+      "description": "To assist entrepreneurs, business owners, and other individuals possessing the capability to operate successful business concerns and to assist small business concerns in those areas suffering from a lack of credit due to economic downturns. Under the Program, the Small Business Administration (SBA) makes loans or provide guaranties to private, non-profit, and quasi-governmental organizations (intermediary lenders) that utilizes the loan funds to make short-term, fixed interest rate microloans in amounts up to $50,000 to start-up, newly established, and growing small business concerns. The Microloan Program is to be used exclusively for working capital, inventory, supplies, furniture, fixtures, machinery, and/or equipment. In addition, the SBA will make grants to participating intermediary lenders to provide marketing, management, and technical assistance to prospective borrowers and borrowers receiving microloans. Under the Program, SBA will also provide training for intermediary lenders participating in the Microloan Program.",
+      "assistanceListingNumber": "59.046",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-046-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-046-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-105-135"
+      ],
+      "source": [
+        "https://sam.gov/fal/50e587760c7f4df3b619f9eae8222abb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.046",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-046-website",
+        "fed:channel/small-business-administration/al-59-046-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-046-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-046-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An applicant is considered eligible to apply if it meets the definition of an intermediary lender as published in program materials, 13 CFR, and PL 102-140, and meets published minimum experience and capability requirements."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-046-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-046-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Small businesses, minority entrepreneurs, nonprofit entities, business owners, women and low-income, and other individuals possessing the capability to operate successful business concerns."
+    },
+    {
+      "id": "fed:law/pl-105-135",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 105-135",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/105/public/135"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-046-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-046-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-046-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-046-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-205-7001.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

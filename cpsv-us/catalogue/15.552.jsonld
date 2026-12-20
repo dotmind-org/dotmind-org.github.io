@@ -1,0 +1,75 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-552",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-552",
+      "title": "Navajo-Gallup Water Supply",
+      "description": "To provide financial assistance to design and construct portions of the Navajo-Gallup Water Supply Project (Project).",
+      "assistanceListingNumber": "15.552",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-552-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-552-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/8ebc696ea497487c822e0c19268b8ccf/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.552",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-552-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-552-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-552-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Native American Organization (Navajo Nation) Local governments (City of Gallup New Mexico) Profit organization(s) Private nonprofit institution(s)/organization(s)"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-552-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-552-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Indian Tribal Government (Navajo Nation) Local Governments (City of Gallup New Mexico)"
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-552-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-552-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 505-360-5293. How to apply, as stated in SAM.gov: Funding opportunity announcements for this program, along with registration procedures, application packages and instructions, SF-424 forms and any other forms to be used to submit application information, points of contact, and procedures for submitting applications will be available on www.grants.gov.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

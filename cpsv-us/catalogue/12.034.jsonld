@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-local-defense-community-cooperation/al-12-034",
+      "type": "PublicService",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-034",
+      "title": "Community Economic Adjustment Assistance for Defense Modernization Priorities",
+      "description": "Assist state and local governments with conducting reviews of public infrastructure and public services necessary to support installation and/or defense industrial base readiness, identification and design of responsive improvements to public infrastructure and services, and other actions necessary to enhance the capacity of the surrounding jurisdictions to support current and future mission requirements through the modernization of essential public infrastructure and services.",
+      "assistanceListingNumber": "12.034",
+      "competentAuthority": [
+        "fed:org/office-of-local-defense-community-cooperation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-local-defense-community-cooperation/al-12-034-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/10-usc-2391"
+      ],
+      "source": [
+        "https://sam.gov/fal/35c6978d41974a4d9ad941c642038898/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.034",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-local-defense-community-cooperation/al-12-034-website",
+        "fed:channel/office-of-local-defense-community-cooperation/al-12-034-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-local-defense-community-cooperation",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-local-defense-community-cooperation",
+      "prefLabel": "OFFICE OF LOCAL DEFENSE COMMUNITY COOPERATION",
+      "title": "OFFICE OF LOCAL DEFENSE COMMUNITY COOPERATION",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-local-defense-community-cooperation/al-12-034-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-034-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, counties, municipalities, other political subdivisions of a state; special purpose units of a state or local government; other instrumentalities of a state or local government; the District of Columbia; the Commonwealth of Puerto Rico; American Samoa; Guam; the Commonwealth of the Northern Mariana Islands, and the U.S. Virgin Islands are eligible. Applicants are to contact the Office of Local Defense Community Cooperation and staff will work with the applicant to determine eligibility."
+    },
+    {
+      "id": "fed:law/10-usc-2391",
+      "type": "LegalResource",
+      "uscCitation": "10 U.S.C. 2391",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/10/2391"
+      ],
+      "description": "Title 10, Part IV, Chapter 141, Section 2391"
+    },
+    {
+      "id": "fed:channel/office-of-local-defense-community-cooperation/al-12-034-website",
+      "type": "Channel",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-034-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://oldcc.gov/our-programs",
+      "ownedBy": [
+        "fed:org/office-of-local-defense-community-cooperation"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-local-defense-community-cooperation/al-12-034-phone",
+      "type": "Channel",
+      "identifier": "office-of-local-defense-community-cooperation.al-12-034-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7036972161.",
+      "ownedBy": [
+        "fed:org/office-of-local-defense-community-cooperation"
+      ]
+    }
+  ]
+}

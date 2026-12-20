@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-202",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-202",
+      "title": "Cooperative Forestry Research",
+      "description": "The goal of McIntire-Stennis Cooperative Forestry Research funding is to increase forestry research in the production, utilization, and protection of forestland; to train future forestry scientists; and to involve other disciplines in forestry research. The eligible forestry research mandated areas as defined by the McIntire- Stennis legislation are: 1.) reforestation and management of land for the production of crops of timber and other related products of the forest; 2.) management of forest and related watershed lands to improve conditions of water flow and to protect resources against floods and erosion; 3.) management of forest and related rangeland for production of forage for domestic livestock and game and improvement of food and habitat for wildlife; management of forest lands for outdoor recreation; 4.) protection of forest land and resources against fire, insects, diseases, or other destructive agents; 5.) utilization of wood and other forest products; and 6.) development of sound policies for the management of forest lands and the harvesting and marketing of forest products; and such other studies as may be necessary to obtain the fullest and most effective use of forest resources.",
+      "assistanceListingNumber": "10.202",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-202-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4f908e1426424283a76718972a7de9ef/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.202",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-202-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-202-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-202-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-202-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Funds are appropriated by Congress for distribution to State institutions certified as eligible by a State representative designated by the Governor of each State. Funds are apportioned among States by the Secretary of Agriculture after consultation with a National Advisory Council representing the State- certified forestry schools and other groups concerned with forestry research. This program is also available to Guam, Puerto Rico, the Virgin Islands, American Samoa, Northern Mariana Islands, and Micronesia."
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-202-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-202-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://nifa.usda.gov/program/mcintire-stennis-capacity-grant",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-202-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-202-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 8169261490.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

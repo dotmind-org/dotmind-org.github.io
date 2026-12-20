@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-540",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-540",
+      "title": "Lake Mead/Las Vegas Wash",
+      "description": "The objective of this program is to develop and implement management strategies for the Las Vegas Wash to improve water quality, habitat integrity, and reduce the salinity and sediment transport while providing environmental enhancement and recreational opportunities.",
+      "assistanceListingNumber": "15.540",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-540-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-540-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/c65c8a02ef7b4acbbbe2c73ad707afd9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.540",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-540-website",
+        "fed:channel/bureau-of-reclamation/al-15-540-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-540-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-540-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Southern Nevada Water Authority (SNWA), a Special District Government."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-540-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-540-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The Southern Nevada Water Authority (SNWA) and the General Public."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-540-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-540-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: A Standard Form 424, Application for Federal Assistance, Standard Form 424A, Budget Information for Non-Construction Projects, Standard Form 424B, Assurances for Non-Construction Projects, Standard Form 424C, Budget for Information for Construction Projects, Standard Form 424D, Assurance for Construction Projects, Standard Form LLL, Disclosure of Lobbying Activities, and written proposals should be submitted via hard-copy, directly to the Program Manager and include: a title, background, objectives, performance schedule, points of contact, most current audit and indirect cost documentation, corrective action plan if needed, any other documentation that is directly associated with the Projects. Funding is authorized, mandatory, so posting on grants.gov is not necessary. This is a cost share program.",
+      "endpointURL": "http://www.usbr.gov",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-540-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-540-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (702) 283-5387.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

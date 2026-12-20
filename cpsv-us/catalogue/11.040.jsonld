@@ -1,0 +1,91 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/economic-development-administration/al-11-040",
+      "type": "PublicService",
+      "identifier": "economic-development-administration.al-11-040",
+      "title": "Distressed Area Recompete Pilot Program",
+      "description": "The Distressed Area Recompete Pilot Program (Recompete Pilot Program) aims to alleviate persistent economic distress and support long-term, comprehensive economic development and job creation in places with a high prime-age (25 to 54 years) employment gap. In the execution of this goal, EDA will focus on creating and connecting people with good jobs.",
+      "assistanceListingNumber": "11.040",
+      "competentAuthority": [
+        "fed:org/economic-development-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/economic-development-administration/al-11-040-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-3722b"
+      ],
+      "source": [
+        "https://sam.gov/fal/140de4d851b7484e91e062f7738cc7a0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.040",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/economic-development-administration/al-11-040-website",
+        "fed:channel/economic-development-administration/al-11-040-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/economic-development-administration",
+      "type": "PublicOrganisation",
+      "identifier": "economic-development-administration",
+      "prefLabel": "Economic Development Administration",
+      "title": "Economic Development Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "economic-development-administration"
+    },
+    {
+      "id": "fed:req/economic-development-administration/al-11-040-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "economic-development-administration.al-11-040-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants under this NOFO include: (i) a unit of local government; (ii) the District of Columbia; (iii) a territory of the United States; (iv) a Tribal government; (v) political subdivisions of a State or other entity, including a special-purpose entity engaged in economic development activities; (vi) a public entity or nonprofit organization, acting in cooperation with the officials of a political subdivision of a State or other entity described in (v); (vii) an economic development district; and (viii) a coalition of any of the above entities that serve or are contained within an eligible geographic area."
+    },
+    {
+      "id": "fed:law/15-usc-3722b",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 3722b",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/3722b"
+      ]
+    },
+    {
+      "id": "fed:channel/economic-development-administration/al-11-040-website",
+      "type": "Channel",
+      "identifier": "economic-development-administration.al-11-040-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.eda.gov/funding/programs/recompete-pilot-program",
+      "ownedBy": [
+        "fed:org/economic-development-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/economic-development-administration/al-11-040-phone",
+      "type": "Channel",
+      "identifier": "economic-development-administration.al-11-040-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024825081.",
+      "ownedBy": [
+        "fed:org/economic-development-administration"
+      ]
+    }
+  ]
+}

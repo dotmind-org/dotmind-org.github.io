@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-557",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-557",
+      "title": "Applied Science Grants",
+      "description": "The objective of the Applied Science Grants is to improve access to and use of hydrologic data as well as to develop and improve water management tools and improve modeling and forecasting capabilities. Results from these projects will be used by water managers to increase water supply reliability, provide flexibility in water operations, and improve water management.",
+      "assistanceListingNumber": "15.557",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-557-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-557-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b2e34badae084ba294afce9ae8808167/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.557",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-557-website",
+        "fed:channel/bureau-of-reclamation/al-15-557-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-557-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-557-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include (1) States, Indian tribes, irrigation districts, water districts, or other organizations with water or power delivery authority located in the Western United States or United States Territories including Alaska, Arizona, California, Colorado, Hawaii, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Texas, Utah, Washington, Wyoming, American Samoa, Guam, the Northern Mariana Islands, and the Virgin Islands: (2) Nonprofit conservation organizations that are acting in partnership and with the agreement of an entity described above; and (3) Universities, nonprofit research institutions, federally-funded research and development centers, and non-profit entities including 501[c][3] corporations acting in partnership with an entity identified in (1) above located in the United States or American Samoa, Guam, the Northern Mariana Islands, or the Virgin Islands. Category A applicants: States, Indian tribes, irrigation districts, water districts, or other organizations with water or power delivery authority located in the Western United States or United States Territories including Alaska, Arizona, California, Colorado, Hawaii, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Texas, Utah, Washington, Wyoming, American Samoa, Guam, the Northern Mariana Islands, and the Virgin Islands. Category B applicants: Universities, nonprofit research institutions, federally-funded research and development centers, and non-profit entities including 501[c][3]. Category B applicants must be located in the United States or American Samoa, Guam, the Northern Mariana Islands, or the Virgin Islands. These applicants must include at least one Category A entity meeting eligibility requirements as documented by a letter with the application stating the partner commits to participate and supports the project need."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-557-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-557-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public, entities with water or power delivery authority, state, county, and local governmental entities, and Tribes located in eligible states and territories previously described in Category A applicant eligibility."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-557-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-557-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Notice of Funding Opportunities for this program are posted on www.grants.gov. The Notice of Funding Opportunity will contain all information regarding application procedures for submitting applications, instructions, and points of contact.",
+      "endpointURL": "http://www.usbr.gov/WaterSMART/lcc/index.html",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-557-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-557-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 720-799-3158.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

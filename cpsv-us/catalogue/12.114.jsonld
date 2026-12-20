@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-114",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-114",
+      "title": "Collaborative Research and Development",
+      "description": "To foster the development and application of advanced construction technologies that enhance productivity through collaborative R&D, field demonstrations, licensing agreements, and other commercialization and technology transfer methods.",
+      "assistanceListingNumber": "12.114",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-114-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/3d921554931e4032ba669ffd2d732370/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.114",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-army/al-12-114-website",
+        "fed:channel/dept-of-the-army/al-12-114-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-114-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-114-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any U.S. private firm, including corporations, partnerships, limited partnerships and industrial development organizations; public and private foundations; nonprofit organizations; units of State and local governments; academic institutions; and others who have interest in and the capability to address program objectives."
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-114-website",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-114-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.usace.army.mil",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-114-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-114-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-316-0638.",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    }
+  ]
+}

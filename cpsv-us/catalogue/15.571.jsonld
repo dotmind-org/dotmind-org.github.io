@@ -1,0 +1,75 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-571",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-571",
+      "title": "Salton Sea Program",
+      "description": "Objectives of this program are to develop and implement restoration and management strategies at the Salton Sea that (1) enhance fish and wildlife health, (2) protect air quality, (3) provide opportunities for recreation use and economic development, and (4) maintain a secure Colorado River water supply.",
+      "assistanceListingNumber": "15.571",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-571-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-571-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/417e8ae63c4c4eddbaa0e95d7a099d0d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.571",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-571-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-571-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-571-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "All entities listed above are eligible for funding to develop and implement restoration and management strategies at the Salton Sea"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-571-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-571-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: State, Local, Public nonprofit institution/organization, Federally Recognized Indian Tribal Governments, Private nonprofit institution/organization, Intrastate, Other public institution/organization, Quasi-public nonprofit organization, Other private institution/organization, Native American Organizations, Anyone/general public."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-571-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-571-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 951-695-5310. How to apply, as stated in SAM.gov: Funding opportunity announcements for this program may be completed for competitive awards, along with registration procedures, application packages and instructions, SF-424 forms and any other forms to be used to submit application information, points of contact, and procedures for submitting applications will be available on www.grants.gov. For noncompetitive awards: written proposal may also be submitted directly to the program manager, including the activities, background, objectives, performance schedule, points of contacts, estimate of costs, etc.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

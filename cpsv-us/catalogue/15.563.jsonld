@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-563",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-563",
+      "title": "Suisun Marsh Preservation Agreement",
+      "description": "Execute and implement the agreement between the Department of the Interior, the State of California, and the Suisun Resource Conservation District to ensure a dependable water supply of adequate quantity and quality for the protection and preservation of Suisan Marsh fish and wildlife habitat in accordance with PL 99-546, State and Water Resources Control Board Decision 1641, and the Revised Suisun Marsh Preservation Agreement.",
+      "assistanceListingNumber": "15.563",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-563-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-563-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/63619881bdc9402387d90f499d57ed7e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.563",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-563-website",
+        "fed:channel/bureau-of-reclamation/al-15-563-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-563-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-563-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Per P.L. 99-546 and the SMPA limits the applicant to the State of California."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-563-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-563-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State of California and individual landowners within the Suisun Marsh as represented by Suisun Resource Conservation District."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-563-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-563-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The applicant must submit SF-424 Application for Federal Assistance documents; detailed project technical descriptions and budgets; and all information required under the terms of the applicable appropriations law.",
+      "endpointURL": "http://www.usbr.gov/mp",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-563-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-563-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 916-704-7212.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

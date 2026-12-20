@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-and-nutrition-service/al-10-565",
+      "type": "PublicService",
+      "identifier": "food-and-nutrition-service.al-10-565",
+      "title": "Commodity Supplemental Food Program",
+      "description": "To improve the health of low-income elderly persons at least 60 years of age by supplementing their diets with nutritious USDA Foods, distributed through public and non-profit private local agencies such as food banks and community action organizations.",
+      "assistanceListingNumber": "10.565",
+      "competentAuthority": [
+        "fed:org/food-and-nutrition-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/food-and-nutrition-service/al-10-565-applicant-eligibility",
+        "fed:req/food-and-nutrition-service/al-10-565-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-612c"
+      ],
+      "source": [
+        "https://sam.gov/fal/7e00ea6d28214c3995c19f4def1109cc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.565",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/food-and-nutrition-service/al-10-565-website",
+        "fed:channel/food-and-nutrition-service/al-10-565-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/food-and-nutrition-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-and-nutrition-service",
+      "prefLabel": "Food and Nutrition Service",
+      "title": "Food and Nutrition Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-and-nutrition-service"
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-565-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-565-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Agreements are made between USDA and the State agency or an ITO recognized by the Department of the Interior or the appropriate area office of the Indian Health Service of the Department of Health and Human Services."
+    },
+    {
+      "id": "fed:req/food-and-nutrition-service/al-10-565-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-and-nutrition-service.al-10-565-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "To be certified as eligible to receive USDA Foods through the program, individuals must be at least 60. States also establish income guidelines to determine program eligibility for all participants. CSFP income guidelines must be set at or below 130 percent of Federal poverty income guidelines. States may require that participants be at nutritional risk, as determined by a physician or local agency staff. States may also require that an individual reside within the service area of the local agency at the time of application for program benefits. However, States may not require the individual to reside within the area for any fixed period of time."
+    },
+    {
+      "id": "fed:law/7-usc-612c",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 612c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/612c"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-565-website",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-565-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Participating states and ITO's do so via a federal state agreement.",
+      "endpointURL": "http://www.fns.usda.gov/csfp/commodity-supplemental-food-program-csfp",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    },
+    {
+      "id": "fed:channel/food-and-nutrition-service/al-10-565-phone",
+      "type": "Channel",
+      "identifier": "food-and-nutrition-service.al-10-565-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7033052854.",
+      "ownedBy": [
+        "fed:org/food-and-nutrition-service"
+      ]
+    }
+  ]
+}

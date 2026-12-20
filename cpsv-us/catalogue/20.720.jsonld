@@ -1,0 +1,135 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/pipeline-and-hazardous-materials-safety-administration/al-20-720",
+      "type": "PublicService",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-720",
+      "title": "State Damage Prevention Program Grants",
+      "description": "The PHMSA State Damage Prevention Program fosters improved damage prevention programs by supporting projects such as enforcement of state excavation damage prevention laws, stakeholder education about digging safely, technologies to improve efficiencies, and other related excavation safety initiatives.",
+      "assistanceListingNumber": "20.720",
+      "competentAuthority": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/pipeline-and-hazardous-materials-safety-administration/al-20-720-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-60130",
+        "fed:law/49-usc-60134",
+        "fed:law/pl-107-355",
+        "fed:law/pl-109-468",
+        "fed:law/pl-112-90",
+        "fed:law/pl-114-183"
+      ],
+      "source": [
+        "https://sam.gov/fal/6e945238fc37410a820c94ac37817a1a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.720",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-720-website",
+        "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-720-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/pipeline-and-hazardous-materials-safety-administration",
+      "type": "PublicOrganisation",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration",
+      "prefLabel": "Pipeline and Hazardous Materials Safety Administration",
+      "title": "Pipeline and Hazardous Materials Safety Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "pipeline-and-hazardous-materials-safety-administration"
+    },
+    {
+      "id": "fed:req/pipeline-and-hazardous-materials-safety-administration/al-20-720-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-720-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State (including U.S. Territory or possessions) authority designated by the Governor is eligible to apply for a grant as long an agency within the State (including U.S. Territory or possessions) has an annual Section 60105 (49 U.S.C.) certification or Section 60106 (49 U.S.C.) agreement in effect with PHMSA. If a State (including U.S. Territory or possessions) does not have a certification or agreement with PHMSA, then no State (including U.S. Territory or possessions) authority can receive a grant."
+    },
+    {
+      "id": "fed:law/49-usc-60130",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 60130",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/60130"
+      ]
+    },
+    {
+      "id": "fed:law/49-usc-60134",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 60134",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/60134"
+      ]
+    },
+    {
+      "id": "fed:law/pl-107-355",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 107-355",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/107/public/355"
+      ]
+    },
+    {
+      "id": "fed:law/pl-109-468",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-468",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/468"
+      ]
+    },
+    {
+      "id": "fed:law/pl-112-90",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 112-90",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/112/public/90"
+      ]
+    },
+    {
+      "id": "fed:law/pl-114-183",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 114-183",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/114/public/183"
+      ]
+    },
+    {
+      "id": "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-720-website",
+      "type": "Channel",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-720-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.phmsa.dot.gov/grants/pipeline/state-damage-prevention-grants",
+      "ownedBy": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/pipeline-and-hazardous-materials-safety-administration/al-20-720-phone",
+      "type": "Channel",
+      "identifier": "pipeline-and-hazardous-materials-safety-administration.al-20-720-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 4805801496.",
+      "ownedBy": [
+        "fed:org/pipeline-and-hazardous-materials-safety-administration"
+      ]
+    }
+  ]
+}

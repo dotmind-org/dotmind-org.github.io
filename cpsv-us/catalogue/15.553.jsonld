@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-553",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-553",
+      "title": "Eastern New Mexico Rural Water System",
+      "description": "Provide potable surface water to communities in Eastern New Mexico.",
+      "assistanceListingNumber": "15.553",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-553-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-553-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/aa83a21d0f9f4b3eb19ce75a8a85eb50/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.553",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-553-website",
+        "fed:channel/bureau-of-reclamation/al-15-553-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-553-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-553-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eastern New Mexico Water Utility Authority was formed for the sole purpose of administration of this new water supply project for the surrounding communities."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-553-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-553-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The Project would pipe 16,450 acre-feet of surface water per year from Ute Reservoir to the eastern New Mexico municipalities of Clovis, Elida, Portales, and Texico currently relying on the declining quantity and quality of the Ogallala Aquifer. Roosevelt County, and Cannon Air Force Base (CAFB) are also beneficiaries of the Project. The present population of the Project service area is about 60,000 people."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-553-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-553-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Once the parties agree with the scope of work and/or budget allocations, the Bureau of Reclamation’s Upper Colorado Region finalizes the agreement and/or modifications. Responsibilities for needs assessments, feasibility and environmental studies, design, conservation measures and administration are to be included in agreements negotiated under this authority.",
+      "endpointURL": "http://www.enmwua.com/",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-553-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-553-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 505-205-3704.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

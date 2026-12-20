@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-151",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-151",
+      "title": "Education Enhancements",
+      "description": "Education Program Enhancements provide resources for special studies, projects, new activities, and other costs associated with enhancing the basic educational programs provided to students. These funds allow BIE to provide specialized assistance to schools struggling to make Adequate Yearly Progress (AYP) that is targeted to address the schools’ unique needs and specific gaps in achievement. Typically, assistance involves implementation of specialized programs in reading and math, and staff development for principals, teachers and support staff.",
+      "assistanceListingNumber": "15.151",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-151-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-151-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/47215fce6b974e33879f85c90da78d47/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.151",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-151-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-151-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-151-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-151-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and tribal organizations authorized by Indian tribal governments on reservations with Bureau-funded schools may apply to administer the program."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-151-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-151-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Children between the ages of 5 and 21 who are members of or are at least a one-fourth degree Indian blood descendant of a member of an Indian tribe which is eligible for the special programs and services provided by the United States through the Bureau of Indian Affairs to Indians because of their status as Indians."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-151-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-151-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The Tribe should contact the Education Line Officer.",
+      "endpointURL": "https://www.bie.edu/",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-151-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-151-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (505) 563-5250.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

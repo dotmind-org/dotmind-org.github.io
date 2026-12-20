@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-housing-service/al-10-420",
+      "type": "PublicService",
+      "identifier": "rural-housing-service.al-10-420",
+      "title": "Rural Self-Help Housing Technical Assistance",
+      "description": "Improve the quality of life for income-eligible individuals and their families by providing assistance to build homes in rural areas by the self help method.",
+      "assistanceListingNumber": "10.420",
+      "competentAuthority": [
+        "fed:org/rural-housing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/rural-housing-service/al-10-420-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-1490c"
+      ],
+      "source": [
+        "https://sam.gov/fal/3218df3ed1a34829ae244515d58b8267/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.420",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-housing-service/al-10-420-website",
+        "fed:channel/rural-housing-service/al-10-420-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-housing-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-housing-service",
+      "prefLabel": "RURAL HOUSING SERVICE",
+      "title": "RURAL HOUSING SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-housing-service"
+    },
+    {
+      "id": "fed:req/rural-housing-service/al-10-420-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-housing-service.al-10-420-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Must be a State or political subdivision, public nonprofit corporation or a private nonprofit corporation. Assistance is authorized for eligible applicants in the United States, Puerto Rico, Virgin Islands, Guam, and the Northern Marianas."
+    },
+    {
+      "id": "fed:law/42-usc-1490c",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 1490c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/1490c"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-420-website",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-420-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-housing-service/al-10-420-phone",
+      "type": "Channel",
+      "identifier": "rural-housing-service.al-10-420-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 253-384-6907.",
+      "ownedBy": [
+        "fed:org/rural-housing-service"
+      ]
+    }
+  ]
+}

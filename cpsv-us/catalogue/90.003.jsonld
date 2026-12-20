@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/denali-commission/al-90-003",
+      "type": "PublicService",
+      "identifier": "denali-commission.al-90-003",
+      "title": "Denali Commission Program",
+      "description": "The Denali Commission is a Federal agency designed to provide funding and partner coordination for critical utilities and infrastructure projects throughout Alaska, particularly in distressed and disadvantaged communities.",
+      "assistanceListingNumber": "90.003",
+      "competentAuthority": [
+        "fed:org/denali-commission"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/denali-commission/al-90-003-applicant-eligibility",
+        "fed:req/denali-commission/al-90-003-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/fe0b96d29a7444a7a7763fc8b77cca14/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=90.003",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/denali-commission/al-90-003-website",
+        "fed:channel/denali-commission/al-90-003-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/denali-commission",
+      "type": "PublicOrganisation",
+      "identifier": "denali-commission",
+      "prefLabel": "Denali Commission",
+      "title": "Denali Commission",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "denali-commission"
+    },
+    {
+      "id": "fed:req/denali-commission/al-90-003-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "denali-commission.al-90-003-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Awards are available to Indian Tribes (as defined in 25 U.S.C. 5304(e)), Tribal organizations (as defined in 25 U.S.C. 5304(I)), and Inter-Tribal consortia (as defined in 25 U.S.C. 3202(11)), municipal, borough, state, and Tribal governments; regional housing authorities; universities; regional tribal non-profit organizations; and non-profit organizations. For-profit Alaska Native Claims Settlement Act (ANCSA) entities"
+    },
+    {
+      "id": "fed:req/denali-commission/al-90-003-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "denali-commission.al-90-003-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public, particularly distressed and disadvantaged communities."
+    },
+    {
+      "id": "fed:channel/denali-commission/al-90-003-website",
+      "type": "Channel",
+      "identifier": "denali-commission.al-90-003-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://denali.gov",
+      "ownedBy": [
+        "fed:org/denali-commission"
+      ]
+    },
+    {
+      "id": "fed:channel/denali-commission/al-90-003-phone",
+      "type": "Channel",
+      "identifier": "denali-commission.al-90-003-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 907-271-3036.",
+      "ownedBy": [
+        "fed:org/denali-commission"
+      ]
+    }
+  ]
+}

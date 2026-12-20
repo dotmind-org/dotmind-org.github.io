@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-241",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-241",
+      "title": "State Rural Hospital Flexibility Program",
+      "description": "The Medicare Rural Hospital Flexibility Program (Flex) enables state designated entities to support critical access hospitals in quality improvement, quality reporting, performance improvement, and benchmarking; to assist facilities seeking designation as critical access hospitals; and to create a program to establish or expand the provision of rural emergency medical services. The Flex Program objectives include quality, operational, financial, and population health improvement with the goal of supporting access to necessary health care services in rural communities. State Flex programs will act as resources and focal points for these activities within their respective states. The Rural Veterans Health Access initiative provides funding to states to coordinate activities to provide rural veterans access to services for needed mental health care via the use of networks, electronic communication and telehealth networks. The program targets states with high percentages of veterans to the total population. The Medicare Rural Hospital Flexibility Program Evaluation Cooperative Agreement improves healthcare in rural areas by analyzing Critical Access Hospital (CAH) data, capturing best practices, and targeting limited CAH resources. The Information Services to Rural Hospital Flexibility Recipients Cooperative Agreement provides TA, capacity building and support to the Medicare Rural Hospital Flexibility Program and the Small Rural Hospital Improvement Program. The Rural Quality Improvement Technical Assistance Cooperative Agreement provides TA to FORHP recipients, Critical Access Hospitals (CAHs), and other rural providers, using data to demonstrate improvement in quality of care for rural patients",
+      "assistanceListingNumber": "93.241",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-241-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-241-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d4c5b59ff9a54812b620a5750e3ff04b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.241",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-241-website",
+        "fed:channel/health-resources-and-services-administration/al-93-241-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-241-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-241-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State (includes District of Columbia, public institutions of higher education and hospitals), Federally Recognized Indian Tribal Governments, State, Native American Organizations (includes Indian groups, cooperatives, corporations, partnerships, associations) Flex and Rural Veterans Recipients: Only states with certified Critical Access Hospitals are eligible for this Program. The Governor designates the eligible applicant from each state. All other states need to submit an application to the Regional Administrator of their CMS Regional Office that expresses the state's interest in developing a Medicare Rural Hospital Flexibility Program before they can apply for funds. Medicare Rural Hospital Flexibility Program Evaluation, Information Services to Rural Hospital Flexibility Recipients Cooperative Agreement, and Rural Quality Improvement Technical Assistance: domestic public, private, and nonprofit organizations, including federally recognized tribal government and tribal organizations."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-241-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-241-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "States with at least one hospital located in a non-metropolitan statistical area or county that provide CMS with necessary assurances."
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-241-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-241-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.hrsa.gov/ruralhealth/",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-241-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-241-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 443-3343.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/usda-office-of-the-chief-economist/al-10-291",
+      "type": "PublicService",
+      "identifier": "usda-office-of-the-chief-economist.al-10-291",
+      "title": "Agricultural and Food Policy Research Centers",
+      "description": "Expanding the quality, scope, and application of agricultural research to develop best practices, innovations, and new technologies that improve food production, sustainability, and resilience in farming and food systems.",
+      "assistanceListingNumber": "10.291",
+      "competentAuthority": [
+        "fed:org/usda-office-of-the-chief-economist"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/usda-office-of-the-chief-economist/al-10-291-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-3155"
+      ],
+      "source": [
+        "https://sam.gov/fal/eae79ccf0bb94bc7ba8ea866ce002758/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.291",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/usda-office-of-the-chief-economist",
+      "type": "PublicOrganisation",
+      "identifier": "usda-office-of-the-chief-economist",
+      "prefLabel": "USDA, OFFICE OF THE CHIEF ECONOMIST",
+      "title": "USDA, OFFICE OF THE CHIEF ECONOMIST",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/usda-office-of-the-chief-economist/al-10-291-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "usda-office-of-the-chief-economist.al-10-291-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must have substantial experience in the field of research for which they are applying, including a history of providing (1) unbiased, nonpartisan economic analysis to Congress on the farm and agricultural sectors (including commodities, livestock, dairy, and specialty crops), the environment, rural families, households, and economies, and consumers, food, and nutrition; or (2) objective, scientific information to Federal agencies and the public to support and enhance efficient, accurate implementation of Federal drought preparedness and drought response programs, including inter agency thresholds used to determine eligibility for mitigation or emergency assistance."
+    },
+    {
+      "id": "fed:law/7-usc-3155",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3155",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3155"
+      ]
+    }
+  ]
+}

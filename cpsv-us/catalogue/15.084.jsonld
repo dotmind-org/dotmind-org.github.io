@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-land-management/al-15-084",
+      "type": "PublicService",
+      "identifier": "bureau-of-land-management.al-15-084",
+      "title": "Good Neighbor Authority for Recreation Enhancement and Improvement",
+      "description": "The objective of the Bureau of Land Management’s Good Neighbor Authority (GNA) for Recreation is to improve public access, visitor experiences, and recreation infrastructure on and near BLM-managed lands through partnerships with states, counties, and federally recognized Indian Tribes. This assistance listing supports cross-boundary recreation enhancement and improvement projects that increase the efficiency of project delivery, leverage partner capacity, and address shared recreation needs across jurisdictional boundaries. Eligible projects focus on planning, constructing, repairing, restoring, improving, or relocating recreation facilities and access infrastructure that benefit public use and recreation outcomes on BLM-managed lands and surrounding communities. Key objectives include expanding recreational access, enhancing visitor safety and amenities, or improving connections to existing recreation.",
+      "assistanceListingNumber": "15.084",
+      "competentAuthority": [
+        "fed:org/bureau-of-land-management"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-land-management/al-15-084-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-8571",
+        "fed:law/pl-118-234"
+      ],
+      "source": [
+        "https://sam.gov/fal/8cf21dbe6726429280d584e1f73a3da6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.084",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-land-management/al-15-084-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-land-management",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-land-management",
+      "prefLabel": "Bureau of Land Management",
+      "title": "Bureau of Land Management",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "land-management-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-land-management/al-15-084-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-land-management.al-15-084-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible beneficiaries are state governments, county governments, and federally recognized Indian Tribes that enter into Good Neighbor Agreements with the Bureau of Land Management to carry out authorized recreation enhancement or improvement services. Eligible beneficiaries are a Governor, Indian Tribe, or county. The term \"county\" means the appropriate executive official of an affected county; or in any case in which multiple counties are affected, the appropriate executive official of a compact of the affected counties. The term \"Governor\" means the Governor or any other appropriate executive official of an affected State. ."
+    },
+    {
+      "id": "fed:law/16-usc-8571",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 8571",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/8571"
+      ],
+      "description": "This authority is codified at 16 U.S.C. § 8571 and provides the Bureau of Land Management with a statutory tool to partner with states, counties, and federally recognized Indian Tribes to improve recreation access and infrastructure while retaining Federal oversight and decision-making responsibility."
+    },
+    {
+      "id": "fed:law/pl-118-234",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-234",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/234"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-land-management/al-15-084-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-land-management.al-15-084-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-208-3801. How to apply, as stated in SAM.gov: Applications can be submitted through Grants.gov for competitive award or GrantSolutions announcement for directed award.",
+      "ownedBy": [
+        "fed:org/bureau-of-land-management"
+      ]
+    }
+  ]
+}

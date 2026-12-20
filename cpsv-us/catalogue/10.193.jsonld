@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-193",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-193",
+      "title": "Commodity Credit Corporation (CCC) Funding to Alleviate Emergency Supply Chain Disruption in the Food Distribution Program on Indian Reservation",
+      "description": "Indian Tribal Organizations (ITOs) and State agencies operating the Food Distribution Program on Indian Reservations (FDPIR) have the opportunity to receive funding, in the form of direct cash assistance, for the purchase of domestically grown and produced foods These funds will enable ITOs and State agencies to alleviate supply chain challenges and national warehouse delays, which are impacting FDPIR inventory levels and more broadly, the availability of a sufficient variety and quantity of food resources for participants.",
+      "assistanceListingNumber": "10.193",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-193-applicant-eligibility",
+        "fed:req/agricultural-marketing-service/al-10-193-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7657cb93e4214ed1b5399ef473e8a235/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.193",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/agricultural-marketing-service/al-10-193-website",
+        "fed:channel/agricultural-marketing-service/al-10-193-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-193-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-193-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Indian Tribal Organization (ITO) means the recognized governing body of any Indian tribe on a reservation; or the tribally recognized intertribal organization which the recognized governing bodies of two or more Indian tribes on a reservation authorize to operate the Food Stamp Program or a Food Distribution Program on their behalf. State agency means the agency of State government, including the local offices thereof, which enters into an agreement with FNS for the distribution of commodities on all or part of an Indian reservation, and the ITO of any Indian tribe, determined by the Department to be capable of effectively administering a Food Distribution Program, which enters into an agreement with FNS for the distribution of commodities on all or part of an Indian reservation."
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-193-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-193-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Public or private non-profit organizations, such as food banks, food pantries, and soup kitchens, which provide food assistance to low-income persons."
+    },
+    {
+      "id": "fed:channel/agricultural-marketing-service/al-10-193-website",
+      "type": "Channel",
+      "identifier": "agricultural-marketing-service.al-10-193-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://fns.usda.gov/",
+      "ownedBy": [
+        "fed:org/agricultural-marketing-service"
+      ]
+    },
+    {
+      "id": "fed:channel/agricultural-marketing-service/al-10-193-phone",
+      "type": "Channel",
+      "identifier": "agricultural-marketing-service.al-10-193-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 7033052674.",
+      "ownedBy": [
+        "fed:org/agricultural-marketing-service"
+      ]
+    }
+  ]
+}

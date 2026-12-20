@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/homeland-security-department/al-97-102",
+      "type": "PublicService",
+      "identifier": "homeland-security-department.al-97-102",
+      "title": "Case Management Pilot Program",
+      "description": "The objective of the Case Management Pilot Program (CMPP) is to ensure that noncitizens engaged in immigration removal proceedings and enrolled in the U.S. Immigration and Customs Enforcement Alternatives to Detention program have access to legal information and other critical services. CMPP service providers will provide case management, trafficking screening, legal orientation programs, and, as needed, mental health services, cultural orientation programs, connection to social services, and departure planning and reintegration services to noncitizens in immigration removal proceedings. The CMPP will enable the Department to determine whether CMPP services, delivered by nonprofits and/or local governments and overseen and managed by a National Board, are efficacious. For these purposes, efficacious means promoting compliance with immigration legal obligations, efficiencies within the immigration legal process, and other factors that are important for humanitarian reasons, including identifying victims of human trafficking and individuals potentially eligible for immigration relief.",
+      "assistanceListingNumber": "97.102",
+      "competentAuthority": [
+        "fed:org/homeland-security-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/homeland-security-department/al-97-102-applicant-eligibility",
+        "fed:req/homeland-security-department/al-97-102-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5911be30bcdb484c9c30694641e2ed79/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.102",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/homeland-security-department",
+      "type": "PublicOrganisation",
+      "identifier": "homeland-security-department",
+      "prefLabel": "Department of Homeland Security",
+      "title": "Department of Homeland Security",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "homeland-security-department"
+    },
+    {
+      "id": "fed:req/homeland-security-department/al-97-102-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "homeland-security-department.al-97-102-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The only eligible applicant is the CMPP National Board."
+    },
+    {
+      "id": "fed:req/homeland-security-department/al-97-102-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "homeland-security-department.al-97-102-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries of the Case Management Program are noncitizens in immigration removal proceedings. The CMPP National Board is a restricted federal grant. All federal grants have terms and conditions that apply to all parties participating in the grant. For the CMPP, all parties mean the National Board, which is considered the Recipient, and local governments and/or nonprofits selected by the National Board to provide CMPP services, which are considered the Sub-Recipients."
+    }
+  ]
+}

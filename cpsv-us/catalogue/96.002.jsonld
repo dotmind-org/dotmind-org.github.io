@@ -1,0 +1,113 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/social-security-administration/al-96-002",
+      "type": "PublicService",
+      "identifier": "social-security-administration.al-96-002",
+      "title": "Social Security Retirement Insurance",
+      "description": "The Social Security Retirement benefit is a monthly payment that replaces part of your income when you reduce your hours or stop working altogether. The monthly payment does not replace all of your income.",
+      "assistanceListingNumber": "96.002",
+      "competentAuthority": [
+        "fed:org/social-security-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/social-security-administration/al-96-002-applicant-eligibility",
+        "fed:req/social-security-administration/al-96-002-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-401-433"
+      ],
+      "source": [
+        "https://www.ssa.gov/retirement",
+        "https://www.ssa.gov/pubs/EN-05-10035.pdf",
+        "https://sam.gov/fal/ff1bbbecfef04ab4ae2502f5f6c03524/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=96.002",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/social-security-administration/al-96-002-online",
+        "fed:channel/social-security-administration/al-96-002-phone",
+        "fed:channel/social-security-administration/al-96-002-in-person"
+      ],
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "id": "fed:org/social-security-administration",
+      "type": "PublicOrganisation",
+      "identifier": "social-security-administration",
+      "prefLabel": "Social Security Administration",
+      "title": "Social Security Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "social-security-administration"
+    },
+    {
+      "id": "fed:req/social-security-administration/al-96-002-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "social-security-administration.al-96-002-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To qualify for Retirement Benefits, an individual (i.e., worker) must pay Social Security taxes to earn “credits” towards Social Security Benefits. The number of credits a worker needs to receive retirement depends on when the worker was born. Individuals born in 1929 or later need 40 credits (10 years of work). In addition of having the required credits, individuals must be age 62 or older and file and application with the Social Security Administration. Individuals can also get credits under Social Security systems of certain foreign countries if they are part of the International Social Security agreement. An individual (worker) and their qualified family members can file for benefits if the worker earned the required credits."
+    },
+    {
+      "id": "fed:req/social-security-administration/al-96-002-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "social-security-administration.al-96-002-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "A spouse and children can be beneficiaries of benefits under the worker’s record if the worker earned enough credits. Eligible beneficiaries include: • A spouse must be age 62 or older. • Spouse younger than age 62 are eligible if they care for a child (age 16 or younger) entitled on the worker’s record or if the child is disable. • Former spouses are eligible if age 62 or older and if the marriage to the worker lasted at least 10 years. • Unmarried children up to age 18, or up to 19 if they are a full-time student at an elementary or secondary school (grade 12 or below). Spouses who never worked or have low earnings on their own work record can file as beneficiary under the worker’s record. Children (including adopted children) of the worker can also file as beneficiary if they meet the age and student eligibility requirement."
+    },
+    {
+      "id": "fed:law/42-usc-401-433",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 401-433",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/401"
+      ]
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-002-online",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-002-online",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Apply online at ssa.gov.",
+      "endpointURL": "https://www.ssa.gov/retirement",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-002-phone",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-002-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Apply by phone. Toll-free 1-800-772-1213 (TTY 1-800-325-0778), Monday to Friday, 8 a.m. to 7 p.m.",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/social-security-administration/al-96-002-in-person",
+      "type": "Channel",
+      "identifier": "social-security-administration.al-96-002-in-person",
+      "category": [
+        "usv:channel-type/in-person"
+      ],
+      "description": "Apply at a local Social Security office, by appointment made through the toll-free number.",
+      "ownedBy": [
+        "fed:org/social-security-administration"
+      ]
+    }
+  ]
+}

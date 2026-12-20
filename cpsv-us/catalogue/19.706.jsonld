@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-706",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-706",
+      "title": "Partnership for Regional East Africa Counterterrorism",
+      "description": "The objective of this program is to build the capacity and resilience of military, law enforcement, and civilian actors across East Africa to degrade al-Shabaab, an al-Qaeda affiliate, defeat the Islamic State of Iraq and Syria (ISIS), and counter the threat of other violent extremist organizations.",
+      "assistanceListingNumber": "19.706",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-706-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/96014eb3b11c44abb90a5de5c0a2ba88/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.706",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/state-department/al-19-706-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-706-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-706-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "See www.grants.gov for individual notice of funding opportunities and eligibility requirements"
+    },
+    {
+      "id": "fed:channel/state-department/al-19-706-phone",
+      "type": "Channel",
+      "identifier": "state-department.al-19-706-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 771-204-8681.",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    }
+  ]
+}

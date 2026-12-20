@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/employment-and-training-administration/al-17-207",
+      "type": "PublicService",
+      "identifier": "employment-and-training-administration.al-17-207",
+      "title": "Employment Service/Wagner-Peyser Funded Activities",
+      "description": "The Employment Service (ES) program brings together individuals looking for employment and employers looking for job seekers. It does this by providing a variety of services, which are available to all individuals. The program provides job seekers with career services, including labor exchange services, job search assistance, workforce information, referrals to employment, and other assistance. Employers can use the ES to post job orders and obtain qualified applicants.",
+      "assistanceListingNumber": "17.207",
+      "competentAuthority": [
+        "fed:org/employment-and-training-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/employment-and-training-administration/al-17-207-applicant-eligibility",
+        "fed:req/employment-and-training-administration/al-17-207-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-113-128"
+      ],
+      "source": [
+        "https://sam.gov/fal/3ad89011c80e496baea5d92b641bcc21/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.207",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/employment-and-training-administration/al-17-207-website",
+        "fed:channel/employment-and-training-administration/al-17-207-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/employment-and-training-administration",
+      "type": "PublicOrganisation",
+      "identifier": "employment-and-training-administration",
+      "prefLabel": "EMPLOYMENT AND TRAINING ADMINISTRATION",
+      "title": "EMPLOYMENT AND TRAINING ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "employment-and-training-administration"
+    },
+    {
+      "id": "fed:req/employment-and-training-administration/al-17-207-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "employment-and-training-administration.al-17-207-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For Wagner-Peyser Employment Service grants and Labor Market Information grants, eligible applicants include all 50 States, the District of Columbia, the Virgin Islands, Puerto Rico, and Guam."
+    },
+    {
+      "id": "fed:req/employment-and-training-administration/al-17-207-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "employment-and-training-administration.al-17-207-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The system affords universal access to all job seekers. In addition, services are available to employers seeking to hire workers. Priority of service is given to veterans and other covered persons. These individuals receive priority referral to jobs, as well as specialized employment services and assistance."
+    },
+    {
+      "id": "fed:law/pl-113-128",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 113-128",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/113/public/128"
+      ]
+    },
+    {
+      "id": "fed:channel/employment-and-training-administration/al-17-207-website",
+      "type": "Channel",
+      "identifier": "employment-and-training-administration.al-17-207-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.dol.gov/agencies/eta",
+      "ownedBy": [
+        "fed:org/employment-and-training-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/employment-and-training-administration/al-17-207-phone",
+      "type": "Channel",
+      "identifier": "employment-and-training-administration.al-17-207-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-693-3177.",
+      "ownedBy": [
+        "fed:org/employment-and-training-administration"
+      ]
+    }
+  ]
+}

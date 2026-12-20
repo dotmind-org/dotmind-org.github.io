@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-the-army/al-12-360",
+      "type": "PublicService",
+      "identifier": "dept-of-the-army.al-12-360",
+      "title": "Research on Chemical and Biological Defense",
+      "description": "To further the capability to prevent, detect, diagnose and treat the effects of chemical, radiological and biological warfare agents.",
+      "assistanceListingNumber": "12.360",
+      "competentAuthority": [
+        "fed:org/dept-of-the-army"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant",
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/dept-of-the-army/al-12-360-applicant-eligibility",
+        "fed:req/dept-of-the-army/al-12-360-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/57ce8fa08202457e842d4485396c5144/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.360",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-the-army/al-12-360-website",
+        "fed:channel/dept-of-the-army/al-12-360-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-the-army",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-the-army",
+      "prefLabel": "DEPT OF THE ARMY",
+      "title": "DEPT OF THE ARMY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "army-department"
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-360-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-360-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be a public or private educational institution, a nonprofit organization operated for purposes in the public interest, or a commercial firm."
+    },
+    {
+      "id": "fed:req/dept-of-the-army/al-12-360-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-the-army.al-12-360-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries are relatively independent investigators associated with an applicant organization."
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-360-website",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-360-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://wwwjpeocbd.osd.mil/",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-the-army/al-12-360-phone",
+      "type": "Channel",
+      "identifier": "dept-of-the-army.al-12-360-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 5206712930.",
+      "ownedBy": [
+        "fed:org/dept-of-the-army"
+      ]
+    }
+  ]
+}

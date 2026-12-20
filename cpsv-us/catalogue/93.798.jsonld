@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-medicare-and-medicaid-services/al-93-798",
+      "type": "PublicService",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-798",
+      "title": "Rural Health Transformation Program",
+      "description": "The Rural Health Transformation (RHT) Program aims to support communities in transforming their health care delivery systems and improving access & health outcomes.",
+      "assistanceListingNumber": "93.798",
+      "competentAuthority": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-medicare-and-medicaid-services/al-93-798-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/efbda32ae4544c628f8efee6c6d777a0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.798",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-medicare-and-medicaid-services/al-93-798-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-medicare-and-medicaid-services",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-medicare-and-medicaid-services",
+      "prefLabel": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "title": "CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-medicare-medicaid-services"
+    },
+    {
+      "id": "fed:req/centers-for-medicare-and-medicaid-services/al-93-798-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-798-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Each State should submit one official application on behalf of the State. Within a State, the Governor will typically designate a lead agency or office to develop and submit the application (for example, the State’s Department of Health, Department of Human Services, or State Medicaid Agency)."
+    },
+    {
+      "id": "fed:channel/centers-for-medicare-and-medicaid-services/al-93-798-phone",
+      "type": "Channel",
+      "identifier": "centers-for-medicare-and-medicaid-services.al-93-798-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301) 708-1030.",
+      "ownedBy": [
+        "fed:org/centers-for-medicare-and-medicaid-services"
+      ]
+    }
+  ]
+}

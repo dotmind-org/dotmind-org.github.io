@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-097",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-097",
+      "title": "Water-Saving Commodities Grant",
+      "description": "Water-Savings Conservation Grants (WSCG) provide targeted financial assistance to help agricultural producers continue commodity production while also helping irrigation districts conserve water across Western States. The overall objectives are to conserve the decreasing supply of irrigation water, increase the efficiency of water use, upgrade existing irrigation infrastructure, strengthen water security, supply and distribution, and reduce adverse impacts to producers. USDA will learn from the diversity of strategies used and identify additional opportunities to maintain and expand water-saving commodity production in the future.",
+      "assistanceListingNumber": "10.097",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-097-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/08e9d64f3f914a42bc1cb033eb8ce041/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.097",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-097-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-097-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/economic-development-administration/al-11-313",
+      "type": "PublicService",
+      "identifier": "economic-development-administration.al-11-313",
+      "title": "Trade Adjustment Assistance for Firms",
+      "description": "The Trade Adjustment Assistance for Firms (TAAF) program helps import-impacted U.S. firms develop and implement projects to regain global competitiveness, expand markets, strengthen operations, increase profitability, thereby increasing U.S. jobs. Key portions of the statutory authorization of EDA’s TAAF program expired on June 30, 2022. As of July 1, 2022, EDA was unable to accept new petitions from firms for certification of eligibility for trade adjustment assistance (“petitions”) through the TAAF program. Current Trade Adjustment Assistance Centers will utilize previously awarded funds to serve existing clients until such funding is exhausted.",
+      "assistanceListingNumber": "11.313",
+      "competentAuthority": [
+        "fed:org/economic-development-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/economic-development-administration/al-11-313-applicant-eligibility",
+        "fed:req/economic-development-administration/al-11-313-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ef428d1042b44afdbc04547f55729d70/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.313",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/economic-development-administration/al-11-313-website",
+        "fed:channel/economic-development-administration/al-11-313-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/economic-development-administration",
+      "type": "PublicOrganisation",
+      "identifier": "economic-development-administration",
+      "prefLabel": "Economic Development Administration",
+      "title": "Economic Development Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "economic-development-administration"
+    },
+    {
+      "id": "fed:req/economic-development-administration/al-11-313-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "economic-development-administration.al-11-313-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Section 253 of the Trade Act (19 U.S.C. § 2343(b)) provides that grants may be awarded to \"intermediary organizations (including Trade Adjustment Assistance Centers)\" to provide assistance to trade-injured firms. For an industry association or other organizations to be eligible for industry assistance under section 265 of the Trade Act (19 U.S.C. § 2355(a)), the applicant must submit evidence demonstrating that the industry faces import competition and includes a substantial number of Trade Act-certified firms or worker groups. Current funding is limited to the existing Trade Adjustment Assistance Centers."
+    },
+    {
+      "id": "fed:req/economic-development-administration/al-11-313-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "economic-development-administration.al-11-313-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Only firms certified by EDA on behalf of the Secretary of Commerce are eligible for assistance under the Trade Adjustment Assistance for Firms (TAAF) program. The principal benefit is cost-shared technical assistance: the TAAF program pays up to one-half of the cost of assistance by private-sector consultants and contractors for operational improvements at certified firms. There are no direct cash grants or awards to firms."
+    },
+    {
+      "id": "fed:channel/economic-development-administration/al-11-313-website",
+      "type": "Channel",
+      "identifier": "economic-development-administration.al-11-313-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.eda.gov/taaf/",
+      "ownedBy": [
+        "fed:org/economic-development-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/economic-development-administration/al-11-313-phone",
+      "type": "Channel",
+      "identifier": "economic-development-administration.al-11-313-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 206.300.7466.",
+      "ownedBy": [
+        "fed:org/economic-development-administration"
+      ]
+    }
+  ]
+}

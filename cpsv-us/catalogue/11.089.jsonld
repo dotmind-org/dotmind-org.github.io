@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-standards-and-technology/al-11-089",
+      "type": "PublicService",
+      "identifier": "national-institute-of-standards-and-technology.al-11-089",
+      "title": "Standards Development Organization Grants for Forensic Science Standards Program (SDO GFSS)",
+      "description": "To provide financial assistance to support the increase of forensic science standards available in one or more of the forensic science disciplines supported by the Organization of Scientific Area Committees (OSAC) for Forensic Science (e.g., Biology, Chemistry: Seized Drugs & Toxicology, Chemistry: Trace Evidence, Digital/Multimedia, Medicine, Physics/Pattern Interpretation, or Scene Examination).",
+      "assistanceListingNumber": "11.089",
+      "competentAuthority": [
+        "fed:org/national-institute-of-standards-and-technology"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-standards-and-technology/al-11-089-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-18952"
+      ],
+      "source": [
+        "https://sam.gov/fal/9d1777e159234fcbbd048953dac7ef39/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.089",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/national-institute-of-standards-and-technology",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-standards-and-technology",
+      "prefLabel": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY",
+      "title": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-standards-and-technology"
+    },
+    {
+      "id": "fed:req/national-institute-of-standards-and-technology/al-11-089-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-standards-and-technology.al-11-089-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Nongovernmental standards development organizations (including associations or technical societies), located in the United States or its territories, that plan, develop, establish, or coordinate voluntary consensus standards using a voluntary consensus standards development process and operate in conformity with the American National Standards Institute (ANSI) Essential Requirements for American National Standards."
+    },
+    {
+      "id": "fed:law/42-usc-18952",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 18952",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/18952"
+      ]
+    }
+  ]
+}

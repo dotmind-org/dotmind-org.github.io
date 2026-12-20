@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/food-safety-and-inspection-service/al-10-479",
+      "type": "PublicService",
+      "identifier": "food-safety-and-inspection-service.al-10-479",
+      "title": "Food Safety Cooperative Agreements",
+      "description": "To reduce the incidence of foodborne illnesses associated with meat, poultry, and egg products and to protect the food supply. FSIS is authorized to use cooperative agreements to reflect a relationship between FSIS and cooperators to improve the safety of the nation's food supply. Also, FSIS has been directed to further develop the Food Emergency Response Network, a network of Federal, state and local laboratories that provides the nation the analytic capabilities and capacity it needs to cope with agents threatening the food supply.",
+      "assistanceListingNumber": "10.479",
+      "competentAuthority": [
+        "fed:org/food-safety-and-inspection-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/food-safety-and-inspection-service/al-10-479-applicant-eligibility",
+        "fed:req/food-safety-and-inspection-service/al-10-479-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/cc9929f8f96f45bdbfa982dad543395d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.479",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/food-safety-and-inspection-service",
+      "type": "PublicOrganisation",
+      "identifier": "food-safety-and-inspection-service",
+      "prefLabel": "Food Safety and Inspection Service",
+      "title": "Food Safety and Inspection Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "food-safety-and-inspection-service"
+    },
+    {
+      "id": "fed:req/food-safety-and-inspection-service/al-10-479-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "food-safety-and-inspection-service.al-10-479-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State, local and tribal government agencies; academic institutions and non-profit organizations."
+    },
+    {
+      "id": "fed:req/food-safety-and-inspection-service/al-10-479-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "food-safety-and-inspection-service.al-10-479-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Consumer."
+    }
+  ]
+}

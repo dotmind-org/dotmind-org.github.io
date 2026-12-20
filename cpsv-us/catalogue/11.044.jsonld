@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-commerce-nist/al-11-044",
+      "type": "PublicService",
+      "identifier": "dept-of-commerce-nist.al-11-044",
+      "title": "NIST Small Business Innovation Research Program",
+      "description": "The SBIR Program’s main goals and objectives are to strengthen the role of innovative small business concerns (SBCs) in Federally-funded research or research and development (R/R&D) including research in support of a standard (prestandardization research). Specific program goals are to: (1) stimulate technological innovation; (2) use small business to meet Federal R/R&D needs; (3) track participation by socially and economically disadvantaged small businesses and by women-owned small businesses in technological innovation; and (4) increase private sector commercialization of innovations derived from Federal R/R&D, thereby increasing competition, productivity, and economic growth.",
+      "assistanceListingNumber": "11.044",
+      "competentAuthority": [
+        "fed:org/dept-of-commerce-nist"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/dept-of-commerce-nist/al-11-044-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-167"
+      ],
+      "source": [
+        "https://sam.gov/fal/f394ef28fdc540a2bfa3cb47f948ed22/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.044",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/dept-of-commerce-nist/al-11-044-website",
+        "fed:channel/dept-of-commerce-nist/al-11-044-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/dept-of-commerce-nist",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-commerce-nist",
+      "prefLabel": "DEPT OF COMMERCE NIST",
+      "title": "DEPT OF COMMERCE NIST",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/dept-of-commerce-nist/al-11-044-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-commerce-nist.al-11-044-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "U.S. Territories and possessions, Government - General, Federal, State, State (includes District of Columbia, public institutions of higher education and hospitals), Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals, Public nonprofit institution/organization (includes institutions of higher education and hospitals), Other public institution/organization, Federally Recognized Indian Tribal Governments, U.S. Territories and possessions (includes institutions of higher education and hospitals), Small business (less than 500 employees), Profit organization, Private nonprofit institution/organization (includes institutions of higher education and hospitals), Quasi-public nonprofit institution/organization, Other private institutions/organizations, Native American Organizations (includes Indian groups, cooperatives, corporations, partnerships, associations), Nonprofit with 501C3 IRS Status (Other than Institution of Higher Education), Nonprofit without 501C3 IRS Status (Other than Institution of Higher Education), For-Profit Organization (Other than Small Business), Hispanic-serving Institution, Historically Black Colleges and Universities (HBCUs), Tribally Controlled Colleges and Universities (TCCUs), Alaska Native and Native Hawaiian Serving Institutions, Non-domestic (non-US) Entity Specific eligibility requirements will be detailed in each Notice of Funding Opportunity."
+    },
+    {
+      "id": "fed:law/pl-117-167",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-167",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/167"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-commerce-nist/al-11-044-website",
+      "type": "Channel",
+      "identifier": "dept-of-commerce-nist.al-11-044-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Steps for applying for assistance under this assistance listing can be found on the FY26 SBIR Phase I Notice of Funding Opportunity (NOFO) at www.grants.gov.",
+      "endpointURL": "https://www.nist.gov/sbir",
+      "ownedBy": [
+        "fed:org/dept-of-commerce-nist"
+      ]
+    },
+    {
+      "id": "fed:channel/dept-of-commerce-nist/al-11-044-phone",
+      "type": "Channel",
+      "identifier": "dept-of-commerce-nist.al-11-044-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-975-8235.",
+      "ownedBy": [
+        "fed:org/dept-of-commerce-nist"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-592",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-592",
+      "title": "WaterSMART Planning and Project Design Grants",
+      "description": "To provide cost-shared funding for collaborative planning and design projects to support water management improvements. This includes funding to (1) conduct planning activities and develop a strategy to improve water supplies, including drought resiliency planning and water marketing; and (2) to develop site-specific designs for construction projects that improve water supplies and/or water management.",
+      "assistanceListingNumber": "15.592",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-592-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-592-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-11",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/f4423e11b9234221adcf460bd267d8bc/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.592",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-592-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-592-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-592-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "In accordance with various authorities, eligible applicants include States, Tribes, irrigation districts, or water districts; other entities with water or power delivery authority; and state, regional, or local authorities, the members of which include one or more organizations with water or power delivery authority. Nonprofit conservation organizations are also eligible to apply if they are acting in partnership with and with the agreement of an entity described above. Applicants must also be located in the western U.S. or Territories as identified in the Reclamation Act of June 17, 1902, as amended and supplemented; specifically, in Alaska, Arizona, California, Colorado, Hawaii, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Texas, Utah, Washington, Wyoming, American Samoa, Guam, the Northern Mariana Islands, Puerto Rico, and the Virgin Islands."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-592-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-592-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public, entities with water or power delivery authority, state, county, and local governmental entities, Tribes, watershed groups, nonprofit conservation organizations and other entities located in eligible states and territories previously described in applicant eligibility."
+    },
+    {
+      "id": "fed:law/pl-111-11",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-11",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/11"
+      ],
+      "description": "Section 9504(a) of the Secure Water Act, Subtitle F of Title IX of the Omnibus Public Land Management Act of 2009, as amended"
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ],
+      "description": "Section 40907 of the Infrastructure Investment and Jobs Act"
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-592-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-592-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3034453575.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-067",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-067",
+      "title": "Regional Innovation Clusters",
+      "description": "The purpose of this program is to connect and expand regional innovation clusters to align federal resources – including SBA’s resource provider network, lending and investing partners, business development programs and America’s Seed Fund, the Small Business Innovation Research and Small Business Technology Transfer (SBIR/STTR) programs – with existing state and local resources, regional strengths, and economic growth opportunities in the region and beyond to support small businesses in commercializing new technologies and reaching new markets, thereby positioning themselves and their regional economies for growth.",
+      "assistanceListingNumber": "59.067",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-067-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-067-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b5e21f4d7cd74b13968bc533cc195c76/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.067",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-067-website",
+        "fed:channel/small-business-administration/al-59-067-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-067-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-067-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Educational institutions, public or private organizations and businesses, individuals, State and local governments, Indian tribes and lending and financial institutions and sureties that have the capability to provide the required business assistance."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-067-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-067-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Small business concerns as defined by industry size standards established by the U.S. Small Business Administration."
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-067-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-067-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov/clusters",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-067-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-067-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-856-7386.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

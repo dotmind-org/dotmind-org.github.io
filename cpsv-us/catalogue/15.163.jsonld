@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-163",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-163",
+      "title": "Tribal Education Departments",
+      "description": "Make grants and provide technical assistance to tribes for the development and operation of tribal departments or divisions of education for the purpose of planning and coordinating all education programs of the tribe.",
+      "assistanceListingNumber": "15.163",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-163-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-163-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/aaf30d38e2904fb2b7363b92fe254016/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.163",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-163-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-163-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-163-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-163-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Specialized group: Indian tribes which are federally recognized as eligible by the U.S. Government through the Secretary of the Interior for the special programs and services provided by the Secretary because of their status as Indians."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-163-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-163-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Specialized group: Indian tribes which are federally recognized as eligible by the U.S. Government through the Secretary of the Interior for the special programs and services provided by the Secretary because of their status as Indians."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-163-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-163-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Each application must include a project narrative, a budget narrative, a work plan outline, and a project director to manage the execution of the grant.",
+      "endpointURL": "https://www.bie.edu",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-163-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-163-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (505) 563-5397.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

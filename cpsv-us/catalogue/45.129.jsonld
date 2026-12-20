@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-endowment-for-the-humanities/al-45-129",
+      "type": "PublicService",
+      "identifier": "national-endowment-for-the-humanities.al-45-129",
+      "title": "Promotion of the Humanities Federal/State Partnership",
+      "description": "Federal/State Partnerships promote local, statewide, and regional humanities programming through annual grants to humanities councils in each of the fifty states, the District of Columbia, Puerto Rico, the U.S. Virgin Islands, Northern Mariana Islands, Guam, and American Samoa. The humanities councils use those grants to conduct humanities projects and grant programs for local nonprofit organizations, institutions, and groups, and occasionally for individuals. Under the provisions of 20 U.S.C. 956(f)(8), only one entity in each state may receive assistance from NEH as the state humanities council.",
+      "assistanceListingNumber": "45.129",
+      "competentAuthority": [
+        "fed:org/national-endowment-for-the-humanities"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-endowment-for-the-humanities/al-45-129-applicant-eligibility",
+        "fed:req/national-endowment-for-the-humanities/al-45-129-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/91818795b1d2423b82b06dce0028a58e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=45.129",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-endowment-for-the-humanities/al-45-129-website",
+        "fed:channel/national-endowment-for-the-humanities/al-45-129-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-endowment-for-the-humanities",
+      "type": "PublicOrganisation",
+      "identifier": "national-endowment-for-the-humanities",
+      "prefLabel": "National Endowment for the Humanities",
+      "title": "National Endowment for the Humanities",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-endowment-for-the-humanities"
+    },
+    {
+      "id": "fed:req/national-endowment-for-the-humanities/al-45-129-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-endowment-for-the-humanities.al-45-129-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Nonprofit 501(c)(3) state and jurisdictional humanities councils which conform to the requirements of 20 U.S.C. 956(f). See https://www.neh.gov/about/state-humanities-councils."
+    },
+    {
+      "id": "fed:req/national-endowment-for-the-humanities/al-45-129-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-endowment-for-the-humanities.al-45-129-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State and local governments; sponsored organizations; public and private nonprofit institutions/organizations; other public institutions/organizations; Federally recognized Native American Tribal governments; Native American organizations; U.S. jurisdictions minority organizations; and quasi-public nonprofit institutions which apply directly to the state and jurisdictional humanities councils."
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-humanities/al-45-129-website",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-humanities.al-45-129-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.neh.gov/divisions/fedstate",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-humanities"
+      ]
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-humanities/al-45-129-phone",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-humanities.al-45-129-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 606-8254.",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-humanities"
+      ]
+    }
+  ]
+}

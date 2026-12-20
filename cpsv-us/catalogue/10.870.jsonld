@@ -1,0 +1,92 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-870",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-870",
+      "title": "Rural Microentrepreneur Assistance Program",
+      "description": "Provide rural microentrepreneurs with the skills necessary to establish new rural microenterprises and to provide continuing technical and financial assistance related to the successful operation of rural microenterprises. (1) Make direct loans to Microenterprise Development Organizations (MDO), which may be a non-profit entity, Indian Tribe or public institution of higher education for the purpose of capitalizing microloan revolving funds to provide fixed interest rate business loans of the lesser of $50,000 or 20 percent of the amount loaned to an MDO for startup and growing rural microenterprises. The maximum loan amount an MDO may borrower under this program will not exceed $500,000. (2) Make grants to MDOs to support rural microenterprise development. These grants are known as operational enhancement activities or services grants. These grants will be used to seek training and other enhancement services to strengthen their own organizations. These grants will not exceed 10 percent of available funding, whichever is less in any given year. (3) Any MDO that receives a loan under this program is eligible for a grant to assist microentrepreneurs who have received or are seeking a microloan from an MDO. These grants are known as technical assistance (TA) grants and may be used by an MDO to provide marketing, management, and other technical assistance to microentrepreneurs. TA grants will provide assistance specifically tailored to the needs of one or more microentrepreneurs.",
+      "assistanceListingNumber": "10.870",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-870-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-2008s"
+      ],
+      "source": [
+        "https://sam.gov/fal/7da7d98040254bb8ba6433db966884fd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.870",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-870-website",
+        "fed:channel/rural-business-cooperative-service/al-10-870-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-870-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-870-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible to apply for Microlender status under the Rural Microentrepreneur Assistance Program, an applicant must be a non-profit entity, an Indian tribe, or a public institution of higher education. Applicants must be at least 51 percent controlled by persons who are either (i) citizens of the United States, the Republic of Palau, the Federated States of Micronesia, the Republic of the Marshall Islands, or American Samoa; or (ii) legally admitted permanent residents residing in the U.S. The applicant or owner must not have an outstanding judgment, be delinquent on any Federal debt or debarred from receiving Federal assistance."
+    },
+    {
+      "id": "fed:law/7-usc-2008s",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 2008s",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/2008s"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-870-website",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-870-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/rural-microentrepreneur-assistance-program",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-870-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-870-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-1400.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

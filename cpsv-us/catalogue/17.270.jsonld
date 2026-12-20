@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/employment-and-training-administration/al-17-270",
+      "type": "PublicService",
+      "identifier": "employment-and-training-administration.al-17-270",
+      "title": "Reentry Employment Opportunities",
+      "description": "The Reentry Employment Opportunities (REO) program encompasses two distinct grant categories: adult reentry grants and youth/young adult-focused grants. Adult reentry grants are designed to enhance workforce reintegration for individuals returning from incarceration by increasing employment opportunities, improving job retention, and raising earnings, while simultaneously reducing recidivism rates. Youth-focused grants address the needs of young individuals involved in or at risk of involvement in crime and violence. The objectives include preventing school dropout among in-school youth, improving literacy and numeracy skills, increasing employment rates for out-of-school youth, and mitigating both criminal activity and recidivism among youth populations. Collectively, the REO program seeks to facilitate successful community reintegration for justice-involved individuals through the development of evidence-based strategies and collaborative partnerships that promote sustainable workforce outcomes.",
+      "assistanceListingNumber": "17.270",
+      "competentAuthority": [
+        "fed:org/employment-and-training-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/employment-and-training-administration/al-17-270-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-119-75"
+      ],
+      "source": [
+        "https://sam.gov/fal/1f98e2c212f743d4947dae3264375ae8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.270",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/employment-and-training-administration/al-17-270-website",
+        "fed:channel/employment-and-training-administration/al-17-270-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/employment-and-training-administration",
+      "type": "PublicOrganisation",
+      "identifier": "employment-and-training-administration",
+      "prefLabel": "EMPLOYMENT AND TRAINING ADMINISTRATION",
+      "title": "EMPLOYMENT AND TRAINING ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "employment-and-training-administration"
+    },
+    {
+      "id": "fed:req/employment-and-training-administration/al-17-270-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "employment-and-training-administration.al-17-270-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible youth, young adult and adult applicants for Reentry Employment Opportunities (REO) grants vary depending on the solicitation. Applicants are generally located in or have a staff presence in the community being served. Examples of possible eligible applicants include community-based organizations, school districts, state and local government juvenile justice agencies, tribal entities, and entities carrying out activities under WIOA, such as local Workforce Investment Boards or American Job Centers."
+    },
+    {
+      "id": "fed:law/pl-119-75",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 119-75",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/119/public/75"
+      ],
+      "description": "PL 119-75 Consolidated Appropriations Act, 2026, references Bill H.R. 7148, which was signed on January 3, 2026, making further consolidated appropriations for the fiscal year ending September 30, 2026."
+    },
+    {
+      "id": "fed:channel/employment-and-training-administration/al-17-270-website",
+      "type": "Channel",
+      "identifier": "employment-and-training-administration.al-17-270-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.dol.gov/agencies/eta/reentry",
+      "ownedBy": [
+        "fed:org/employment-and-training-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/employment-and-training-administration/al-17-270-phone",
+      "type": "Channel",
+      "identifier": "employment-and-training-administration.al-17-270-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 693-3931.",
+      "ownedBy": [
+        "fed:org/employment-and-training-administration"
+      ]
+    }
+  ]
+}

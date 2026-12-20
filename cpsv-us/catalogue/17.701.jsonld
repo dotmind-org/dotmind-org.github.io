@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/women-s-bureau/al-17-701",
+      "type": "PublicService",
+      "identifier": "women-s-bureau.al-17-701",
+      "title": "Women in Apprenticeship and Nontraditional Occupations (“WANTO”) Technical Assistance Grant Program",
+      "description": "This program is intended to award grants to community- based organizations to provide technical assistance (\"TA\") to employers and labor unions to encourage employment of women in apprenticeable and nontraditional occupations (\"A/NTO”).",
+      "assistanceListingNumber": "17.701",
+      "competentAuthority": [
+        "fed:org/women-s-bureau"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/women-s-bureau/al-17-701-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4667eedef1b84268a34603fb4088ec61/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.701",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/women-s-bureau/al-17-701-website",
+        "fed:channel/women-s-bureau/al-17-701-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/women-s-bureau",
+      "type": "PublicOrganisation",
+      "identifier": "women-s-bureau",
+      "prefLabel": "WOMEN'S BUREAU",
+      "title": "WOMEN'S BUREAU",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/women-s-bureau/al-17-701-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "women-s-bureau.al-17-701-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Community-Based Organizations (CBOs)"
+    },
+    {
+      "id": "fed:channel/women-s-bureau/al-17-701-website",
+      "type": "Channel",
+      "identifier": "women-s-bureau.al-17-701-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.dol.gov/wb/media/wantogrants.htm",
+      "ownedBy": [
+        "fed:org/women-s-bureau"
+      ]
+    },
+    {
+      "id": "fed:channel/women-s-bureau/al-17-701-phone",
+      "type": "Channel",
+      "identifier": "women-s-bureau.al-17-701-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 693-6739.",
+      "ownedBy": [
+        "fed:org/women-s-bureau"
+      ]
+    }
+  ]
+}

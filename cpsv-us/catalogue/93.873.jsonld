@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-873",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-873",
+      "title": "State Grants for Protection and Advocacy Services",
+      "description": "To make grants to Protection and Advocacy systems as established in each State for the purpose of enabling such systems to provide services to individuals with traumatic brain injury which may include: (1) information, referrals, and advice; (2) individual and family advocacy; (3) legal representation; and (4) specific assistance in self-advocacy.",
+      "assistanceListingNumber": "93.873",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-873-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5c017076699b4bf3b54a36e821b19f68/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.873",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-873-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-873-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-873-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State Grant Agencies"
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-873-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-873-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027957401.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

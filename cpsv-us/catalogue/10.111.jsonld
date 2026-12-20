@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-111",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-111",
+      "title": "Tree Assistance Program",
+      "description": "TAP provides financial assistance to eligible orchardists and nursery tree growers to replant or rehabilitate eligible trees, bushes, and vines lost by natural disasters.",
+      "assistanceListingNumber": "10.111",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-111-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-9081",
+        "fed:law/pl-113-79"
+      ],
+      "source": [
+        "https://sam.gov/fal/0ab38d5b0134452ca3f920ee33d4ba3d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.111",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-111-website",
+        "fed:channel/farm-service-agency/al-10-111-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-111-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-111-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible for benefits, an individual or legal entity must be a citizen of the United States (U.S.); Resident alien; Partnership of citizens of the U.S; or Corporation, limited liability corporation, or other farm organizational structure organized under State law. An eligible orchardist is a person or legal entity that produces annual crops from trees, bushes, or vines for commercial purposes. An eligible nursery tree grower is a person or legal entity that produces nursery, ornamental, fruit, nut, or Christmas trees for commercial sale. To qualify for TAP, the eligible orchardist or nursery tree grower must have planted, continuously owned, and suffered eligible losses of trees, bushes, or vines that were planted for commercial purposes; and replaced eligible trees, bushes, and vines within 12 months from the date the application is approved. Eligible losses must be the result of a natural disaster. The stand must have sustained a mortality loss in excess of 15 percent after adjustment for normal mortality, or where applicable, damage in excess of 15 percent, adjusted for normal mortality and normal damage, that occurred in the calendar year (or loss period in the case of plant disease) for which benefits are being requested. The loss could not have been prevented through reasonable and available measures; the damage or loss must be visible and obvious to the FSA representative; and FSA may require information from a qualified expert to determine the extent of loss in the case of plant disease or insect infestation. An eligible natural disaster means plant disease, insect infestation, drought, fire, freeze, flood, earthquake, lightning, or other natural occurrence of such magnitude or severity so as to be considered disastrous."
+    },
+    {
+      "id": "fed:law/7-usc-9081",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 9081",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/9081"
+      ]
+    },
+    {
+      "id": "fed:law/pl-113-79",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 113-79",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/113/public/79"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-111-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-111-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fsa.usda.gov/programs-and-services/disaster-assistance-program/tree-assistance-program/index",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-111-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-111-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (229) 850-0194.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-141",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-141",
+      "title": "Migrant Education High School Equivalency Program",
+      "description": "To assist students who are engaged, or whose immediate family is engaged, in migrant and other seasonal farm-work to obtain the equivalent of a secondary school diploma and subsequently to gain employment or be placed in an institution of higher education or other postsecondary education or training.",
+      "assistanceListingNumber": "84.141",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-141-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-141-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/79bf6c5dd1f6482885562ab464d6cc8d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.141",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-141-website",
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-141-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-141-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-141-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Institutions of higher education or private nonprofit agencies in cooperation with institutions of higher education may apply."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-141-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-141-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Persons who are engaged or whose immediate family is engaged in migrant and other seasonal farmwork or who have participated or have been eligible to participate in the Title I, Migrant Education Program or the Department of Labor's National Farmworker Jobs Program. Eligible beneficiaries also must be age 16 and older or beyond the age of compulsory school attendance, and lacking a high school diploma or its equivalent."
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-141-website",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-141-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applications are available from the Department of Education as announced in a Notice Inviting Applications (NIA). An eligible applicant submits its application to the Department of Education no later than the date announced by the Department in the Federal Register. An application must be prepared and submitted in accordance with the regulations, instructions, and forms included in the grant application package. Applications are reviewed and evaluated by a panel for selection and possible funding.",
+      "endpointURL": "http://www.ed.gov/program/hep/index.html",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-141-phone",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-141-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 401-1427.",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    }
+  ]
+}

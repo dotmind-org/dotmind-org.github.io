@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-141",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-141",
+      "title": "Indian Housing Assistance",
+      "description": "To use the Housing Improvement Program (HIP) resources of the Bureau of Indian Affairs to eliminate substantially substandard Indian owned and inhabited housing for very low income eligible Indians living in approved tribal service areas. This effort is assisted by the Indian Health Service (Department of Health and Human Services) which provides water and sanitary systems for houses repaired or built with HIP funds.",
+      "assistanceListingNumber": "15.141",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-141-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-141-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/42275ca3ae0d4869b7e1d055c59c153e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.141",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-141-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-141-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-141-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-141-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and tribal organizations to administer the program who have eligible applicants with identified housing needs. Individual members of Federally recognized Indian tribes living in approved tribal service areas in need of housing assistance who are unable to obtain assistance from any other source, and who meet the eligibility criteria of the HIP regulations (25 CFR Part 256 \"Housing Improvement Program\")."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-141-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-141-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individual members of Federally recognized Indian tribes."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-141-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-141-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Initial applications from Indian tribes and tribal organizations must contain the information specified in 25 CFR Part 900, Subpart C, \"Contract Proposal Contents.\" Completed application should be submitted to the local Bureau of Indian Affairs agency or regional office listed in Appendix IV. Individual Indians should submit written applications to the local tribal servicing housing office, or local Bureau of Indian Affairs agency or regional office listed in Appendix IV.",
+      "endpointURL": "https://www.bia.gov/bia/ois/dhs",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-141-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-141-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-513-7621.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

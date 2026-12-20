@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-989",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-989",
+      "title": "State/African Regional - Other Economic Support Funds (ESF) Projects/Programs",
+      "description": "Projects funded by the Bureau of African Affairs using Economic Support Funds (ESF) to support foreign policy priorities in sub-Saharan Africa.",
+      "assistanceListingNumber": "19.989",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-989-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d07ece3349784774b887b192a4f30bda/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.989",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/state-department/al-19-989-website",
+        "fed:channel/state-department/al-19-989-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-989-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-989-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Foreign Non-Government Nonprofit Organization, Foreign Non-Government Not-for-Profit Organization, Foreign Non-Governmental For-Profit Organization, Nonprofit Organization, Not-for-Profit Organization, For-Profit Organization, International Organization."
+    },
+    {
+      "id": "fed:channel/state-department/al-19-989-website",
+      "type": "Channel",
+      "identifier": "state-department.al-19-989-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.state.gov",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    },
+    {
+      "id": "fed:channel/state-department/al-19-989-phone",
+      "type": "Channel",
+      "identifier": "state-department.al-19-989-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (771) 205 4059.",
+      "ownedBy": [
+        "fed:org/state-department"
+      ]
+    }
+  ]
+}

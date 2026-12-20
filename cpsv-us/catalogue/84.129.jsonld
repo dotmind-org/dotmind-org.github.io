@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-special-education-and-rehabilitative-services/al-84-129",
+      "type": "PublicService",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-129",
+      "title": "Rehabilitation Long-Term Training",
+      "description": "To support projects to provide academic training in areas of personnel shortages identified by the Secretary to increase the number of personnel trained in providing vocational rehabilitation services to individuals with disabilities.",
+      "assistanceListingNumber": "84.129",
+      "competentAuthority": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-special-education-and-rehabilitative-services/al-84-129-applicant-eligibility",
+        "fed:req/office-of-special-education-and-rehabilitative-services/al-84-129-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/74e25675b02b4ab49012ae51475987a1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.129",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-129-website",
+        "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-129-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-special-education-and-rehabilitative-services",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-special-education-and-rehabilitative-services",
+      "prefLabel": "Office of Special Education and Rehabilitative Services",
+      "title": "Office of Special Education and Rehabilitative Services",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-special-education-and-rehabilitative-services/al-84-129-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-129-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States and public or private nonprofit agencies and organizations, including Indian tribes and institutions of higher education."
+    },
+    {
+      "id": "fed:req/office-of-special-education-and-rehabilitative-services/al-84-129-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-129-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals preparing for employment in the field of rehabilitation counseling of individuals with disabilities."
+    },
+    {
+      "id": "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-129-website",
+      "type": "Channel",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-129-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The Secretary gives the designated State agency an opportunity to review and comment on applications submitted from within the State that it serves. The procedures to be followed by the applicant and the State are in 34 CFR 75.155 through 75.159. The Education Department General Administrative Regulations at 34 CFR Parts 75 applies to this program. New applications are made electronically, or potential applicants may request to submit a hardcopy application to Department of Education, Application Control Center, 400 Maryland Ave., S.W., Washington, DC 20202-4725. Attn: 84.129.",
+      "endpointURL": "https://rsa.ed.gov/about/programs/rehabilitation-training-long-term",
+      "ownedBy": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-129-phone",
+      "type": "Channel",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-129-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 219-2181.",
+      "ownedBy": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ]
+    }
+  ]
+}

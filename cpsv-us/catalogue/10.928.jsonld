@@ -1,0 +1,102 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-928",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-928",
+      "title": "Emergency Watershed Protection Program - Floodplain Easements – Disaster Relief Appropriations Act",
+      "description": "The Emergency Watershed Protection - Floodplain Easement Program (EWPP-FPE) provides an alternative measure to traditional EWPP recovery where it is determined that acquiring an easement in lieu of recovery measures is the more economical and prudent approach to reducing a threat to life or property (see 7 CFR Part 624). The easement must be restored to the extent practicable to the natural environment and may include both structural and nonstructural practices to restore the flood storage and flow, erosion control, and improve the practical management of the easement. Structures, including buildings, within the floodplain easement must be demolished and removed, or relocated outside the 100-year floodplain or dam breach inundation area.",
+      "assistanceListingNumber": "10.928",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit",
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-928-applicant-eligibility",
+        "fed:req/natural-resources-conservation-service/al-10-928-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-2203"
+      ],
+      "source": [
+        "https://sam.gov/fal/c4ec3552a6a74651b35ce831fdf80dca/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.928",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-928-website",
+        "fed:channel/natural-resources-conservation-service/al-10-928-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-928-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-928-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "For this appropriation, only applicants affected by the natural disaster and only in those areas declared as a major disaster are eligible for assistance through the EWPP-FPE program. Pursuant to 7 CFR § 624.10(b)(2), NRCS may determine land is eligible under for EWPP-FPE if any of the following apply: 1) The floodplain lands were damaged by flooding at least once within the previous calendar year or have been subject to flood damage at least twice within the previous 10 years. 2) Other lands within the floodplain are eligible, provided the lands would contribute to the restoration of the flood storage and flow, provide for control of erosion, or that would improve the practical management of the floodplain easement. 3) Lands would be inundated or adversely impacted as a result of a dam breach. NRCS may determine that land is ineligible under this section if any of the following apply: 1) Implementation of restoration practices would be futile due to onsite or offsite conditions. 2) The land is subject to an existing easement or deed restriction that provides sufficient protection or restoration, as determined by the Chief of NRCS, of the floodplain’s functions and values. 3) The purchase of an easement would not meet the purposes of this part."
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-928-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-928-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Private and non-federal landowners are eligible for EWPP-FPE. To be eligible for EWPP-FPE, the NRCS will require participating landowners to— 1) Comply with the terms of the easement. 2) Comply with all terms and conditions of any associated agreement. 3) Convey title to the easement that is acceptable to NRCS and warrant that the easement is superior to the rights of all others, except for exceptions to the title that are deemed acceptable by NRCS. For projects that include parcels with residential dwellings or other structures on nonagricultural lands (such as flood mitigation efforts intended to assist families in moving from flood-prone areas as part of EWPP recovery efforts), a local sponsor will be identified and serve as the local cooperating entity for these efforts. A sponsor will be a local or State unit of government (city, county, conservation district, watershed conservancy district, or State agency) that has a local presence and staff available to assist in the implementation of the program."
+    },
+    {
+      "id": "fed:law/16-usc-2203",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2203",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2203"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-928-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-928-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.nrcs.usda.gov/programs-initiatives",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-928-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-928-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-6168.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-195",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-195",
+      "title": "Organic Dairy Product Promotion",
+      "description": "To increase domestic consumption of organic dairy products to children and young adults. To diversify dairy products offered in learning institutions and at other youth and young adult focused program sites. To build partnerships with, and networks of, businesses involved in organic dairy product production and the distribution of organic dairy products within the DBI’s region.",
+      "assistanceListingNumber": "10.195",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-195-applicant-eligibility",
+        "fed:req/agricultural-marketing-service/al-10-195-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f2924c415e394c9fb0610c44c0f169ef/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.195",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-195-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-195-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-195-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-195-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Varies based on how DBIs choose to structure their sub awards."
+    }
+  ]
+}

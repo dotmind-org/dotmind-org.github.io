@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-069",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-069",
+      "title": "Zoonotic Disease Initiative",
+      "description": "The USFWS is no longer making new awards under this program. The Assistance Listing remains active to allow the Service to close all currently open awards and report any associated amendments to government-wide systems that require the identification of an active Assistance Listing number as a key reporting element.",
+      "assistanceListingNumber": "15.069",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-069-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/79f850f0e833435f91a2a1e19427b050/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.069",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-069-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-069-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-069-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-069-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State - Any agency or instrumentality of the fifty States and the District of Columbia excluding the political subdivisions of State, but state designated Indian Tribal governments. Federally Recognized Indian Tribal Government - The governing body or a governmental agency of an Indian tribe, Nation, pueblo, or other organized group or community (including any Native village as defined in the Alaska Native Claims Settlement Act) certified by the special programs and services provided through the Bureau of Indian Affairs. U.S. territory or possession - Any agency or instrumentality of the Commonwealth of Puerto Rico, Virgin Islands, Guam, American Samoa, the Trust Territories of the Pacific Islands, and the Mariana Islands."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-069-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-069-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fws.gov/project/american-rescue-plan-act-zoonotic-disease-grant-program",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-069-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-069-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 6125058162.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

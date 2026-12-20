@@ -1,0 +1,152 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-117",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-117",
+      "title": "Energy Efficiency and Renewable Energy Information Dissemination, Outreach, Training and Technical Analysis/Assistance",
+      "description": "The Department of Energy (DOE) seeks to provide financial assistance for information dissemination, outreach, training and related technical analysis/assistance which will: (1) stimulate increased energy efficiency in transportation, buildings, industry and the Federal sector and encourage increased use of renewable and alternative energy; and (2) accelerate the adoption of new technologies to increase energy efficiency and the use of renewable and alternative energy through the competitive solicitation of applications. Submission deadlines will be published in specific Notices of Funding Opportunities on EERE Exchange at https://eere-exchange.energy.gov/. Notices of Funding Opportunities (NOFOs) are also posted at the grants.gov website at http://www.grants.gov.",
+      "assistanceListingNumber": "81.117",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-117-applicant-eligibility",
+        "fed:req/energy-department/al-81-117-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-13231",
+        "fed:law/42-usc-712",
+        "fed:law/pl-109-58",
+        "fed:law/pl-110-114",
+        "fed:law/pl-117-167",
+        "fed:law/pl-117-169",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/4e9e9ff3bb2e4ff4845beb568ab5b711/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.117",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-117-website",
+        "fed:channel/energy-department/al-81-117-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-117-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-117-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Profit organizations, individuals, private nonprofit institutions/organizations, public nonprofit institutions/organizations, State and local governments, Native American organizations, Alaskan Native corporations and universities may apply. DOE Laboratories are not eligible."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-117-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-117-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Profit organizations, individuals, private nonprofit institutions/organizations, public nonprofit institutions/organizations, State and local governments, Native American organizations, Alaskan Native corporations and universities benefit."
+    },
+    {
+      "id": "fed:law/42-usc-13231",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 13231",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/13231"
+      ]
+    },
+    {
+      "id": "fed:law/42-usc-712",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 712",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/712"
+      ]
+    },
+    {
+      "id": "fed:law/pl-109-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/58"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-114",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-114",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/114"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-167",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-167",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/167"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-169",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-169",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/169"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-117-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-117-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The application forms must be downloaded from the specific Notice of Funding Opportunity posted on the EERE Exchange (https://eere-exchange.energy.gov/) and the grants.gov website (http://www.grants.gov/) and submitted per instructions in the Notice of Funding Opportunity.",
+      "endpointURL": "http://www.eere.energy.gov",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-117-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-117-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 720-672-1445.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

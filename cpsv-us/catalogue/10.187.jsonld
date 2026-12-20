@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/agricultural-marketing-service/al-10-187",
+      "type": "PublicService",
+      "identifier": "agricultural-marketing-service.al-10-187",
+      "title": "The Emergency Food Assistance Program (TEFAP) Commodity Credit Corporation Eligible Recipient Funds",
+      "description": "To support the additional food purchases from the Commodity Credit Corporation and to help supplement the diets of low-income persons by making funds available to The Emergency Food Assistance Program (TEFAP) for storage and distribution costs of the Commodity Credit Corporation foods.",
+      "assistanceListingNumber": "10.187",
+      "competentAuthority": [
+        "fed:org/agricultural-marketing-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/agricultural-marketing-service/al-10-187-applicant-eligibility",
+        "fed:req/agricultural-marketing-service/al-10-187-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/309e48ea805646b19c3faf265b11ad39/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.187",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/agricultural-marketing-service",
+      "type": "PublicOrganisation",
+      "identifier": "agricultural-marketing-service",
+      "prefLabel": "Agricultural Marketing Service",
+      "title": "Agricultural Marketing Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "agricultural-marketing-service"
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-187-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-187-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State agencies that are designated as distributing agencies by the Governor or other appropriate State executive authority may receive these funds to pass through to local agencies to support the distribution of Commodity Credit Corporation Foods to low-income persons."
+    },
+    {
+      "id": "fed:req/agricultural-marketing-service/al-10-187-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "agricultural-marketing-service.al-10-187-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Public or private non-profit organizations, such as food banks, food pantries, and soup kitchens, which provide food assistance to low-income persons."
+    }
+  ]
+}

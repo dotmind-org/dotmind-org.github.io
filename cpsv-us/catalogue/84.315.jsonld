@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-special-education-and-rehabilitative-services/al-84-315",
+      "type": "PublicService",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-315",
+      "title": "Traditionally Underserved Populations",
+      "description": "To make awards to minority entities and Indian tribes to carry out activities under the programs authorized under titles II, III, VI, and VII of the Rehabilitation Act, as amended; to make awards to minority entities and Indian tribes to conduct research, training, technical assistance, or a related activity, to improve services provided under the Rehabilitation Act, especially services provided to individuals from minority backgrounds; and to provide outreach and technical assistance to minority entities and Indian tribes to promote their participation in activities funded under the Rehabilitation Act, including assistance to enhance their capacity to carry out such activities.",
+      "assistanceListingNumber": "84.315",
+      "competentAuthority": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-special-education-and-rehabilitative-services/al-84-315-applicant-eligibility",
+        "fed:req/office-of-special-education-and-rehabilitative-services/al-84-315-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/374051f48e634b1aad920d3e0645f1b0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.315",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-315-website",
+        "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-315-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-special-education-and-rehabilitative-services",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-special-education-and-rehabilitative-services",
+      "prefLabel": "Office of Special Education and Rehabilitative Services",
+      "title": "Office of Special Education and Rehabilitative Services",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-special-education-and-rehabilitative-services/al-84-315-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-315-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "A State or a public or private nonprofit agency or organization, such as an institution of higher education or an Indian tribe, historically black college or university, minority entity (an entity that is a historically Black college or university, a Hispanic serving institution of higher education, an American Indian tribal college or university, or another institution of higher education whose minority student enrollment is at least 50 percent)."
+    },
+    {
+      "id": "fed:req/office-of-special-education-and-rehabilitative-services/al-84-315-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-315-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Vocational Rehabilitation professionals who serve or are from minority groups and/or traditionally underserved populations, and individuals with disabilities served by the Vocational Rehabilitation program."
+    },
+    {
+      "id": "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-315-website",
+      "type": "Channel",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-315-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Contact the program office for application procedures.",
+      "endpointURL": "https://www2.ed.gov/programs/rsatup/index.html",
+      "ownedBy": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-special-education-and-rehabilitative-services/al-84-315-phone",
+      "type": "Channel",
+      "identifier": "office-of-special-education-and-rehabilitative-services.al-84-315-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 987-0127.",
+      "ownedBy": [
+        "fed:org/office-of-special-education-and-rehabilitative-services"
+      ]
+    }
+  ]
+}

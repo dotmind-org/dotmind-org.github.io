@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-postsecondary-education/al-84-066",
+      "type": "PublicService",
+      "identifier": "office-of-postsecondary-education.al-84-066",
+      "title": "TRIO Educational Opportunity Centers",
+      "description": "To provide information on financial and academic assistance available for qualified adults desiring to pursue a program of postsecondary education and to assist them in applying for admission to institutions of postsecondary education.",
+      "assistanceListingNumber": "84.066",
+      "competentAuthority": [
+        "fed:org/office-of-postsecondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-postsecondary-education/al-84-066-applicant-eligibility",
+        "fed:req/office-of-postsecondary-education/al-84-066-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ec33d2a222964516825dc7b04d270d58/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.066",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-postsecondary-education/al-84-066-website",
+        "fed:channel/office-of-postsecondary-education/al-84-066-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-postsecondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-postsecondary-education",
+      "prefLabel": "Office of Postsecondary Education",
+      "title": "Office of Postsecondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-066-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-066-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Institutions of Higher Education, public and private agencies and organizations including community-based organizations with experience in serving disadvantaged youth, combinations of such institutions, agencies and organizations, and as appropriate to the purposes of the program; secondary schools."
+    },
+    {
+      "id": "fed:req/office-of-postsecondary-education/al-84-066-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-postsecondary-education.al-84-066-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Persons residing in the target area who need one or more of the services provided by the project in order to pursue a program of postsecondary education and who desire to pursue or who are pursuing a program of postsecondary education. Two-thirds of the participants must be low-income individuals who are also potential first-generation college students. Project participants must be at least nineteen years old (exceptions allowed). Required low-income criteria for participants are stated in application materials."
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-066-website",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-066-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Develop a proposal in accordance with regulations, applications, and timetables issued by the Secretary of Education. No State plan is required. This program is subject to the Education Department General Administrative Regulations (EDGAR).",
+      "endpointURL": "https://www.ed.gov/grants-and-programs/grants-higher-education/trio/educational-opportunity-centers",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-postsecondary-education/al-84-066-phone",
+      "type": "Channel",
+      "identifier": "office-of-postsecondary-education.al-84-066-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-7425.",
+      "ownedBy": [
+        "fed:org/office-of-postsecondary-education"
+      ]
+    }
+  ]
+}

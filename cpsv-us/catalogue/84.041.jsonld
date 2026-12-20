@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-041",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-041",
+      "title": "Impact Aid",
+      "description": "To provide financial assistance to local educational agencies (LEAs) where affected by Federal activities, i.e., where the tax base of a district is reduced through the Federal acquisition of real property (Section 7002, ESEA), and where the presence of certain children living on Federal property places a financial burden on the LEAs that educate them (Sections 7003 and 7007, ESEA).",
+      "assistanceListingNumber": "84.041",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-041-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-041-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/38c77e32148a4327879adff4476ccbc9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.041",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-041-website",
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-041-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-041-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-041-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Local educational agencies that provide free public elementary or secondary education may apply. Under Section 7002, generally, assistance is provided to districts where an aggregate of 10 percent or more of the assessed valuation of all real property in the school district as of the time(s) of acquisition has been acquired by the Federal Government since 1938 and the district is not being substantially compensated by revenue from activities on the eligible Federal property. Under Section 7003, assistance is provided to districts where at least three percent or 400 of the total number of eligible federally connected children in average daily attendance (ADA) live on Federal property including Indian lands and/or have a parent who works on Federal property or is on active duty in the uniformed services. Under Section 7007(b), \"heavily impacted\" LEAs that enroll a high proportion (at least 40 percent) of federally connected children, or have little or no funding capacity, may be eligible for a competitive construction award."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-041-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-041-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Public elementary and secondary school children benefit."
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-041-website",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-041-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applications are submitted to the Secretary of Education and a copy is sent to the State educational agency (SEA). Applications become available on the Department's e-Grants web site annually, typically in mid November. Applications must show the membership of federally connected children on the survey date chosen by the school district within the period prescribed by the Secretary.",
+      "endpointURL": "https://www.ed.gov/grants-and-programs/formula-grants/impact-aid",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-041-phone",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-041-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-453-7511.",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    }
+  ]
+}

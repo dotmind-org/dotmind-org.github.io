@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-113",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-113",
+      "title": "Environmental Health",
+      "description": "The mission of the National Institute of Environmental Health Sciences (NIEHS) is to research how the environment affects biological systems across the lifespan and to translate this knowledge to reduce disease and promote health.",
+      "assistanceListingNumber": "93.113",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-113-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1ff375b740de41a5983d05c099803428/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.113",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-113-website",
+        "fed:channel/national-institutes-of-health/al-93-113-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-113-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-113-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Research Grants, Cooperative Agreements, Science Education Grants, SBIR Grants, Independent Scientist Awards, Mentored Research Scientist Development Award, Mentored Clinical Scientist Development Award, and the Academic Career Awards: A university, college, hospital, State, local or tribal governments, nonprofit research institution, or for-profit organization may submit an application and receive a grant for support of research by a named principal investigator. Candidates for Academic Career Awards Awards and Midcareer Investigator Awards in Patient Oriented Research must have a doctoral degree and peer-reviewed, independent, research support at the time the award is made. Candidates for Mentored Clinical Scientist Development Awards and Mentored Patient Oriented Research Career Development Awards must have a clinical degree or its equivalent and must have initiated post graduate clinical training. Candidates holding a Ph.D. degree are ineligible. Candidates who have served as principal investigators on PHS-supported research projects are ineligible. A candidate for Academic Career Awards must have a clinical or research doctorate degree. Those eligible for the Development Award must be able to devote at least 75 percent effort. SBIR grants can be awarded only to domestic small businesses (entities that are independently owned and operated for profit, are not dominant in the field in which research is proposed, and have no more than 500 employees). Primary employment (more than one-half time) of the principal investigator must be with the small business at the time of award and during the conduct of the proposed project. In both Phase I and Phase II, the research must be performed in the U.S. and its possessions. STTR grants can be awarded only to domestic small business concerns (entities that are independently owned and operated for profit, are not dominant in the field in which research is proposed and have no more than 500 employees) which \"partner\" with a research institution in cooperative research and development. At least 40 percent of the project is to be performed by the small business concern and at least 30 percent by the research institution. In both Phase I and Phase II, the research must be performed in the U.S. and its possessions. To be eligible for funding, a grant application must be approved for scientific merit and program relevance by a scientific review group and a national advisory council. Centers: A university-based, nonprofit research institution, or for-profit organization proposing an integrated research program established to accomplish a stated mission, covering activities ranging from very basic research to the actual application of research results in the prevention and control of environmental health problems, may submit an application under the direction of a named Center Director. National Research Service Awards: (1) Nonprofit domestic organizations may apply for the Institutional NRSA; (2) Individual NRSA awardees must be nominated and sponsored by a public for-profit or nonprofit private institution having staff and facilities appropriate to the proposed research training program; (3) all awardees must be citizens or have been admitted to the United States for permanent residence; (4) to be eligible, predoctoral awardees must have completed the baccalaureate degree and postdoctoral awardees must have a professional or scientific degree (M.D., Ph.D., D.D.S., D.O., D.V.M., Sc.D., D.Eng., or equivalent domestic or foreign degree)."
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-113-website",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-113-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.niehs.nih.gov",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-113-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-113-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (984) 287-3234.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

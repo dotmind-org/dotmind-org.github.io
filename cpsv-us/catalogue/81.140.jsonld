@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-140",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-140",
+      "title": "Los Alamos National Laboratory - Fire Protection",
+      "description": "The general objective of this Cooperative Agreement is to provide financial support for staff, response vehicles, specialized tours and training, and the use of two fire station facilities to the Incorporated County of Los Alamos to allow the County to provide an enhanced level of fire department services, including advanced nuclear facility capable, industrial fire suppression, advanced emergency medical, rescue, hazardous materials response, and other services through its municipal fire department.",
+      "assistanceListingNumber": "81.140",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-140-applicant-eligibility",
+        "fed:req/energy-department/al-81-140-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/31-usc-6304"
+      ],
+      "source": [
+        "https://sam.gov/fal/28e775259cf74bfca392fbf360f18a2b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.140",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-140-website",
+        "fed:channel/energy-department/al-81-140-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-140-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-140-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "EMERGENCY PREPAREDNESS: The fire department has an authorized staffing level of fire fighters and officers and civilian support staff. The fire department staff, in addition to being trained as conventional fire fighters responding to fires in residence and businesses, is also trained to respond to fires and other emergencies at nuclear and high hazard facilities. PLANNING: The fire department is responsible for the development of Pre-Incident Plans at necessary LANL buildings and facilities. PUBLIC WORKS: The fire department is responsible for hydrant testing at LANL. TRAINING: Fire fighters receive special training prior to engaging in fire fighting or emergency operations at nuclear and high hazard facilities at LANL, not only to ensure their safety, but to ensure that their actions contribute to control of the incident, versus making the incident worse by possibly spreading contamination or taking actions which result in unnecessary damage to mission critical or costly equipment."
+    },
+    {
+      "id": "fed:req/energy-department/al-81-140-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-140-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Los Alamos Fire Department is an agency within Los Alamos County. Los Alamos County is a political subdivision of the State of New Mexico."
+    },
+    {
+      "id": "fed:law/31-usc-6304",
+      "type": "LegalResource",
+      "uscCitation": "31 U.S.C. 6304",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/31/6304"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-140-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-140-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://nnsa.energy.gov/",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-140-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-140-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 505-584-7370.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

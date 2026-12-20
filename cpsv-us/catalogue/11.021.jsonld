@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-021",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-021",
+      "title": "NOAA Small Business Innovation Research (SBIR) Program",
+      "description": "The Small Business Innovation Research (SBIR) seeks to stimulate technological innovation in the private sector, strengthen the role of small businesses in meeting federal research and development needs, increase private sector commercialization of innovations derived from NOAA-supported research and development efforts, and foster and encourage participation by women-owned and socially disadvantaged small business firms in technological innovation.",
+      "assistanceListingNumber": "11.021",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-021-applicant-eligibility",
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-021-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-638"
+      ],
+      "source": [
+        "https://sam.gov/fal/8645db83a2b14f22b76259485c77d332/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.021",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-021-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-021-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-021-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-021-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicant Eligibility (1) is organized for profit, with a place of business located in the United States, which operates primarily within the United States, or which makes a significant contribution to the United States economy through the payment of taxes or use of American products, materials or labor; (2) is in the legal form of an individual proprietorship, partnership, limited liability company, corporation, joint venture, association, trust or cooperative, except that where the form is a joint venture, there can be no more than 49 percent participation by foreign business entities in the joint venture; (3) is at least 51 percent owned and controlled by one or more individuals who are citizens of, or permanent resident aliens in, the United States, except in the case of a joint venture, where each entity in the venture must be 51 percent owned and controlled by one or more individuals who are citizens of, or permanent resident aliens in the United States; and (4) has, including its affiliates, not more than 500 employees. The term \"affiliates\" is defined in greater detail in 13 CFR 121.103. The term \"number of employees\" is defined in 13 CFR 121.106."
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-021-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-021-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Each year, NOAA sets aside a portion of its extramural R&D budget to fund research from small science and technology-based firms. The NOAA SBIR Program supports innovative research projects that fall within NOAA’s core mission of science, service, and stewardship."
+    },
+    {
+      "id": "fed:law/15-usc-638",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 638",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/638"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-021-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-021-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://techpartnerships.noaa.gov/sbir/",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-021-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-021-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 240-419-1085.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

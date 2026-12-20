@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-751",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-751",
+      "title": "Rural Energy Savings Program (RESP)",
+      "description": "The Rural Energy Savings Program (RESP) provides loans to entities who provide energy efficiency services in rural areas that agree to make affordable loans to help Qualified consumers implement cost- effective, energy efficiency measures. This program, authorized by Congress in the 2014 Farm Bill, helps to build a cleaner and more sustainable domestic energy sector for future generations. RESP will help lower energy bills for rural families and businesses and will reduce barriers to investment in energy efficiency projects or activities.",
+      "assistanceListingNumber": "10.751",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-751-applicant-eligibility",
+        "fed:req/rural-utilities-service/al-10-751-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-8107a"
+      ],
+      "source": [
+        "https://sam.gov/fal/4ad12c61fcd548c49e45f788959e0a77/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.751",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-utilities-service/al-10-751-website",
+        "fed:channel/rural-utilities-service/al-10-751-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-751-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-751-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible entities offering energy efficient loans to customers within any part of their service territory as defined in 7 CFR 1719."
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-751-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-751-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Borrowers loan to qualified consumers for purposes of implementing energy efficient improvements."
+    },
+    {
+      "id": "fed:law/7-usc-8107a",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 8107a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/8107a"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-751-website",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-751-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rd.usda.gov/programs-services/rural-energy-savings-program",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-751-phone",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-751-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-9545.",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    }
+  ]
+}

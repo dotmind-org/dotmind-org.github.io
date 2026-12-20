@@ -1,0 +1,84 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-near-eastern-affairs/al-19-500",
+      "type": "PublicService",
+      "identifier": "bureau-of-near-eastern-affairs.al-19-500",
+      "title": "Middle East Partnership Initiative",
+      "description": "The U.S.-Middle East Partnership Initiative supports organizations and individuals in their efforts to promote political, economic, and social engagement in the Middle East and North Africa.",
+      "assistanceListingNumber": "19.500",
+      "competentAuthority": [
+        "fed:org/bureau-of-near-eastern-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-near-eastern-affairs/al-19-500-applicant-eligibility",
+        "fed:req/bureau-of-near-eastern-affairs/al-19-500-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/22-usc-2151"
+      ],
+      "source": [
+        "https://sam.gov/fal/cd32022c0d8e4d1eb209ca6ea564ad33/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.500",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-near-eastern-affairs/al-19-500-website"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-near-eastern-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-near-eastern-affairs",
+      "prefLabel": "Bureau of Near Eastern Affairs",
+      "title": "Bureau of Near Eastern Affairs",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-near-eastern-affairs/al-19-500-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-near-eastern-affairs.al-19-500-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "U.S. or foreign non-profit organizations; for-profit organizations; private institutions of higher education, public or state institutions of higher education; public international organizations; and small businesses with functional and regional experience. Each solicitation outlines who is eligible and what types of experience are needed to apply for funding."
+    },
+    {
+      "id": "fed:req/bureau-of-near-eastern-affairs/al-19-500-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-near-eastern-affairs.al-19-500-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "MEPI supports projects in Algeria, Bahrain, Israel, Iraq, Jordan, Kuwait, Lebanon, Libya, Morocco, Qatar, Saudi Arabia, Syria, Tunisia, West Bank and Gaza, and Yemen. Regional and multi-country projects may include Iraqi participants, but we currently do not fund Iraq-specific projects. Any award made using State/NEA funds requires the full complement of standard federal forms and budget documents, CVs of main program staff, as dictated by the U.S. Department of State, Bureau of Administration, and the relevant OMB circulars. See www.grants.gov for specific announcement. 2 CFR 200 applies to this program."
+    },
+    {
+      "id": "fed:law/22-usc-2151",
+      "type": "LegalResource",
+      "uscCitation": "22 U.S.C. 2151",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/22/2151"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-near-eastern-affairs/al-19-500-website",
+      "type": "Channel",
+      "identifier": "bureau-of-near-eastern-affairs.al-19-500-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://mepi.state.gov/",
+      "ownedBy": [
+        "fed:org/bureau-of-near-eastern-affairs"
+      ]
+    }
+  ]
+}

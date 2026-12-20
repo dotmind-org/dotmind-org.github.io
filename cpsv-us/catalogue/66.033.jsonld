@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/environmental-protection-agency/al-66-033",
+      "type": "PublicService",
+      "identifier": "environmental-protection-agency.al-66-033",
+      "title": "Ozone Transport Commission",
+      "description": "The overall goal of the Ozone Transport Commission (OTC) grant is to facilitate collaboration among the OTC jurisdictions, notably the State Environmental Commissioners/Secretaries, State Air Directors and their staff, to assist them in reducing ozone precursor emissions in their states and in representing their ozone related issues to the EPA. The focus of the OTC is to ensure real results in air quality improvement in the Ozone Transport Region. The OTC brings together the State members to coordinate reductions in air pollution to benefit the entire region. The Ozone Transport Commission (OTC or the Commission) is the single regional multi-state organization created under the Clean Air Act Amendments of 1990 (CAA) responsible for advising the EPA on ground-level ozone and its precursor pollutant transport issues. The Commission is responsible for developing and implementing regional solutions to the ground-level ozone problem in the Northeast and Mid-Atlantic States. As directed under the CAA, the EPA awards grants to the Commission under the authority of Section 106 of the CAA. Section 184 of the CAA established the Ozone Transport Region (OTR) that, by law, develops and recommends regional strategies for cleaning up air pollution.",
+      "assistanceListingNumber": "66.033",
+      "competentAuthority": [
+        "fed:org/environmental-protection-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/environmental-protection-agency/al-66-033-applicant-eligibility",
+        "fed:req/environmental-protection-agency/al-66-033-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2d8aa37ee8004ce1b8f763ecea4c7374/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=66.033",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/environmental-protection-agency/al-66-033-website",
+        "fed:channel/environmental-protection-agency/al-66-033-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/environmental-protection-agency",
+      "type": "PublicOrganisation",
+      "identifier": "environmental-protection-agency",
+      "prefLabel": "Environmental Protection Agency",
+      "title": "Environmental Protection Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "environmental-protection-agency"
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-033-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-033-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "An agency or commission designated by the Governors of the affected States, which can recommend to those Governors' plans for implementation of national primary and secondary ambient air quality standards and which includes representation from the States and the appropriate political subdivisions within the affected air quality control region."
+    },
+    {
+      "id": "fed:req/environmental-protection-agency/al-66-033-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "environmental-protection-agency.al-66-033-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Municipalities, intermunicipalities, States, interstate agencies or commissions, and Federally recognized Indian tribes."
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-033-website",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-033-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Issuing office will provide location of application procedure details as appropriate.",
+      "endpointURL": "https://otcair.org/",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/environmental-protection-agency/al-66-033-phone",
+      "type": "Channel",
+      "identifier": "environmental-protection-agency.al-66-033-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-564-3633.",
+      "ownedBy": [
+        "fed:org/environmental-protection-agency"
+      ]
+    }
+  ]
+}

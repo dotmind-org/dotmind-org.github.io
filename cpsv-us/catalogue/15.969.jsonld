@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-969",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-969",
+      "title": "National Wildland Fire Management and Natural Resource Training and Workforce Development",
+      "description": "The goal of this listing is to provide financial assistance to reduce and mitigate the risk of catastrophic wildland fires on federal land and/or adjacent non-federal land and communities and their natural resources. This will be accomplished through response, rehabilitation, assessment, planning, implementation, monitoring, treatment, and maintenance of hazardous fuels reduction and other wildland fire management activities. Financial assistance will provide for a training and workforce development program with an emphasis on wildland fire management and natural resources skills.",
+      "assistanceListingNumber": "15.969",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-969-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-460bb-3",
+        "fed:law/54-usc-102711"
+      ],
+      "source": [
+        "https://sam.gov/fal/eb1c20b4ad8446fa92c2e8c72116cda6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.969",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-park-service/al-15-969-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-969-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-969-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State and local governments, federally recognized Indian Tribes, private, public, profit, nonprofit organizations and institutions of higher education."
+    },
+    {
+      "id": "fed:law/16-usc-460bb-3",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 460bb-3",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/460bb-3"
+      ]
+    },
+    {
+      "id": "fed:law/54-usc-102711",
+      "type": "LegalResource",
+      "uscCitation": "54 U.S.C. 102711",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/54/102711"
+      ]
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-969-phone",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-969-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 303-969-2065. How to apply, as stated in SAM.gov: Each Notice of Funding Opportunities will contain the specific instructions for applying and will be posted to Grants.gov.",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    }
+  ]
+}

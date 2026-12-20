@@ -1,0 +1,109 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-oceanic-and-atmospheric-administration/al-11-457",
+      "type": "PublicService",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-457",
+      "title": "Chesapeake Bay Studies",
+      "description": "To provide financial assistance for research and development projects that will provide information for the living marine resources of Chesapeake Bay. In addition, assistance is provided for the Chesapeake Bay Watershed Education and Training Initiative (B-WET). The B-WET Program will work with and support organizations that provide environment-based education to students, teachers, and communities throughout the Chesapeake Bay watershed. In addition, assistance is provided for research and restoration of Submerged Aquatic Vegetation (SAV) in the Chesapeake Bay.",
+      "assistanceListingNumber": "11.457",
+      "competentAuthority": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-oceanic-and-atmospheric-administration/al-11-457-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-1540",
+        "fed:law/16-usc-661-666c",
+        "fed:law/16-usc-753a"
+      ],
+      "source": [
+        "https://sam.gov/fal/3a6f6c2eecaa4348a1417e41b3d9955f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.457",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-457-website",
+        "fed:channel/national-oceanic-and-atmospheric-administration/al-11-457-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-oceanic-and-atmospheric-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-oceanic-and-atmospheric-administration",
+      "prefLabel": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "title": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-oceanic-and-atmospheric-administration"
+    },
+    {
+      "id": "fed:req/national-oceanic-and-atmospheric-administration/al-11-457-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-457-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are institutions of higher education, hospitals, other nonprofits, commercial organizations, foreign governments, organizations under the jurisdiction of foreign governments, international organizations, State, local and Indian tribal governments."
+    },
+    {
+      "id": "fed:law/15-usc-1540",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 1540",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/1540"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-661-666c",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 661-666c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/661"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-753a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 753a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/753a"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-457-website",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-457-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fisheries.noaa.gov/grant/noaa-chesapeake-bay-fisheries-research-program",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-oceanic-and-atmospheric-administration/al-11-457-phone",
+      "type": "Channel",
+      "identifier": "national-oceanic-and-atmospheric-administration.al-11-457-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-427-8771.",
+      "ownedBy": [
+        "fed:org/national-oceanic-and-atmospheric-administration"
+      ]
+    }
+  ]
+}

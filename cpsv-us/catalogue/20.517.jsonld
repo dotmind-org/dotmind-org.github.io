@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-transit-administration/al-20-517",
+      "type": "PublicService",
+      "identifier": "federal-transit-administration.al-20-517",
+      "title": "Metropolitan Transportation Planning (Section 5303)",
+      "description": "The purpose of the Metropolitan Transportation Planning is to assist in development of metropolitan transportation improvement programs, long-range transportation plans, and other technical studies in a program for a unified and officially coordinated Metropolitan Transportation system(s) within the state. This Assistance Listing 20.517 created in August 2025 was included in the previous ALN 20.505, please refer to former ALN 20.505 for FY24 and FY25 financial obligations. The new Assistance Listing 20.517 will be utilized by DOT at the start of FY 2026.",
+      "assistanceListingNumber": "20.517",
+      "competentAuthority": [
+        "fed:org/federal-transit-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-transit-administration/al-20-517-applicant-eligibility",
+        "fed:req/federal-transit-administration/al-20-517-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ecc9d3bf3b434f50afa4cfdbdd70bc20/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.517",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-transit-administration/al-20-517-website",
+        "fed:channel/federal-transit-administration/al-20-517-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-transit-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-transit-administration",
+      "prefLabel": "FEDERAL TRANSIT ADMINISTRATION",
+      "title": "FEDERAL TRANSIT ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-transit-administration"
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-517-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-517-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants for FTA's Section 5303 Metropolitan Planning Program include; Metropolitan Planning Organizations (MPOs) designated for urbanized areas (UZAs) with populations of 50,000 or more. In addition, State Department of Transportation (State DOTs) which receive the full apportionment then allocate funds to MPOs according to a formula developed in cooperation with the MPOs and approved by the Secretary of Transportation. MPO's are the primary subrecipients responsible for carrying out the planning activities funded under this program. While MPOs do not apply through a competitive process (since this is not a formula grant) they must coordinate with their State DOTs to access and mange the funds."
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-517-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-517-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Apportionments for metropolitan planning are made to the States. Funds for metropolitan planning are distributed by formula to the Metropolitan Planning Organizations (MPOs) designated for the urbanized areas within each State."
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-517-website",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-517-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.transit.dot.gov/",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-517-phone",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-517-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 573-5429.",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    }
+  ]
+}

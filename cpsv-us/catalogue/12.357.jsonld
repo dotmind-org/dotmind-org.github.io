@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/defense-human-resources-activity/al-12-357",
+      "type": "PublicService",
+      "identifier": "defense-human-resources-activity.al-12-357",
+      "title": "ROTC Language and Culture Training Grants",
+      "description": "Project GO (Global Officers) is a DoD-funded initiative that promotes critical language education, study abroad, and intercultural dialogue opportunities within the ROTC student population in order to develop future military officers who possess the cross-cultural communication skills required for effective leadership in the 21st Century operational environment.",
+      "assistanceListingNumber": "12.357",
+      "competentAuthority": [
+        "fed:org/defense-human-resources-activity"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/defense-human-resources-activity/al-12-357-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-109-163"
+      ],
+      "source": [
+        "https://sam.gov/fal/7b558ff691ae4f43bcf5025138d3db78/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.357",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/defense-human-resources-activity/al-12-357-website",
+        "fed:channel/defense-human-resources-activity/al-12-357-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/defense-human-resources-activity",
+      "type": "PublicOrganisation",
+      "identifier": "defense-human-resources-activity",
+      "prefLabel": "DEFENSE HUMAN RESOURCES ACTIVITY",
+      "title": "DEFENSE HUMAN RESOURCES ACTIVITY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/defense-human-resources-activity/al-12-357-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "defense-human-resources-activity.al-12-357-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any accredited U.S. institution of higher education (defined in 20 U.S.C. 1001 of the Higher Education Act of 1965, is eligible to apply for a grant. This includes 2 and 4 year colleges and universities, both public and private. Other organizations, associations, agencies, and foreign institutions may be included in proposals but may not be direct recipients of a grant. Federal government schools are not eligible. Applicants must demonstrate an institutional commitment to increasing the critical language and cross-cultural proficiency of their ROTC students as well as proven institutional capability to provide quality instruction in these subject areas. Institutions applying for institutional grants must have an ROTC unit on their campus."
+    },
+    {
+      "id": "fed:law/pl-109-163",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-163",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/163"
+      ]
+    },
+    {
+      "id": "fed:channel/defense-human-resources-activity/al-12-357-website",
+      "type": "Channel",
+      "identifier": "defense-human-resources-activity.al-12-357-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rotcprojectgo.org/",
+      "ownedBy": [
+        "fed:org/defense-human-resources-activity"
+      ]
+    },
+    {
+      "id": "fed:channel/defense-human-resources-activity/al-12-357-phone",
+      "type": "Channel",
+      "identifier": "defense-human-resources-activity.al-12-357-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 5719690638.",
+      "ownedBy": [
+        "fed:org/defense-human-resources-activity"
+      ]
+    }
+  ]
+}

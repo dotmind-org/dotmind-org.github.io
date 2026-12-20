@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-employment-and-training-services/al-17-801",
+      "type": "PublicService",
+      "identifier": "veterans-employment-and-training-services.al-17-801",
+      "title": "Jobs for Veterans State Grants",
+      "description": "The Jobs for Veterans State Grants (JVSG) program provides federal funding through a formula grant to state agencies in all 50 states, the District of Columbia, and the territories of Guam, Puerto Rico, and the U.S. Virgin Islands. Recipients use this funding to hire dedicated staff that provide individualized career and training-related services to eligible veterans and eligible persons with employment barriers, and that assist employers in filling their workforce needs with job-seeking veterans.",
+      "assistanceListingNumber": "17.801",
+      "competentAuthority": [
+        "fed:org/veterans-employment-and-training-services"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/veterans-employment-and-training-services/al-17-801-applicant-eligibility",
+        "fed:req/veterans-employment-and-training-services/al-17-801-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-107-288"
+      ],
+      "source": [
+        "https://sam.gov/fal/00d0acd7e65541e1b83b70bbf3183617/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=17.801",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/veterans-employment-and-training-services/al-17-801-website",
+        "fed:channel/veterans-employment-and-training-services/al-17-801-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/veterans-employment-and-training-services",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-employment-and-training-services",
+      "prefLabel": "VETERANS EMPLOYMENT AND TRAINING SERVICES",
+      "title": "VETERANS EMPLOYMENT AND TRAINING SERVICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/veterans-employment-and-training-services/al-17-801-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-employment-and-training-services.al-17-801-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The state administrative entity designated by each Governor may apply for this grant. In most cases, this is the state workforce agency. Entities who are eligible to apply for this assistance are notified directly when it is time for them to apply for annual funding. This assistance is not available for individuals or non-governmental organizations. To access services available under this grant, visit our website at www.dol.gov/agencies/vets/veterans/findajob."
+    },
+    {
+      "id": "fed:req/veterans-employment-and-training-services/al-17-801-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-employment-and-training-services.al-17-801-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible veterans (per 38 USC 4211(4)) and eligible persons (per 38 USC 4101(5)) who would like one-on-one career counseling or group training and are experiencing any of the following employment barriers: • A disability: has a US Department of Veterans Affairs service-connected disability rating of at least 10%, released from service due to a disability, or has disability per the Americans with Disabilities Act • Vietnam-era veteran: active duty between 8/5/64-5/7/75, or served in the Republic of Vietnam between 11/1/55-5/7/75 • Recently separated veteran: released from active duty within the last three years • Referred for employment services by a representative of the US Department of Veterans Affairs • Experiencing homelessness: will soon lose, currently lacks, and/or cannot obtain fixed, regular, adequate, permanent housing; or attempting to flee domestic violence • Subjected to any stage of the criminal justice process • Between 18-24 years of age • Lacks high school diploma or equivalent • Unemployed and available to work • Receiving (or has received in last 6 months) public assistance through SNAP, TANF, SSI, or state/local income-based program • Total family income does not exceed the poverty line or 70% of the lower living standard income level, whichever is higher • Head of a single-parent household Beneficiaries may also include: • Transitioning service members who are within 1 year of separation or 2 years of retirement, and have participated in any part of the Transition Assistance Program • Wounded, ill, or injured service members who are receiving treatment at a Soldier Recovery Unit • A spouse or other family caregiver of such wounded, ill, or injured service members."
+    },
+    {
+      "id": "fed:law/pl-107-288",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 107-288",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/107/public/288"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-employment-and-training-services/al-17-801-website",
+      "type": "Channel",
+      "identifier": "veterans-employment-and-training-services.al-17-801-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.dol.gov/agencies/vets/programs/grants/state/jvsg",
+      "ownedBy": [
+        "fed:org/veterans-employment-and-training-services"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-employment-and-training-services/al-17-801-phone",
+      "type": "Channel",
+      "identifier": "veterans-employment-and-training-services.al-17-801-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 4697867164.",
+      "ownedBy": [
+        "fed:org/veterans-employment-and-training-services"
+      ]
+    }
+  ]
+}

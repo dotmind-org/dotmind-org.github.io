@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-coast-guard/al-97-012",
+      "type": "PublicService",
+      "identifier": "us-coast-guard.al-97-012",
+      "title": "Boating Safety Financial Assistance",
+      "description": "The mission of the National RBS Program is to ensure the public has a safe, secure, and enjoyable recreational boating experience by implementing programs designed to minimize the loss of life, personal injury, and property damage while cooperating with environmental and national security efforts via formula grants to designated state agencies.",
+      "assistanceListingNumber": "97.012",
+      "competentAuthority": [
+        "fed:org/us-coast-guard"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-coast-guard/al-97-012-applicant-eligibility",
+        "fed:req/us-coast-guard/al-97-012-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/46-usc-131"
+      ],
+      "source": [
+        "https://sam.gov/fal/b15d990de83f4ce986b7905056014bf6/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.012",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-coast-guard/al-97-012-website",
+        "fed:channel/us-coast-guard/al-97-012-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-coast-guard",
+      "type": "PublicOrganisation",
+      "identifier": "us-coast-guard",
+      "prefLabel": "U.S. COAST GUARD",
+      "title": "U.S. COAST GUARD",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "coast-guard"
+    },
+    {
+      "id": "fed:req/us-coast-guard/al-97-012-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-coast-guard.al-97-012-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. Territories and possessions, State."
+    },
+    {
+      "id": "fed:req/us-coast-guard/al-97-012-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-coast-guard.al-97-012-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: State, Anyone/general public."
+    },
+    {
+      "id": "fed:law/46-usc-131",
+      "type": "LegalResource",
+      "uscCitation": "46 U.S.C. 131",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/46/131"
+      ]
+    },
+    {
+      "id": "fed:channel/us-coast-guard/al-97-012-website",
+      "type": "Channel",
+      "identifier": "us-coast-guard.al-97-012-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.uscgboating.org",
+      "ownedBy": [
+        "fed:org/us-coast-guard"
+      ]
+    },
+    {
+      "id": "fed:channel/us-coast-guard/al-97-012-phone",
+      "type": "Channel",
+      "identifier": "us-coast-guard.al-97-012-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 372-1055.",
+      "ownedBy": [
+        "fed:org/us-coast-guard"
+      ]
+    }
+  ]
+}

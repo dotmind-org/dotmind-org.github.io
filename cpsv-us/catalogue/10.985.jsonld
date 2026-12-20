@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-985",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-985",
+      "title": "Sugar Processor Block Grants",
+      "description": "The Sugar Processor Block Grants purpose is to provide compensation to producers who have suffered sugar beet pile losses as a consequence of excessive moisture in 2024.",
+      "assistanceListingNumber": "10.985",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-985-applicant-eligibility",
+        "fed:req/farm-service-agency/al-10-985-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-118-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/14585618f46f46e289f70e2a6b1fff0c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.985",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-985-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-985-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Unrestricted by Entity Type."
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-985-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-985-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible producers that are cooperative members of the 6 eligible cooperative processors that suffered sugar beet pile losses, as a consequence of excessive moisture in calendar year 2024."
+    },
+    {
+      "id": "fed:law/pl-118-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/58"
+      ],
+      "description": "Public law 118-58, Division B, Title 1"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-geological-survey/al-15-812",
+      "type": "PublicService",
+      "identifier": "us-geological-survey.al-15-812",
+      "title": "Cooperative Research Units",
+      "description": "To work in partnership with States and universities to address the information needs of local, State, and Federal fish, wildlife, and natural resource agencies through research, technical assistance, and education.",
+      "assistanceListingNumber": "15.812",
+      "competentAuthority": [
+        "fed:org/us-geological-survey"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/us-geological-survey/al-15-812-applicant-eligibility",
+        "fed:req/us-geological-survey/al-15-812-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/36844915612643a99d21801a2a098e3d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.812",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/us-geological-survey",
+      "type": "PublicOrganisation",
+      "identifier": "us-geological-survey",
+      "prefLabel": "U. S. Geological Survey",
+      "title": "U. S. Geological Survey",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "geological-survey"
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-812-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-812-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Universities hosting Cooperative Fish and Wildlife Research Units established under authority of the Cooperative Research Units Act of 1960."
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-812-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-812-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federal, State and local governments, industry and public decision makers, research scientists, State institutions of higher education, and the general public will ultimately benefit from the program."
+    }
+  ]
+}

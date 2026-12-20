@@ -1,0 +1,75 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-376",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-376",
+      "title": "Title: Multiple Approaches to Support Young Breast Cancer Survivors and Metastatic Breast Cancer Patients",
+      "description": "Goals resulting from providing support to young breast cancer survivors and metastatic breast cancer patients include: increased support for caregivers and families for these individuals, increased awareness of clinical trials by both young women diagnosed with cancer and individuals diagnosed with metastic breast cancer, increased financial support, and improved quality of life among young breast cancer survivors.",
+      "assistanceListingNumber": "93.376",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-376-applicant-eligibility",
+        "fed:req/centers-for-disease-control-and-prevention/al-93-376-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a535ceb7f7ab488d8fbca8ee8e2cdf52/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.376",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-376-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-376-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-376-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Government organizations, non-governmental organizations, private colleges and universities, community-based organizations, faith-based organizations, for-profit organizations (other than small business), and small businesses can apply."
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-376-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-376-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "General public"
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-376-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-376-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 770-488-2766.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

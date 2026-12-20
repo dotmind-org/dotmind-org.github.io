@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/education-department/al-84-422",
+      "type": "PublicService",
+      "identifier": "education-department.al-84-422",
+      "title": "American History and Civics Education",
+      "description": "The program supports two types of grants: American History and Civics Academies grants and National Activities grants. American History and Civics Academies grants support the establishment of: (1) Presidential Academies for the Teaching of American History and Civics that offer workshops for both veteran and new teachers to strengthen their knowledge of American history and civics (Presidential Academies); and (2) Congressional Academies for Students of American History and Civics that provide high school students with opportunities to develop a broader and deeper understanding of these subjects (Congressional Academies). National Activities grants promote new and existing evidence-based strategies to encourage innovative American history, civics and government, and geography instruction, learning strategies, and professional development activities and programs for teachers, principals, and other school leaders, particularly for low-income students and underserved populations.",
+      "assistanceListingNumber": "84.422",
+      "competentAuthority": [
+        "fed:org/education-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/education-department/al-84-422-applicant-eligibility",
+        "fed:req/education-department/al-84-422-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/20-usc-6713"
+      ],
+      "source": [
+        "https://sam.gov/fal/d9aa2aa439a240458a820e1dc7e74196/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.422",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/education-department/al-84-422-website",
+        "fed:channel/education-department/al-84-422-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/education-department",
+      "type": "PublicOrganisation",
+      "identifier": "education-department",
+      "prefLabel": "Department of Education",
+      "title": "Department of Education",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "education-department"
+    },
+    {
+      "id": "fed:req/education-department/al-84-422-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-422-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Institutions of higher education and nonprofit educational organizations, museums, libraries, research centers with demonstrated expertise in historical methodology or the teaching of American history and civics are eligible to apply for Academies grants. Institutions of higher education and other nonprofit and for-profit organizations with demonstrated expertise in the development of evidence-based approaches with the potential to improve the quality of American history, civics and government, or geography learning and teaching are eligible to apply for National Activities grants."
+    },
+    {
+      "id": "fed:req/education-department/al-84-422-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-422-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Students and their teachers benefit."
+    },
+    {
+      "id": "fed:law/20-usc-6713",
+      "type": "LegalResource",
+      "uscCitation": "20 U.S.C. 6713",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/20/6713"
+      ]
+    },
+    {
+      "id": "fed:channel/education-department/al-84-422-website",
+      "type": "Channel",
+      "identifier": "education-department.al-84-422-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.ed.gov/grants-and-programs/grants-birth-grade-12/well-rounded-education-grants/american-history-and-civics-academies",
+      "ownedBy": [
+        "fed:org/education-department"
+      ]
+    },
+    {
+      "id": "fed:channel/education-department/al-84-422-phone",
+      "type": "Channel",
+      "identifier": "education-department.al-84-422-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-6921.",
+      "ownedBy": [
+        "fed:org/education-department"
+      ]
+    }
+  ]
+}

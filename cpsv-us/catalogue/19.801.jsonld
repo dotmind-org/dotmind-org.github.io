@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/secretary-s-office-of-global-women-s-issues/al-19-801",
+      "type": "PublicService",
+      "identifier": "secretary-s-office-of-global-women-s-issues.al-19-801",
+      "title": "Office of Global Women's Issues",
+      "description": "The Secretary’s Office of Global Women’s Issues (S/GWI) promotes the empowerment of women and girls in U.S. foreign policy. The office works to advance women's economic empowerment, Women, Peace, and Security, and gender-based violence prevention and response.",
+      "assistanceListingNumber": "19.801",
+      "competentAuthority": [
+        "fed:org/secretary-s-office-of-global-women-s-issues"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/secretary-s-office-of-global-women-s-issues/al-19-801-applicant-eligibility",
+        "fed:req/secretary-s-office-of-global-women-s-issues/al-19-801-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/38844eea64a84335bf38afba169a25ec/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.801",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/secretary-s-office-of-global-women-s-issues/al-19-801-website",
+        "fed:channel/secretary-s-office-of-global-women-s-issues/al-19-801-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/secretary-s-office-of-global-women-s-issues",
+      "type": "PublicOrganisation",
+      "identifier": "secretary-s-office-of-global-women-s-issues",
+      "prefLabel": "Secretary's Office of Global Women's Issues",
+      "title": "Secretary's Office of Global Women's Issues",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/secretary-s-office-of-global-women-s-issues/al-19-801-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "secretary-s-office-of-global-women-s-issues.al-19-801-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public nonprofit institution/organization (includes institutions of higher education and hospitals), other public institutions, Non-Government - General, Private nonprofit institution/organization (includes institutions of higher education and hospitals), Quasi-public nonprofit institution/organization, Other private institutions/organizations See individual announcements in grants.gov for further information"
+    },
+    {
+      "id": "fed:req/secretary-s-office-of-global-women-s-issues/al-19-801-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "secretary-s-office-of-global-women-s-issues.al-19-801-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "See individual announcements in grants.gov for further information"
+    },
+    {
+      "id": "fed:channel/secretary-s-office-of-global-women-s-issues/al-19-801-website",
+      "type": "Channel",
+      "identifier": "secretary-s-office-of-global-women-s-issues.al-19-801-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: See individual announcements in grants.gov for further information",
+      "endpointURL": "https://www.state.gov/bureaus-offices/secretary-of-state/office-of-global-womens-issues",
+      "ownedBy": [
+        "fed:org/secretary-s-office-of-global-women-s-issues"
+      ]
+    },
+    {
+      "id": "fed:channel/secretary-s-office-of-global-women-s-issues/al-19-801-phone",
+      "type": "Channel",
+      "identifier": "secretary-s-office-of-global-women-s-issues.al-19-801-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2026475896.",
+      "ownedBy": [
+        "fed:org/secretary-s-office-of-global-women-s-issues"
+      ]
+    }
+  ]
+}

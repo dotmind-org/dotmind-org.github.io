@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-616",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-616",
+      "title": "Agriculture Wool Apparel Manufacturers Trust Fund",
+      "description": "The Agriculture Wool Apparel Manufacturers Trust Fund was established to reduce the injury to domestic manufacturers resulting from tariffs on wool fabric that are higher than tariffs on certain apparel articles made of wool fabric.",
+      "assistanceListingNumber": "10.616",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-616-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-7101"
+      ],
+      "source": [
+        "https://sam.gov/fal/ffd80a5d51aa4bd3844bc84874227a69/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.616",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/foreign-agricultural-service/al-10-616-website",
+        "fed:channel/foreign-agricultural-service/al-10-616-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-616-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-616-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Payments to reduce the injury to domestic manufacturers resulting from tariffs on wool fabric that are higher than tariffs on certain apparel articles made of wool fabric."
+    },
+    {
+      "id": "fed:law/7-usc-7101",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 7101",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/7101"
+      ]
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-616-website",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-616-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fas.usda.gov",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-616-phone",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-616-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2026904784.",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    }
+  ]
+}

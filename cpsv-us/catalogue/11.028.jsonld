@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-telecommunications-and-information-administration/al-11-028",
+      "type": "PublicService",
+      "identifier": "national-telecommunications-and-information-administration.al-11-028",
+      "title": "Connecting Minority Communities Pilot Program",
+      "description": "The Connecting Minority Communities Pilot Program provides grants to eligible recipients in anchor communities for the purchase of broadband internet access service or any eligible equipment, or to hire and train information technology personnel to 1) facilitate educational instruction and learning of Historically Black Colleges and Universities, Tribal Colleges or Universities, Minority Serving Institutions and related consortiums; 2) operate minority business enterprise managed by a related consortium; or 3) operate an eligible organization managed by a related consortium.",
+      "assistanceListingNumber": "11.028",
+      "competentAuthority": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-telecommunications-and-information-administration/al-11-028-applicant-eligibility",
+        "fed:req/national-telecommunications-and-information-administration/al-11-028-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/37e7eca55a7048b9a48a4fb86c8a87dd/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=11.028",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-telecommunications-and-information-administration/al-11-028-website",
+        "fed:channel/national-telecommunications-and-information-administration/al-11-028-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-telecommunications-and-information-administration",
+      "type": "PublicOrganisation",
+      "identifier": "national-telecommunications-and-information-administration",
+      "prefLabel": "National Telecommunications and Information Administration",
+      "title": "National Telecommunications and Information Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-telecommunications-and-information-administration"
+    },
+    {
+      "id": "fed:req/national-telecommunications-and-information-administration/al-11-028-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-telecommunications-and-information-administration.al-11-028-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "(1) a historically Black college or university; (2) a Tribal College or University; (3) a Minority-serving institution; or (4) a consortium that is led by a historically Black college or university, a Tribal College or University, or a Minority-serving institution and that also includes a minority business enterprise or an organization described in section 501(c)(3) of the Internal Revenue Code of 1986 and exempt from tax under 10 section 501(a) of such Code. Additionally, an eligible recipient must be in an anchor community that has an estimated median annual household income of not more than two hundred and fifty percent (250%) of the poverty line and has demonstrated the greatest unmet financial need. A consortium partnership is eligible for a grant under the Connecting Minority Communities Pilot Program if it is led by an eligible recipient educational institution as defined above."
+    },
+    {
+      "id": "fed:req/national-telecommunications-and-information-administration/al-11-028-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-telecommunications-and-information-administration.al-11-028-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Anchor Communities defined as any area that (1) is not more than 15 miles from a historically Black college or university, a Tribal College or University, or a Minority serving institution; and (2) has an estimated Median annual household income of not more than 250 percent of the poverty line, as that term is defined in section 673(2) of the Community Services Block Grant Act (42 U.S.C. 6 9902(2)). NTIA may establish a different maximum distance for Tribal Colleges or Universities located on land held in trust by the United States in consultation with the Secretary of the Interior."
+    },
+    {
+      "id": "fed:channel/national-telecommunications-and-information-administration/al-11-028-website",
+      "type": "Channel",
+      "identifier": "national-telecommunications-and-information-administration.al-11-028-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.ntia.gov",
+      "ownedBy": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/national-telecommunications-and-information-administration/al-11-028-phone",
+      "type": "Channel",
+      "identifier": "national-telecommunications-and-information-administration.al-11-028-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024822048.",
+      "ownedBy": [
+        "fed:org/national-telecommunications-and-information-administration"
+      ]
+    }
+  ]
+}

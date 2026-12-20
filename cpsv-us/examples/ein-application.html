@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Apply for an Employer Identification Number (EIN)</title><link rel="alternate" type="application/ld+json" href="/cpsv-us/examples/ein-application.jsonld"><link rel="stylesheet" href="/cpsv-us/style.css"></head><body><header class="site"><div class="bar"><a class="brand" href="/cpsv-us/">CPSV-US 0.3.0</a><nav><a href="/cpsv-us/">Specification</a><a href="/cpsv-us/ontology.html">Extension terms</a><a href="/cpsv-us/vocab/">Vocabularies</a><a href="/cpsv-us/examples/" class=on>Examples</a><a href="/cpsv-us/catalogue/">Catalogue</a><a href="/cpsv-us/#downloads">Downloads</a></nav></div></header><div class="wrap"><main><p class="meta"><a href="/cpsv-us/examples/">Examples</a></p><h1>Apply for an Employer Identification Number (EIN)</h1><p class="meta">Internal Revenue Service · <span class="status-full">Verified against agency sources</span> · last verified 2026-12-19</p><section class="node" id="service-irs-ein-application"><h3>Apply for an Employer Identification Number (EIN)</h3><p class="meta"><a href="/cpsv-us/#entity-PublicService">PublicService</a> · <code>fed:service/irs/ein-application</code></p><table><tr><td><code>identifier</code></td><td>irs.ein-application</td></tr><tr><td><code>title</code></td><td>Apply for an Employer Identification Number (EIN)</td></tr><tr><td><code>description</code></td><td>Businesses, tax-exempt organisations, trusts, estates and other entities get a nine-digit federal tax identification number from the IRS. The service is free; online is the preferred method.</td></tr><tr><td><code>keyword</code></td><td>EIN<br>employer identification number<br>SS-4<br>tax ID</td></tr><tr><td><code>competentAuthority</code></td><td><a href="#org-irs">Internal Revenue Service</a> <code class="meta">fed:org/irs</code></td></tr><tr><td><code>serviceKind</code></td><td><a href="/cpsv-us/vocab/service-kind.html#identifier"><code>usv:service-kind/identifier</code> Identifier or registration</a></td></tr><tr><td><code>deliveryModel</code></td><td><a href="/cpsv-us/vocab/delivery-model.html#federal-direct"><code>usv:delivery-model/federal-direct</code> Delivered directly by a federal agency</a></td></tr><tr><td><code>providedByHISP</code></td><td>yes</td></tr><tr><td><code>audience</code></td><td><a href="/cpsv-us/vocab/audience.html#business"><code>usv:audience/business</code> Businesses</a><br><a href="/cpsv-us/vocab/audience.html#nonprofit"><code>usv:audience/nonprofit</code> Nonprofit organisations</a></td></tr><tr><td><code>spatial</code></td><td><a href="http://publications.europa.eu/resource/authority/country/USA"><code>country:USA</code></a></td></tr><tr><td><code>language</code></td><td><a href="http://publications.europa.eu/resource/authority/language/ENG"><code>lang:ENG</code></a></td></tr><tr><td><code>events</code></td><td><a href="#event-starting-a-business">Starting a business</a> <code class="meta">fed:event/starting-a-business</code></td></tr><tr><td><code>requirements</code></td><td><a href="#req-irs-responsible-party">A responsible party who is an individual</a> <code class="meta">fed:req/irs/responsible-party</code></td></tr><tr><td><code>rules</code></td><td><a href="#rule-irs-one-ein-per-entity">Who may apply</a> <code class="meta">fed:rule/irs/one-ein-per-entity</code></td></tr><tr><td><code>inputs</code></td><td><a href="#evidence-irs-ss-4">Form SS-4, Application for Employer Identification Number</a> <code class="meta">fed:evidence/irs/ss-4</code></td></tr><tr><td><code>outputs</code></td><td><a href="#output-irs-ein">Employer Identification Number and EIN assignment notice</a> <code class="meta">fed:output/irs/ein</code></td></tr><tr><td><code>costs</code></td><td><a href="#cost-irs-ein-free">fed:cost/irs/ein-free</a> <code class="meta">fed:cost/irs/ein-free</code></td></tr><tr><td><code>processingTime</code></td><td>PT0S</td></tr><tr><td><code>channels</code></td><td><a href="#channel-irs-ein-online">fed:channel/irs/ein-online</a> <code class="meta">fed:channel/irs/ein-online</code><br><a href="#channel-irs-ein-fax">fed:channel/irs/ein-fax</a> <code class="meta">fed:channel/irs/ein-fax</code><br><a href="#channel-irs-ein-mail">fed:channel/irs/ein-mail</a> <code class="meta">fed:channel/irs/ein-mail</code><br><a href="#channel-irs-ein-phone-international">fed:channel/irs/ein-phone-international</a> <code class="meta">fed:channel/irs/ein-phone-international</code></td></tr><tr><td><code>representation</code></td><td><a href="#representation-irs-third-party-designee">fed:representation/irs/third-party-designee</a> <code class="meta">fed:representation/irs/third-party-designee</code></td></tr><tr><td><code>legalResources</code></td><td><a href="#law-26-usc-6109">fed:law/26-usc-6109</a> <code class="meta">fed:law/26-usc-6109</code><br><a href="#law-26-cfr-301-6109-1">fed:law/26-cfr-301-6109-1</a> <code class="meta">fed:law/26-cfr-301-6109-1</code></td></tr><tr><td><code>source</code></td><td><a href="https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online">https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online</a><br><a href="https://www.irs.gov/instructions/iss4">https://www.irs.gov/instructions/iss4</a></td></tr><tr><td><code>lastVerified</code></td><td>2026-12-19</td></tr></table></section><section class="node" id="org-irs"><h3>Internal Revenue Service</h3><p class="meta"><a href="/cpsv-us/#entity-PublicOrganisation">PublicOrganisation</a> · <code>fed:org/irs</code></p><table><tr><td><code>identifier</code></td><td>irs</td></tr><tr><td><code>prefLabel</code></td><td>Internal Revenue Service</td></tr><tr><td><code>title</code></td><td>Internal Revenue Service</td></tr><tr><td><code>spatial</code></td><td><a href="http://publications.europa.eu/resource/authority/country/USA"><code>country:USA</code></a></td></tr><tr><td><code>federalRegisterAgency</code></td><td>internal-revenue-service</td></tr><tr><td><code>page</code></td><td><a href="https://www.irs.gov/">https://www.irs.gov/</a></td></tr></table></section><section class="node" id="event-starting-a-business"><h3>Starting a business</h3><p class="meta"><a href="/cpsv-us/#entity-BusinessEvent">BusinessEvent</a> · <code>fed:event/starting-a-business</code></p><table><tr><td><code>identifier</code></td><td>starting-a-business</td></tr><tr><td><code>title</code></td><td>Starting a business</td></tr><tr><td><code>category</code></td><td><a href="/cpsv-us/vocab/business-event.html#starting-a-business"><code>usv:business-event/starting-a-business</code> Starting a business</a></td></tr></table></section><section class="node" id="req-irs-responsible-party"><h3>A responsible party who is an individual</h3><p class="meta"><a href="/cpsv-us/#entity-Requirement">Requirement</a> · <code>fed:req/irs/responsible-party</code></p><table><tr><td><code>identifier</code></td><td>irs.responsible-party</td></tr><tr><td><code>title</code></td><td>A responsible party who is an individual</td></tr><tr><td><code>fulfils</code></td><td><a href="#rule-irs-one-ein-per-entity">Who may apply</a> <code class="meta">fed:rule/irs/one-ein-per-entity</code></td></tr></table></section><section class="node" id="rule-irs-one-ein-per-entity"><h3>Who may apply</h3><p class="meta"><a href="/cpsv-us/#entity-Rule">Rule</a> · <code>fed:rule/irs/one-ein-per-entity</code></p><table><tr><td><code>identifier</code></td><td>irs.one-ein-per-entity</td></tr><tr><td><code>title</code></td><td>Who may apply</td></tr><tr><td><code>description</code></td><td>Unless the applicant is a government entity, the responsible party must be a natural person. Apply only once per entity, using one method, so the entity does not receive more than one EIN.</td></tr><tr><td><code>implements</code></td><td><a href="#law-26-cfr-301-6109-1">fed:law/26-cfr-301-6109-1</a> <code class="meta">fed:law/26-cfr-301-6109-1</code></td></tr></table></section><section class="node" id="evidence-irs-ss-4"><h3>Form SS-4, Application for Employer Identification Number</h3><p class="meta"><a href="/cpsv-us/#entity-Evidence">Evidence</a> · <code>fed:evidence/irs/ss-4</code></p><table><tr><td><code>identifier</code></td><td>irs.ss-4</td></tr><tr><td><code>title</code></td><td>Form SS-4, Application for Employer Identification Number</td></tr><tr><td><code>formNumber</code></td><td>SS-4</td></tr><tr><td><code>ombControlNumber</code></td><td>1545-0003</td></tr><tr><td><code>page</code></td><td><a href="https://www.irs.gov/FormSS4">https://www.irs.gov/FormSS4</a></td></tr></table></section><section class="node" id="output-irs-ein"><h3>Employer Identification Number and EIN assignment notice</h3><p class="meta"><a href="/cpsv-us/#entity-Output">Output</a> · <code>fed:output/irs/ein</code></p><table><tr><td><code>identifier</code></td><td>irs.ein</td></tr><tr><td><code>title</code></td><td>Employer Identification Number and EIN assignment notice</td></tr></table></section><section class="node" id="cost-irs-ein-free"><h3>fed:cost/irs/ein-free</h3><p class="meta"><a href="/cpsv-us/#entity-Cost">Cost</a> · <code>fed:cost/irs/ein-free</code></p><table><tr><td><code>identifier</code></td><td>irs.ein-free</td></tr><tr><td><code>description</code></td><td>The IRS does not charge for an EIN. Third-party sites that charge are not the IRS.</td></tr><tr><td><code>value</code></td><td>0</td></tr><tr><td><code>currency</code></td><td><a href="http://publications.europa.eu/resource/authority/currency/USD"><code>cur:USD</code></a></td></tr><tr><td><code>definedBy</code></td><td><a href="#org-irs">Internal Revenue Service</a> <code class="meta">fed:org/irs</code></td></tr></table></section><section class="node" id="channel-irs-ein-online"><h3>fed:channel/irs/ein-online</h3><p class="meta"><a href="/cpsv-us/#entity-Channel">Channel</a> · <code>fed:channel/irs/ein-online</code></p><table><tr><td><code>identifier</code></td><td>irs.ein-online</td></tr><tr><td><code>category</code></td><td><a href="/cpsv-us/vocab/channel-type.html#online"><code>usv:channel-type/online</code> Online (website)</a></td></tr><tr><td><code>description</code></td><td>Internet EIN application, for applicants whose principal place of business is in the U.S. or a U.S. territory. The EIN is issued at the end of the session.</td></tr><tr><td><code>endpointURL</code></td><td><a href="https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online">https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online</a></td></tr><tr><td><code>processingTime</code></td><td>PT0S</td></tr><tr><td><code>ownedBy</code></td><td><a href="#org-irs">Internal Revenue Service</a> <code class="meta">fed:org/irs</code></td></tr></table></section><section class="node" id="channel-irs-ein-fax"><h3>fed:channel/irs/ein-fax</h3><p class="meta"><a href="/cpsv-us/#entity-Channel">Channel</a> · <code>fed:channel/irs/ein-fax</code></p><table><tr><td><code>identifier</code></td><td>irs.ein-fax</td></tr><tr><td><code>category</code></td><td><a href="/cpsv-us/vocab/channel-type.html#fax"><code>usv:channel-type/fax</code> Fax</a></td></tr><tr><td><code>description</code></td><td>Fax a completed Form SS-4 to 855-641-6935. If a return fax number is given, the IRS faxes back the EIN.</td></tr><tr><td><code>inputs</code></td><td><a href="#evidence-irs-ss-4">Form SS-4, Application for Employer Identification Number</a> <code class="meta">fed:evidence/irs/ss-4</code></td></tr><tr><td><code>processingTime</code></td><td>P4D</td></tr><tr><td><code>ownedBy</code></td><td><a href="#org-irs">Internal Revenue Service</a> <code class="meta">fed:org/irs</code></td></tr></table></section><section class="node" id="channel-irs-ein-mail"><h3>fed:channel/irs/ein-mail</h3><p class="meta"><a href="/cpsv-us/#entity-Channel">Channel</a> · <code>fed:channel/irs/ein-mail</code></p><table><tr><td><code>identifier</code></td><td>irs.ein-mail</td></tr><tr><td><code>category</code></td><td><a href="/cpsv-us/vocab/channel-type.html#mail"><code>usv:channel-type/mail</code> Mail</a></td></tr><tr><td><code>description</code></td><td>Mail Form SS-4 to Internal Revenue Service, Attn: EIN Operation, Cincinnati, OH 45999.</td></tr><tr><td><code>inputs</code></td><td><a href="#evidence-irs-ss-4">Form SS-4, Application for Employer Identification Number</a> <code class="meta">fed:evidence/irs/ss-4</code></td></tr><tr><td><code>processingTime</code></td><td>P4W</td></tr><tr><td><code>ownedBy</code></td><td><a href="#org-irs">Internal Revenue Service</a> <code class="meta">fed:org/irs</code></td></tr></table></section><section class="node" id="channel-irs-ein-phone-international"><h3>fed:channel/irs/ein-phone-international</h3><p class="meta"><a href="/cpsv-us/#entity-Channel">Channel</a> · <code>fed:channel/irs/ein-phone-international</code></p><table><tr><td><code>identifier</code></td><td>irs.ein-phone-international</td></tr><tr><td><code>category</code></td><td><a href="/cpsv-us/vocab/channel-type.html#phone"><code>usv:channel-type/phone</code> Phone</a></td></tr><tr><td><code>description</code></td><td>For applicants whose principal place of business is outside the U.S.: 267-941-1099, Monday to Friday, 6 a.m. to 11 p.m. Eastern time.</td></tr><tr><td><code>ownedBy</code></td><td><a href="#org-irs">Internal Revenue Service</a> <code class="meta">fed:org/irs</code></td></tr></table></section><section class="node" id="representation-irs-third-party-designee"><h3>fed:representation/irs/third-party-designee</h3><p class="meta"><a href="/cpsv-us/#entity-Representation">Representation</a> · <code>fed:representation/irs/third-party-designee</code></p><table><tr><td><code>representativeType</code></td><td><a href="/cpsv-us/vocab/representative-type.html#third-party-designee"><code>usv:representative-type/third-party-designee</code> Third-party designee</a></td></tr><tr><td><code>description</code></td><td>The applicant can authorise a third-party designee on Form SS-4 to receive the EIN and answer questions about the application.</td></tr><tr><td><code>authorizationForm</code></td><td><a href="#evidence-irs-ss-4">Form SS-4, Application for Employer Identification Number</a> <code class="meta">fed:evidence/irs/ss-4</code></td></tr></table></section><section class="node" id="law-26-usc-6109"><h3>fed:law/26-usc-6109</h3><p class="meta"><a href="/cpsv-us/#entity-LegalResource">LegalResource</a> · <code>fed:law/26-usc-6109</code></p><table><tr><td><code>uscCitation</code></td><td>26 U.S.C. 6109</td></tr><tr><td><code>page</code></td><td><a href="https://www.govinfo.gov/link/uscode/26/6109">https://www.govinfo.gov/link/uscode/26/6109</a></td></tr></table></section><section class="node" id="law-26-cfr-301-6109-1"><h3>fed:law/26-cfr-301-6109-1</h3><p class="meta"><a href="/cpsv-us/#entity-LegalResource">LegalResource</a> · <code>fed:law/26-cfr-301-6109-1</code></p><table><tr><td><code>cfrCitation</code></td><td>26 CFR 301.6109-1</td></tr><tr><td><code>page</code></td><td><a href="https://www.ecfr.gov/current/title-26/section-301.6109-1">https://www.ecfr.gov/current/title-26/section-301.6109-1</a></td></tr></table></section><details><summary>JSON-LD source</summary><pre><code>{
+  &quot;@context&quot;: &quot;https://w3id.org/cpsv-us/context.jsonld&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;id&quot;: &quot;fed:service/irs/ein-application&quot;,
+      &quot;type&quot;: &quot;PublicService&quot;,
+      &quot;identifier&quot;: &quot;irs.ein-application&quot;,
+      &quot;title&quot;: &quot;Apply for an Employer Identification Number (EIN)&quot;,
+      &quot;description&quot;: &quot;Businesses, tax-exempt organisations, trusts, estates and other entities get a nine-digit federal tax identification number from the IRS. The service is free; online is the preferred method.&quot;,
+      &quot;keyword&quot;: [&quot;EIN&quot;, &quot;employer identification number&quot;, &quot;SS-4&quot;, &quot;tax ID&quot;],
+      &quot;competentAuthority&quot;: [&quot;fed:org/irs&quot;],
+      &quot;serviceKind&quot;: [&quot;usv:service-kind/identifier&quot;],
+      &quot;deliveryModel&quot;: &quot;usv:delivery-model/federal-direct&quot;,
+      &quot;providedByHISP&quot;: true,
+      &quot;audience&quot;: [&quot;usv:audience/business&quot;, &quot;usv:audience/nonprofit&quot;],
+      &quot;spatial&quot;: [&quot;country:USA&quot;],
+      &quot;language&quot;: [&quot;lang:ENG&quot;],
+      &quot;events&quot;: [&quot;fed:event/starting-a-business&quot;],
+      &quot;requirements&quot;: [&quot;fed:req/irs/responsible-party&quot;],
+      &quot;rules&quot;: [&quot;fed:rule/irs/one-ein-per-entity&quot;],
+      &quot;inputs&quot;: [&quot;fed:evidence/irs/ss-4&quot;],
+      &quot;outputs&quot;: [&quot;fed:output/irs/ein&quot;],
+      &quot;costs&quot;: [&quot;fed:cost/irs/ein-free&quot;],
+      &quot;processingTime&quot;: &quot;PT0S&quot;,
+      &quot;channels&quot;: [
+        &quot;fed:channel/irs/ein-online&quot;,
+        &quot;fed:channel/irs/ein-fax&quot;,
+        &quot;fed:channel/irs/ein-mail&quot;,
+        &quot;fed:channel/irs/ein-phone-international&quot;
+      ],
+      &quot;representation&quot;: [&quot;fed:representation/irs/third-party-designee&quot;],
+      &quot;legalResources&quot;: [&quot;fed:law/26-usc-6109&quot;, &quot;fed:law/26-cfr-301-6109-1&quot;],
+      &quot;source&quot;: [
+        &quot;https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online&quot;,
+        &quot;https://www.irs.gov/instructions/iss4&quot;
+      ],
+      &quot;lastVerified&quot;: &quot;2026-12-19&quot;
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:org/irs&quot;,
+      &quot;type&quot;: &quot;PublicOrganisation&quot;,
+      &quot;identifier&quot;: &quot;irs&quot;,
+      &quot;prefLabel&quot;: &quot;Internal Revenue Service&quot;,
+      &quot;title&quot;: &quot;Internal Revenue Service&quot;,
+      &quot;spatial&quot;: [&quot;country:USA&quot;],
+      &quot;federalRegisterAgency&quot;: &quot;internal-revenue-service&quot;,
+      &quot;page&quot;: [&quot;https://www.irs.gov/&quot;]
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:event/starting-a-business&quot;,
+      &quot;type&quot;: &quot;BusinessEvent&quot;,
+      &quot;identifier&quot;: &quot;starting-a-business&quot;,
+      &quot;title&quot;: &quot;Starting a business&quot;,
+      &quot;category&quot;: [&quot;usv:business-event/starting-a-business&quot;]
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:req/irs/responsible-party&quot;,
+      &quot;type&quot;: &quot;Requirement&quot;,
+      &quot;identifier&quot;: &quot;irs.responsible-party&quot;,
+      &quot;title&quot;: &quot;A responsible party who is an individual&quot;,
+      &quot;fulfils&quot;: [&quot;fed:rule/irs/one-ein-per-entity&quot;]
+    },
+    {
+      &quot;id&quot;: &quot;fed:rule/irs/one-ein-per-entity&quot;,
+      &quot;type&quot;: &quot;Rule&quot;,
+      &quot;identifier&quot;: &quot;irs.one-ein-per-entity&quot;,
+      &quot;title&quot;: &quot;Who may apply&quot;,
+      &quot;description&quot;: &quot;Unless the applicant is a government entity, the responsible party must be a natural person. Apply only once per entity, using one method, so the entity does not receive more than one EIN.&quot;,
+      &quot;implements&quot;: [&quot;fed:law/26-cfr-301-6109-1&quot;]
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:evidence/irs/ss-4&quot;,
+      &quot;type&quot;: &quot;Evidence&quot;,
+      &quot;identifier&quot;: &quot;irs.ss-4&quot;,
+      &quot;title&quot;: &quot;Form SS-4, Application for Employer Identification Number&quot;,
+      &quot;formNumber&quot;: &quot;SS-4&quot;,
+      &quot;ombControlNumber&quot;: &quot;1545-0003&quot;,
+      &quot;page&quot;: [&quot;https://www.irs.gov/FormSS4&quot;]
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:output/irs/ein&quot;,
+      &quot;type&quot;: &quot;Output&quot;,
+      &quot;identifier&quot;: &quot;irs.ein&quot;,
+      &quot;title&quot;: &quot;Employer Identification Number and EIN assignment notice&quot;
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:cost/irs/ein-free&quot;,
+      &quot;type&quot;: &quot;Cost&quot;,
+      &quot;identifier&quot;: &quot;irs.ein-free&quot;,
+      &quot;description&quot;: &quot;The IRS does not charge for an EIN. Third-party sites that charge are not the IRS.&quot;,
+      &quot;value&quot;: 0,
+      &quot;currency&quot;: &quot;cur:USD&quot;,
+      &quot;definedBy&quot;: &quot;fed:org/irs&quot;
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:channel/irs/ein-online&quot;,
+      &quot;type&quot;: &quot;Channel&quot;,
+      &quot;identifier&quot;: &quot;irs.ein-online&quot;,
+      &quot;category&quot;: [&quot;usv:channel-type/online&quot;],
+      &quot;description&quot;: &quot;Internet EIN application, for applicants whose principal place of business is in the U.S. or a U.S. territory. The EIN is issued at the end of the session.&quot;,
+      &quot;endpointURL&quot;: &quot;https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online&quot;,
+      &quot;processingTime&quot;: &quot;PT0S&quot;,
+      &quot;ownedBy&quot;: [&quot;fed:org/irs&quot;]
+    },
+    {
+      &quot;id&quot;: &quot;fed:channel/irs/ein-fax&quot;,
+      &quot;type&quot;: &quot;Channel&quot;,
+      &quot;identifier&quot;: &quot;irs.ein-fax&quot;,
+      &quot;category&quot;: [&quot;usv:channel-type/fax&quot;],
+      &quot;description&quot;: &quot;Fax a completed Form SS-4 to 855-641-6935. If a return fax number is given, the IRS faxes back the EIN.&quot;,
+      &quot;inputs&quot;: [&quot;fed:evidence/irs/ss-4&quot;],
+      &quot;processingTime&quot;: &quot;P4D&quot;,
+      &quot;ownedBy&quot;: [&quot;fed:org/irs&quot;]
+    },
+    {
+      &quot;id&quot;: &quot;fed:channel/irs/ein-mail&quot;,
+      &quot;type&quot;: &quot;Channel&quot;,
+      &quot;identifier&quot;: &quot;irs.ein-mail&quot;,
+      &quot;category&quot;: [&quot;usv:channel-type/mail&quot;],
+      &quot;description&quot;: &quot;Mail Form SS-4 to Internal Revenue Service, Attn: EIN Operation, Cincinnati, OH 45999.&quot;,
+      &quot;inputs&quot;: [&quot;fed:evidence/irs/ss-4&quot;],
+      &quot;processingTime&quot;: &quot;P4W&quot;,
+      &quot;ownedBy&quot;: [&quot;fed:org/irs&quot;]
+    },
+    {
+      &quot;id&quot;: &quot;fed:channel/irs/ein-phone-international&quot;,
+      &quot;type&quot;: &quot;Channel&quot;,
+      &quot;identifier&quot;: &quot;irs.ein-phone-international&quot;,
+      &quot;category&quot;: [&quot;usv:channel-type/phone&quot;],
+      &quot;description&quot;: &quot;For applicants whose principal place of business is outside the U.S.: 267-941-1099, Monday to Friday, 6 a.m. to 11 p.m. Eastern time.&quot;,
+      &quot;ownedBy&quot;: [&quot;fed:org/irs&quot;]
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:representation/irs/third-party-designee&quot;,
+      &quot;type&quot;: &quot;Representation&quot;,
+      &quot;representativeType&quot;: &quot;usv:representative-type/third-party-designee&quot;,
+      &quot;description&quot;: &quot;The applicant can authorise a third-party designee on Form SS-4 to receive the EIN and answer questions about the application.&quot;,
+      &quot;authorizationForm&quot;: [&quot;fed:evidence/irs/ss-4&quot;]
+    },
+
+    {
+      &quot;id&quot;: &quot;fed:law/26-usc-6109&quot;,
+      &quot;type&quot;: &quot;LegalResource&quot;,
+      &quot;uscCitation&quot;: &quot;26 U.S.C. 6109&quot;,
+      &quot;page&quot;: [&quot;https://www.govinfo.gov/link/uscode/26/6109&quot;]
+    },
+    {
+      &quot;id&quot;: &quot;fed:law/26-cfr-301-6109-1&quot;,
+      &quot;type&quot;: &quot;LegalResource&quot;,
+      &quot;cfrCitation&quot;: &quot;26 CFR 301.6109-1&quot;,
+      &quot;page&quot;: [&quot;https://www.ecfr.gov/current/title-26/section-301.6109-1&quot;]
+    }
+  ]
+}
+</code></pre></details></main></div><footer class="site"><div class="wrap">Also available as: <a href="/cpsv-us/examples/ein-application.jsonld">ein-application.jsonld</a> · CPSV-US is a profile of <a href="https://semiceu.github.io/CPSV-AP/releases/3.2.0/">CPSV-AP 3.2.0</a> (© European Union, CC BY 4.0). Generated from the CPSV-US source files.</div></footer></body></html>

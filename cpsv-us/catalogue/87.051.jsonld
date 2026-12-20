@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/gulf-coast-ecosystem-restoration-council/al-87-051",
+      "type": "PublicService",
+      "identifier": "gulf-coast-ecosystem-restoration-council.al-87-051",
+      "title": "Gulf Coast Ecosystem Restoration Council Comprehensive Plan Component Program",
+      "description": "In response to the 2010 Deepwater Horizon oil spill disaster, the primary objective of this program is to disburse civil penalty funds from the Gulf Coast Restoration Trust Fund to the RESTORE Council and its members for the purpose of restoring and protecting the natural resources, ecosystems, fisheries, marine and wildlife habitats, beaches, coastal wetlands, and economy of the Gulf Coast region.",
+      "assistanceListingNumber": "87.051",
+      "competentAuthority": [
+        "fed:org/gulf-coast-ecosystem-restoration-council"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/gulf-coast-ecosystem-restoration-council/al-87-051-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-112-141"
+      ],
+      "source": [
+        "https://sam.gov/fal/1707b5a3d5854551ba346dcc1f29e62f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=87.051",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/gulf-coast-ecosystem-restoration-council/al-87-051-website",
+        "fed:channel/gulf-coast-ecosystem-restoration-council/al-87-051-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/gulf-coast-ecosystem-restoration-council",
+      "type": "PublicOrganisation",
+      "identifier": "gulf-coast-ecosystem-restoration-council",
+      "prefLabel": "Gulf Coast Ecosystem Restoration Council",
+      "title": "Gulf Coast Ecosystem Restoration Council",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "gulf-coast-ecosystem-restoration-council"
+    },
+    {
+      "id": "fed:req/gulf-coast-ecosystem-restoration-council/al-87-051-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "gulf-coast-ecosystem-restoration-council.al-87-051-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Members of the RESTORE Council are eligible to apply for funding. Council members are the Governors of Alabama, Florida, Louisiana, Mississippi, and Texas, the Administrator of the U.S. Environmental Protection Agency, and the Secretaries of the U.S. Departments of the Interior, Commerce, Agriculture, Homeland Security, and the Army."
+    },
+    {
+      "id": "fed:law/pl-112-141",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 112-141",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/112/public/141"
+      ]
+    },
+    {
+      "id": "fed:channel/gulf-coast-ecosystem-restoration-council/al-87-051-website",
+      "type": "Channel",
+      "identifier": "gulf-coast-ecosystem-restoration-council.al-87-051-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.restorethegulf.gov",
+      "ownedBy": [
+        "fed:org/gulf-coast-ecosystem-restoration-council"
+      ]
+    },
+    {
+      "id": "fed:channel/gulf-coast-ecosystem-restoration-council/al-87-051-phone",
+      "type": "Channel",
+      "identifier": "gulf-coast-ecosystem-restoration-council.al-87-051-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 504-235-1516.",
+      "ownedBy": [
+        "fed:org/gulf-coast-ecosystem-restoration-council"
+      ]
+    }
+  ]
+}

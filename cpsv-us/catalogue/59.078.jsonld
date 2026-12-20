@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-078",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-078",
+      "title": "Restaurant Revitalization Fund",
+      "description": "This program provided emergency assistance for eligible restaurants, bars, and other qualifying businesses impacted by COVID-19.",
+      "assistanceListingNumber": "59.078",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-078-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-2"
+      ],
+      "source": [
+        "https://sam.gov/fal/ba389cb78d014d5aa01cf122a1ae6845/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.078",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-078-website",
+        "fed:channel/small-business-administration/al-59-078-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-078-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-078-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "1) Restaurants 2) Food stands, food trucks, food carts 3) Caterers 4) Bars, saloons, lounges, taverns 5) Snack and nonalcoholic beverage bars 6) Bakeries (onsite sales to the public comprise at least 33% of gross receipts) 7) Brewpubs, tasting rooms, taprooms (onsite sales to the public comprise at least 33% of gross receipts) 8) Breweries and/or microbreweries (onsite sales to the public comprise at least 33% of gross receipts) 9) Wineries and distilleries (onsite sales to the public comprise at least 33% of gross receipts) 10) Inns (onsite sales of food and beverage to the public comprise at least 33% of gross receipts) 11) Licensed facilities or premises of a beverage alcohol producer where the public may taste, sample, or purchase products"
+    },
+    {
+      "id": "fed:law/pl-117-2",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-2",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/2"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-078-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-078-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov/restaurants",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-078-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-078-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 571-205-2287.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

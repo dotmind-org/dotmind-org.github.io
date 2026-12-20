@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-business-cooperative-service/al-10-377",
+      "type": "PublicService",
+      "identifier": "rural-business-cooperative-service.al-10-377",
+      "title": "Agriculture Innovation Center Demonstration Program",
+      "description": "The purpose of this program is to establish and operate Agriculture Innovation Centers that provide technical assistance and services to agricultural producers to help them develop and market value-added agricultural products. Performance measures for awards are established at the time of award and are customized to each project.",
+      "assistanceListingNumber": "10.377",
+      "competentAuthority": [
+        "fed:org/rural-business-cooperative-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/rural-business-cooperative-service/al-10-377-applicant-eligibility",
+        "fed:req/rural-business-cooperative-service/al-10-377-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-1932b"
+      ],
+      "source": [
+        "https://sam.gov/fal/b94749f2597641f3b256c8cc14ab7493/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.377",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-business-cooperative-service/al-10-377-website",
+        "fed:channel/rural-business-cooperative-service/al-10-377-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-business-cooperative-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-business-cooperative-service",
+      "prefLabel": "Rural Business-Cooperative Service",
+      "title": "Rural Business-Cooperative Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-business-cooperative-service"
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-377-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-377-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: State, Local (includes State-designated Indian Tribes, excludes institutions of higher education and hospitals, Federally Recognized Indian Tribal Governments, Non-Government - General, Specialized group (e.g. health professionals, students, veterans), Profit organization, Private nonprofit institution/organization (includes institutions of higher education and hospitals), Public nonprofit institution/organization (includes institutions of higher education and hospitals)."
+    },
+    {
+      "id": "fed:req/rural-business-cooperative-service/al-10-377-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-business-cooperative-service.al-10-377-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Agricultural producers, farmers, ranchers, and other businesses that produce or market value-added agricultural products may apply for assistance directly from recipients."
+    },
+    {
+      "id": "fed:law/7-usc-1932b",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1932b",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1932b"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-377-website",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-377-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.rd.usda.gov/programs-services/agriculture-innovation-center-program",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-business-cooperative-service/al-10-377-phone",
+      "type": "Channel",
+      "identifier": "rural-business-cooperative-service.al-10-377-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-690-2426.",
+      "ownedBy": [
+        "fed:org/rural-business-cooperative-service"
+      ]
+    }
+  ]
+}

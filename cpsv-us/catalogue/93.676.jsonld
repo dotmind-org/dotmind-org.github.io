@@ -1,0 +1,128 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-676",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-676",
+      "title": "Unaccompanied Alien Children Program",
+      "description": "The Office of Refugee Resettlement (ORR), Unaccompanied Alien Children Bureau has six Notices of Funding Opportunities (NOFOs) under this program, which delineate the different types of care for Unaccompanied Alien Children: Shelter and Transitional Foster Care (Shelter/TFC), Heightened Supervision Facilities (HSF), Long-Term Foster Care (LTFC), Therapeutic Group Home, Residential Treatment Center, and Home Study and Post-Release Services.",
+      "assistanceListingNumber": "93.676",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-676-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-676-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/6-usc-279",
+        "fed:law/8-usc-1232",
+        "fed:law/pl-107-296",
+        "fed:law/pl-110-457"
+      ],
+      "source": [
+        "https://sam.gov/fal/e95e0db871094bea9d5d53d36905d236/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.676",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-676-website",
+        "fed:channel/administration-for-children-and-families/al-93-676-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-676-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-676-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Care providers for all categories need to be licensed or obtain a license prior to accepting dependent children into their care. Applications from individuals (including sole proprietorships) and foreign entities are not eligible and will be disqualified from the merit review and funding under this funding opportunity. Faith-based and community organizations that meet the eligibility requirements are eligible to receive awards under this funding opportunity."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-676-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-676-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Beneficiaries for all NOFOs are unaccompanied alien children, up to 18 years of age, who are in Federal custody by reason of their immigration status."
+    },
+    {
+      "id": "fed:law/6-usc-279",
+      "type": "LegalResource",
+      "uscCitation": "6 U.S.C. 279",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/6/279"
+      ]
+    },
+    {
+      "id": "fed:law/8-usc-1232",
+      "type": "LegalResource",
+      "uscCitation": "8 U.S.C. 1232",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/8/1232"
+      ]
+    },
+    {
+      "id": "fed:law/pl-107-296",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 107-296",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/107/public/296"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-457",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-457",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/457"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-676-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-676-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.acf.gov/orr",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-676-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-676-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-819-2445.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

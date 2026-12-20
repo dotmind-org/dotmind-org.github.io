@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-043",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-043",
+      "title": "Women's Business Ownership Assistance",
+      "description": "Women's Business Centers (WBCs) are a part a national network of entrepreneurship centers throughout the United States and its territories, which are designed to assist women in starting and growing small businesses.",
+      "assistanceListingNumber": "59.043",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/business",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-043-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-043-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-631"
+      ],
+      "source": [
+        "https://sam.gov/fal/b767572d17d14ce49095d406a079f7cf/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.043",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-043-website",
+        "fed:channel/small-business-administration/al-59-043-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-043-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-043-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be a private non-profit organization certified under § 501(c) of the Internal Revenue Code of 1986 and have experience providing technical services to women, and other entrepreneurs. To the extent that they satisfy all eligibility criteria the same as all other applicant organizations, Faith based Organizations are entitled to compete for Federal financial assistance (grants and/or cooperative agreements) used to support government programs. Generally, such organizations are not required to alter their religious character to participate in a government program, nor to cease engaging in explicitly religious activities outside the program, nor effectively to relinquish their Federal statutory protections for religious hiring decisions."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-043-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-043-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Women entrepreneurs starting their own business or expanding their existing business."
+    },
+    {
+      "id": "fed:law/15-usc-631",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 631",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/631"
+      ],
+      "description": "The Small Business Act (15 U.S.C. § 631 et seq.) as modified by the Women’s Business Ownership Act of 1988 (Public Law 100-533 (1988) as codified in Section 29 of the Small Business Act (the Act), 15 U.S.C. 656))."
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-043-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-043-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov/women",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-043-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-043-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-205-9424.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

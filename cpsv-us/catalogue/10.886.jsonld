@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-886",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-886",
+      "title": "Rural Broadband Access Loans",
+      "description": "This program furnishes loans and loan guarantees to provide funds for the costs of construction, improvement, or acquisition of facilities and equipment needed to provide service at the broadband lending speed in eligible rural areas. In facilitating the construction of new and improved broadband infrastructure, the program will fuel long-term rural economic development and opportunities in rural America.",
+      "assistanceListingNumber": "10.886",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/loan"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-886-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-950bb"
+      ],
+      "source": [
+        "https://sam.gov/fal/d65dc5cbe4574a258a8dd0963f958012/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.886",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-utilities-service/al-10-886-website",
+        "fed:channel/rural-utilities-service/al-10-886-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-886-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-886-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "(a) To be eligible for a broadband loan, an applicant may be either a nonprofit or for-profit organization, and must take one of the following forms: (1) Corporation; (2) Limited liability company (LLC); (3) Cooperative or mutual organization; (4) Indian tribe or tribal organization as defined in 25 U.S.C. 5304; or (5) State or local government, including any agency, subdivision, or instrumentality thereof. (b) To be eligible for a broadband loan, the applicant must: (1) Submit a loan application which meets the requirements set forth the regulation; (2) Agree to complete the build-out of the broadband system described in the loan application within three years from the day the applicant is notified that loan funds are available. The loan application must demonstrate that all proposed construction be completed within this three year period with the exception of CPE. CPE can be funded throughout the forecast period; (3) Demonstrate an ability to furnish, improve, or extend broadband facilities to provide service at the broadband lending speed in rural areas; (4) Demonstrate an equity position equal to at least 10 percent of the amount of the loan requested in the application; and (5) Provide additional security if it is necessary to ensure financial feasibility as determined by the Administrator. An eligible entity that provides telecommunications or broadband service to at least 20 percent of the households in the United States may not receive a total amount of loans or guarantees for a fiscal year in excess of 15 percent of the funds authorized and appropriated for that fiscal year."
+    },
+    {
+      "id": "fed:law/7-usc-950bb",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 950bb",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/950bb"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-886-website",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-886-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/farm-bill-broadband-loans-loan-guarantees",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-886-phone",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-886-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-9554.",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    }
+  ]
+}

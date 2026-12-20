@@ -1,0 +1,119 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-children-and-families/al-93-566",
+      "type": "PublicService",
+      "identifier": "administration-for-children-and-families.al-93-566",
+      "title": "Refugee and Entrant Assistance State/Replacement Designee Administered Programs",
+      "description": "Cash and Medical Assistance (CMA) program provides funding for short-term cash and medical assistance to refugees and other eligible individuals of the refugee resettlement program. CMA also provides funding for foster care and youth services for unaccompanied refugee minors. Separately, Refugee Support Services (RSS) provides statutorily required services that help individuals find employment and achieve economic self-sufficiency.",
+      "assistanceListingNumber": "93.566",
+      "competentAuthority": [
+        "fed:org/administration-for-children-and-families"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/administration-for-children-and-families/al-93-566-applicant-eligibility",
+        "fed:req/administration-for-children-and-families/al-93-566-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/8-usc-1522-note",
+        "fed:law/pl-106-386",
+        "fed:law/pl-110-457"
+      ],
+      "source": [
+        "https://sam.gov/fal/e06ce0b0ff3a4f8f8591ebab7959365b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.566",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-children-and-families/al-93-566-website",
+        "fed:channel/administration-for-children-and-families/al-93-566-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-children-and-families",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-children-and-families",
+      "prefLabel": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "title": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "children-and-families-administration"
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-566-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-566-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State agencies and Replacement Designees (RDs) are eligible to receive these funds. ORR issued PL 25-04 on March 14, 2025, Changes to ORR Support Services Recipients Beginning in FY 2026. It requires that the Refugee Support Services (RSS) grant be directly issued only to states. As a result, ORR will no longer issue RSS to RDs; however, some services may continue to be provided by RDs through the end of the grant period during the transition."
+    },
+    {
+      "id": "fed:req/administration-for-children-and-families/al-93-566-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-children-and-families.al-93-566-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Refugees, certain Amerasians from Vietnam, Cuban and Haitian entrants, asylees, victims of a severe form of human trafficking, Iraqi and Afghan Special Immigrants, certain Afghan humanitarian parolees, certain Ukrainian humanitarian parolees are eligible for benefits and services. Detailed information on eligibility of ORR-funded projects is available at 45 CFR §400.43 and ORR Policy Letters 16-01, 22-01, 22-02, 22-10, and 22-13, which can be found on the ORR website at: https://www.acf. gov /orr/policy-guidance/policy-letters. Cash and medical assistance is transitional for up to four months; Refugee Support Services may be provided for up to five years."
+    },
+    {
+      "id": "fed:law/8-usc-1522-note",
+      "type": "LegalResource",
+      "uscCitation": "8 U.S.C. 1522 note",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/8/1522"
+      ]
+    },
+    {
+      "id": "fed:law/pl-106-386",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 106-386",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/106/public/386"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-457",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-457",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/457"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-566-website",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-566-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: State Plan-URL https://acf.gov/orr/form/report-forms. States and RDs apply for CMA and RSS by submitting an annual State Plan (CMA and RSS), ORR-6 Annual Service Plan (RSS), and ORR-1 CMA Program Estimates.",
+      "endpointURL": "https://www.acf.gov/orr",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-children-and-families/al-93-566-phone",
+      "type": "Channel",
+      "identifier": "administration-for-children-and-families.al-93-566-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 205-5933.",
+      "ownedBy": [
+        "fed:org/administration-for-children-and-families"
+      ]
+    }
+  ]
+}

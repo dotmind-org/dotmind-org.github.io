@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-highway-administration/al-20-287",
+      "type": "PublicService",
+      "identifier": "federal-highway-administration.al-20-287",
+      "title": "Surface Transportation Block Grant Program",
+      "description": "The Surface Transportation Block Grant (STBG) program provides flexible funding that may be used by States and localities for projects to preserve and improve the conditions and performance on any Federal-aid highway, bridge and tunnel projects on any public road, pedestrian and bicycle infrastructure, and transit capital projects, including intercity bus terminals. This Assistance Listing 20.287 created in August 2025 was included in the previous ALN 20.205, please refer to former ALN 20.205 for FY24 and FY25 financial obligations. The new Assistance Listing 20.287 will be utilized by DOT at the start of FY 2026.",
+      "assistanceListingNumber": "20.287",
+      "competentAuthority": [
+        "fed:org/federal-highway-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-highway-administration/al-20-287-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/23-usc-133"
+      ],
+      "source": [
+        "https://sam.gov/fal/734b6a69bfc14ae48952d6fe8b1682f8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.287",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-highway-administration/al-20-287-website",
+        "fed:channel/federal-highway-administration/al-20-287-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-highway-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-highway-administration",
+      "prefLabel": "FEDERAL HIGHWAY ADMINISTRATION",
+      "title": "FEDERAL HIGHWAY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-highway-administration"
+    },
+    {
+      "id": "fed:req/federal-highway-administration/al-20-287-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-highway-administration.al-20-287-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: State, Local."
+    },
+    {
+      "id": "fed:law/23-usc-133",
+      "type": "LegalResource",
+      "uscCitation": "23 U.S.C. 133",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/23/133"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-highway-administration/al-20-287-website",
+      "type": "Channel",
+      "identifier": "federal-highway-administration.al-20-287-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fhwa.dot.gov/specialfunding/stp/",
+      "ownedBy": [
+        "fed:org/federal-highway-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-highway-administration/al-20-287-phone",
+      "type": "Channel",
+      "identifier": "federal-highway-administration.al-20-287-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023665880.",
+      "ownedBy": [
+        "fed:org/federal-highway-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/economic-research-service/al-10-253",
+      "type": "PublicService",
+      "identifier": "economic-research-service.al-10-253",
+      "title": "Consumer Data and Nutrition Research",
+      "description": "To provide economic and other social science information and analysis for public and private decisions on agriculture, food, natural resources, and rural America. ERS produces such information for use by the general public and to help the executive and legislative branches develop, administer, and evaluate agricultural and rural policies and programs. The Consumer Data and Nutrition Research program specifically focuses on food access, food security and the impact of Supplemental Food programs on nutrition outcomes.",
+      "assistanceListingNumber": "10.253",
+      "competentAuthority": [
+        "fed:org/economic-research-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/economic-research-service/al-10-253-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1dbc3c2547b64e0580ba61eaa035f01d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.253",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/economic-research-service/al-10-253-website",
+        "fed:channel/economic-research-service/al-10-253-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/economic-research-service",
+      "type": "PublicOrganisation",
+      "identifier": "economic-research-service",
+      "prefLabel": "Economic Research Service",
+      "title": "Economic Research Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "economic-research-service"
+    },
+    {
+      "id": "fed:req/economic-research-service/al-10-253-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "economic-research-service.al-10-253-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any individual or organization in the U.S. and U.S. Territories is eligible to receive the popular or technical research publications that convey the research results, although there may be a fee."
+    },
+    {
+      "id": "fed:channel/economic-research-service/al-10-253-website",
+      "type": "Channel",
+      "identifier": "economic-research-service.al-10-253-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.ars.usda.gov/afm/fmad/agreements/partnership-resources-for-cooperators/",
+      "ownedBy": [
+        "fed:org/economic-research-service"
+      ]
+    },
+    {
+      "id": "fed:channel/economic-research-service/al-10-253-phone",
+      "type": "Channel",
+      "identifier": "economic-research-service.al-10-253-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (816) 610-2445.",
+      "ownedBy": [
+        "fed:org/economic-research-service"
+      ]
+    }
+  ]
+}

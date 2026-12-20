@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-055",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-055",
+      "title": "HUBZone Program",
+      "description": "The purpose of the HUBZone program is to provide federal contracting assistance for qualified small business concerns (SBCs) located in Historically Underutilized Business Zones in an effort to increase employment opportunities, investment, and economic development in such areas.",
+      "assistanceListingNumber": "59.055",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-055-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-055-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/018e17f0c3c846b0aeb2778f846190f4/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.055",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-055-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-055-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible to participate in the program, a firm must (1) be a small business (as defined by SBA Size Standards), (2) be at least 51% owned and controlled by one or more U.S. citizens, a Community Development Corporation, an agricultural cooperative, a Native Hawaiian Organization, or an Indian tribe, (3) be located (principal office) in a HUBZone, and (4) certify that least 35 percent of its employees are residents of a HUBZone."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-055-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-055-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The HUBZone Program is precisely targeted to provide contract opportunities - revenue sources - to firms located in approximately 20,375 qualified census tracts, 613 qualified non-metropolitan counties, 593 qualified Indian Lands, 125 qualified base closure areas, and 95 Qualified Disaster Areas."
+    }
+  ]
+}

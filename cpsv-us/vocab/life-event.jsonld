@@ -1,23 +1,18 @@
 [
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/life-event",
+    "@id": "https://w3id.org/cpsv-us/vocab/life-event/traveling-abroad",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+      "http://www.w3.org/2004/02/skos/core#Concept"
     ],
-    "http://purl.org/dc/terms/source": [
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
       {
-        "@id": "https://www.performance.gov/cx/projects/"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#closeMatch": [
-      {
-        "@id": "http://data.europa.eu/ox8/life-event/LE"
+        "@id": "https://w3id.org/cpsv-us/vocab/life-event"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "US life events"
+        "@value": "Traveling abroad"
       }
     ]
   },
@@ -35,23 +30,6 @@
       {
         "@language": "en",
         "@value": "Living with a disability"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/life-event/traveling-abroad",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/life-event"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Traveling abroad"
       }
     ]
   },
@@ -78,6 +56,28 @@
     ]
   },
   {
+    "@id": "https://w3id.org/cpsv-us/vocab/life-event/leaving-military-service",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/life-event"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Transitioning from military to civilian life"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#relatedMatch": [
+      {
+        "@id": "http://data.europa.eu/ox8/life-event/GMS"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/cpsv-us/vocab/life-event/facing-financial-shock",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
@@ -91,6 +91,28 @@
       {
         "@language": "en",
         "@value": "Facing a financial shock"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/life-event/approaching-retirement",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://data.europa.eu/ox8/life-event/RET"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/life-event"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Approaching retirement"
       }
     ]
   },
@@ -117,46 +139,24 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/life-event/leaving-military-service",
+    "@id": "https://w3id.org/cpsv-us/vocab/life-event",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
     ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
+    "http://purl.org/dc/terms/source": [
       {
-        "@id": "https://w3id.org/cpsv-us/vocab/life-event"
+        "@id": "https://www.performance.gov/cx/projects/"
       }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Transitioning from military to civilian life"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#relatedMatch": [
-      {
-        "@id": "http://data.europa.eu/ox8/life-event/GMS"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/life-event/death-of-a-loved-one",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
     ],
     "http://www.w3.org/2004/02/skos/core#closeMatch": [
       {
-        "@id": "http://data.europa.eu/ox8/life-event/DRE"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/life-event"
+        "@id": "http://data.europa.eu/ox8/life-event/LE"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Death of a loved one"
+        "@value": "US life events"
       }
     ]
   },
@@ -183,6 +183,28 @@
     ]
   },
   {
+    "@id": "https://w3id.org/cpsv-us/vocab/life-event/death-of-a-loved-one",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://data.europa.eu/ox8/life-event/DRE"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/life-event"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Death of a loved one"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/cpsv-us/vocab/life-event/moving",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
@@ -201,28 +223,6 @@
       {
         "@language": "en",
         "@value": "Moving"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/life-event/approaching-retirement",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#closeMatch": [
-      {
-        "@id": "http://data.europa.eu/ox8/life-event/RET"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/life-event"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Approaching retirement"
       }
     ]
   }

@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/energy-department/al-81-256",
+      "type": "PublicService",
+      "identifier": "energy-department.al-81-256",
+      "title": "Environmental Monitoring/Cleanup, Cultural and Resource Mgmt., Emergency Response Research, Outreach, Technical Analysis",
+      "description": "Provides technical and financial assistance to the State of Tennessee Department of Environment and Conservation (TDEC) and local government entities for the conduct of projects/activities to support DOE's mission and to provide the public assurances that implemented DOE programs are protective of human health and the environment. Through Independent environmental surveillance oversight and monitoring, the State of Tennessee will advise and assess DOE’s environmental surveillance program, working collaboratively with the Office of Science, National Nuclear Safety Administration (NNSA), and DOE Environmental Management. The Division of Remediation – Oak Ridge office (DoR-OR) of the Tennessee Department of Environment and Conservation will lead the State efforts in activities pertaining to this Independent Environmental Oversight Program.",
+      "assistanceListingNumber": "81.256",
+      "competentAuthority": [
+        "fed:org/energy-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/energy-department/al-81-256-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0856871775f141e4967d9e2a4acbb2fb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=81.256",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/energy-department/al-81-256-website",
+        "fed:channel/energy-department/al-81-256-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/energy-department",
+      "type": "PublicOrganisation",
+      "identifier": "energy-department",
+      "prefLabel": "Department of Energy",
+      "title": "Department of Energy",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "energy-department"
+    },
+    {
+      "id": "fed:req/energy-department/al-81-256-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "energy-department.al-81-256-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: State."
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-256-website",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-256-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The application forms must be downloaded from the Grants.gov website at http://www.grants.gov. The application will be automatically submitted to the appropriate DOE field office via electronic mail. Applicants for sub-awards from the states should consult the office of the official designated as the single point of contact within the State for more information on the process the State requires to be following in applying for assistance.",
+      "endpointURL": "https://www.ornl.gov",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    },
+    {
+      "id": "fed:channel/energy-department/al-81-256-phone",
+      "type": "Channel",
+      "identifier": "energy-department.al-81-256-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (865) 576-5657.",
+      "ownedBy": [
+        "fed:org/energy-department"
+      ]
+    }
+  ]
+}

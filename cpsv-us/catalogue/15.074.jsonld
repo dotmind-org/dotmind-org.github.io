@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-074",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-074",
+      "title": "Small Surface Water and Groundwater Storage Projects",
+      "description": "The Infrastructure Investment and Jobs Act, Public Law 117-58, established the Small Water Storage and Groundwater Grant Program to enhance water storage opportunities. It provides up to the lesser of 25 percent, or $30 million, for the cost of planning, design, and construction of small water storage projects that, when implemented, will increase water supply reliability, improve operational flexibility, and enhance resiliency of water and related infrastructure throughout the 17 western states, Alaska, and Hawaii.",
+      "assistanceListingNumber": "15.074",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-074-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-074-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-328",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/327bd8005bc64acc91316f7c05e20aa5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.074",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-074-website",
+        "fed:channel/bureau-of-reclamation/al-15-074-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-074-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-074-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible recipients of the Small Storage Program funding are identified under the 1902 Act and include State, regional, or local authorities; Indian tribes or tribal organizations; or other entities such as a water conservation or conservancy district, wastewater district, rural water district, located in the 17 western United States (Reclamation State) as identified in the Reclamation Act of June 17, 1902, as amended or Alaska or Hawaii."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-074-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-074-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State, Local, Other public institution/organization, Federally Recognized Indian Tribal Governments, Native American Organizations."
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-074-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-074-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.usbr.gov/smallstorage/",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-074-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-074-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 303-445-3240.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/corporation-for-national-and-community-service/al-94-016",
+      "type": "PublicService",
+      "identifier": "corporation-for-national-and-community-service.al-94-016",
+      "title": "AmeriCorps Seniors Senior Companion Program (SCP) 94.016",
+      "description": "The Senior Companion Program (SCP) provides grants to qualified agencies and organizations for the dual purpose of engaging persons 55 and older, particularly those with limited incomes, in volunteer service to meet critical community needs; and to provide a high quality experience that will enrich the lives of the volunteers. Program funds are used to support Senior Companions in providing supportive, individualized services to help adults with special needs maintain their dignity and independence.",
+      "assistanceListingNumber": "94.016",
+      "competentAuthority": [
+        "fed:org/corporation-for-national-and-community-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/corporation-for-national-and-community-service/al-94-016-applicant-eligibility",
+        "fed:req/corporation-for-national-and-community-service/al-94-016-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-5011"
+      ],
+      "source": [
+        "https://sam.gov/fal/0d6fd7cd6af5484381623c2cf54f1a42/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=94.016",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/corporation-for-national-and-community-service/al-94-016-website",
+        "fed:channel/corporation-for-national-and-community-service/al-94-016-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/corporation-for-national-and-community-service",
+      "type": "PublicOrganisation",
+      "identifier": "corporation-for-national-and-community-service",
+      "prefLabel": "Corporation for National and Community Service",
+      "title": "Corporation for National and Community Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "corporation-for-national-and-community-service"
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-016-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-016-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "See the program's Notice of Funding Availability/Opportunity."
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-016-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-016-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Senior Companions must be: 55 years of age or older, with an income of up to 200 percent of poverty, based on the Department of Health and Human Services Poverty Guidelines; interested in serving special-needs adults, especially the frail elderly, and must be physically, mentally and emotionally capable, and willing to serve on a person-to-person basis. However, non-income eligible individuals may serve as non-stipended volunteers under certain conditions."
+    },
+    {
+      "id": "fed:law/42-usc-5011",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 5011",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/5011"
+      ]
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-016-website",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-016-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://americorps.gov",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-016-phone",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-016-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-606-6727.",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    }
+  ]
+}

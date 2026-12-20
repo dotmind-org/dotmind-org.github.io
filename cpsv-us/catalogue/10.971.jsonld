@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-971",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-971",
+      "title": "Urban Agriculture and Urban County Committee Outreach, Technical Assistance, and Education",
+      "description": "Assistance from USDA’s Farm Service Agency (FSA) to selected eligible applicants to conduct targeted outreach and technical assistance on FSA programs in urban areas, with an emphasis on communities of disadvantaged, historically-underserved, beginning, and veteran socially disadvantaged farmers and ranchers in urban areas. Socially disadvantaged groups are defined as a group whose members have been subjected to racial, ethnic, or gender prejudice because of their identity as members of a group without regard to their individual qualities. Outreach and technical assistance are focused on educating agricultural producers in one or more of FSA’s Urban County Committee (COC) Pilot locations and other urban areas. These agreements will support urban agriculture outreach, research, training, technical assistance, and education projects through non-competitive cooperative agreements with local organizations. Micro-grants may be authorized to urban agricultural producers as beneficiaries as needed for projects that support the goals of this opportunity and for areas where USDA funding already isn’t available. FSA must approve the project plan before the micro-grant portion of any proposal could be implemented. With the complex nature of some of FSA’s programs, FSA will focus additional outreach and education to producers in areas who could benefit from additional outreach in order to (1) increase knowledge, awareness, and participation in FSA and USDA programs and services associated with growing food in an urban area; (2) assist farmers with expanding their farming operations, accessing land, and implementing climate-friendly practices that can mitigate their susceptibility to natural disasters in urban areas; and (3) increase representation of underserved farmers serving on Urban County Committees.",
+      "assistanceListingNumber": "10.971",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-971-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/710058d9bde44fd6b914b9042234bcc0/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.971",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-971-website",
+        "fed:channel/farm-service-agency/al-10-971-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-971-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-971-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Universities, Higher Education, and Non-Profit entities."
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-971-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-971-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fsa.usda.gov/outreach",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-971-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-971-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-510-6739.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

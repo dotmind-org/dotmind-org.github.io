@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-the-secretary/al-20-934",
+      "type": "PublicService",
+      "identifier": "office-of-the-secretary.al-20-934",
+      "title": "Nationally Significant Freight and Highway Projects",
+      "description": "The Nationally Significant Multimodal Freight and Highway Projects (NSMFHP) program will provide Federal financial assistance to highway, freight rail, port, and intermodal projects of national or regional significance.",
+      "assistanceListingNumber": "20.934",
+      "competentAuthority": [
+        "fed:org/office-of-the-secretary"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-the-secretary/al-20-934-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/23-usc-117",
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/418b22a700b544b0a08c0f7f76966660/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.934",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-the-secretary/al-20-934-website",
+        "fed:channel/office-of-the-secretary/al-20-934-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-the-secretary",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-the-secretary",
+      "prefLabel": "OFFICE OF THE SECRETARY",
+      "title": "OFFICE OF THE SECRETARY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-the-secretary/al-20-934-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-the-secretary.al-20-934-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants for NSFHP grants are 1) a State or group of States; 2) a metropolitan planning organization that serves an urbanized area (as defined by the Bureau of the Census) with a population of more than 200,000 individuals; 3) a unit of local government or group of local governments; 4) a political subdivision of a State or local government; 5) a special purpose district or public authority with a transportation function, including a port authority; 6) a Federal land management agency that applies jointly with a State or group of States; 7) a tribal government or a consortium of tribal governments; or 8) a multi-State or multijurisdictional group of public entities. Multiple States or jurisdictions that submit a joint application must identify a lead applicant as the primary point of contact. Each applicant in a joint application must be an Eligible Applicant. Joint applications must include a description of the roles and responsibilities of each applicant and must be signed by each applicant."
+    },
+    {
+      "id": "fed:law/23-usc-117",
+      "type": "LegalResource",
+      "uscCitation": "23 U.S.C. 117",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/23/117"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-the-secretary/al-20-934-website",
+      "type": "Channel",
+      "identifier": "office-of-the-secretary.al-20-934-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.transportation.gov/grants/infra-grant-program",
+      "ownedBy": [
+        "fed:org/office-of-the-secretary"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-the-secretary/al-20-934-phone",
+      "type": "Channel",
+      "identifier": "office-of-the-secretary.al-20-934-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 734-437-4744.",
+      "ownedBy": [
+        "fed:org/office-of-the-secretary"
+      ]
+    }
+  ]
+}

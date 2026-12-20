@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-535",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-535",
+      "title": "Upper Colorado River Basin Fish and Wildlife Mitigation",
+      "description": "Assistance is provided to recipients to protect, restore and enhance wetland and upland ecosystems for the conservation of fish and wildlife resources in the Upper Colorado River Basin.",
+      "assistanceListingNumber": "15.535",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-535-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5d0f7e73f8fe43349f2cd9db2989a8a9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.535",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-535-website",
+        "fed:channel/bureau-of-reclamation/al-15-535-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-535-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-535-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State and local government agencies, federally recognized Indian Tribes, private or public nonprofit organizations, for-profit organizations, interstate or intrastate entities, and individuals are eligible."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-535-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-535-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: -For Section 314(c) projects, applicants submit written technical and budget proposals in accordance with guidance stated in the annual program announcement. The standard application forms required by 43 CFR 12, Subparts C and F, must be used. Preparation of Environmental Impact Statement/Environmental Assessment and compliance with the Federal Endangered Species Act and other Federal environmental laws may be prerequisites, based on impacts of the proposed action, prior to receiving federal assistance/funding. State Plans are not required. -The June Sucker Hatchery is funded annually under a Cooperative Agreement -The JSRIP is funded annually under a Cooperative Agreement -The Endangered Species Status Review is funded annually under a Cooperative Agreement",
+      "endpointURL": "http://doi.gov/cupcao",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-535-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-535-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 801-379-1205.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

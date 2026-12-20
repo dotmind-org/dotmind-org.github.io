@@ -1,0 +1,76 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-123",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-123",
+      "title": "Market Facilitation Program",
+      "description": "MFP provides assistance to producers with commodities that have been significantly impacted by actions of foreign governments resulting in the loss of traditional exports. The imposition of tariffs by other countries on U.S. agricultural products, among other actions, are disrupting marketing of agricultural commodities and are outside of the control of the agricultural producers who are being negatively impacted.",
+      "assistanceListingNumber": "10.123",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-123-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-714-b-c"
+      ],
+      "source": [
+        "https://sam.gov/fal/eea97590c71e4705a3505f9835370f1e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.123",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-123-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-123-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-123-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "A producer must be in compliance with highly erodible land conservation and wetland conservation provisions, commonly referred to as the conservation compliance provisions. A producer’s average adjusted gross income may not exceed $900,000. Other eligibility requirements may also apply."
+    },
+    {
+      "id": "fed:law/15-usc-714-b-c",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 714 b-c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/714"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-123-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-123-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 720-0448.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

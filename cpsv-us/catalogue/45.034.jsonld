@@ -1,0 +1,79 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-endowment-for-the-humanities/al-45-034",
+      "type": "PublicService",
+      "identifier": "national-endowment-for-the-humanities.al-45-034",
+      "title": "National Garden of American Heroes: Statues",
+      "description": "The purpose of this program is to celebrate key moments in American history and honor the statesmen, visionaries, and innovators who shaped the nation, through the creation of statues in their likeness.",
+      "assistanceListingNumber": "45.034",
+      "competentAuthority": [
+        "fed:org/national-endowment-for-the-humanities"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/national-endowment-for-the-humanities/al-45-034-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/06255bd9bb8b4e1a919318a3344d0140/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=45.034",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-endowment-for-the-humanities/al-45-034-website",
+        "fed:channel/national-endowment-for-the-humanities/al-45-034-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-endowment-for-the-humanities",
+      "type": "PublicOrganisation",
+      "identifier": "national-endowment-for-the-humanities",
+      "prefLabel": "National Endowment for the Humanities",
+      "title": "National Endowment for the Humanities",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-endowment-for-the-humanities"
+    },
+    {
+      "id": "fed:req/national-endowment-for-the-humanities/al-45-034-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-endowment-for-the-humanities.al-45-034-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "You must be a U.S. citizen residing domestically or abroad to be eligible."
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-humanities/al-45-034-website",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-humanities.al-45-034-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.neh.gov/program/national-garden-american-heroes-statues",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-humanities"
+      ]
+    },
+    {
+      "id": "fed:channel/national-endowment-for-the-humanities/al-45-034-phone",
+      "type": "Channel",
+      "identifier": "national-endowment-for-the-humanities.al-45-034-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 606-8269.",
+      "ownedBy": [
+        "fed:org/national-endowment-for-the-humanities"
+      ]
+    }
+  ]
+}

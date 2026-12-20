@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-959",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-959",
+      "title": "Education Program Management",
+      "description": "To improve the administration and management of education programs funded by the Bureau of Indian Education.",
+      "assistanceListingNumber": "15.959",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-959-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-959-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4aa3ec815c494db5937af97cc1e0d79a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.959",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-959-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-959-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-959-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-959-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments or tribal organizations currently served by a Bureau of Indian Education funded school."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-959-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-959-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and members of American Indian Tribes."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-959-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-959-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.bie.edu",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-959-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-959-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202) 208-7658.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

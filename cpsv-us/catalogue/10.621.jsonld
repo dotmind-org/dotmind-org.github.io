@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-621",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-621",
+      "title": "Assisting Specialty Crop Exports",
+      "description": "ASCE addresses barriers unique to specialty crops exports. It supports projects that advance U.S. specialty crop exports by expanding domestic understanding of foreign food safety systems and foreign understanding of U.S. food safety systems. The initiative will also collect information needed for export certification, and packaging to meet other countries' new requirements.",
+      "assistanceListingNumber": "10.621",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-621-applicant-eligibility",
+        "fed:req/foreign-agricultural-service/al-10-621-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1618adebd3bc4cde995f26f709e16cd5/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.621",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/foreign-agricultural-service/al-10-621-website",
+        "fed:channel/foreign-agricultural-service/al-10-621-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-621-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-621-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State agricultural experiment stations, State cooperative extension services, all colleges and universities, other research or education institutions and organizations, Federal and private agencies and organizations, individuals, and any other organization, whether foreign or domestic. n.b. Individual Notices of Funding Opportunity may be made available to a subset of these organizations."
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-621-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-621-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Activities supported through this program generally benefit producers of exported agricultural commodities in the United States. ASCE is especially targeted towards benefiting specialty crops which lack the existing expertise or capacity to export in compliance with the myriad of standards that exists in each potential market."
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-621-website",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-621-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://fas.usda.gov/programs/assisting-specialty-crop-exports-asce-initiative",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    },
+    {
+      "id": "fed:channel/foreign-agricultural-service/al-10-621-phone",
+      "type": "Channel",
+      "identifier": "foreign-agricultural-service.al-10-621-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027201667.",
+      "ownedBy": [
+        "fed:org/foreign-agricultural-service"
+      ]
+    }
+  ]
+}

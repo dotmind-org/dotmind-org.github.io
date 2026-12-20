@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/veterans-benefits-administration/al-64-028",
+      "type": "PublicService",
+      "identifier": "veterans-benefits-administration.al-64-028",
+      "title": "Post-9/11 Veterans Educational Assistance",
+      "description": "VA education benefits help Veterans, service members, and their qualified family members with needs like paying college tuition, finding the right school or training program, and getting career counseling. Learn how to apply for and manage the education and training benefits you’ve earned.",
+      "assistanceListingNumber": "64.028",
+      "competentAuthority": [
+        "fed:org/veterans-benefits-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/veterans-benefits-administration/al-64-028-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/38-usc-33",
+        "fed:law/pl-110-252"
+      ],
+      "source": [
+        "https://sam.gov/fal/3b33cd2032af4828b380d1d53d5be848/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.028",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/veterans-benefits-administration/al-64-028-website",
+        "fed:channel/veterans-benefits-administration/al-64-028-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/veterans-benefits-administration",
+      "type": "PublicOrganisation",
+      "identifier": "veterans-benefits-administration",
+      "prefLabel": "Veterans Benefits Administration",
+      "title": "Veterans Benefits Administration",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/veterans-benefits-administration/al-64-028-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "veterans-benefits-administration.al-64-028-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Individuals who entered active duty after September 10, 2001 may be eligible for the Post-9/11 GI Bill. Individuals can use the Post-9/11 GI Bill after serving 90 days on active duty (excluding entry level and skill training). Only periods of active duty under title 10 will be used to establish eligibility for the Post 9/11 GI Bill. A high school diploma or equivalency certificate is always required for eligibility. Individuals who are eligible for the Montgomery GI Bill – Active Duty (Chapter 30), or the Montgomery GI Bill – Selected Reserve (Chapter 1606) will have to make an irrevocable election to relinquish eligibility under one of those benefit programs to establish eligibility under the Post-9/11 GI Bill. The dependent children of a person who died in the line of duty while serving as a member of the Armed Forces may be eligible to use benefits under the Marine Gunnery Sergeant John David Fry Scholarship provision of the Post-9/11 GI Bill. The spouse and/or child(ren) of a veteran or service member may be eligible for the Post 9/11 GI Bill if the veteran or service member transfers entitlement to those dependents. Eligibility to transfer entitlement to dependents is determined by the Department of Defense."
+    },
+    {
+      "id": "fed:law/38-usc-33",
+      "type": "LegalResource",
+      "uscCitation": "38 U.S.C. 33",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/38/33"
+      ]
+    },
+    {
+      "id": "fed:law/pl-110-252",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 110-252",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/110/public/252"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-028-website",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-028-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.va.gov/education",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/veterans-benefits-administration/al-64-028-phone",
+      "type": "Channel",
+      "identifier": "veterans-benefits-administration.al-64-028-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 461-9800.",
+      "ownedBy": [
+        "fed:org/veterans-benefits-administration"
+      ]
+    }
+  ]
+}

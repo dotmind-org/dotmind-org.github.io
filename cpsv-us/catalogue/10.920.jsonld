@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/natural-resources-conservation-service/al-10-920",
+      "type": "PublicService",
+      "identifier": "natural-resources-conservation-service.al-10-920",
+      "title": "Grassland Reserve Program",
+      "description": "To assist landowners and operators in restoring and protecting eligible grazing lands, including rangeland, pastureland and certain other lands through rental contracts and easements.",
+      "assistanceListingNumber": "10.920",
+      "competentAuthority": [
+        "fed:org/natural-resources-conservation-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/natural-resources-conservation-service/al-10-920-applicant-eligibility",
+        "fed:req/natural-resources-conservation-service/al-10-920-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-3838n-3838q"
+      ],
+      "source": [
+        "https://sam.gov/fal/c7d105d543b34a5db352d02f06b9763c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.920",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/natural-resources-conservation-service/al-10-920-website",
+        "fed:channel/natural-resources-conservation-service/al-10-920-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/natural-resources-conservation-service",
+      "type": "PublicOrganisation",
+      "identifier": "natural-resources-conservation-service",
+      "prefLabel": "Natural Resources Conservation Service",
+      "title": "Natural Resources Conservation Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "natural-resources-conservation-service"
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-920-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-920-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Not Applicable."
+    },
+    {
+      "id": "fed:req/natural-resources-conservation-service/al-10-920-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "natural-resources-conservation-service.al-10-920-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Only landowners may submit applications for easements; landowners and others who have general control of the acreage may submit applications for rental contracts. Easements may also be acquired by eligible entities based on a 50 percent cost-share with the Federal government. Eligible entities are defined as units of State, local or Tribal government or nongovernmental organizations that have a charter describing a commitment to conserving ranchland, agricultural land, or grassland for grazing and conservation purposes. All participants are subject to the Adjusted Gross Income Provision set forth in 7 CFR Part 1400."
+    },
+    {
+      "id": "fed:law/16-usc-3838n-3838q",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 3838n-3838q",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/3838n-3838q"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-920-website",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-920-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.nrcs.usda.gov/",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    },
+    {
+      "id": "fed:channel/natural-resources-conservation-service/al-10-920-phone",
+      "type": "Channel",
+      "identifier": "natural-resources-conservation-service.al-10-920-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-720-6168.",
+      "ownedBy": [
+        "fed:org/natural-resources-conservation-service"
+      ]
+    }
+  ]
+}

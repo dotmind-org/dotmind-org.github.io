@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-579",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-579",
+      "title": "WaterSMART Enhancing Water Resources Projects",
+      "description": "To provide cost-shared funding for the planning, design, and construction of projects that benefit water resource management for multiple uses, including water conservation and efficiency projects, water infrastructure improvements, river and watershed restoration, and nature-based solutions projects. Projects that balance numerous community interests (agriculture, recreation, fisheries, power, etc.), were developed collaboratively, and provide significant watershed benefits will be prioritized under this funding opportunity.",
+      "assistanceListingNumber": "15.579",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-579-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4cc33c767c424115b9397a994978d689/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.579",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-579-website",
+        "fed:channel/bureau-of-reclamation/al-15-579-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-579-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-579-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State governments County governments City or township governments Special district governments Native American Tribal governments Non-profit conservation organizations acting in partnership with an entity with water or power delivery authority Watershed Groups acting in partnership with an entity with water or power delivery authority In accordance with various authorities, eligible applicants include States, Tribes, irrigation districts, or water districts, and other entities with water or power delivery authority. Nonprofit conservation organizations and watershed groups are also eligible to apply if they are acting in partnership with and with the agreement of an entity described above. Applicants must also be located in the western U.S. or Territories as identified in the Reclamation Act of June 17, 1902, as amended and supplemented; specifically, in Alaska, Arizona, California, Colorado, Hawaii, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Texas, Utah, Washington, Wyoming, American Samoa, Guam, the Northern Mariana Islands, Puerto Rico, and the Virgin Islands."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-579-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-579-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The Notice of Funding Opportunity will contain all information regarding application procedures for submitting applications, instructions, and points of contact.",
+      "endpointURL": "https://www.usbr.gov/watersmart/ewrp/index.html",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-579-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-579-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 3034453575.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

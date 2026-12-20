@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-transit-administration/al-20-521",
+      "type": "PublicService",
+      "identifier": "federal-transit-administration.al-20-521",
+      "title": "New Freedom Program",
+      "description": "The New Freedom program (Section 5317) provided grants for new capital and operating projects aimed at reducing, beyond the requirements of the Americans with Disabilities Act of 1990, transportation barriers faced by individuals with disabilities to expand mobility through transportation, including transportation to and from jobs and employment support services. The New Freedom Program was repealed under MAP-21; however, New Freedom type projects are eligible for funding under the new Section 5310 Program (Enhanced Mobility of Seniors and Individuals with Disabilities Program – Circular FTA C 9070.1H; Assistance Listing 20.536)",
+      "assistanceListingNumber": "20.521",
+      "competentAuthority": [
+        "fed:org/federal-transit-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/federal-transit-administration/al-20-521-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/49-usc-5317",
+        "fed:law/pl-112-141"
+      ],
+      "source": [
+        "https://sam.gov/fal/df3ea788311b463da0f3377dac895029/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.521",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-transit-administration/al-20-521-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-transit-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-transit-administration",
+      "prefLabel": "FEDERAL TRANSIT ADMINISTRATION",
+      "title": "FEDERAL TRANSIT ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-transit-administration"
+    },
+    {
+      "id": "fed:req/federal-transit-administration/al-20-521-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-transit-administration.al-20-521-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The chief executive officer of each State or an official designee must designate a public entity to be the recipient for New Freedom funds. In urbanized areas with populations less than 200,000 and in non-urbanized areas, the State is the designated recipient. For these areas, the chief executive officer of a State designates a State agency responsible for administering the New Freedom Program, and officially notifies the appropriate Federal Transit Administration (FTA) regional office in writing of that designation. The chief executive officer of a State may designate the State agency that receives Other Than Urbanized Area (Non-urbanized Area, Section 5311) and/or the Elderly Individuals and Individuals with Disabilities (Section 5310) Program funds to be the New Freedom recipient, or the chief executive officer of a State may designate a different agency. In urbanized areas over 200,000 in population, the recipient charged with administering the New Freedom Program must be officially designated through a process consistent with 49 U.S.C. 5307(a)(2): an entity designated in accordance with the planning process under Sections 5303, 5304, and 5306, by the chief executive officer of a State, responsible local officials, and publicly owned operators of public transportation, to receive and apportion amounts under Section 5336 that are attributable to transportation management areas identified under Section 5303."
+    },
+    {
+      "id": "fed:law/49-usc-5317",
+      "type": "LegalResource",
+      "uscCitation": "49 U.S.C. 5317",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/49/5317"
+      ],
+      "description": "New Freedom"
+    },
+    {
+      "id": "fed:law/pl-112-141",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 112-141",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/112/public/141"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-transit-administration/al-20-521-phone",
+      "type": "Channel",
+      "identifier": "federal-transit-administration.al-20-521-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2024938018.",
+      "ownedBy": [
+        "fed:org/federal-transit-administration"
+      ]
+    }
+  ]
+}

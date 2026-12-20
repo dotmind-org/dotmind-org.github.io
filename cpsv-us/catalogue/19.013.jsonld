@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/state-department/al-19-013",
+      "type": "PublicService",
+      "identifier": "state-department.al-19-013",
+      "title": "Thomas R. Pickering Foreign Affairs Fellowship Program",
+      "description": "As authorized by authorizations stated above. Pickering Program offers only graduate fellowships. The purpose of the program is to attract outstanding students who have an interest in pursuing a Foreign Service career in the U.S. Department of State. These programs develop a source of trained men and women, from academic fields representing the skill needs of the Department who are dedicated to representing America's interests abroad. The program is currently not making new awards, but previously funded projects may still be reporting expenditures.",
+      "assistanceListingNumber": "19.013",
+      "competentAuthority": [
+        "fed:org/state-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/state-department/al-19-013-applicant-eligibility",
+        "fed:req/state-department/al-19-013-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0ee2c4a2cc91423fa9df52bc7d67a5ea/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.013",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/state-department",
+      "type": "PublicOrganisation",
+      "identifier": "state-department",
+      "prefLabel": "Department of State",
+      "title": "Department of State",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "state-department"
+    },
+    {
+      "id": "fed:req/state-department/al-19-013-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-013-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Assistance supports activities and financial obligations such as tuition costs, student travel, program administration costs and other costs as they relate to the administration of the Thomas R. Pickering Graduate Foreign Affairs Fellowship Program."
+    },
+    {
+      "id": "fed:req/state-department/al-19-013-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "state-department.al-19-013-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Unrestricted by Individual Type."
+    }
+  ]
+}

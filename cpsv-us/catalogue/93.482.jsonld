@@ -1,0 +1,121 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-482",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-482",
+      "title": "Telehealth Training and Workforce Development",
+      "description": "The Licensure Portability Grant Program (LPGP) supports state professional licensing boards to carry out programs under which licensing boards of various states cooperate to develop and implement state laws and related policies that will reduce statutory and regulatory barriers to telehealth. The Telehealth Technology-Enabled Learning Program supports the connection of specialists at academic medical centers with primary care providers in rural and underserved areas, providing evidence-based training and support to help them treat patients with complex conditions in their communities. The Technology-enabled Collaborative Learning Program evaluates, develops, and expands the use of technology-enabled collaborative learning and capacity building models for health care providers and other professionals to improve retention of health care providers and increase access to health care services.",
+      "assistanceListingNumber": "93.482",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-482-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-482-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-254c-14",
+        "fed:law/42-usc-254c-18",
+        "fed:law/42-usc-254c-20"
+      ],
+      "source": [
+        "https://sam.gov/fal/e16f4d40fa304a9d81865ad2fb3ff047/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.482",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-482-website",
+        "fed:channel/health-resources-and-services-administration/al-93-482-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-482-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-482-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Licensure Portability Grant Program: competing continuation applicants and new eligible entities that are limited by statute to state professional licensing boards including but not limited to organizations that are in consortia with or associations of state licensing boards. Eligible applicants include domestic public or private entities. Telehealth Technology-Enabled Learning Program: all domestic public and private entities, nonprofit and for-profit, are eligible to apply. Domestic faith-based and community-based organizations, tribes, and tribal organizations and organizations based in the territories and freely associated states are also eligible to apply. The Technology-enabled Collaborative Learning Program: all domestic public and private entities, nonprofit and for-profit. Domestic faith-based and community-based organizations, or Tribal (governments, organizations including urban Indian organizations) based in the territories and freely associated states are also eligible."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-482-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-482-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Health care providers in rural areas and underserved areas; health professionals, scientist/researchers. The entities that will benefit from this program are health care personnel, health research personnel, policy makers, rural and underserved population and the general public."
+    },
+    {
+      "id": "fed:law/42-usc-254c-14",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 254c-14",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/254c-14"
+      ],
+      "description": "42 USC 254c-14"
+    },
+    {
+      "id": "fed:law/42-usc-254c-18",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 254c-18",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/254c-18"
+      ],
+      "description": "42 U.S.C. 254c-18"
+    },
+    {
+      "id": "fed:law/42-usc-254c-20",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 254c-20",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/254c-20"
+      ],
+      "description": "42 USC 254c-20"
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-482-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-482-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hrsa.gov/telehealth",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-482-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-482-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-443-5503.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

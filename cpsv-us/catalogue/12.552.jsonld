@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/defense-human-resources-activity/al-12-552",
+      "type": "PublicService",
+      "identifier": "defense-human-resources-activity.al-12-552",
+      "title": "National Security Education Program David L. Boren Fellowships",
+      "description": "(1) To provide the necessary resources, accountability and flexibility to meet the national security education needs of the United States, especially as such needs change over time; (2) To increase the quantity, diversity, and quality of the teaching and learning of subjects in the fields of foreign language, area studies, counterproliferation studies, and other international fields that are critical to the Nation’s interest; (3) To produce an increased pool of applicants for work in the departments and agencies of the United States Government with national security responsibilities; and (4) To expand, in conjunction with other Federal programs, the international experience, knowledge base, and perspectives on which the United States citizenry, Government employees and leaders rely.",
+      "assistanceListingNumber": "12.552",
+      "competentAuthority": [
+        "fed:org/defense-human-resources-activity"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/defense-human-resources-activity/al-12-552-applicant-eligibility",
+        "fed:req/defense-human-resources-activity/al-12-552-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/50-usc-1901-1912"
+      ],
+      "source": [
+        "https://sam.gov/fal/bd9dc3a87da54d51a4ddaf5a1c7b3e94/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.552",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/defense-human-resources-activity/al-12-552-website",
+        "fed:channel/defense-human-resources-activity/al-12-552-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/defense-human-resources-activity",
+      "type": "PublicOrganisation",
+      "identifier": "defense-human-resources-activity",
+      "prefLabel": "DEFENSE HUMAN RESOURCES ACTIVITY",
+      "title": "DEFENSE HUMAN RESOURCES ACTIVITY",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/defense-human-resources-activity/al-12-552-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "defense-human-resources-activity.al-12-552-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The award for this program is made to a nonprofit organization that administers this assistance program on behalf of DoD. The award is typically a cooperative agreement to administer this CFDA program as well as CFDA # 12.550 (The Language Flagship Grants to Institutions of Higher Education) and CFDA # 12.551 (National Security Education Program David L. Boren Scholarships). The award is reported to USASpending.gov under CFDA 12.550, which has the most funding between the three programs."
+    },
+    {
+      "id": "fed:req/defense-human-resources-activity/al-12-552-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "defense-human-resources-activity.al-12-552-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Any U.S. citizen enrolled in an accredited public or private U.S. institution of higher education (defined in 20 U.S.C. 1001 of the Higher Education Act of 1965) is eligible to apply for a graduate fellowship. Students enrolled in Federal government schools are not eligible. All applicants must be: U.S. citizens at the time of the national application deadline Have earned an undergraduate degree At least 18 years of age or older at the time of the national application deadline Planning an overseas program in an overseas location outside of Western Europe, Canada, Australia, or New Zealand Planning to study in an overseas location of which they are not a citizen Matriculated for the duration of their Boren Awards-funded program in a graduate degree program located within the United States and accredited by a body recognized by the U.S. Department of Education (For ROTC cadets and midshipmen and members of the military Reserves or National Guard) In inactive, non-drilling status for the duration of their Boren Awards-funded program In addition to these basic eligibility criteria, the Boren Awards give preference to programs based on their duration, focus on intensive study of a preferred language in a preferred overseas location, and the applicant’s field of study."
+    },
+    {
+      "id": "fed:law/50-usc-1901-1912",
+      "type": "LegalResource",
+      "uscCitation": "50 U.S.C. 1901-1912",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/50/1901"
+      ]
+    },
+    {
+      "id": "fed:channel/defense-human-resources-activity/al-12-552-website",
+      "type": "Channel",
+      "identifier": "defense-human-resources-activity.al-12-552-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.borenawards.org",
+      "ownedBy": [
+        "fed:org/defense-human-resources-activity"
+      ]
+    },
+    {
+      "id": "fed:channel/defense-human-resources-activity/al-12-552-phone",
+      "type": "Channel",
+      "identifier": "defense-human-resources-activity.al-12-552-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 571.256.0771.",
+      "ownedBy": [
+        "fed:org/defense-human-resources-activity"
+      ]
+    }
+  ]
+}

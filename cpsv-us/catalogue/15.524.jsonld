@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-524",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-524",
+      "title": "Recreation Resources Management",
+      "description": "To provide cost-share opportunities with non-Federal recreation partners (e.g., state, county, local governments, etc.), to assist in planning, development, operation, maintenance, and replacement of recreation and fish and wildlife resource facilities at partner managed Reclamation project recreation areas.",
+      "assistanceListingNumber": "15.524",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-524-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-524-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/5621013ed2f34876adc251e1ae05e458/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.524",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-524-website",
+        "fed:channel/bureau-of-reclamation/al-15-524-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-524-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-524-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Non-Federal managing partners (e.g., state, county, local government entities, etc.), that currently manage or will be managing one or more Reclamation project recreation areas."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-524-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-524-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Non-Federal recreation management partners."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-524-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-524-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: State and local governments that have managing partner agreements with Reclamation submit proposals with detailed scopes of work and budgets for recreation as well as fish and wildlife improvement projects.",
+      "endpointURL": "http://www.usbr.gov/recreation",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-524-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-524-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 303-445-3257.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

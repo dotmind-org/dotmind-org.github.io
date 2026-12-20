@@ -1,0 +1,93 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-684",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-684",
+      "title": "International Forestry Programs",
+      "description": "To extend Forest Service efforts to improve forest policies and practices internationally, address climate change, conserve and protect critical global forest environments and resources, and improve the lives of forest-dependent peoples by awarding grants to and entering into cooperative agreements with nonprofit organizations, multilateral organizations, and other individuals, organizations, institutions, and governments engaged in forest conservation and management.",
+      "assistanceListingNumber": "10.684",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-684-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-4501-4505"
+      ],
+      "source": [
+        "https://sam.gov/fal/f13d65284e6d46de84133239fe413a41/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.684",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-684-website",
+        "fed:channel/forest-service/al-10-684-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-684-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-684-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Unrestricted by Individual Type, Unrestricted by Entity Type, U.S. State Government (including the District of Columbia), Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized), County Government (inclusive of boroughs in Alaska, parishes and other governmental entities with geographic regional control and authority), Tribally Designated Housing Authority, Municipality or Township government (inclusive of cities, towns, boroughs (except in Alaska), and villages), School District Government, Foreign Government, Foreign Non-Government Nonprofit Organization, International Organization, Farmworker, Small Business Person, Other."
+    },
+    {
+      "id": "fed:law/16-usc-4501-4505",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 4501-4505",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/4501"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-684-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-684-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/about-agency/international-programs",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-684-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-684-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2026444613.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

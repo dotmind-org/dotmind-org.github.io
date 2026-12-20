@@ -1,0 +1,78 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-965",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-965",
+      "title": "Milk Loss Program",
+      "description": "The Milk Loss program will indemnify eligible dairy operations for milk that was dumped or removed without compensation from the commercial milk market due to qualifying weather events in 2023, and 2024 calendar years due to drought, wildfires, hurricanes, floods, derechos, excessive heat, winter storms, tornadoes, excessive moisture, freeze, including a polar vortex, and smoke exposure. Milk Loss assists America’s farmers and ranchers recover from these storms and disasters.",
+      "assistanceListingNumber": "10.965",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/insurance"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/business",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-965-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-328"
+      ],
+      "source": [
+        "https://sam.gov/fal/977927941c3f43299efafab4a2b9dcb1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.965",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-965-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-965-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-965-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Agriculture producers are eligible to apply."
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-965-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-965-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (717) 887-0963.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

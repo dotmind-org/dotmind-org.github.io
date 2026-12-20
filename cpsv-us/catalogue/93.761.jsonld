@@ -1,0 +1,82 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-761",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-761",
+      "title": "Evidence-Based Falls Prevention Programs Financed Solely by Prevention and Public Health Funds (PPHF)",
+      "description": "These cooperative agreements are intended to increase the number of evidence-based falls prevention programs available to older adults, while concurrently increasing the sustainability of these proven programs in the aging and disability networks. This funding also supports a cooperative agreement for a National Falls Prevention Resource Center.",
+      "assistanceListingNumber": "93.761",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit",
+        "usv:audience/business",
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-761-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/7e9c0b082c0044d5b461be0b89112b2e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.761",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-761-website",
+        "fed:channel/administration-for-community-living-acl/al-93-761-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-761-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-761-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants for grants are domestic public or private non-profit entities including state and local governments, Indian tribal governments and organizations (American Indian/Alaskan Native/Native American), faith-based organizations, community-based organizations, hospitals, and institutions of higher education. Any additional restrictions/guidance will be provided in the funding opportunity announcement(s)."
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-761-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-761-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.acl.gov",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-761-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-761-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027957342.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

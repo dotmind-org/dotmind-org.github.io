@@ -1,0 +1,97 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/doi-departmental-offices/al-15-089",
+      "type": "PublicService",
+      "identifier": "doi-departmental-offices.al-15-089",
+      "title": "DOI - HQ Experienced Services Program",
+      "description": "The Experienced Services Program (ESP) will provide support to Department of the Interior (DOI) Office of the Secretary program offices and divisions. Special emphasis will be placed on projects that support policy and program initiatives in support of DOI land and water resources. ESP participants will provide technical assistance and support to the DOI in the development and execution of projects that benefit the public. This program will provide opportunities to qualified individuals 55 years of age and older, who have specific technical skills and abilities not available or underrepresented at current DOI staffing levels. ESP participants will not replace or displace current DOI employees.",
+      "assistanceListingNumber": "15.089",
+      "competentAuthority": [
+        "fed:org/doi-departmental-offices"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/doi-departmental-offices/al-15-089-applicant-eligibility",
+        "fed:req/doi-departmental-offices/al-15-089-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/d80f23f8af5f4aa5a540a7f39a7d481e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.089",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/doi-departmental-offices/al-15-089-website",
+        "fed:channel/doi-departmental-offices/al-15-089-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/doi-departmental-offices",
+      "type": "PublicOrganisation",
+      "identifier": "doi-departmental-offices",
+      "prefLabel": "DEPARTMENTAL OFFICES",
+      "title": "DEPARTMENTAL OFFICES",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/doi-departmental-offices/al-15-089-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "doi-departmental-offices.al-15-089-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "This program is limited to qualified nonprofit organizations subject to 26 U.S.C 501(c) (3) of the tax code and must be designated by the Secretary of Labor under Title V of the Older Americans Act of 1965."
+    },
+    {
+      "id": "fed:req/doi-departmental-offices/al-15-089-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "doi-departmental-offices.al-15-089-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Public nonprofit institution/organization."
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    },
+    {
+      "id": "fed:channel/doi-departmental-offices/al-15-089-website",
+      "type": "Channel",
+      "identifier": "doi-departmental-offices.al-15-089-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.doi.gov/pmb",
+      "ownedBy": [
+        "fed:org/doi-departmental-offices"
+      ]
+    },
+    {
+      "id": "fed:channel/doi-departmental-offices/al-15-089-phone",
+      "type": "Channel",
+      "identifier": "doi-departmental-offices.al-15-089-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 997-5189.",
+      "ownedBy": [
+        "fed:org/doi-departmental-offices"
+      ]
+    }
+  ]
+}

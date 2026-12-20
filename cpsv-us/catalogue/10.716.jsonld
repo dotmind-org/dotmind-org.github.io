@@ -1,0 +1,119 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-716",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-716",
+      "title": "Infrastructure Investment and Jobs Act Prescribed Fire/Fire Recovery",
+      "description": "The Prescribed Fire/Fire Recovery program of the Forest Service aims to restore health to ecosystems that depend on fire. This is achieved through the controlled application of fire by a team of fire experts under specified weather conditions. The program addresses prescribed burning on Wildfire Crisis Strategy landscapes and across regional boundaries. It is part of the National Prescribed Fire Resource Mobilization Strategy, which was developed by a task group of incident management experts at the Forest Service. The strategy specifically addresses prescribed burning on Wildfire Crisis Strategy landscapes and across regional boundaries.",
+      "assistanceListingNumber": "10.716",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-716-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1701",
+        "fed:law/16-usc-2113a",
+        "fed:law/25-usc-3115b",
+        "fed:law/42-usc-15a"
+      ],
+      "source": [
+        "https://sam.gov/fal/a175bd8632c94931ae79a75c22dc6a7d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.716",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-716-website",
+        "fed:channel/forest-service/al-10-716-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-716-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-716-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. Territory (or Possession) Government (including freely-associated states), U.S. Federal Government, U.S. State Government (including the District of Columbia), Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized), Municipality or Township government (inclusive of cities, towns, boroughs (except in Alaska), and villages), County Government (inclusive of boroughs in Alaska, parishes and other governmental entities with geographic regional control and authority), Other Local Government Consortium, Regional Organization (Intrastate), or Other Local Government Combination, Other Special Disctrict Government, Local, State, Territorial, Tribal, Nonprofit Organization."
+    },
+    {
+      "id": "fed:law/16-usc-1701",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1701",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1701"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-2113a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2113a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2113a"
+      ]
+    },
+    {
+      "id": "fed:law/25-usc-3115b",
+      "type": "LegalResource",
+      "uscCitation": "25 U.S.C. 3115b",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/25/3115b"
+      ]
+    },
+    {
+      "id": "fed:law/42-usc-15a",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 15a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/15a"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-716-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-716-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.fs.usda.gov/",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-716-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-716-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 906-280-5491.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

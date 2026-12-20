@@ -1,0 +1,65 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-highway-administration/al-20-229",
+      "type": "PublicService",
+      "identifier": "federal-highway-administration.al-20-229",
+      "title": "Appalachian Development Highway System",
+      "description": "The Appalachian Development Highway System (ADHS) is a system of designated corridors and roadways within the 13 States that make up the Appalachian Region. The ADHS Program is aimed at timely completion of the designated ADHS. The ADHS was created by the Appalachian Regional Development Act of 1965. Its purpose was to provide a system of development highways and access roads which would contribute to economic development opportunities in the Appalachian regions of 13 States --Alabama, Georgia, Kentucky, Maryland, Mississippi, New York, North Carolina, Ohio, Pennsylvania, South Carolina, Tennessee, Virginia, and West Virginia. The ADHS program is jointly administered by the Appalachian Regional Commission and the FHWA. This Assistance Listing 20.229 created in August 2025 was included in the previous ALN 20.205, please refer to former ALN 20.205 for FY24 and FY25 financial obligations. The new Assistance Listing 20.229 will be utilized by DOT at the start of FY 2026",
+      "assistanceListingNumber": "20.229",
+      "competentAuthority": [
+        "fed:org/federal-highway-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-highway-administration/al-20-229-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/184904c2193a4e85b6b385b90c73b088/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.229",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-highway-administration/al-20-229-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-highway-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-highway-administration",
+      "prefLabel": "FEDERAL HIGHWAY ADMINISTRATION",
+      "title": "FEDERAL HIGHWAY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-highway-administration"
+    },
+    {
+      "id": "fed:req/federal-highway-administration/al-20-229-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-highway-administration.al-20-229-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The ADHS was created by the Appalachian Regional Development Act of 1965. Its purpose was to provide a system of development highways and access roads which would contribute to economic development opportunities in the Appalachian regions of 13 States - Alabama, Georgia, Kentucky, Maryland, Mississippi, New York, North Carolina, Ohio, Pennsylvania, South Carolina, Tennessee, Virginia, and West Virginia."
+    },
+    {
+      "id": "fed:channel/federal-highway-administration/al-20-229-phone",
+      "type": "Channel",
+      "identifier": "federal-highway-administration.al-20-229-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (317) 226-5307.",
+      "ownedBy": [
+        "fed:org/federal-highway-administration"
+      ]
+    }
+  ]
+}

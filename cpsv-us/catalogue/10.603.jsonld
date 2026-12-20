@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/foreign-agricultural-service/al-10-603",
+      "type": "PublicService",
+      "identifier": "foreign-agricultural-service.al-10-603",
+      "title": "Emerging Markets Program",
+      "description": "The primary objective of the Emerging Markets Program is to promote, enhance, or expand the exports of U.S. agricultural commodities to overseas emerging markets through cost-share assistance to eligible organizations that implement activities aimed at enhancing the food and rural business systems of eligible emerging markets.",
+      "assistanceListingNumber": "10.603",
+      "competentAuthority": [
+        "fed:org/foreign-agricultural-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/foreign-agricultural-service/al-10-603-applicant-eligibility",
+        "fed:req/foreign-agricultural-service/al-10-603-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/b4f92a1ef51641a19c7950e4df267952/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.603",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/foreign-agricultural-service",
+      "type": "PublicOrganisation",
+      "identifier": "foreign-agricultural-service",
+      "prefLabel": "Foreign Agricultural Service",
+      "title": "Foreign Agricultural Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "foreign-agricultural-service"
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-603-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-603-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be a: (1) U. S. agricultural or agribusiness organization -- nonprofit, trade association, university, consultant group (under certain conditions), (2) State Department of Agriculture, (3) USDA agency (or other Federal agency involved in agricultural issues), or (4) commercial entities."
+    },
+    {
+      "id": "fed:req/foreign-agricultural-service/al-10-603-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "foreign-agricultural-service.al-10-603-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "All EMP projects must fall into at least one of the following four categories: (a) Market Assessments: Assistance to teams (consisting primarily of agricultural consultants, agricultural producers, other persons from the private sector, and government officials expert in assessing the food and rural business systems of other countries) to enable those teams to make assessments of the food and rural business systems needs of the target market. This type of EMP project must accomplish all three of the following elements: 1. Conduct an assessment of the food and rural business system needs of an emerging market; 2. Make recommendations on measures necessary to enhance the effectiveness of those systems, including potential reductions in trade barriers; and 3. Identify opportunities and projects to enhance the effectiveness of the emerging market’s food and rural business systems. (b) Subsistence Travel to Emerging Markets: Assistance to enable United States food and rural business system experts, including United States agricultural producers and other United States individuals knowledgeable in agricultural and agribusiness matters, to assist in transferring knowledge and expertise to entities from emerging markets. (c) Subsistence Travel to the United States: Assistance to enable individuals designated by emerging markets to consult with such United States experts to enhance the food and rural business systems of such emerging markets and to transfer knowledge and expertise to such emerging markets. (d) Technical Training: Technical assistance to enable individuals or other entities to carry out recommendations, projects, and opportunities in emerging markets. Proposals that do not fall into one or more of the four categories above, regardless of previous guidance provided regarding the EMP, are not eligible for consideration under the program."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-098",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-098",
+      "title": "Reimbursement Transportation Cost Payment Program for Geographically Disadvantaged Farmers and Ranchers",
+      "description": "The intended goal of the program is to provide direct reimbursement payments to a geographically disadvantaged farmer or rancher who transports an agricultural commodity, or inputs used to produce an agricultural commodity during a fiscal year. Input transportation cost are transportation costs of inputs used to produce an agricultural commodity including, but not limited to, air, ocean, and land freight of chemicals, feed, fertilizer, fuel, seeds, plants, supplies, equipment parts, and other inputs. The Farm Service Agency (FSA), Deputy Administrator for Farm Programs (DAFP) administers RTCP. The program will be carried out in the field by FSA State and county committee and FSA employees. State and local governments and their political subdivisions and related agencies are not eligible for RTCP payments.",
+      "assistanceListingNumber": "10.098",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-098-applicant-eligibility",
+        "fed:req/farm-service-agency/al-10-098-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-8792",
+        "fed:law/pl-117-103"
+      ],
+      "source": [
+        "https://sam.gov/fal/d62c2e598d8148ddb5fe516dc929ba90/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.098",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/farm-service-agency/al-10-098-website",
+        "fed:channel/farm-service-agency/al-10-098-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-098-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-098-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible to receive program benefits, a geographically disadvantaged farmer or rancher must: (1) Be a producer of an eligible agricultural commodity in substantial commercial quantities (2) Incur transportation costs for the transportation of the agricultural commodity or input used to produce the agriculture commodity (3) Submit an application for payment during the specified period applicable for each fiscal year. (4) Be in compliance with conservation and wetland protection requirements on all their land (5) Be a citizen of or legal resident alien of the U.S. Eligible commodities include any agricultural commodity (including horticulture, aquaculture, and floriculture) food, feed, fiber, livestock (including elk, reindeer, bison, horses, and deer), insects or products thereof."
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-098-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-098-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The U.S. farmers and ranchers outside the continental U.S. (the 48 contiguous U.S.) receive the ultimate benefit from the program because they operate at a competitive disadvantage relative to farmers and ranchers in the continental U.S. This disadvantage is due to the high cost of transporting agricultural commodities from those areas to markets in the continental U.S. and in other countries, and the high cost of transporting agricultural inputs to those areas. Geographically disadvantage farmers and ranchers located in Hawaii, Alaska, or an insular area such as the Commonwealth of Puerto Rico, Guam, American Samoa, the Commonwealth of the Northern Mariana Islands, the Federated States of Micronesia, the Republic of the Marshall Islands, the Republic of Palau, and the Virgin Islands of the U.S. are the primary beneficiaries."
+    },
+    {
+      "id": "fed:law/7-usc-8792",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 8792",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/8792"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-103",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-103",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/103"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-098-website",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-098-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fsa.usda.gov/programs-and-services/price-support/RTCP-Program/index",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/farm-service-agency/al-10-098-phone",
+      "type": "Channel",
+      "identifier": "farm-service-agency.al-10-098-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-690-1612.",
+      "ownedBy": [
+        "fed:org/farm-service-agency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/corporation-for-national-and-community-service/al-94-002",
+      "type": "PublicService",
+      "identifier": "corporation-for-national-and-community-service.al-94-002",
+      "title": "AmeriCorps Seniors Retired and Senior Volunteer Program (RSVP) 94.002",
+      "description": "RSVP engages people ages 55 and older to address a wide range of community needs. AmeriCorps Seniors’ volunteers in RSVP recruit and manage other volunteers, mentor and tutor children, support workforce and job readiness skill development, provide disaster preparedness and mitigation assistance, and serve veterans and military families, among other critical community needs. AmeriCorps Seniors’ volunteers in RSVP choose how, where, and when they want to serve, with commitments ranging from a few hours to 40 hours per week.",
+      "assistanceListingNumber": "94.002",
+      "competentAuthority": [
+        "fed:org/corporation-for-national-and-community-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/corporation-for-national-and-community-service/al-94-002-applicant-eligibility",
+        "fed:req/corporation-for-national-and-community-service/al-94-002-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-5001"
+      ],
+      "source": [
+        "https://sam.gov/fal/74b09c0b3a2b40e7b5b43ece13007421/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=94.002",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/corporation-for-national-and-community-service/al-94-002-website",
+        "fed:channel/corporation-for-national-and-community-service/al-94-002-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/corporation-for-national-and-community-service",
+      "type": "PublicOrganisation",
+      "identifier": "corporation-for-national-and-community-service",
+      "prefLabel": "Corporation for National and Community Service",
+      "title": "Corporation for National and Community Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "corporation-for-national-and-community-service"
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-002-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-002-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "See the program's Notice of Funding Availability/Opportunity."
+    },
+    {
+      "id": "fed:req/corporation-for-national-and-community-service/al-94-002-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "corporation-for-national-and-community-service.al-94-002-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individuals who serve as RSVP volunteers must be age 55 and older who are willing to volunteer on a regular basis by serving in a diverse range of activities that meet specific community needs. See the program's Notice of Federal Funding for additional information."
+    },
+    {
+      "id": "fed:law/42-usc-5001",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 5001",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/5001"
+      ]
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-002-website",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-002-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://americorps.gov",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    },
+    {
+      "id": "fed:channel/corporation-for-national-and-community-service/al-94-002-phone",
+      "type": "Channel",
+      "identifier": "corporation-for-national-and-community-service.al-94-002-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-606-6727.",
+      "ownedBy": [
+        "fed:org/corporation-for-national-and-community-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-geological-survey/al-15-805",
+      "type": "PublicService",
+      "identifier": "us-geological-survey.al-15-805",
+      "title": "Assistance to State Water Resources Research Institutes",
+      "description": "To provide financial support to Water Resources Research Institutes located at designated State universities in each of the 50 States, Puerto Rico, the District of Columbia, Guam, the Virgin Islands, American Samoa, the Commonwealth of the Northern Mariana Islands, and the Federated States of Micronesia for research, information transfer and student training on one or more aspects of priority water problems.",
+      "assistanceListingNumber": "15.805",
+      "competentAuthority": [
+        "fed:org/us-geological-survey"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/us-geological-survey/al-15-805-applicant-eligibility",
+        "fed:req/us-geological-survey/al-15-805-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-58"
+      ],
+      "source": [
+        "https://sam.gov/fal/ef99336029b544a0ad28a73ce0bf721e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.805",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-geological-survey/al-15-805-website",
+        "fed:channel/us-geological-survey/al-15-805-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-geological-survey",
+      "type": "PublicOrganisation",
+      "identifier": "us-geological-survey",
+      "prefLabel": "U. S. Geological Survey",
+      "title": "U. S. Geological Survey",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "geological-survey"
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-805-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-805-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "One University Water Research Institute is authorized in each State and other jurisdictions specified in Section 104. Other colleges and universities within a State are encouraged to participate in the program in cooperation with the designated Institute."
+    },
+    {
+      "id": "fed:req/us-geological-survey/al-15-805-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-geological-survey.al-15-805-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Researchers at qualified universities and colleges in the State through the designated Institute for the State."
+    },
+    {
+      "id": "fed:law/pl-117-58",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-58",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/58"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-805-website",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-805-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: This program is subject to the provisions of 2 CFR Part 200 and Department of the Interior regulations 2 CFR Part 1402 and 43 CFR Part 12. Application form Standard Form (SF) 424 must be used. The application requirements as contained in the announcement package and the above regulations must be used for this program. Applications may be made only through the internet site http://www.grants.gov.",
+      "endpointURL": "http://water.usgs.gov/wrri/",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    },
+    {
+      "id": "fed:channel/us-geological-survey/al-15-805-phone",
+      "type": "Channel",
+      "identifier": "us-geological-survey.al-15-805-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 208-861-2866.",
+      "ownedBy": [
+        "fed:org/us-geological-survey"
+      ]
+    }
+  ]
+}

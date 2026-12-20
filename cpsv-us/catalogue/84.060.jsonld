@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-060",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-060",
+      "title": "Indian Education Grants to Local Educational Agencies",
+      "description": "To address (1) the unique educational and culturally related academic needs of Indian students, so that these students can meet the challenging state performance standards expected of all students, (2) to ensure that Indian students gain knowledge and understanding of Native communities, languages, Tribal histories, traditions, and cultures; and (3) to ensure that teachers, principals, other school leaders and other staff who serve Indian students have the ability to provide culturally appropriate and effective instruction. This program is the Department's principal vehicle for addressing the particular needs of Indian children.",
+      "assistanceListingNumber": "84.060",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-060-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-060-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4c0761162e914b7fae41eaf0dc3a23a9/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.060",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-060-website",
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-060-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-060-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-060-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Local educational agencies (LEAs) that enroll at least 10 Indian children or in which Indians constitute at least 25 percent of the total enrollment. These requirements do not apply to LEAs serving Indian children in Alaska, California, and Oklahoma or located on, or in proximity to, an Indian reservation. Schools that receive funding from the Department of the Interior (DOI) Bureau of Indian Education (BIE) under Section 1130 of the Education Amendments of 1978, 25 U.S.C. 2001, are eligible to participate in this program. If an eligible LEA does not apply, an Indian tribe or an Indian organization that makes up at least half of the LEAs' Indian students may apply in lieu of the LEA. If no eligible LEA or Indian tribe or Indian organization applies for a grant, an Indian community-based organization may apply."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-060-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-060-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible Indian children enrolled in eligible local educational agencies, BIE-funded schools, Indian organizations, and Indian Community Based Organizations."
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-060-website",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-060-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The LEA annually submits to the Department of Education an application describing its proposed project. Application forms are available from the headquarters office.",
+      "endpointURL": "http://www.ed.gov/about/offices/list/oese/oie/programs.html",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-060-phone",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-060-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 453-5593.",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    }
+  ]
+}

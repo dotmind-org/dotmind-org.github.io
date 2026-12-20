@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-570",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-570",
+      "title": "Bay-Delta Restoration Program",
+      "description": "The CALFED Water Use Efficiency Grant program promotes projects that emphasize water use efficiency and conservation activities that result in benefits for the California-Bay Delta.",
+      "assistanceListingNumber": "15.570",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-570-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-570-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/384e4f56142746438f960f292376fe83/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.570",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-570-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-570-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Indian tribes, irrigation districts, water districts, or other organizations with water or power delivery authority. Applicants must be located in the CALFED solution area. For the geographic extent of the CALFED Solution Area please refer to the map available at https://www.usbr.gov/mp/watershare/docs/calfed-solution-area.pdf."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-570-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-570-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "California Bay-Delta CALFED Solution Area"
+    }
+  ]
+}

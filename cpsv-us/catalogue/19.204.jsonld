@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-oceans-and-intl-environmental-and-scientific-affairs/al-19-204",
+      "type": "PublicService",
+      "identifier": "bureau-of-oceans-and-intl-environmental-and-scientific-affairs.al-19-204",
+      "title": "Fishermen's Guaranty Fund",
+      "description": "To provide for reimbursement of losses incurred as a result of the seizure of a U.S. commercial fishing vessel by a foreign country on the basis of rights or claims in territorial waters or on the high seas, which are not recognized by the United States. Effective November 28, 1990, the United States acknowledges the authority of coastal States to manage highly migratory species, thus reducing the basis for valid claims under the Fishermen's Protective Act.",
+      "assistanceListingNumber": "19.204",
+      "competentAuthority": [
+        "fed:org/bureau-of-oceans-and-intl-environmental-and-scientific-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/individual",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-oceans-and-intl-environmental-and-scientific-affairs/al-19-204-applicant-eligibility",
+        "fed:req/bureau-of-oceans-and-intl-environmental-and-scientific-affairs/al-19-204-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/db45ee7b60c74e8bb6f39bd811814234/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=19.204",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-oceans-and-intl-environmental-and-scientific-affairs/al-19-204-website",
+        "fed:channel/bureau-of-oceans-and-intl-environmental-and-scientific-affairs/al-19-204-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-oceans-and-intl-environmental-and-scientific-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-oceans-and-intl-environmental-and-scientific-affairs",
+      "prefLabel": "BUREAU OF OCEANS & INTL ENVIRONMENTAL & SCIENTIFIC AFFAIRS",
+      "title": "BUREAU OF OCEANS & INTL ENVIRONMENTAL & SCIENTIFIC AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/bureau-of-oceans-and-intl-environmental-and-scientific-affairs/al-19-204-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-oceans-and-intl-environmental-and-scientific-affairs.al-19-204-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Must be a U.S. citizen and the owner or charterer of a fishing vessel documented as such by the United States. Reimbursement of losses and costs (other than fines, license fees, registration fees and other direct costs which are reimbursable through the Secretary of State) incurred as a result of seizure. The vessel must be documented or certified under the laws of the United States."
+    },
+    {
+      "id": "fed:req/bureau-of-oceans-and-intl-environmental-and-scientific-affairs/al-19-204-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-oceans-and-intl-environmental-and-scientific-affairs.al-19-204-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Must be a U.S. citizen and the owner or charterer of a fishing vessel documented as such by the United States, and must have paid a premium fee, if one is required, for the year in which the seizure occurs."
+    },
+    {
+      "id": "fed:channel/bureau-of-oceans-and-intl-environmental-and-scientific-affairs/al-19-204-website",
+      "type": "Channel",
+      "identifier": "bureau-of-oceans-and-intl-environmental-and-scientific-affairs.al-19-204-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Any owner desiring to enter into an agreement with the Secretary of State under the authority of Section 7 of the Act shall make application to the Office Director, Office of Marine Conservation, Bureau of Oceans and International Environmental and Scientific Affairs, Room 5806, Department of State, Washington, DC 20520-7818. The application shall be accompanied by a fee if required, in the amount established by a fee schedule in effect at the time of application. After agreement is executed, no fee paid or portion thereof is returnable. Application for reimbursement of losses will be accepted only from insured owners.",
+      "endpointURL": "https://www.state.gov/about-us-bureau-of-oceans-and-international-environmental-and-scientific-affairs/",
+      "ownedBy": [
+        "fed:org/bureau-of-oceans-and-intl-environmental-and-scientific-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-oceans-and-intl-environmental-and-scientific-affairs/al-19-204-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-oceans-and-intl-environmental-and-scientific-affairs.al-19-204-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 647-4000.",
+      "ownedBy": [
+        "fed:org/bureau-of-oceans-and-intl-environmental-and-scientific-affairs"
+      ]
+    }
+  ]
+}

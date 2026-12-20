@@ -1,0 +1,66 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/education-department/al-84-910",
+      "type": "PublicService",
+      "identifier": "education-department.al-84-910",
+      "title": "Gallaudet University",
+      "description": "In fulfillment of the Education of the Deaf Act, Title I, Part A and Section 207, Gallaudet University (University) operates as a private, nonprofit institution of higher education (IHE) located in Washington, DC. The University received its federal charter in 1864, and since has sought to provide high-quality, bilingual (American Sign Language and English) undergraduate, graduate, and continuing education programs for deaf and hard of hearing individuals, and for hearing students wishing to pursue careers in fields related to deafness.",
+      "assistanceListingNumber": "84.910",
+      "competentAuthority": [
+        "fed:org/education-department"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/education-department/al-84-910-applicant-eligibility",
+        "fed:req/education-department/al-84-910-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/1-usc-207"
+      ],
+      "source": [
+        "https://sam.gov/fal/b79c507903de460babc7c36cfcfc3cba/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.910",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/education-department",
+      "type": "PublicOrganisation",
+      "identifier": "education-department",
+      "prefLabel": "Department of Education",
+      "title": "Department of Education",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "education-department"
+    },
+    {
+      "id": "fed:req/education-department/al-84-910-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-910-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Other."
+    },
+    {
+      "id": "fed:req/education-department/al-84-910-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "education-department.al-84-910-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Other refers to K-12 students, who may receive benefits as well via GU’s appropriation."
+    },
+    {
+      "id": "fed:law/1-usc-207",
+      "type": "LegalResource",
+      "uscCitation": "1 U.S.C. 207",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/1/207"
+      ],
+      "description": "Education of the Deaf Act"
+    }
+  ]
+}

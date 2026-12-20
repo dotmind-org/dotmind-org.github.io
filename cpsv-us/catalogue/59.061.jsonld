@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-061",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-061",
+      "title": "State Trade Expansion",
+      "description": "Grants made to state governments to increase the number of small businesses that are exporting and increase the value of exports for those small businesses that export.",
+      "assistanceListingNumber": "59.061",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-061-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-061-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-111-240"
+      ],
+      "source": [
+        "https://sam.gov/fal/9aaace1e2f134aef964aca5c96125e0e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.061",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/small-business-administration/al-59-061-website",
+        "fed:channel/small-business-administration/al-59-061-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-061-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-061-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "States, defined as the 50 states, District of Columbia, Puerto Rico, US Virgin Islands, Guam, American Samoa, and the Commonwealth of Northern Mariana Islands."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-061-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-061-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Small Business Person."
+    },
+    {
+      "id": "fed:law/pl-111-240",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 111-240",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/111/public/240"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-061-website",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-061-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.sba.gov/step",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/small-business-administration/al-59-061-phone",
+      "type": "Channel",
+      "identifier": "small-business-administration.al-59-061-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-205-6752.",
+      "ownedBy": [
+        "fed:org/small-business-administration"
+      ]
+    }
+  ]
+}

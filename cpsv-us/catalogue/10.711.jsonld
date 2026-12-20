@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-711",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-711",
+      "title": "Forest Service 638 Authority for Tribes",
+      "description": "The Forest Service received authority for demonstration projects with tribes and tribal organizations to perform administrative, management, and other functions of programs under the Tribal Forest Protection Act through a contract or agreement under the Indian Self-Determination and Education Assistance Act.",
+      "assistanceListingNumber": "10.711",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-711-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/25-usc-3115b"
+      ],
+      "source": [
+        "https://sam.gov/fal/4e96399060d843d8b7156b8d95f6ef4d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.711",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-711-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-711-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Only federally recognized Indian Tribes or Tribal organizations as defined in 25 USC 5304, are eligible for this program."
+    },
+    {
+      "id": "fed:law/25-usc-3115b",
+      "type": "LegalResource",
+      "uscCitation": "25 U.S.C. 3115b",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/25/3115b"
+      ]
+    }
+  ]
+}

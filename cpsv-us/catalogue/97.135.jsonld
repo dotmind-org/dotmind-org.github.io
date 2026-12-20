@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-coast-guard/al-97-135",
+      "type": "PublicService",
+      "identifier": "us-coast-guard.al-97-135",
+      "title": "National Nonprofit Organization Recreational Boating Safety Grant Program",
+      "description": "The mission of the National RBS Program is to ensure the public has a safe, secure, and enjoyable recreational boating experience by implementing programs designed to minimize the loss of life, personal injury, and property damage while cooperating with environmental and national security efforts via cooperative agreements to nonprofit organizations.",
+      "assistanceListingNumber": "97.135",
+      "competentAuthority": [
+        "fed:org/us-coast-guard"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/us-coast-guard/al-97-135-applicant-eligibility",
+        "fed:req/us-coast-guard/al-97-135-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/46-usc-131"
+      ],
+      "source": [
+        "https://sam.gov/fal/1631dc3909c94f8fac6f463e38211a32/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.135",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-coast-guard/al-97-135-website",
+        "fed:channel/us-coast-guard/al-97-135-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-coast-guard",
+      "type": "PublicOrganisation",
+      "identifier": "us-coast-guard",
+      "prefLabel": "U.S. COAST GUARD",
+      "title": "U.S. COAST GUARD",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "coast-guard"
+    },
+    {
+      "id": "fed:req/us-coast-guard/al-97-135-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-coast-guard.al-97-135-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants must be a nongovernmental organization. Applicants must be designated as a nonprofit organization with tax-exempt status by the Internal Revenue Service (IRS) in accordance with 26 U.S.C. § 501(c)(3). Applicants must demonstrate the ability to provide recreational boating safety services via one of the definitions of national-in-scope published in the Notice of Funding Opportunity. Applicants must demonstrate that one of their primary functions is to provide services to the public."
+    },
+    {
+      "id": "fed:req/us-coast-guard/al-97-135-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-coast-guard.al-97-135-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: Anyone/general public."
+    },
+    {
+      "id": "fed:law/46-usc-131",
+      "type": "LegalResource",
+      "uscCitation": "46 U.S.C. 131",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/46/131"
+      ]
+    },
+    {
+      "id": "fed:channel/us-coast-guard/al-97-135-website",
+      "type": "Channel",
+      "identifier": "us-coast-guard.al-97-135-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://uscgboating.org/grants/nonprofit-grants.php",
+      "ownedBy": [
+        "fed:org/us-coast-guard"
+      ]
+    },
+    {
+      "id": "fed:channel/us-coast-guard/al-97-135-phone",
+      "type": "Channel",
+      "identifier": "us-coast-guard.al-97-135-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023721055.",
+      "ownedBy": [
+        "fed:org/us-coast-guard"
+      ]
+    }
+  ]
+}

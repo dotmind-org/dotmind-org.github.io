@@ -1,13 +1,41 @@
 [
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status",
+    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status/us-citizen",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status"
+      }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Citizenship and immigration statuses"
+        "@value": "U.S. citizen"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status/qualified-alien",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Any of the categories listed as a qualified alien in 8 U.S.C. 1641(b), for federal public benefits."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Qualified alien"
       }
     ]
   },
@@ -58,42 +86,14 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status/us-citizen",
+    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status"
-      }
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "U.S. citizen"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status/qualified-alien",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#definition": [
-      {
-        "@language": "en",
-        "@value": "Any of the categories listed as a qualified alien in 8 U.S.C. 1641(b), for federal public benefits."
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Qualified alien"
+        "@value": "Citizenship and immigration statuses"
       }
     ]
   }

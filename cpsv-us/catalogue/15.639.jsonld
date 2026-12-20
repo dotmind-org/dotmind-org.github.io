@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-639",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-639",
+      "title": "Tribal Wildlife Grants",
+      "description": "Support the development and implementation of programs for the benefit of wildlife and their habitats and species of Tribal cultural or traditional importance, including species that are not hunted or fished.",
+      "assistanceListingNumber": "15.639",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-639-applicant-eligibility",
+        "fed:req/us-fish-and-wildlife-service/al-15-639-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-4601-4-thru-11",
+        "fed:law/pl-108-108"
+      ],
+      "source": [
+        "https://sam.gov/fal/f10ff828111f4bcda9eb0832d338cd11/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.639",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-639-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-639-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-639-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-639-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Participation is limited to Federally recognized Indian tribal governments."
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-639-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-639-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Anyone/General Public (While direct participation is limited to Federally recognized Indian tribal governments, the general public will ultimately benefit from these wildlife conservation measures)."
+    },
+    {
+      "id": "fed:law/16-usc-4601-4-thru-11",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 4601-4 thru 11",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/4601-4"
+      ]
+    },
+    {
+      "id": "fed:law/pl-108-108",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 108-108",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/108/public/108"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-639-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-639-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: *F25AS00265: https://www.grants.gov/search-results-detail/358603 *NOFO Opened March 28, 2025",
+      "endpointURL": "https://www.fws.gov/service/tribal-wildlife-grants",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-639-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-639-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (360)604-2531.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

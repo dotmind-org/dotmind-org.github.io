@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institute-of-food-and-agriculture/al-10-515",
+      "type": "PublicService",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-515",
+      "title": "Renewable Resources Extension Act",
+      "description": "The goal of this program is to support Extension activities designed to assist forest and range landowners and managers in making resource management decisions based on research findings and to support extension projects that focus on forest and rangeland renewable resources of national or regional relevance. Forest and rangeland resources include vegetation, water, fisheries and wildlife, soil, and recreation.",
+      "assistanceListingNumber": "10.515",
+      "competentAuthority": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/national-institute-of-food-and-agriculture/al-10-515-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1671-1676"
+      ],
+      "source": [
+        "https://sam.gov/fal/4cda2eb12d9c40c59295a73d714897ad/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.515",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-515-website",
+        "fed:channel/national-institute-of-food-and-agriculture/al-10-515-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institute-of-food-and-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "national-institute-of-food-and-agriculture",
+      "prefLabel": "National Institute of Food and Agriculture",
+      "title": "National Institute of Food and Agriculture",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institute-of-food-and-agriculture"
+    },
+    {
+      "id": "fed:req/national-institute-of-food-and-agriculture/al-10-515-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-515-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "RREA: In accordance with the Renewable Resources Extension Act of 1978, applications may only be submitted by the 1862 and 1890 land-grant institutions. RREA-NFF: Applicants for the RREA-NFF must meet all the requirements discussed in this NOFO. Applications may only be submitted by 1862 (7 CFR 3430.2, 7 U.S.C. 301 et seq; and 7 U.S.C. 7601(1)) and 1890 land-grant institutions (7 U.S.C. 7601(2) and 7 CFR3430.2). Project Directors must have an Extension appointment. An Extension appointment is a formal appointment by an Extension Director/Administrator in the institution’s extension service. Failure to meet the eligibility criteria by the application deadline may result in exclusion from consideration or preclude NIFA from making an award."
+    },
+    {
+      "id": "fed:law/16-usc-1671-1676",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1671-1676",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1671"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-515-website",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-515-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://nifa.usda.gov/program/renewable-resources-extension-act-capacity-grant",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institute-of-food-and-agriculture/al-10-515-phone",
+      "type": "Channel",
+      "identifier": "national-institute-of-food-and-agriculture.al-10-515-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-590-6049.",
+      "ownedBy": [
+        "fed:org/national-institute-of-food-and-agriculture"
+      ]
+    }
+  ]
+}

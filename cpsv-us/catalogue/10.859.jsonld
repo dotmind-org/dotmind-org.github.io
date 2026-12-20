@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-859",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-859",
+      "title": "Assistance to High Energy Cost Communities",
+      "description": "The purpose of this grant program is to assure access to adequate and reliable energy services for persons in extremely high energy cost communities by providing financial assistance to acquire, construct, extend, upgrade, and otherwise improve energy generation, transmission, or distribution facilities serving the community.",
+      "assistanceListingNumber": "10.859",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-859-applicant-eligibility",
+        "fed:req/rural-utilities-service/al-10-859-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-918a"
+      ],
+      "source": [
+        "https://sam.gov/fal/753f962ae81f4b58a217c7dd0c783732/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.859",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-utilities-service/al-10-859-website",
+        "fed:channel/rural-utilities-service/al-10-859-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-859-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-859-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include States, political subdivisions of States, for-profit and non-profit businesses, cooperatives, associations, organizations, and other entities organized under the laws of States, Indian tribes, tribal entities, and individuals. The governments and entities located in any U.S. Territory/possession or other area authorized by law to receive the services and programs of the Rural Utilities Service or the Rural Electrification Act of 1936, as amended, are also eligible."
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-859-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-859-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Projects must serve rural communities in which the annual average residential expenditure for home energy is at least 275 percent of the national average. Energy cost eligibility benchmarks are included in the published Notice of Funding Availability."
+    },
+    {
+      "id": "fed:law/7-usc-918a",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 918a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/918a"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-859-website",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-859-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/high-energy-cost-grants",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-859-phone",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-859-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2027209545.",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    }
+  ]
+}

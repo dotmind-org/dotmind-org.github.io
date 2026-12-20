@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/small-business-administration/al-59-011",
+      "type": "PublicService",
+      "identifier": "small-business-administration.al-59-011",
+      "title": "Small Business Investment Companies",
+      "description": "To establish privately owned and managed Small Business Investment Companies (SBICs), which are licensed and regulated by the U.S. Small Business Administration (SBA), and to issue debt to licensed SBICs that may provide private equity capital and long term loan funds to small businesses and provide advisory services to small businesses in which they invest.",
+      "assistanceListingNumber": "59.011",
+      "competentAuthority": [
+        "fed:org/small-business-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/small-business-administration/al-59-011-applicant-eligibility",
+        "fed:req/small-business-administration/al-59-011-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1640b6baa40543c89cdbf963c36fd6b8/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=59.011",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/small-business-administration",
+      "type": "PublicOrganisation",
+      "identifier": "small-business-administration",
+      "prefLabel": "Small Business Administration",
+      "title": "Small Business Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "small-business-administration"
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-011-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-011-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Any chartered small business investment company having private capital of not less than $5 million, having qualified management, giving evidence of sound operation, and establishing the need for SBIC financing in the geographic area in which the applicant proposes to operate. For more information, please go to: https://www.sba.gov/partners/sbics/apply-be-sbic#section-header-4."
+    },
+    {
+      "id": "fed:req/small-business-administration/al-59-011-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "small-business-administration.al-59-011-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Individual businesses (single proprietorship, partnership or corporation) which satisfy the established criteria of a small business. For more information, please go to: https://www.sba.gov/partners/sbics/apply-be-sbic#section-header-6."
+    }
+  ]
+}

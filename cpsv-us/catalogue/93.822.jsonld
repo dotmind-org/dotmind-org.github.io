@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-822",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-822",
+      "title": "Health Careers Opportunity Program (HCOP)",
+      "description": "The Health Careers Opportunity Program (HCOP), also known as the National HCOP Academies, strives to develop a more competitive applicant pool to build the health professions. The Program's goal is to provide students from economically and educationally disadvantaged backgrounds who are interested in pursuing a health profession to develop the needed skills to compete for, enter, and graduate from a health or allied health professions program, graduate program in behavioral and mental health, and/or programs for the training of physician assistants. HCOP strives to improve retention, matriculation and graduation rates by implementing tailored enrichment programs designed to address the academic and social needs of trainees from disadvantaged backgrounds. It also provides opportunities for community-based health professions training, emphasizing experiences in underserved communities. HCOP focuses on three key milestones of education: (1) graduation from high school; (2) retention and graduation from college; and (3) acceptance, retention, and completion of a health career’s degree program.",
+      "assistanceListingNumber": "93.822",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-822-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-822-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/f7e33963032f4154acbe00c5167a257a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.822",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-822-website",
+        "fed:channel/health-resources-and-services-administration/al-93-822-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-822-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-822-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include accredited schools of medicine, osteopathic medicine, public health, dentistry, veterinary medicine, optometry, pharmacy, allied health, chiropractic, podiatric medicine, public and nonprofit private schools that offer graduate programs in behavioral and mental health, programs for the training of physician assistants, and other public or private nonprofit health or educational entities including community, technical and tribal colleges. HCOP grant programs may only operate in the fifty (50) states, the District of Columbia, Commonwealth of Puerto Rico, Commonwealth of Northern Mariana Islands, the U.S. Virgin Islands, Guam, American Samoa, the Republic of Palau, Republic of the Marshall Islands, and the Federated States of Micronesia. Federally Recognized Indian Tribal Government and Native American Organizations may apply if they are otherwise eligible."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-822-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-822-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible participants of the HCOP grant program must a) meet the definition of economically disadvantaged or be from an “educationally disadvantaged” background and b) express an interest in pursuing a health degree program. Individuals must be U.S. citizens, non-citizen nationals, or foreign nationals who possess a visa permitting permanent residence in the United States. An individual will be determined to be disadvantaged if he or she comes from a background that has inhibited the individual from obtaining the knowledge, skills, and abilities required to enroll in and graduate from a health professions school or program providing education or training in an allied health profession; or comes from a family with an annual income below a level based on low income thresholds according to family size published by the Bureau of the Census, adjusted annually for changes in the Consumer Price Index, and adjusted by the Secretary for use in health professions programs."
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-822-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-822-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://bhw.hrsa.gov/grants/healthcareers",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-822-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-822-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (301)594-4479.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

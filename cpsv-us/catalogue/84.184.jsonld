@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-184",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-184",
+      "title": "School Safely National Activities",
+      "description": "To improve students' safety and well-being during and after the school day.",
+      "assistanceListingNumber": "84.184",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-184-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-184-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/030ddd86898444d88c3cacfc1faacde3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.184",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-184-website",
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-184-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-184-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-184-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Primarily State educational agencies, and local educational agencies. Some subgrant programs include institutions of higher education as eligible entities."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-184-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-184-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State educational agencies, local educational agencies, institutions of higher education, students, teachers, and other school personnel, and public and private organizations and institutions will benefit."
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-184-website",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-184-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: 2 CFR 3474, 2 CFR 3485, 34 CFR 299, and the Education Department General Education Regulations in 34 CFR 75, 77, 79, 81, 82, 84, 97, 98, and 99 apply to this program. Applications or proposals must be prepared and submitted in accordance with applicable program announcements.",
+      "endpointURL": "https://oese.ed.gov/offices/office-of-formula-grants/safe-supportive-schools/",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-184-phone",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-184-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202)453-6715.",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    }
+  ]
+}

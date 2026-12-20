@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/maritime-administration/al-20-823",
+      "type": "PublicService",
+      "identifier": "maritime-administration.al-20-823",
+      "title": "Port Infrastructure Development Program",
+      "description": "The program makes discretionary grants to improve port facilities at coastal seaports, inland river ports, and Great Lakes ports for the purpose of improving the safety, efficiency, or reliability of the movement of goods through ports and intermodal connections to ports. The program also has a limited allowance for certain development phase activities.",
+      "assistanceListingNumber": "20.823",
+      "competentAuthority": [
+        "fed:org/maritime-administration"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/maritime-administration/al-20-823-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d1f11fba210e4ec8ab7225dcc6eef2bb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.823",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/maritime-administration",
+      "type": "PublicOrganisation",
+      "identifier": "maritime-administration",
+      "prefLabel": "MARITIME ADMINISTRATION",
+      "title": "MARITIME ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "maritime-administration"
+    },
+    {
+      "id": "fed:req/maritime-administration/al-20-823-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "maritime-administration.al-20-823-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants for PIDP discretionary grant awards include: A State, a political subdivision of a State, or a local government, a public agency or publicly chartered authority established by one or more States, a special purpose district with a transportation function, an Indian Tribe as defined in section 4 of the Indian Self-Determination and Education Assistance Act (25 U.S.C. 5304), or a consortium of Indian Tribes, a multistate or multijurisdictional group of entities listed above, or a lead entity described above jointly with a private entity or group of private entities, including the owners or operators of a facility, or collection of facilities at a port."
+    }
+  ]
+}

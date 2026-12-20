@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/substance-abuse-and-mental-health-services-administration/al-93-104",
+      "type": "PublicService",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-104",
+      "title": "Comprehensive Community Mental Health Services for Children with Serious Emotional Disturbances (SED)",
+      "description": "To provide comprehensive community mental health services to children, youth, and young adults, birth through age 21 with a serious emotional disturbance (SED), which may include efforts to identify and serve children at risk, and their families. Implementation of CMHI is guided by the systems of care (SOC) approach. It is expected that the CMHI SOC must: Be established in a community(ies) selected by a public entity. - Consist of the community’s public agencies and nonprofit entities (i.e., cross system partners) needed to ensure that each of the required services is available to the child. - Be established through agreements between the public entity, public agencies, and nonprofit entities (i.e., cross system partnerships). - Coordinate the provision of all required services. - Establish a single point of access (i.e., a single office or place) that serves as the location through which children are provided access to the system of care.",
+      "assistanceListingNumber": "93.104",
+      "competentAuthority": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/substance-abuse-and-mental-health-services-administration/al-93-104-applicant-eligibility",
+        "fed:req/substance-abuse-and-mental-health-services-administration/al-93-104-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d61a8f87561a451a817198db861918ff/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.104",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-104-website",
+        "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-104-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/substance-abuse-and-mental-health-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "substance-abuse-and-mental-health-services-administration",
+      "prefLabel": "Substance Abuse and Mental Health Services Administration",
+      "title": "Substance Abuse and Mental Health Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "substance-abuse-and-mental-health-services-administration"
+    },
+    {
+      "id": "fed:req/substance-abuse-and-mental-health-services-administration/al-93-104-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-104-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State, any political subdivision of a State, and any Indian tribe or tribal organization (as defined in section 4(b) and section 4(c) of the Indian Self-Determination and Education Assistance Act)."
+    },
+    {
+      "id": "fed:req/substance-abuse-and-mental-health-services-administration/al-93-104-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-104-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Physically Afflicted (e.g. TB, Arthritis, Heart Disease), Mentally Disabled, Infant (0-5), Child (6-15), Youth (16-21) Children under age 22 with a diagnosed serious emotional disturbance, serious behavioral disorder, or serious mental disorder."
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-104-website",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-104-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.samhsa.gov/grants/grants-dashboard",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/substance-abuse-and-mental-health-services-administration/al-93-104-phone",
+      "type": "Channel",
+      "identifier": "substance-abuse-and-mental-health-services-administration.al-93-104-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2402761418.",
+      "ownedBy": [
+        "fed:org/substance-abuse-and-mental-health-services-administration"
+      ]
+    }
+  ]
+}

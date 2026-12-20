@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-indian-affairs/al-15-108",
+      "type": "PublicService",
+      "identifier": "bureau-of-indian-affairs.al-15-108",
+      "title": "Indian Employment Assistance",
+      "description": "To provide vocational training and employment opportunities to eligible American Indians and Alaska Natives to reduce Federal dependence.",
+      "assistanceListingNumber": "15.108",
+      "competentAuthority": [
+        "fed:org/bureau-of-indian-affairs"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-indian-affairs/al-15-108-applicant-eligibility",
+        "fed:req/bureau-of-indian-affairs/al-15-108-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a46e7213afa3420e96532838fbcd7628/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.108",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-indian-affairs/al-15-108-website",
+        "fed:channel/bureau-of-indian-affairs/al-15-108-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-indian-affairs",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-indian-affairs",
+      "prefLabel": "BUREAU OF INDIAN AFFAIRS",
+      "title": "BUREAU OF INDIAN AFFAIRS",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "indian-affairs-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-108-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-108-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments and Native American Organizations authorized by Indian Tribal Governments may apply to administer the program. Individual American Indian and Alaska Native applicants must be a member of a Federally Recognized Indian Tribe, be in need of financial assistance, and reside on or near an Indian reservation or in Alaska under the jurisdiction of the Bureau of Indian Affairs."
+    },
+    {
+      "id": "fed:req/bureau-of-indian-affairs/al-15-108-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-indian-affairs.al-15-108-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Members of Federally Recognized Indian Tribes who are unemployed, underemployed, or in need of training to obtain reasonable and gainful employment. Complete information on beneficiary eligibility is found in 25 CFR, Part 26."
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-108-website",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-108-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Initial applications by Indian Tribal Governments to administer the program must contain the information specified in 25 CFR, Part 900, Subpart C, \"Contract Proposal Contents.\" Completed applications should be submitted to the local Bureau of Indian Affairs agency office listed in Appendix IV. Individual American Indian and Alaska Native applicants should apply for program services on the Bureau of Indian Affairs Form BIA-8205 if they are applying at the nearest Bureau Employment Assistance office to their residence. If an eligible applicant is applying for services from a tribal program contractor the tribe will make available a facsimile (application).",
+      "endpointURL": "https://www.bia.gov/bia/ois/dwd",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-indian-affairs/al-15-108-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-indian-affairs.al-15-108-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (505) 563-3745.",
+      "ownedBy": [
+        "fed:org/bureau-of-indian-affairs"
+      ]
+    }
+  ]
+}

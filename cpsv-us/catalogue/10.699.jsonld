@@ -1,0 +1,113 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-699",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-699",
+      "title": "Partnership Agreements",
+      "description": "To increase participation of non-federal cooperators in all authorized Forest Service programs and activities in a manner that is of mutual benefit and benefit interest to the partner and the Forest Service.",
+      "assistanceListingNumber": "10.699",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "status": "usv:record-status/draft",
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-699-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-3710a",
+        "fed:law/16-usc-1701",
+        "fed:law/16-usc-565a-1",
+        "fed:law/16-usc-565a1-a3",
+        "fed:law/pl-105-277",
+        "fed:law/pl-109-154",
+        "fed:law/pl-113-79"
+      ],
+      "source": [
+        "https://sam.gov/fal/3b4e1f87f8b144729b49cacc7d204920/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.699",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-699-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-699-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The Forest Service partners with non-profits; for-profit; institutions of higher education; federal, state, local, and Native American tribe governments; individuals; foreign governments and organizations."
+    },
+    {
+      "id": "fed:law/15-usc-3710a",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 3710a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/3710a"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-1701",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1701",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1701"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-565a-1",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 565a-1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/565a-1"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-565a1-a3",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 565a1 – a3",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/565a1"
+      ]
+    },
+    {
+      "id": "fed:law/pl-105-277",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 105-277",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/105/public/277"
+      ]
+    },
+    {
+      "id": "fed:law/pl-109-154",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 109-154",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/109/public/154"
+      ]
+    },
+    {
+      "id": "fed:law/pl-113-79",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 113-79",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/113/public/79"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/immediate-office-of-the-secretary-of-agriculture/al-10-048",
+      "type": "PublicService",
+      "identifier": "immediate-office-of-the-secretary-of-agriculture.al-10-048",
+      "title": "Tribal Agriculture Technical Assistance",
+      "description": "The Intertribal Technical Assistance Network (ITAN) was established to increase access and use of USDA programs and services by Indian producers and Tribes. ITAN supports USDA in delivering programs and services through technical assistance and outreach to farmers and ranchers with a focus on providing local and traditional foods to American Indian/Alaskan Native tribal members and improving the market access both domestically and around the world for tribally produced foods.",
+      "assistanceListingNumber": "10.048",
+      "competentAuthority": [
+        "fed:org/immediate-office-of-the-secretary-of-agriculture"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/immediate-office-of-the-secretary-of-agriculture/al-10-048-applicant-eligibility",
+        "fed:req/immediate-office-of-the-secretary-of-agriculture/al-10-048-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/7-usc-2279c"
+      ],
+      "source": [
+        "https://sam.gov/fal/9df7236d60674cb7a2ce2d57210fcbeb/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.048",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/immediate-office-of-the-secretary-of-agriculture/al-10-048-website",
+        "fed:channel/immediate-office-of-the-secretary-of-agriculture/al-10-048-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/immediate-office-of-the-secretary-of-agriculture",
+      "type": "PublicOrganisation",
+      "identifier": "immediate-office-of-the-secretary-of-agriculture",
+      "prefLabel": "IMMEDIATE OFFICE OF THE SECRETARY OF AGRICULTURE",
+      "title": "IMMEDIATE OFFICE OF THE SECRETARY OF AGRICULTURE",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/immediate-office-of-the-secretary-of-agriculture/al-10-048-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "immediate-office-of-the-secretary-of-agriculture.al-10-048-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Federally Recognized Indian/Native American/Alaska Native Tribal Government, Nonprofit Organization, Not-for-Profit Organization, Other."
+    },
+    {
+      "id": "fed:req/immediate-office-of-the-secretary-of-agriculture/al-10-048-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "immediate-office-of-the-secretary-of-agriculture.al-10-048-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Tribal Nations and Native Americans that reside within the United States."
+    },
+    {
+      "id": "fed:law/7-usc-2279c",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 2279c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/2279c"
+      ]
+    },
+    {
+      "id": "fed:channel/immediate-office-of-the-secretary-of-agriculture/al-10-048-website",
+      "type": "Channel",
+      "identifier": "immediate-office-of-the-secretary-of-agriculture.al-10-048-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.usda.gov/tribalrelations",
+      "ownedBy": [
+        "fed:org/immediate-office-of-the-secretary-of-agriculture"
+      ]
+    },
+    {
+      "id": "fed:channel/immediate-office-of-the-secretary-of-agriculture/al-10-048-phone",
+      "type": "Channel",
+      "identifier": "immediate-office-of-the-secretary-of-agriculture.al-10-048-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-205-2249.",
+      "ownedBy": [
+        "fed:org/immediate-office-of-the-secretary-of-agriculture"
+      ]
+    }
+  ]
+}

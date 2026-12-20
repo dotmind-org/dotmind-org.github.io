@@ -1,0 +1,86 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/office-of-elementary-and-secondary-education/al-84-013",
+      "type": "PublicService",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-013",
+      "title": "Title I State Agency Program for Neglected and Delinquent Children and Youth",
+      "description": "To help provide educational continuity for neglected and delinquent children and youth in State-run institutions for juveniles and in adult correctional institutions, so that these youth can make successful transitions to school or employment once they are released.",
+      "assistanceListingNumber": "84.013",
+      "competentAuthority": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/office-of-elementary-and-secondary-education/al-84-013-applicant-eligibility",
+        "fed:req/office-of-elementary-and-secondary-education/al-84-013-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e852055cbb4e46728471cc272324ea9a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=84.013",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-013-website",
+        "fed:channel/office-of-elementary-and-secondary-education/al-84-013-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/office-of-elementary-and-secondary-education",
+      "type": "PublicOrganisation",
+      "identifier": "office-of-elementary-and-secondary-education",
+      "prefLabel": "Office of Elementary and Secondary Education",
+      "title": "Office of Elementary and Secondary Education",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-013-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-013-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "SEAs. State agencies responsible for providing free public education for children and youth (1) in institutions for neglected or delinquent children and youth; (2) attending community day programs for neglected or delinquent children and youth; or (3) in adult correctional institutions may apply to their SEA for subgrants."
+    },
+    {
+      "id": "fed:req/office-of-elementary-and-secondary-education/al-84-013-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-013-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Children and youth in institutions for neglected or delinquent children and youth, community day programs for neglected or delinquent children and youth, and adult correctional institutions."
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-013-website",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-013-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: An SEA may apply for State Agency Neglected and Delinquent funds as (1) part of its Title I, Part D, State plan submitted to the Department under Section 1414 of the ESEA or (2) as part of a consolidated State plan under Section 8302 of the ESEA. To receive funds, State agencies must apply to the SEA and provide the information and assurances required in Section 1414 of the ESEA.",
+      "endpointURL": "http://www.ed.gov/programs/titleipartd/index.html",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    },
+    {
+      "id": "fed:channel/office-of-elementary-and-secondary-education/al-84-013-phone",
+      "type": "Channel",
+      "identifier": "office-of-elementary-and-secondary-education.al-84-013-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 260-3793.",
+      "ownedBy": [
+        "fed:org/office-of-elementary-and-secondary-education"
+      ]
+    }
+  ]
+}

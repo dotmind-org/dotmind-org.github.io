@@ -1,0 +1,73 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/japan-us-friendship-commission/al-90-300",
+      "type": "PublicService",
+      "identifier": "japan-us-friendship-commission.al-90-300",
+      "title": "Japan-U.S. Friendship Commission Grants",
+      "description": "to promote educational, intellectual, artistic and cultural exchange and research between Japan and the United States.",
+      "assistanceListingNumber": "90.300",
+      "competentAuthority": [
+        "fed:org/japan-us-friendship-commission"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/japan-us-friendship-commission/al-90-300-applicant-eligibility",
+        "fed:req/japan-us-friendship-commission/al-90-300-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/e92041bf3b2f71795efdfcd919885a9f/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=90.300",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/japan-us-friendship-commission/al-90-300-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/japan-us-friendship-commission",
+      "type": "PublicOrganisation",
+      "identifier": "japan-us-friendship-commission",
+      "prefLabel": "JAPAN-U.S. FRIENDSHIP COMMISSION",
+      "title": "JAPAN-U.S. FRIENDSHIP COMMISSION",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/japan-us-friendship-commission/al-90-300-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "japan-us-friendship-commission.al-90-300-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Public and state-controlled institutions of higher education; non-profits having a 501(c)(3) status with the IRS, other than institutions of higher education; private institutions of higher education."
+    },
+    {
+      "id": "fed:req/japan-us-friendship-commission/al-90-300-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "japan-us-friendship-commission.al-90-300-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Public and state-controlled institutions of higher education; non-profits having a 501(c)(3) status with the IRS, other than institutions of higher education; private institutions of higher education."
+    },
+    {
+      "id": "fed:channel/japan-us-friendship-commission/al-90-300-phone",
+      "type": "Channel",
+      "identifier": "japan-us-friendship-commission.al-90-300-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 653-9800. How to apply, as stated in SAM.gov: Submission of proposal conforming to JUSFC guidelines.",
+      "ownedBy": [
+        "fed:org/japan-us-friendship-commission"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-resources-and-services-administration/al-93-477",
+      "type": "PublicService",
+      "identifier": "health-resources-and-services-administration.al-93-477",
+      "title": "Telehealth Research",
+      "description": "The Telehealth Research Center Program conducts clinically informed and policy-relevant health services research to expand the evidence base for telehealth services. The Telehealth Rapid Response Center conducts rapid telehealth data analyses and short-term, issue-specific telehealth research studies to provide stakeholders and the public with resources to understand the impact of telehealth policies and regulations.",
+      "assistanceListingNumber": "93.477",
+      "competentAuthority": [
+        "fed:org/health-resources-and-services-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/health-resources-and-services-administration/al-93-477-applicant-eligibility",
+        "fed:req/health-resources-and-services-administration/al-93-477-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-254c-14"
+      ],
+      "source": [
+        "https://sam.gov/fal/ff05563556614e7f851e1aacd6b09451/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.477",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-resources-and-services-administration/al-93-477-website",
+        "fed:channel/health-resources-and-services-administration/al-93-477-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-resources-and-services-administration",
+      "type": "PublicOrganisation",
+      "identifier": "health-resources-and-services-administration",
+      "prefLabel": "Health Resources and Services Administration",
+      "title": "Health Resources and Services Administration",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-resources-and-services-administration"
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-477-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-477-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Telehealth Research Center Program: Eligible applicants include public, for-profit and nonprofit entities. Institutions of higher education, faith-based and community-based organizations, tribes, and tribal organizations are eligible to apply. Telehealth Rapid Response Center: Eligible applicants include all domestic public or private, non-profit, and for-profit entities. Institutions of higher education, faith-based and community-based organizations, tribes, and tribal organizations are eligible to apply."
+    },
+    {
+      "id": "fed:req/health-resources-and-services-administration/al-93-477-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "health-resources-and-services-administration.al-93-477-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Health care providers in rural areas and underserved areas; health professionals, scientist/researchers. The entities that will benefit from this program are health care personnel, health research personnel, policy makers, rural and underserved population and the general public."
+    },
+    {
+      "id": "fed:law/42-usc-254c-14",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 254c-14",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/254c-14"
+      ],
+      "description": "42 USC 254c-14"
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-477-website",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-477-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.hrsa.gov/telehealth",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fed:channel/health-resources-and-services-administration/al-93-477-phone",
+      "type": "Channel",
+      "identifier": "health-resources-and-services-administration.al-93-477-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-443-3348.",
+      "ownedBy": [
+        "fed:org/health-resources-and-services-administration"
+      ]
+    }
+  ]
+}

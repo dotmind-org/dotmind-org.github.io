@@ -1,0 +1,80 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/administration-for-community-living-acl/al-93-234",
+      "type": "PublicService",
+      "identifier": "administration-for-community-living-acl.al-93-234",
+      "title": "Traumatic Brain Injury State Demonstration Grant Program",
+      "description": "To create and strengthen a system of services and supports that maximizes the independence, well-being, and health of people with TBI across the lifespan and all other demographics, their family members, and support networks.",
+      "assistanceListingNumber": "93.234",
+      "competentAuthority": [
+        "fed:org/administration-for-community-living-acl"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/administration-for-community-living-acl/al-93-234-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/79d8d411e6134072a4cd8b65282468db/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.234",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/administration-for-community-living-acl/al-93-234-website",
+        "fed:channel/administration-for-community-living-acl/al-93-234-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/administration-for-community-living-acl",
+      "type": "PublicOrganisation",
+      "identifier": "administration-for-community-living-acl",
+      "prefLabel": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "title": "ADMINISTRATION FOR COMMUNITY LIVING (ACL)",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "community-living-administration"
+    },
+    {
+      "id": "fed:req/administration-for-community-living-acl/al-93-234-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "administration-for-community-living-acl.al-93-234-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State, territorial governments, and federally recognized Indian Tribal governments and Native American organizations are the only eligible applicants for funding. The application for a TBI State Partnership Program Mentor State Grant may only come from the state agency designated by the Chief Executive Officer of the state as the lead agency for TBI within the state, territory, or Indian tribal government. Only one application from each state, territorial government, federally recognized Indian tribal government or Native American organization may enter the review process and be considered for a TBI State Partnership Program Grant."
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-234-website",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-234-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://tbi.acl.gov/",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    },
+    {
+      "id": "fed:channel/administration-for-community-living-acl/al-93-234-phone",
+      "type": "Channel",
+      "identifier": "administration-for-community-living-acl.al-93-234-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 795-7401.",
+      "ownedBy": [
+        "fed:org/administration-for-community-living-acl"
+      ]
+    }
+  ]
+}

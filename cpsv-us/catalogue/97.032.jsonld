@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-032",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-032",
+      "title": "Crisis Counseling",
+      "description": "The Crisis Counseling Assistance and Training Program (CCP) supports the Recovery core capability and mission area as defined in the National Preparedness Goal. Its objective is to assist individuals and communities in recovering from the challenging effects of natural and human-caused disasters through the provision of community-based outreach and psycho-educational services. The CCP goals are to: reach large numbers of people affected by disasters through face-to-face outreach to shelters, homes, and other locations; • provide emotional support, education, basic crisis counseling, and connection to familial and community support systems; train and educate CCP staff and other community partners about disaster reactions, appropriate interventions, and CCP services; develop partnerships with local disaster and other organizations; work with local stakeholders to promote community resilience and recovery; assess the emotional needs of survivors and make referrals to traditional behavioral health services when necessary; identify tangible needs and link survivors to community resources and disaster relief services; collect and evaluate aggregate, anonymized data to ensure quality services and justify program efforts; and leave behind a permanent legacy of improved coping skills, educational and resource materials, and enhanced community linkages.",
+      "assistanceListingNumber": "97.032",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-032-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-032-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4501cffc2c914ad39d0d4c4d10e5c773/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.032",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-032-website",
+        "fed:channel/federal-emergency-management-agency/al-97-032-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-032-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-032-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Federally Recognized Indian Tribal Governments, U.S. Territories, States, and the District of Columbia are eligible for grants."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-032-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-032-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "In order to be eligible for services under this program, an individual must be a resident of the designated disaster area or must have been in the designated area at the time the disaster occurred."
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-032-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-032-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Application for Federal assistance for the Immediate Services Program must be submitted by the State to FEMA no later than 14 days after the Presidential declaration. Application for Federal assistance for the Regular Services Program must be submitted by the State to FEMA, along with a copy to the Substance Abuse and Mental Health Service Administration (SAMHSA) Center for Mental Health Services (CMHS) within the United States Department of Health and Human Services (HHS), no later than 60 days after the Individual Assistance designation in the Presidential declaration.",
+      "endpointURL": "http://www.samhsa.gov",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-032-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-032-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (202) 212-1117.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

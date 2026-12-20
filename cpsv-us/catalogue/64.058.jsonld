@@ -1,0 +1,75 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/under-secretary-for-benefits-veterans-benefits-administation/al-64-058",
+      "type": "PublicService",
+      "identifier": "under-secretary-for-benefits-veterans-benefits-administation.al-64-058",
+      "title": "Veteran and Spouse Transitional Assistance Grant Program (VSTAGP)",
+      "description": "The Secretary of Veterans Affairs will make grants available to eligible organizations for the provision of transition assistance to members of the Armed Forces who are separated, retired, or discharged from the Armed Forces, and spouses of such members. Examples of transition assistance include resume writing support, interview preparation, job recruitment training and related services, as determined by the Secretary of Veterans Affairs.",
+      "assistanceListingNumber": "64.058",
+      "competentAuthority": [
+        "fed:org/under-secretary-for-benefits-veterans-benefits-administation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/under-secretary-for-benefits-veterans-benefits-administation/al-64-058-applicant-eligibility",
+        "fed:req/under-secretary-for-benefits-veterans-benefits-administation/al-64-058-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/1988dce5e58a4a95b77c8756422da6d3/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=64.058",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/under-secretary-for-benefits-veterans-benefits-administation/al-64-058-website"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/under-secretary-for-benefits-veterans-benefits-administation",
+      "type": "PublicOrganisation",
+      "identifier": "under-secretary-for-benefits-veterans-benefits-administation",
+      "prefLabel": "UNDER SECRETARY FOR BENEFITS/VETERANS BENEFITS ADMINISTATION",
+      "title": "UNDER SECRETARY FOR BENEFITS/VETERANS BENEFITS ADMINISTATION",
+      "spatial": [
+        "country:USA"
+      ]
+    },
+    {
+      "id": "fed:req/under-secretary-for-benefits-veterans-benefits-administation/al-64-058-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "under-secretary-for-benefits-veterans-benefits-administation.al-64-058-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "The following organizations and entities are eligible to apply : • State Government, • County Government, • Local Government, • Institution of Higher Education, • Indian/Native American Tribal Government (Federally Recognized), • Nonprofit organizations, • Faith-based organizations"
+    },
+    {
+      "id": "fed:req/under-secretary-for-benefits-veterans-benefits-administation/al-64-058-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "under-secretary-for-benefits-veterans-benefits-administation.al-64-058-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Veteran/Service person/Reservist (including dependents) Participants served by this program include former members of the U.S. Armed Forces who are separated, retired, or discharged, as well as their spouses. VA recognizes a Veteran’s marriage if the marriage was recognized under the law of the place where at least one of the parties resided when they were married or when the claimant became eligible for benefits. VA now recognizes all same-sex marriages without regard to a Veteran’s current or previous state of residence. For additional information see https://www.benefits.va.gov/persona/lgbt.asp ."
+    },
+    {
+      "id": "fed:channel/under-secretary-for-benefits-veterans-benefits-administation/al-64-058-website",
+      "type": "Channel",
+      "identifier": "under-secretary-for-benefits-veterans-benefits-administation.al-64-058-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://discover.va.gov/transition-programs/vstag/",
+      "ownedBy": [
+        "fed:org/under-secretary-for-benefits-veterans-benefits-administation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/appalachian-regional-commission/al-23-009",
+      "type": "PublicService",
+      "identifier": "appalachian-regional-commission.al-23-009",
+      "title": "Appalachian Local Development District Assistance",
+      "description": "To provide planning and development resources in multicounty areas; to help develop the technical competence essential to sound development assistance; and to meet the objectives stated under the program entitled Appalachian Regional Development (23.001).",
+      "assistanceListingNumber": "23.009",
+      "competentAuthority": [
+        "fed:org/appalachian-regional-commission"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/appalachian-regional-commission/al-23-009-applicant-eligibility",
+        "fed:req/appalachian-regional-commission/al-23-009-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/0dc28ea04c35de3ec4211daa6afe9ea1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=23.009",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/appalachian-regional-commission/al-23-009-website",
+        "fed:channel/appalachian-regional-commission/al-23-009-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/appalachian-regional-commission",
+      "type": "PublicOrganisation",
+      "identifier": "appalachian-regional-commission",
+      "prefLabel": "Appalachian Regional Commission",
+      "title": "Appalachian Regional Commission",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "appalachian-regional-commission"
+    },
+    {
+      "id": "fed:req/appalachian-regional-commission/al-23-009-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "appalachian-regional-commission.al-23-009-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Multicounty organizations certified by the State."
+    },
+    {
+      "id": "fed:req/appalachian-regional-commission/al-23-009-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "appalachian-regional-commission.al-23-009-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Multicounty organizations."
+    },
+    {
+      "id": "fed:channel/appalachian-regional-commission/al-23-009-website",
+      "type": "Channel",
+      "identifier": "appalachian-regional-commission.al-23-009-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Applications are approved by the State Member of ARC and the Federal Co-Chair. All proposed projects must meet the requirements of the State Appalachian Plan and Strategy Statement. Strategy statements are submitted to the Commission for approval annually prior to the Fall Commission meeting. A letter of transmittal signed by the State Member and Standard Form 424 are required.",
+      "endpointURL": "http://www.arc.gov",
+      "ownedBy": [
+        "fed:org/appalachian-regional-commission"
+      ]
+    },
+    {
+      "id": "fed:channel/appalachian-regional-commission/al-23-009-phone",
+      "type": "Channel",
+      "identifier": "appalachian-regional-commission.al-23-009-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-884-7668.",
+      "ownedBy": [
+        "fed:org/appalachian-regional-commission"
+      ]
+    }
+  ]
+}

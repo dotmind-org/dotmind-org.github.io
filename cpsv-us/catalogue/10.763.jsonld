@@ -1,0 +1,101 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-utilities-service/al-10-763",
+      "type": "PublicService",
+      "identifier": "rural-utilities-service.al-10-763",
+      "title": "Emergency Community Water Assistance Grants",
+      "description": "The objective of the ECWAG program is to assist the residents of rural areas that have experienced a significant decline in quantity or quality of water, or in which such a decline is considered imminent, to obtain or maintain adequate quantities of water that meets the standards set by the Safe Drinking Water Act (SDWA).",
+      "assistanceListingNumber": "10.763",
+      "competentAuthority": [
+        "fed:org/rural-utilities-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/tribal-government",
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/rural-utilities-service/al-10-763-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1005",
+        "fed:law/7-usc-1989"
+      ],
+      "source": [
+        "https://sam.gov/fal/80e0d90444ce4d61b6f0ca09ed49dd49/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.763",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/rural-utilities-service/al-10-763-website",
+        "fed:channel/rural-utilities-service/al-10-763-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/rural-utilities-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-utilities-service",
+      "prefLabel": "RURAL UTILITIES SERVICE",
+      "title": "RURAL UTILITIES SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-utilities-service"
+    },
+    {
+      "id": "fed:req/rural-utilities-service/al-10-763-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-utilities-service.al-10-763-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants include (1) Public bodies or governmental entities such as municipalities, counties, districts, authorities, and other political subdivisions of a State, (2) nonprofit organizations such as associations, cooperatives, and private nonprofit corporations, (3) Native American Indian tribes on Federal and State reservations and other federally recognized Indian tribes. Projects must serve rural areas, excluding any city or town having a population greater than 10,000."
+    },
+    {
+      "id": "fed:law/16-usc-1005",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1005",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1005"
+      ]
+    },
+    {
+      "id": "fed:law/7-usc-1989",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 1989",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/1989"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-763-website",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-763-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.rd.usda.gov/programs-services/all-programs/water-environmental-programs",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    },
+    {
+      "id": "fed:channel/rural-utilities-service/al-10-763-phone",
+      "type": "Channel",
+      "identifier": "rural-utilities-service.al-10-763-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-690-1078.",
+      "ownedBy": [
+        "fed:org/rural-utilities-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-highway-administration/al-20-198",
+      "type": "PublicService",
+      "identifier": "federal-highway-administration.al-20-198",
+      "title": "Competitive Type 3 Highway Bridge Program",
+      "description": "The purpose of the BIT3 Competitive Grant Program is to improve the condition, safety, and efficiency of county-owned bridges crossing United States Bureau of Reclamation (USBR) water conveyance structures.",
+      "assistanceListingNumber": "20.198",
+      "competentAuthority": [
+        "fed:org/federal-highway-administration"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-highway-administration/al-20-198-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-119-75"
+      ],
+      "source": [
+        "https://sam.gov/fal/e5d0c8aac46749adbc16a8f76818b648/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=20.198",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-highway-administration/al-20-198-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-highway-administration",
+      "type": "PublicOrganisation",
+      "identifier": "federal-highway-administration",
+      "prefLabel": "FEDERAL HIGHWAY ADMINISTRATION",
+      "title": "FEDERAL HIGHWAY ADMINISTRATION",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-highway-administration"
+    },
+    {
+      "id": "fed:req/federal-highway-administration/al-20-198-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-highway-administration.al-20-198-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Counties owning a bridge structure classified as Type 3 by United States Bureau of Reclamation (USBR) and that crosses a water conveyance structure owned by the USBR are eligible to apply under this NOFO. USBR structures, facilities, and lands are located in the 17 Western United States of Arizona, California, Colorado, Idaho, Kansas, Montana, Nebraska, Nevada, New Mexico, North Dakota, Oklahoma, Oregon, South Dakota, Texas, Utah, Washington, and Wyoming."
+    },
+    {
+      "id": "fed:law/pl-119-75",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 119-75",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/119/public/75"
+      ],
+      "description": "The Consolidated Appropriations Act, 2026, (Public Law No: 119-75) provided $25 million in FY 2026 funding to be awarded under the BIT3 Program."
+    },
+    {
+      "id": "fed:channel/federal-highway-administration/al-20-198-phone",
+      "type": "Channel",
+      "identifier": "federal-highway-administration.al-20-198-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2023365880.",
+      "ownedBy": [
+        "fed:org/federal-highway-administration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/farm-service-agency/al-10-102",
+      "type": "PublicService",
+      "identifier": "farm-service-agency.al-10-102",
+      "title": "Emergency Forest Restoration Program",
+      "description": "The Emergency Forest Restoration Program (EFRP) aims to help private forest owners recover after natural disasters. It provides financial support for practices that restore forest health, prevent further damage, and make forests stronger and more productive.",
+      "assistanceListingNumber": "10.102",
+      "competentAuthority": [
+        "fed:org/farm-service-agency"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "requirements": [
+        "fed:req/farm-service-agency/al-10-102-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-2201-2206"
+      ],
+      "source": [
+        "https://sam.gov/fal/3f17af05983e4ec79f14e402dc16b366/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.102",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/farm-service-agency",
+      "type": "PublicOrganisation",
+      "identifier": "farm-service-agency",
+      "prefLabel": "Farm Service Agency",
+      "title": "Farm Service Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "farm-service-agency"
+    },
+    {
+      "id": "fed:req/farm-service-agency/al-10-102-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "farm-service-agency.al-10-102-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "To be eligible to participate in EFRP, a person or legal entity must be an owner of nonindustrial private forest land affected by a natural disaster, and must be liable for or have the expense that is the subject of the financial assistance. The owner must be a person or legal entity (including Indian tribes) with full decision-making authority over the land, as determined by FSA, or with such waivers as may be needed from lenders or others as may be required, to undertake program commitments. Federal agencies and States, including all agencies and political subdivisions of a State, are ineligible for EFRP. The land must have existing tree cover or have had tree cover immediately before the natural disaster and be suitable for growing trees, have damage to natural resources caused by a natural disaster, which occurred on or after January 1, 2010, that, if not treated, would impair or endanger the natural resources on the land and would materially affect future use of the land. The land must be physically located in a county in which EFRP has been implemented and is ineligible for EFRP if FSA determines that the land is owned or controlled by the United States, or owned or controlled by States, including State agencies or political subdivisions of a State. A qualifying natural disaster means wildfires, hurricanes or excessive winds, drought, ice storms or blizzards, floods, or other naturally-occurring resource impacting events as determined by FSA. For EFRP, a natural disaster also includes insect or disease infestations as determined by FSA in consultation with other Federal and State agencies as appropriate."
+    },
+    {
+      "id": "fed:law/16-usc-2201-2206",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2201-2206",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2201"
+      ]
+    }
+  ]
+}

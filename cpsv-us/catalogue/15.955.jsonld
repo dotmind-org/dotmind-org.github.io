@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-955",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-955",
+      "title": "Martin Luther King Junior National Historic Site and Preservation District",
+      "description": "The Martin Luther King, Junior, National Historic Site and Preservation District was established October 10, 1980 in order to protect and interpret for the benefit, inspiration and education of present and future generations the places where Martin Luther King, Junior, was born, where he lived, worked, and worshipped, and where he is buried.",
+      "assistanceListingNumber": "15.955",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-955-applicant-eligibility",
+        "fed:req/national-park-service/al-15-955-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4edcd63e3e7e42f9a74f99d537624700/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.955",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-park-service/al-15-955-website",
+        "fed:channel/national-park-service/al-15-955-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-955-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-955-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Owners of properties of historical or cultural significance within the District, State, local, or tribal government or other public entity, an educational institution, or private nonprofit organizations."
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-955-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-955-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "State, local and tribal governments, public nonprofit institutions/organizations, private nonprofit institutions/organizations, general public, institutions of higher education will ultimately benefit from knowledge gained under this program."
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-955-website",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-955-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Funding announcements for this program, along with registration procedures, application packages and instructions, points of contact, and procedures for submitting applications will be available on www.grants.gov.",
+      "endpointURL": "http://www.nps.gov",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-955-phone",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-955-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (404) 331-1401.",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    }
+  ]
+}

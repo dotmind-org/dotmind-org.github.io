@@ -1,0 +1,89 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/bureau-of-reclamation/al-15-517",
+      "type": "PublicService",
+      "identifier": "bureau-of-reclamation.al-15-517",
+      "title": "Fish and Wildlife Coordination Act",
+      "description": "To provide financial assistance, through grants or cooperative agreements, to public or private organizations for the improvement of fish and wildlife habitat associated with water systems or water supplies affected by Bureau of Reclamation projects.",
+      "assistanceListingNumber": "15.517",
+      "competentAuthority": [
+        "fed:org/bureau-of-reclamation"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/bureau-of-reclamation/al-15-517-applicant-eligibility",
+        "fed:req/bureau-of-reclamation/al-15-517-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/fd288c4f649745abb0e5e8a57d57377d/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.517",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/bureau-of-reclamation/al-15-517-website",
+        "fed:channel/bureau-of-reclamation/al-15-517-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/bureau-of-reclamation",
+      "type": "PublicOrganisation",
+      "identifier": "bureau-of-reclamation",
+      "prefLabel": "Bureau of Reclamation",
+      "title": "Bureau of Reclamation",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "reclamation-bureau"
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-517-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-517-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "State and local governments, nonprofit organizations and institutions, public and private institutions and organizations, Federally recognized Indian Tribal Governments, individuals, small businesses, for-profit organizations, and Native American Organizations."
+    },
+    {
+      "id": "fed:req/bureau-of-reclamation/al-15-517-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "bureau-of-reclamation.al-15-517-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Anyone/general public, governmental entities, Tribal governments, Native American organizations, and/or public or private organizations in the specific project area."
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-517-website",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-517-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Notice of funding opportunity announcements for this program, along with registration procedures, application packages and instructions, SF-424 forms and any other forms to be used to submit application information, points of contact, and procedures for submitting applications will be available on www.grants.gov.",
+      "endpointURL": "http://www.usbr.gov/",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    },
+    {
+      "id": "fed:channel/bureau-of-reclamation/al-15-517-phone",
+      "type": "Channel",
+      "identifier": "bureau-of-reclamation.al-15-517-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 303-445-2805.",
+      "ownedBy": [
+        "fed:org/bureau-of-reclamation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-park-service/al-15-931",
+      "type": "PublicService",
+      "identifier": "national-park-service.al-15-931",
+      "title": "Youth and Veteran Organizations Conservation Activities",
+      "description": "This program seeks to utilize qualified non-profit youth and veteran serving organizations to carry out appropriate natural and cultural resource conservation, education, and volunteer service projects on Department of the Interior lands through authorized National Park Service programs.",
+      "assistanceListingNumber": "15.931",
+      "competentAuthority": [
+        "fed:org/national-park-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/national-park-service/al-15-931-applicant-eligibility",
+        "fed:req/national-park-service/al-15-931-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-1723-c-1-public-land-corps-act"
+      ],
+      "source": [
+        "https://sam.gov/fal/305e4966c79f485ca16088ab7048533e/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.931",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-park-service/al-15-931-website",
+        "fed:channel/national-park-service/al-15-931-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-park-service",
+      "type": "PublicOrganisation",
+      "identifier": "national-park-service",
+      "prefLabel": "National Park Service",
+      "title": "National Park Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-park-service"
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-931-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-931-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Private non-profit institutions and organizations; public and private non-profit academic institutions; quasi-public non-profit institutions and organizations that support youth and young adult career training and development, and education in the areas of natural and/or cultural resource conservation and management."
+    },
+    {
+      "id": "fed:req/national-park-service/al-15-931-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-park-service.al-15-931-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Private non-profit institutions and organizations; public and private non-profit academic institutions; state and local government agencies; quasi-public non-profit institutions and organizations that support youth and young adult career training and development, and education in the areas of natural and/or cultural resource conservation and management. Individuals/families; students; and the general public will receive a benefit from the development and execution of these programs and projects."
+    },
+    {
+      "id": "fed:law/16-usc-1723-c-1-public-land-corps-act",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 1723 (c)(1) Public Land Corps Act",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/1723"
+      ]
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-931-website",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-931-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Funding announcements for this program, along with registration procedures, application packages and instructions, points of contact, and procedures for submitting applications will be available on www.grants.gov.",
+      "endpointURL": "https://www.nps.gov/subjects/youthprograms/index.htm",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    },
+    {
+      "id": "fed:channel/national-park-service/al-15-931-phone",
+      "type": "Channel",
+      "identifier": "national-park-service.al-15-931-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 202-697-2035.",
+      "ownedBy": [
+        "fed:org/national-park-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-660",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-660",
+      "title": "Candidate Species Conservation",
+      "description": "The objective is to secure candidate and other at-risk species information or undertake restoration actions that will help avert federal listing of species. The purpose is to provide a means by which the ecosystems upon which candidate and at-risk species depend may be conserved, to provide a program for the conservation of these species.",
+      "assistanceListingNumber": "15.660",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-660-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/840ff899eb2c4d2e904cd9cdf0547e7a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.660",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-660-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-660-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Anyone except Federal Agencies."
+    }
+  ]
+}

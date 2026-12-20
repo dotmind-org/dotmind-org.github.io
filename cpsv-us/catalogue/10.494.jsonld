@@ -1,0 +1,75 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/rural-housing-service/al-10-494",
+      "type": "PublicService",
+      "identifier": "rural-housing-service.al-10-494",
+      "title": "Multi-Family Housing Non-Profit Transfer Technical Assistance Grants",
+      "description": "Provides grants to qualified nonprofits (NP) and public housing authorities (PHA) which will in turn provide technical assistance to RHS MFH borrowers and applicants to facilitate the acquisition of Section 515 properties by NPs and PHAs.",
+      "assistanceListingNumber": "10.494",
+      "competentAuthority": [
+        "fed:org/rural-housing-service"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/rural-housing-service/al-10-494-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-117-103",
+        "fed:law/pl-117-328",
+        "fed:law/pl-118-42"
+      ],
+      "source": [
+        "https://sam.gov/fal/8fad9436dbc6436baa843b72847625f2/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.494",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/rural-housing-service",
+      "type": "PublicOrganisation",
+      "identifier": "rural-housing-service",
+      "prefLabel": "RURAL HOUSING SERVICE",
+      "title": "RURAL HOUSING SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "rural-housing-service"
+    },
+    {
+      "id": "fed:req/rural-housing-service/al-10-494-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "rural-housing-service.al-10-494-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Qualified nonprofits (NP) and public housing authorities (PHA)."
+    },
+    {
+      "id": "fed:law/pl-117-103",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-103",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/103"
+      ]
+    },
+    {
+      "id": "fed:law/pl-117-328",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 117-328",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/117/public/328"
+      ]
+    },
+    {
+      "id": "fed:law/pl-118-42",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 118-42",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/118/public/42"
+      ]
+    }
+  ]
+}

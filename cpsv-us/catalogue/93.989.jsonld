@@ -1,0 +1,90 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/national-institutes-of-health/al-93-989",
+      "type": "PublicService",
+      "identifier": "national-institutes-of-health.al-93-989",
+      "title": "International Research and Research Training",
+      "description": "The John E. Fogarty International Center (FIC) supports research and research training to reduce disparities in global health and to foster partnerships between U.S. scientists and their counterparts abroad. FIC supports basic biological, behavioral, and social science research, as well as related research training and career development. The research portfolio is divided into several programs that support a wide variety of funding mechanisms to meet programmatic objectives.",
+      "assistanceListingNumber": "93.989",
+      "competentAuthority": [
+        "fed:org/national-institutes-of-health"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit",
+        "usv:audience/business"
+      ],
+      "requirements": [
+        "fed:req/national-institutes-of-health/al-93-989-applicant-eligibility",
+        "fed:req/national-institutes-of-health/al-93-989-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/d6d63b1cdbcd467ab61d12790e5500be/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.989",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/national-institutes-of-health/al-93-989-website",
+        "fed:channel/national-institutes-of-health/al-93-989-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/national-institutes-of-health",
+      "type": "PublicOrganisation",
+      "identifier": "national-institutes-of-health",
+      "prefLabel": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "national-institutes-of-health"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-989-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-989-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "In general, universities, colleges, hospitals, laboratories, Federal institutions and other public or private non-profit and for-profit domestic and foreign institutions, and State and local units of government are eligible to submit applications for research grants, research training grants, cooperative agreements, and career development awards. The grantee institution must agree to administer the grant in accordance with prevailing regulations and policies. The eligibility requirements may differ amongst FIC programs, based on the eligibility section found in our Requests For Applications (RFAs) and Program Announcements (PAs) at: http://www.fic.nih.gov/Funding/Pages/default.aspx"
+    },
+    {
+      "id": "fed:req/national-institutes-of-health/al-93-989-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "national-institutes-of-health.al-93-989-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Usually any non-profit or for-profit organization, company or institution engaged in health and biomedical research."
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-989-website",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-989-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.fic.nih.gov",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    },
+    {
+      "id": "fed:channel/national-institutes-of-health/al-93-989-phone",
+      "type": "Channel",
+      "identifier": "national-institutes-of-health.al-93-989-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 301-496-1653.",
+      "ownedBy": [
+        "fed:org/national-institutes-of-health"
+      ]
+    }
+  ]
+}

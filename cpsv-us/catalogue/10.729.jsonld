@@ -1,0 +1,137 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/forest-service/al-10-729",
+      "type": "PublicService",
+      "identifier": "forest-service.al-10-729",
+      "title": "Inflation Reduction Act - National Forest System",
+      "description": "The focus of this program is for project work to be performed on National Forest System lands in the following areas: 1) fuels reduction projects on National Forest System lands that are within a wildland-urban interface, 2) vegetation management projects on National Forest System lands that are carried out in accordance with the Healthy Forests Restoration Act of 2003, 3) provide environmental reviews under obligated by the Chief of the Forest Service under the National Environmental Policy Act of 1969, and 4) protection and inventory of old-growth and matures forests on National Forest System lands.",
+      "assistanceListingNumber": "10.729",
+      "competentAuthority": [
+        "fed:org/forest-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government",
+        "usv:audience/nonprofit"
+      ],
+      "requirements": [
+        "fed:req/forest-service/al-10-729-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/16-usc-2113a",
+        "fed:law/16-usc-5655a-1",
+        "fed:law/16-usc-565a1-a3",
+        "fed:law/25-usc-3115b",
+        "fed:law/42-usc-15a",
+        "fed:law/7-usc-3318c"
+      ],
+      "source": [
+        "https://sam.gov/fal/0cb29793c19a475b8925a670545ec34c/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=10.729",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/forest-service/al-10-729-website",
+        "fed:channel/forest-service/al-10-729-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/forest-service",
+      "type": "PublicOrganisation",
+      "identifier": "forest-service",
+      "prefLabel": "Forest Service",
+      "title": "Forest Service",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "forest-service"
+    },
+    {
+      "id": "fed:req/forest-service/al-10-729-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "forest-service.al-10-729-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: U.S. Territory (or Possession) Government (including freely-associated states), State, Local, Tribal, Federally Recognized Indian/Native American/Alaska Native Tribal Government, Indian/Native American/Alaska Native Tribal Government (Other than Federally Recognized), Nonprofit Organization, U.S. Federal Government, U.S. State Government (including the District of Columbia)."
+    },
+    {
+      "id": "fed:law/16-usc-2113a",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 2113a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/2113a"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-5655a-1",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 5655a-1",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/5655a-1"
+      ]
+    },
+    {
+      "id": "fed:law/16-usc-565a1-a3",
+      "type": "LegalResource",
+      "uscCitation": "16 U.S.C. 565a1-a3",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/16/565a1-a3"
+      ]
+    },
+    {
+      "id": "fed:law/25-usc-3115b",
+      "type": "LegalResource",
+      "uscCitation": "25 U.S.C. 3115b",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/25/3115b"
+      ]
+    },
+    {
+      "id": "fed:law/42-usc-15a",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 15a",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/15a"
+      ]
+    },
+    {
+      "id": "fed:law/7-usc-3318c",
+      "type": "LegalResource",
+      "uscCitation": "7 U.S.C. 3318c",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/7/3318c"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-729-website",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-729-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "https://www.usda.gov/ira#ForestService",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    },
+    {
+      "id": "fed:channel/forest-service/al-10-729-phone",
+      "type": "Channel",
+      "identifier": "forest-service.al-10-729-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 720-750-3546.",
+      "ownedBy": [
+        "fed:org/forest-service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/health-and-human-services-department/al-93-493",
+      "type": "PublicService",
+      "identifier": "health-and-human-services-department.al-93-493",
+      "title": "Congressional Directives",
+      "description": "To implement special Congressionally directed projects or programs identified in HHS' Consolidated Appropriations Act, 2022, committee reports incorporated by reference into this Act, and other statutes mandating that HHS provide financial assistance awards to a designated recipient(s) for a particular program, project, or activity. In some cases, Congressional Directives designate geographic areas. Funding priorities are to issue these financial assistance awards to the designated recipients within statutory and regulatory requirements as quickly as possible.",
+      "assistanceListingNumber": "93.493",
+      "competentAuthority": [
+        "fed:org/health-and-human-services-department"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/health-and-human-services-department/al-93-493-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/4d2fdfc5a8b64b6890665e26fdf07e44/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.493",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/health-and-human-services-department/al-93-493-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/health-and-human-services-department",
+      "type": "PublicOrganisation",
+      "identifier": "health-and-human-services-department",
+      "prefLabel": "Department of Health and Human Services",
+      "title": "Department of Health and Human Services",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "health-and-human-services-department"
+    },
+    {
+      "id": "fed:req/health-and-human-services-department/al-93-493-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "health-and-human-services-department.al-93-493-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants are specified in the authorizing statute."
+    },
+    {
+      "id": "fed:channel/health-and-human-services-department/al-93-493-phone",
+      "type": "Channel",
+      "identifier": "health-and-human-services-department.al-93-493-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 240-453-6193.",
+      "ownedBy": [
+        "fed:org/health-and-human-services-department"
+      ]
+    }
+  ]
+}

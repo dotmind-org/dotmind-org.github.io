@@ -1,0 +1,85 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-139",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-139",
+      "title": "Safeguarding Tomorrow Revolving Loan Fund Program",
+      "description": "The Safeguarding Tomorrow Revolving Loan Fund (RLF) Program provides capitalization grants to eligible Entities to establish revolving loan funds to provide hazard mitigation assistance to local governments to reduce risks from disasters and natural hazards and other related environmental harm. The Safeguarding Tomorrow RLF makes Federal funds available for projects that address, but are not necessarily limited to: *Drought and prolonged episodes of intense heat *Severe storms, including hurricanes, tornados, windstorms, cyclones *Wildfires, earthquakes, flooding, shoreline erosion, high water levels, storm surges *Zoning and land use planning *Building code establishment and enforcement",
+      "assistanceListingNumber": "97.139",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-139-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-139-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/pl-116-284"
+      ],
+      "source": [
+        "https://sam.gov/fal/1985b2dbd170461981f645fc398d6058/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.139",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-139-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-139-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-139-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Only states, territories, and Tribal governments (Tribal governments are only eligible if they have had a major disaster declaration in the past 5 years (prior to January 1, 2021) are eligible to apply to DHS/FEMA for funding under this program."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-139-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-139-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Eligible beneficiary types listed in SAM.gov: State, Local, Federally Recognized Indian Tribal Governments, U.S. Territories."
+    },
+    {
+      "id": "fed:law/pl-116-284",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 116-284",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/116/public/284"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-139-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-139-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 2022124071. How to apply, as stated in SAM.gov: The application procedure for the Safeguarding Tomorrow RLF is described in the program’s Notice of Funding Opportunity available from https://www.grants.gov.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

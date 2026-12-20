@@ -1,0 +1,107 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/federal-emergency-management-agency/al-97-044",
+      "type": "PublicService",
+      "identifier": "federal-emergency-management-agency.al-97-044",
+      "title": "Assistance to Firefighters Grant",
+      "description": "The goal of the Assistance to Firefighters Grant (AFG) and Fire Prevention & Safety (FP&S) programs is to enhance the safety of the public and firefighters with respect to fire and fire-related hazards. The objectives of the AFG Program are to provide critically needed resources that equip and train emergency personnel to recognized standards, enhance operational efficiencies, foster interoperability, and support community resilience. The objectives of the FP&S program are to provide resources to carry out fire prevention education and training, fire code enforcement, fire/arson investigation, firefighter safety and health programming, strategic national projects, prevention efforts, and research and development. FEMA will measure the recipient’s performance of the grant by comparing the number of items, supplies, projects, and activities needed and requested in its application with the number of items, supplies, projects, and activities acquired and delivered by the end of the period of performance. Please see applicable Notice of Funding Opportunity (NOFO) for additional information on the specific program metrics Assistance to Firefighters Grants Program | FEMA.gov",
+      "assistanceListingNumber": "97.044",
+      "competentAuthority": [
+        "fed:org/federal-emergency-management-agency"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government"
+      ],
+      "requirements": [
+        "fed:req/federal-emergency-management-agency/al-97-044-applicant-eligibility",
+        "fed:req/federal-emergency-management-agency/al-97-044-beneficiary-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/15-usc-2229-et-seq",
+        "fed:law/pl-112-239"
+      ],
+      "source": [
+        "https://sam.gov/fal/2b0b958335614ca591870cbbe0764c49/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=97.044",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/federal-emergency-management-agency/al-97-044-website",
+        "fed:channel/federal-emergency-management-agency/al-97-044-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/federal-emergency-management-agency",
+      "type": "PublicOrganisation",
+      "identifier": "federal-emergency-management-agency",
+      "prefLabel": "Federal Emergency Management Agency",
+      "title": "Federal Emergency Management Agency",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "federal-emergency-management-agency"
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-044-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-044-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicants for the AFG Program are limited to fire departments, nonaffiliated EMS organizations, and SFTAs operating in any of the 50 States plus the District of Columbia, the Commonwealth of the Northern Mariana Islands, the Virgin Islands, Guam, American Samoa, and Puerto Rico or any federally recognized Indian tribe or tribal organization. Eligible applicants for the FP&S Program are limited to fire departments operating in any of the 50 States plus the District of Columbia, the Commonwealth of the Northern Mariana Islands, the Virgin Islands, Guam, American Samoa, and Puerto Rico. National, regional, state, local, tribal, and nonprofit interest organizations that are recognized for their experience and expertise in fire prevention and safety programs and activities, as well as academic (e.g., universities), public health, occupational health, and injury prevention institutions are also eligible applicants under the FP&S Program. See the respective NOFOs for additional information regarding eligibility."
+    },
+    {
+      "id": "fed:req/federal-emergency-management-agency/al-97-044-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "federal-emergency-management-agency.al-97-044-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Local or tribal communities serviced by the award recipients, including, but not limited to local businesses, homeowners, and property owners, as well as children under 16 years of age, senior citizens, and firefighters."
+    },
+    {
+      "id": "fed:law/15-usc-2229-et-seq",
+      "type": "LegalResource",
+      "uscCitation": "15 U.S.C. 2229 et seq",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/15/2229"
+      ]
+    },
+    {
+      "id": "fed:law/pl-112-239",
+      "type": "LegalResource",
+      "publicLaw": "Pub. L. 112-239",
+      "page": [
+        "https://www.govinfo.gov/link/plaw/112/public/239"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-044-website",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-044-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: The AFG and FP&S Notices of Funding Opportunity are published on grants.gov and fema.gov. The online applications are available through the FEMA Grants Outcomes (FEMA GO) application portal, at https://go.fema.gov. Applicants must have a UEI number, an EIN, an active System for Award Management (SAM) registration and FEMA GO account to apply for grants and must maintain an active SAM registration throughout the entire grant life cycle.",
+      "endpointURL": "http://www.fema.gov",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fed:channel/federal-emergency-management-agency/al-97-044-phone",
+      "type": "Channel",
+      "identifier": "federal-emergency-management-agency.al-97-044-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 8662740960.",
+      "ownedBy": [
+        "fed:org/federal-emergency-management-agency"
+      ]
+    }
+  ]
+}

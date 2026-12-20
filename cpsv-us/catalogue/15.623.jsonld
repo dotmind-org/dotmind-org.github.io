@@ -1,0 +1,81 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/us-fish-and-wildlife-service/al-15-623",
+      "type": "PublicService",
+      "identifier": "us-fish-and-wildlife-service.al-15-623",
+      "title": "North American Wetlands Conservation Fund",
+      "description": "To provide grant funds for wetlands conservation projects in the United States, Canada, and Mexico.",
+      "assistanceListingNumber": "15.623",
+      "competentAuthority": [
+        "fed:org/us-fish-and-wildlife-service"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/nonprofit",
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/us-fish-and-wildlife-service/al-15-623-applicant-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/2c1a0dd66fe041a18357cae326469692/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=15.623",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/us-fish-and-wildlife-service/al-15-623-website",
+        "fed:channel/us-fish-and-wildlife-service/al-15-623-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/us-fish-and-wildlife-service",
+      "type": "PublicOrganisation",
+      "identifier": "us-fish-and-wildlife-service",
+      "prefLabel": "U.S. FISH AND WILDLIFE SERVICE",
+      "title": "U.S. FISH AND WILDLIFE SERVICE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "fish-and-wildlife-service"
+    },
+    {
+      "id": "fed:req/us-fish-and-wildlife-service/al-15-623-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "us-fish-and-wildlife-service.al-15-623-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Available to private or public organizations or to individuals who have developed partnerships to carry out wetlands conservation projects in the U.S., Canada, and Mexico."
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-623-website",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-623-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing. How to apply, as stated in SAM.gov: Complete program information and application instruction can be found on the Division of Bird Habitat Conservation (DBHC) website, at https://www.fws.gov/birds/grants/north-american-wetland-conservation-act.php, or can be accessed through grants.gov. Grant applications, including Standard Form 424 Application for Federal Assistance, and the appropriate Assurance forms (SF 424C or SF 424D) are submitted through www.grants.gov.",
+      "endpointURL": "https://www.fws.gov/service/north-american-wetlands-conservation-act-nawca-grants-us-standard",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fed:channel/us-fish-and-wildlife-service/al-15-623-phone",
+      "type": "Channel",
+      "identifier": "us-fish-and-wildlife-service.al-15-623-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (703) 358-2007.",
+      "ownedBy": [
+        "fed:org/us-fish-and-wildlife-service"
+      ]
+    }
+  ]
+}

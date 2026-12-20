@@ -1,0 +1,54 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/dept-of-defense/al-12-219",
+      "type": "PublicService",
+      "identifier": "dept-of-defense.al-12-219",
+      "title": "Ease 3.0",
+      "description": "1. Establish and ensure successful, sustainable, and effective methods to improve voting systems for voters protected by the Uniformed and Overseas Citizens Absentee Voting Act (UOCAVA); 2. Increase the percentage of ballots successfully returned by UOCAVA voters to be either equal to, or greater to that of the general population; and 3. Collect and analyze data to increase the effectiveness of absentee voting procedures and systems for voters protected by UOCAVA.",
+      "assistanceListingNumber": "12.219",
+      "competentAuthority": [
+        "fed:org/dept-of-defense"
+      ],
+      "status": "usv:record-status/draft",
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "requirements": [
+        "fed:req/dept-of-defense/al-12-219-applicant-eligibility",
+        "fed:req/dept-of-defense/al-12-219-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/ec5e4e6e090344f285fe2d895010a34b/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=12.219",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ]
+    },
+    {
+      "id": "fed:org/dept-of-defense",
+      "type": "PublicOrganisation",
+      "identifier": "dept-of-defense",
+      "prefLabel": "DEPT OF DEFENSE",
+      "title": "DEPT OF DEFENSE",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "defense-department"
+    },
+    {
+      "id": "fed:req/dept-of-defense/al-12-219-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-defense.al-12-219-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Applicants are encouraged to develop ballot delivery systems or streamlined procedures for the processing of absentee voting materials for voters covered by UOCAVA."
+    },
+    {
+      "id": "fed:req/dept-of-defense/al-12-219-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "dept-of-defense.al-12-219-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "The amount and period of performance of each selected proposal may vary depending on the research area and technical approach pursued by the selected recipient."
+    }
+  ]
+}

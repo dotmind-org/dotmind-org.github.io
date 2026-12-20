@@ -1,0 +1,88 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/centers-for-disease-control-and-prevention/al-93-898",
+      "type": "PublicService",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-898",
+      "title": "Cancer Prevention and Control Programs for State, Territorial and Tribal Organizations",
+      "description": "The purpose of this program is to transition this highly-functional public health infrastructure for cancer prevention and control into new roles and functions to anticipate the nation’s needs over the next decade. The goals are to (1) seek efficiencies across the management and operations of cancer prevention and control programs, (2) focus on high-burden cancers with evidence-based, scalable interventions that already exist and can be broadly implemented, (3) develop organized screening programs that are more effective and efficient than current opportunistic approaches, and (4) maintain high-quality cancer registries and expand their application in prevention and screening.",
+      "assistanceListingNumber": "93.898",
+      "competentAuthority": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ],
+      "serviceKind": [
+        "usv:service-kind/grant"
+      ],
+      "audience": [
+        "usv:audience/state-local-government",
+        "usv:audience/tribal-government"
+      ],
+      "requirements": [
+        "fed:req/centers-for-disease-control-and-prevention/al-93-898-applicant-eligibility",
+        "fed:req/centers-for-disease-control-and-prevention/al-93-898-beneficiary-eligibility"
+      ],
+      "source": [
+        "https://sam.gov/fal/a2c1ce01da5e4efcbe48e351e1b4ab6a/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=93.898",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-898-website",
+        "fed:channel/centers-for-disease-control-and-prevention/al-93-898-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/centers-for-disease-control-and-prevention",
+      "type": "PublicOrganisation",
+      "identifier": "centers-for-disease-control-and-prevention",
+      "prefLabel": "Centers for Disease Control and Prevention",
+      "title": "Centers for Disease Control and Prevention",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "centers-for-disease-control-and-prevention"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-898-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-898-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Reference posted NOFOs available on Grants.gov"
+    },
+    {
+      "id": "fed:req/centers-for-disease-control-and-prevention/al-93-898-beneficiary-eligibility",
+      "type": "Requirement",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-898-beneficiary-eligibility",
+      "title": "Beneficiary eligibility",
+      "description": "Program 1 • State governments or their bona fide agents (includes the District of Columbia) • Territorial governments or their bona fide agents in the Commonwealth of Puerto Rico, the Virgin Islands, the Commonwealth of the Northern Marianna Islands, American Samoa, Guam, the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau. • American Indian or Alaska Native tribal governments (federally recognized or state-recognized) • Native American tribal governments (Federally recognized) • Native American tribal organizations (other than Federally recognized tribal governments) • American Indian or Alaska native tribally designated organizations • Program 2 – Limited Competition Justification has been submitted Program 3 • State governments or their bona fide agents (includes the District of Columbia) • Territorial governments or their bona fide agents in the Commonwealth of Puerto Rico, the Virgin Islands, the Commonwealth of the Northern Marianna Islands, American Samoa, Guam, the Federated States of Micronesia,"
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-898-website",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-898-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.cdc.gov",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    },
+    {
+      "id": "fed:channel/centers-for-disease-control-and-prevention/al-93-898-phone",
+      "type": "Channel",
+      "identifier": "centers-for-disease-control-and-prevention.al-93-898-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: 770-488-2766.",
+      "ownedBy": [
+        "fed:org/centers-for-disease-control-and-prevention"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "@context": "https://w3id.org/cpsv-us/context.jsonld",
+  "@graph": [
+    {
+      "id": "fed:service/railroad-retirement-board/al-57-001",
+      "type": "PublicService",
+      "identifier": "railroad-retirement-board.al-57-001",
+      "title": "Social Insurance for Railroad Workers",
+      "description": "Provide income security for retired and disabled railroad workers, their family members, and survivors. Also, administer Medicare coverage for railroad workers and their family members.",
+      "assistanceListingNumber": "57.001",
+      "competentAuthority": [
+        "fed:org/railroad-retirement-board"
+      ],
+      "serviceKind": [
+        "usv:service-kind/benefit"
+      ],
+      "audience": [
+        "usv:audience/individual"
+      ],
+      "requirements": [
+        "fed:req/railroad-retirement-board/al-57-001-applicant-eligibility"
+      ],
+      "legalResources": [
+        "fed:law/42-usc-7",
+        "fed:law/45-usc-231"
+      ],
+      "source": [
+        "https://sam.gov/fal/4c866a2b495a4c63aaaf2f3db3549df1/view",
+        "https://api.sam.gov/assistance-listings/v1/search?assistanceListingId=57.001",
+        "https://github.com/EOP-OMB/federal-program-inventory/blob/b2e2aeaffa6317c103383d534cd2e5cdee3b1949/data_processing/extracted/assistance-listings.json"
+      ],
+      "deliveryModel": "usv:delivery-model/federal-direct",
+      "channels": [
+        "fed:channel/railroad-retirement-board/al-57-001-website",
+        "fed:channel/railroad-retirement-board/al-57-001-phone"
+      ],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fed:org/railroad-retirement-board",
+      "type": "PublicOrganisation",
+      "identifier": "railroad-retirement-board",
+      "prefLabel": "Railroad Retirement Board",
+      "title": "Railroad Retirement Board",
+      "spatial": [
+        "country:USA"
+      ],
+      "federalRegisterAgency": "railroad-retirement-board"
+    },
+    {
+      "id": "fed:req/railroad-retirement-board/al-57-001-applicant-eligibility",
+      "type": "Requirement",
+      "identifier": "railroad-retirement-board.al-57-001-applicant-eligibility",
+      "title": "Applicant eligibility",
+      "description": "Eligible applicant types listed in SAM.gov: Unrestricted by Individual Type."
+    },
+    {
+      "id": "fed:law/42-usc-7",
+      "type": "LegalResource",
+      "uscCitation": "42 U.S.C. 7",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/42/7"
+      ]
+    },
+    {
+      "id": "fed:law/45-usc-231",
+      "type": "LegalResource",
+      "uscCitation": "45 U.S.C. 231",
+      "page": [
+        "https://www.govinfo.gov/link/uscode/45/231"
+      ]
+    },
+    {
+      "id": "fed:channel/railroad-retirement-board/al-57-001-website",
+      "type": "Channel",
+      "identifier": "railroad-retirement-board.al-57-001-website",
+      "category": [
+        "usv:channel-type/online"
+      ],
+      "description": "Program website listed in the SAM.gov Assistance Listing.",
+      "endpointURL": "http://www.RRB.gov",
+      "ownedBy": [
+        "fed:org/railroad-retirement-board"
+      ]
+    },
+    {
+      "id": "fed:channel/railroad-retirement-board/al-57-001-phone",
+      "type": "Channel",
+      "identifier": "railroad-retirement-board.al-57-001-phone",
+      "category": [
+        "usv:channel-type/phone"
+      ],
+      "description": "Headquarters contact telephone listed in the SAM.gov Assistance Listing: (312) 751-4932.",
+      "ownedBy": [
+        "fed:org/railroad-retirement-board"
+      ]
+    }
+  ]
+}
