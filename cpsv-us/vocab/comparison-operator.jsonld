@@ -1,27 +1,5 @@
 [
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/gt",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#notation": [
-      {
-        "@value": ">"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "greater than"
-      }
-    ]
-  },
-  {
     "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/lt",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
@@ -66,14 +44,24 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator",
+    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/gt",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": ">"
+      }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Comparison operators"
+        "@value": "greater than"
       }
     ]
   },
@@ -100,24 +88,14 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/le",
+    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#notation": [
-      {
-        "@value": "<="
-      }
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "less than or equal to"
+        "@value": "Comparison operators"
       }
     ]
   },
@@ -144,28 +122,6 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/ne",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#notation": [
-      {
-        "@value": "!="
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "not equal to"
-      }
-    ]
-  },
-  {
     "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/ge",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
@@ -184,6 +140,50 @@
       {
         "@language": "en",
         "@value": "greater than or equal to"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/le",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "<="
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "less than or equal to"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/ne",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "!="
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "not equal to"
       }
     ]
   }

@@ -1,12 +1,12 @@
 [
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/business-event/contracting-with-government",
+    "@id": "https://w3id.org/cpsv-us/vocab/business-event/starting-a-business",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
     ],
     "http://www.w3.org/2004/02/skos/core#closeMatch": [
       {
-        "@id": "http://data.europa.eu/m58/business-event/PAPP"
+        "@id": "http://data.europa.eu/m58/business-event/STBU"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#inScheme": [
@@ -17,7 +17,7 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Selling to the government"
+        "@value": "Starting a business"
       }
     ]
   },
@@ -44,6 +44,28 @@
     ]
   },
   {
+    "@id": "https://w3id.org/cpsv-us/vocab/business-event/contracting-with-government",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://data.europa.eu/m58/business-event/PAPP"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/business-event"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Selling to the government"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/cpsv-us/vocab/business-event/importing-exporting",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
@@ -61,24 +83,19 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/business-event/starting-a-business",
+    "@id": "https://w3id.org/cpsv-us/vocab/business-event",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
     ],
     "http://www.w3.org/2004/02/skos/core#closeMatch": [
       {
-        "@id": "http://data.europa.eu/m58/business-event/STBU"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/business-event"
+        "@id": "http://data.europa.eu/m58/business-event/BE"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Starting a business"
+        "@value": "US business events"
       }
     ]
   },
@@ -101,23 +118,6 @@
       {
         "@language": "en",
         "@value": "Hiring employees"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/business-event",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
-    ],
-    "http://www.w3.org/2004/02/skos/core#closeMatch": [
-      {
-        "@id": "http://data.europa.eu/m58/business-event/BE"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "US business events"
       }
     ]
   }

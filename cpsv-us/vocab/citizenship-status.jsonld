@@ -1,14 +1,8 @@
 [
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status/lawful-permanent-resident",
+    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status/us-citizen",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#definition": [
-      {
-        "@language": "en",
-        "@value": "Lawfully admitted for permanent residence, as defined in 8 U.S.C. 1101(a)(20)."
-      }
     ],
     "http://www.w3.org/2004/02/skos/core#inScheme": [
       {
@@ -18,7 +12,7 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Lawful permanent resident"
+        "@value": "U.S. citizen"
       }
     ]
   },
@@ -46,6 +40,41 @@
     ]
   },
   {
+    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Citizenship and immigration statuses"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status/lawful-permanent-resident",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "en",
+        "@value": "Lawfully admitted for permanent residence, as defined in 8 U.S.C. 1101(a)(20)."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Lawful permanent resident"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status/us-national",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
@@ -65,35 +94,6 @@
       {
         "@language": "en",
         "@value": "U.S. national"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Citizenship and immigration statuses"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status/us-citizen",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "U.S. citizen"
       }
     ]
   }

@@ -1,6 +1,6 @@
 [
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/delivery-model/tribal-administered",
+    "@id": "https://w3id.org/cpsv-us/vocab/delivery-model/grantee-delivered",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
     ],
@@ -12,7 +12,7 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Federally funded, administered by tribal governments"
+        "@value": "Delivered by grantees"
       }
     ]
   },
@@ -34,19 +34,14 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/delivery-model/contractor-delivered",
+    "@id": "https://w3id.org/cpsv-us/vocab/delivery-model",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/delivery-model"
-      }
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Delivered by contractors"
+        "@value": "Delivery models"
       }
     ]
   },
@@ -68,19 +63,7 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/delivery-model",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Delivery models"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/delivery-model/grantee-delivered",
+    "@id": "https://w3id.org/cpsv-us/vocab/delivery-model/tribal-administered",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
     ],
@@ -92,7 +75,24 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Delivered by grantees"
+        "@value": "Federally funded, administered by tribal governments"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/delivery-model/contractor-delivered",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/delivery-model"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Delivered by contractors"
       }
     ]
   }
