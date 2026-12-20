@@ -1,8 +1,13 @@
 [
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/channel-type/mail",
+    "@id": "https://w3id.org/cpsv-us/vocab/channel-type/in-person",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://data.europa.eu/snb/com-channel/c_ba4b29ee"
+      }
     ],
     "http://www.w3.org/2004/02/skos/core#inScheme": [
       {
@@ -12,7 +17,29 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Mail"
+        "@value": "In person"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/channel-type/online",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://data.europa.eu/snb/com-channel/b37115f83e"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/channel-type"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Online (website)"
       }
     ]
   },
@@ -20,6 +47,11 @@
     "@id": "https://w3id.org/cpsv-us/vocab/channel-type/email",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://data.europa.eu/snb/com-channel/1fc1caefa8"
+      }
     ],
     "http://www.w3.org/2004/02/skos/core#inScheme": [
       {
@@ -38,6 +70,11 @@
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
     ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://data.europa.eu/snb/com-channel/c05134f579"
+      }
+    ],
     "http://www.w3.org/2004/02/skos/core#inScheme": [
       {
         "@id": "https://w3id.org/cpsv-us/vocab/channel-type"
@@ -51,14 +88,24 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/channel-type",
+    "@id": "https://w3id.org/cpsv-us/vocab/channel-type/fax",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://data.europa.eu/snb/com-channel/a1c5444664"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/channel-type"
+      }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Channel types"
+        "@value": "Fax"
       }
     ]
   },
@@ -80,9 +127,14 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/channel-type/fax",
+    "@id": "https://w3id.org/cpsv-us/vocab/channel-type/mail",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://data.europa.eu/snb/com-channel/c_2f33a877"
+      }
     ],
     "http://www.w3.org/2004/02/skos/core#inScheme": [
       {
@@ -92,41 +144,24 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Fax"
+        "@value": "Mail"
       }
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/channel-type/in-person",
+    "@id": "https://w3id.org/cpsv-us/vocab/channel-type",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
     ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
       {
-        "@id": "https://w3id.org/cpsv-us/vocab/channel-type"
+        "@id": "http://data.europa.eu/snb/com-channel/25831c2"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "In person"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/channel-type/online",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/channel-type"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Online (website)"
+        "@value": "Channel types"
       }
     ]
   }

@@ -1,42 +1,13 @@
 [
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status/us-citizen",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "U.S. citizen"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Citizenship and immigration statuses"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status/us-national",
+    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status/qualified-alien",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
       {
         "@language": "en",
-        "@value": "A national of the United States as defined in 8 U.S.C. 1101(a)(22): a citizen, or a non-citizen who owes permanent allegiance to the United States. Use us-citizen for citizens."
+        "@value": "Any of the categories listed as a qualified alien in 8 U.S.C. 1641(b), for federal public benefits."
       }
     ],
     "http://www.w3.org/2004/02/skos/core#inScheme": [
@@ -47,7 +18,7 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "U.S. national"
+        "@value": "Qualified alien"
       }
     ]
   },
@@ -75,14 +46,43 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status/qualified-alien",
+    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Citizenship and immigration statuses"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status/us-citizen",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "U.S. citizen"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/citizenship-status/us-national",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
     ],
     "http://www.w3.org/2004/02/skos/core#definition": [
       {
         "@language": "en",
-        "@value": "Any of the categories listed as a qualified alien in 8 U.S.C. 1641(b), for federal public benefits."
+        "@value": "A national of the United States as defined in 8 U.S.C. 1101(a)(22): a citizen, or a non-citizen who owes permanent allegiance to the United States. Use us-citizen for citizens."
       }
     ],
     "http://www.w3.org/2004/02/skos/core#inScheme": [
@@ -93,7 +93,7 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Qualified alien"
+        "@value": "U.S. national"
       }
     ]
   }

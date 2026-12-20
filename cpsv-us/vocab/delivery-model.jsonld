@@ -1,22 +1,5 @@
 [
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/delivery-model/state-administered",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/delivery-model"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Federally funded, administered by states"
-      }
-    ]
-  },
-  {
     "@id": "https://w3id.org/cpsv-us/vocab/delivery-model/contractor-delivered",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
@@ -34,19 +17,14 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/delivery-model/grantee-delivered",
+    "@id": "https://w3id.org/cpsv-us/vocab/delivery-model",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/delivery-model"
-      }
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Delivered by grantees"
+        "@value": "Delivery models"
       }
     ]
   },
@@ -85,14 +63,36 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/delivery-model",
+    "@id": "https://w3id.org/cpsv-us/vocab/delivery-model/grantee-delivered",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/delivery-model"
+      }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Delivery models"
+        "@value": "Delivered by grantees"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/delivery-model/state-administered",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/delivery-model"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Federally funded, administered by states"
       }
     ]
   }

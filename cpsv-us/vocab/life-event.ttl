@@ -3,10 +3,12 @@
 @prefix usv: <https://w3id.org/cpsv-us/vocab/> .
 
 <https://w3id.org/cpsv-us/vocab/life-event/approaching-retirement> a skos:Concept ;
+    skos:closeMatch <http://data.europa.eu/ox8/life-event/RET> ;
     skos:inScheme usv:life-event ;
     skos:prefLabel "Approaching retirement"@en .
 
 <https://w3id.org/cpsv-us/vocab/life-event/death-of-a-loved-one> a skos:Concept ;
+    skos:closeMatch <http://data.europa.eu/ox8/life-event/DRE> ;
     skos:inScheme usv:life-event ;
     skos:prefLabel "Death of a loved one"@en .
 
@@ -15,26 +17,31 @@
     skos:prefLabel "Facing a financial shock"@en .
 
 <https://w3id.org/cpsv-us/vocab/life-event/going-to-college> a skos:Concept ;
+    skos:broadMatch <http://data.europa.eu/ox8/life-event/STU> ;
     skos:inScheme usv:life-event ;
     skos:prefLabel "Going to college"@en .
 
 <https://w3id.org/cpsv-us/vocab/life-event/having-a-child> a skos:Concept ;
+    skos:closeMatch <http://data.europa.eu/ox8/life-event/BIR> ;
     skos:inScheme usv:life-event ;
     skos:prefLabel "Having a child and early childhood"@en .
 
 <https://w3id.org/cpsv-us/vocab/life-event/leaving-military-service> a skos:Concept ;
     skos:inScheme usv:life-event ;
-    skos:prefLabel "Transitioning from military to civilian life"@en .
+    skos:prefLabel "Transitioning from military to civilian life"@en ;
+    skos:relatedMatch <http://data.europa.eu/ox8/life-event/GMS> .
 
 <https://w3id.org/cpsv-us/vocab/life-event/living-with-a-disability> a skos:Concept ;
     skos:inScheme usv:life-event ;
     skos:prefLabel "Living with a disability"@en .
 
 <https://w3id.org/cpsv-us/vocab/life-event/moving> a skos:Concept ;
+    skos:closeMatch <http://data.europa.eu/ox8/life-event/MOV> ;
     skos:inScheme usv:life-event ;
     skos:prefLabel "Moving"@en .
 
 <https://w3id.org/cpsv-us/vocab/life-event/recovering-from-disaster> a skos:Concept ;
+    skos:broadMatch <http://data.europa.eu/ox8/life-event/FEHP> ;
     skos:inScheme usv:life-event ;
     skos:prefLabel "Recovering from a disaster"@en .
 
@@ -44,5 +51,6 @@
 
 usv:life-event a skos:ConceptScheme ;
     dct:source <https://www.performance.gov/cx/projects/> ;
+    skos:closeMatch <http://data.europa.eu/ox8/life-event/LE> ;
     skos:prefLabel "US life events"@en .
 

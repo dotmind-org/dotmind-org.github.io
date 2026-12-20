@@ -2,14 +2,17 @@
 @prefix usv: <https://w3id.org/cpsv-us/vocab/> .
 
 <https://w3id.org/cpsv-us/vocab/business-event/closing-a-business> a skos:Concept ;
+    skos:closeMatch <http://data.europa.eu/m58/business-event/CLBU> ;
     skos:inScheme usv:business-event ;
     skos:prefLabel "Closing a business"@en .
 
 <https://w3id.org/cpsv-us/vocab/business-event/contracting-with-government> a skos:Concept ;
+    skos:closeMatch <http://data.europa.eu/m58/business-event/PAPP> ;
     skos:inScheme usv:business-event ;
     skos:prefLabel "Selling to the government"@en .
 
 <https://w3id.org/cpsv-us/vocab/business-event/hiring-employees> a skos:Concept ;
+    skos:closeMatch <http://data.europa.eu/m58/business-event/HIEM> ;
     skos:inScheme usv:business-event ;
     skos:prefLabel "Hiring employees"@en .
 
@@ -18,9 +21,11 @@
     skos:prefLabel "Importing or exporting"@en .
 
 <https://w3id.org/cpsv-us/vocab/business-event/starting-a-business> a skos:Concept ;
+    skos:closeMatch <http://data.europa.eu/m58/business-event/STBU> ;
     skos:inScheme usv:business-event ;
     skos:prefLabel "Starting a business"@en .
 
 usv:business-event a skos:ConceptScheme ;
+    skos:closeMatch <http://data.europa.eu/m58/business-event/BE> ;
     skos:prefLabel "US business events"@en .
 
