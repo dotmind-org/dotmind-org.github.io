@@ -1,6 +1,25 @@
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix usv: <https://w3id.org/cpsv-us/vocab/> .
+
+<https://w3id.org/cpsv-us/vocab/api-standard/a2a> a skos:Concept ;
+    rdfs:seeAlso <https://a2a-protocol.org/> ;
+    skos:definition "An A2A agent. apiSpecification links its Agent Card, normally https://{domain}/.well-known/agent-card.json."@en ;
+    skos:inScheme usv:api-standard ;
+    skos:prefLabel "Agent2Agent (A2A)"@en .
+
+<https://w3id.org/cpsv-us/vocab/api-standard/mcp> a skos:Concept ;
+    rdfs:seeAlso <https://modelcontextprotocol.io/specification> ;
+    skos:definition "A remote MCP server. endpointURL is the server's MCP endpoint. MCP servers describe their tools at run time (server/discover, tools/list), so no static specification document is required."@en ;
+    skos:inScheme usv:api-standard ;
+    skos:prefLabel "Model Context Protocol (MCP)"@en .
+
+<https://w3id.org/cpsv-us/vocab/api-standard/openapi> a skos:Concept ;
+    rdfs:seeAlso <https://spec.openapis.org/oas/> ;
+    skos:definition "An HTTP API described by an OpenAPI document. apiSpecification links that document."@en ;
+    skos:inScheme usv:api-standard ;
+    skos:prefLabel "OpenAPI"@en .
 
 <https://w3id.org/cpsv-us/vocab/audience/business> a skos:Concept ;
     skos:inScheme usv:audience ;
@@ -319,6 +338,9 @@ usv:record-status a skos:ConceptScheme ;
 
 usv:combination a skos:ConceptScheme ;
     skos:prefLabel "Ways to combine requirements"@en .
+
+usv:api-standard a skos:ConceptScheme ;
+    skos:prefLabel "API standards"@en .
 
 usv:ial a skos:ConceptScheme ;
     skos:prefLabel "NIST SP 800-63 identity assurance levels"@en .

@@ -122,14 +122,38 @@ usvsh:DigitalChannelShape a sh:NodeShape ;
     ) ;
     sh:message "Online and API channels must give an endpointURL." .
 
-# API channels must point at a machine-readable specification.
+usvsh:InApiStandardScheme a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue usv:api-standard ;
+                  sh:message "Value must be a concept from the cpsv-us api-standard scheme." ] .
+
+# Agent channels (SPEC 5.3.1). Any channel may state the standard it speaks,
+# the protocol revisions it supports and the Representations it accepts.
+usvsh:AgentChannelShape a sh:NodeShape ;
+    sh:targetClass m8g:Channel ;
+    sh:property [ sh:path dct:conformsTo ; sh:node usvsh:InApiStandardScheme ] ;
+    sh:property [ sh:path cpsvus:protocolVersion ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path cpsvus:acceptsRepresentation ; sh:class cpsvus:Representation ;
+                  sh:message "acceptsRepresentation must point at a Representation." ] .
+
+# API channels must say which standard they speak.
 usvsh:ApiChannelShape a sh:NodeShape ;
     sh:targetClass m8g:Channel ;
     sh:or (
         [ sh:not [ sh:property [ sh:path dct:type ; sh:hasValue usv:channel-type\/api ] ] ]
+        [ sh:property [ sh:path dct:conformsTo ; sh:minCount 1 ] ]
+    ) ;
+    sh:message "API channels must state the API standard they speak (conformsTo, from usv:api-standard)." .
+
+# OpenAPI and A2A channels must link their specification document (the
+# OpenAPI document or the Agent Card). MCP servers describe themselves at run
+# time, so MCP channels need not.
+usvsh:ApiSpecificationShape a sh:NodeShape ;
+    sh:targetClass m8g:Channel ;
+    sh:or (
+        [ sh:not [ sh:property [ sh:path dct:conformsTo ; sh:in ( usv:api-standard\/openapi usv:api-standard\/a2a ) ; sh:minCount 1 ] ] ]
         [ sh:property [ sh:path cpsvus:apiSpecification ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ]
     ) ;
-    sh:message "API channels must link an apiSpecification (OpenAPI document, MCP manifest...)." .
+    sh:message "OpenAPI and A2A channels must link an apiSpecification (the OpenAPI document or the Agent Card)." .
 
 # --- Cost ------------------------------------------------------------------
 
@@ -184,6 +208,20 @@ usvsh:RepresentationShape a sh:NodeShape ;
                   sh:node usvsh:InRepresentativeTypeScheme ] ;
     sh:property [ sh:path dct:description ; sh:minCount 1 ] ;
     sh:property [ sh:path cpsvus:authorizationForm ; sh:class m8g:Evidence ] .
+
+# software-agent is allowed only where the competent authority explicitly
+# allows delegated software access. CPSV-US records that permission as an API
+# channel that accepts the Representation (SPEC 5.7).
+usvsh:SoftwareAgentRepresentationShape a sh:NodeShape ;
+    sh:targetClass cpsvus:Representation ;
+    sh:or (
+        [ sh:not [ sh:property [ sh:path cpsvus:representativeType ; sh:hasValue usv:representative-type\/software-agent ] ] ]
+        [ sh:property [
+            sh:path [ sh:inversePath cpsvus:acceptsRepresentation ] ;
+            sh:qualifiedMinCount 1 ;
+            sh:qualifiedValueShape [ sh:property [ sh:path dct:type ; sh:hasValue usv:channel-type\/api ] ] ] ]
+    ) ;
+    sh:message "A software-agent Representation must be accepted (acceptsRepresentation) by at least one API channel of the service." .
 
 # --- Rule ------------------------------------------------------------------
 

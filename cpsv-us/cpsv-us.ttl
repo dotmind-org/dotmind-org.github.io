@@ -15,7 +15,13 @@ cpsvus: a owl:Ontology ;
     dct:title "CPSV-US extension vocabulary"@en ;
     vann:preferredNamespacePrefix "cpsvus" ;
     vann:preferredNamespaceUri "https://w3id.org/cpsv-us#" ;
-    owl:versionInfo "0.2.0" .
+    owl:versionInfo "0.3.0" .
+
+cpsvus:acceptsRepresentation a owl:ObjectProperty ;
+    rdfs:label "accepts representation"@en ;
+    rdfs:comment "A way of acting for the beneficiary (one of the service's Representations) that this channel accepts. A Representation of type software-agent must be accepted by at least one API channel: that channel is where the competent authority allows delegated software access."@en ;
+    rdfs:domain m8g:Channel ;
+    rdfs:range cpsvus:Representation .
 
 cpsvus:allowedValue a owl:ObjectProperty ;
     rdfs:label "allowed value"@en ;
@@ -30,7 +36,7 @@ cpsvus:allowsRepresentation a owl:ObjectProperty ;
 
 cpsvus:apiSpecification a owl:ObjectProperty ;
     rdfs:label "API specification"@en ;
-    rdfs:comment "A machine-readable description of an API channel, such as an OpenAPI document or an MCP server manifest."@en ;
+    rdfs:comment "A machine-readable description of an API channel: an OpenAPI document for an OpenAPI channel, or the Agent Card of an A2A channel. MCP servers describe themselves at run time, so an MCP channel may leave this out."@en ;
     rdfs:domain m8g:Channel .
 
 cpsvus:assistanceListingNumber a owl:DatatypeProperty ;
@@ -113,6 +119,12 @@ cpsvus:operator a owl:ObjectProperty ;
     rdfs:comment "How a constraint compares its information concept's variable with the threshold or the allowed values. Values come from the cpsv-us comparison-operator scheme."@en ;
     rdfs:domain m8g:Constraint ;
     rdfs:range skos:Concept .
+
+cpsvus:protocolVersion a owl:DatatypeProperty ;
+    rdfs:label "protocol version"@en ;
+    rdfs:comment "A revision of the channel's API standard (dct:conformsTo) that the endpoint supports, written as that standard writes it: \"2026-07-28\" for MCP, \"1.0\" for A2A, \"3.1.1\" for OpenAPI. Repeat for each supported revision."@en ;
+    rdfs:domain m8g:Channel ;
+    rdfs:range xsd:string .
 
 cpsvus:providedByHISP a owl:DatatypeProperty ;
     rdfs:label "provided by a High Impact Service Provider"@en ;

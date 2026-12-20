@@ -1136,6 +1136,21 @@
           "format": "uri",
           "pattern": "^https?://"
         },
+        "conformsTo": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "protocolVersion": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
         "identityProvider": {
           "type": "array",
           "items": {
@@ -1145,6 +1160,13 @@
         },
         "identityAssurance": {
           "$ref": "#/$defs/ref"
+        },
+        "acceptsRepresentation": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
         },
         "processingTime": {
           "type": "string",
@@ -1165,7 +1187,51 @@
           "minItems": 1
         }
       },
-      "additionalProperties": false
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "contains": {
+                  "const": "usv:channel-type/api"
+                }
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "required": [
+              "endpointURL",
+              "conformsTo"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "conformsTo": {
+                "contains": {
+                  "enum": [
+                    "usv:api-standard/openapi",
+                    "usv:api-standard/a2a"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "conformsTo"
+            ]
+          },
+          "then": {
+            "required": [
+              "apiSpecification"
+            ]
+          }
+        }
+      ]
     },
     "ContactPoint": {
       "description": "A contact point (m8g:ContactPoint).",
