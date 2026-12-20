@@ -1,0 +1,1369 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/cpsv-us/schema.json",
+  "title": "CPSV-US description",
+  "description": "Authoring schema for CPSV-US JSON-LD documents written with the CPSV-US context. It checks structure and naming; semantic conformance is checked by the SHACL shapes.",
+  "type": "object",
+  "required": [
+    "@context",
+    "@graph"
+  ],
+  "properties": {
+    "@context": {
+      "const": "https://w3id.org/cpsv-us/context.jsonld"
+    },
+    "@graph": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/node"
+      },
+      "contains": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "const": "PublicService"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "ref": {
+      "description": "An IRI, absolute or compact (prefix:local) using a prefix from the CPSV-US context.",
+      "type": "string",
+      "pattern": "^([a-z][a-z0-9]*:[^\\s]+|https?://[^\\s]+)$"
+    },
+    "PublicService": {
+      "description": "A public service (cpsv:PublicService).",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "identifier",
+        "title",
+        "description",
+        "competentAuthority",
+        "serviceKind",
+        "deliveryModel",
+        "audience",
+        "channels",
+        "source",
+        "lastVerified"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "PublicService"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "keyword": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "assistanceListingNumber": {
+          "type": "string",
+          "pattern": "^[0-9]{2}\\.[0-9]{3}$"
+        },
+        "competentAuthority": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "serviceKind": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "deliveryModel": {
+          "$ref": "#/$defs/ref"
+        },
+        "providedByHISP": {
+          "type": "boolean"
+        },
+        "usaGovPage": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "audience": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "spatial": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "language": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "status": {
+          "$ref": "#/$defs/ref"
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "requirements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "inputs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "outputs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "costs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "channels": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "contactPoints": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "relatedServices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "requiresService": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "representation": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "legalResources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "processingTime": {
+          "type": "string",
+          "pattern": "^P(?!$)"
+        },
+        "source": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          },
+          "minItems": 1
+        },
+        "lastVerified": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      },
+      "additionalProperties": false,
+      "not": {
+        "description": "A full description must not carry the draft status; use DraftPublicService.",
+        "required": [
+          "status"
+        ],
+        "properties": {
+          "status": {
+            "const": "usv:record-status/draft"
+          }
+        }
+      }
+    },
+    "DraftPublicService": {
+      "description": "A draft public service (cpsv:PublicService with status usv:record-status/draft): machine-generated, not yet verified. See SPEC.md section 5.9.",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "identifier",
+        "title",
+        "description",
+        "competentAuthority",
+        "source",
+        "status",
+        "assistanceListingNumber"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "PublicService"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "keyword": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "assistanceListingNumber": {
+          "type": "string",
+          "pattern": "^[0-9]{2}\\.[0-9]{3}$"
+        },
+        "competentAuthority": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "serviceKind": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "deliveryModel": {
+          "$ref": "#/$defs/ref"
+        },
+        "providedByHISP": {
+          "type": "boolean"
+        },
+        "usaGovPage": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "audience": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "spatial": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "language": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "status": {
+          "const": "usv:record-status/draft"
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "requirements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "inputs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "outputs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "costs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "channels": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "contactPoints": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "relatedServices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "requiresService": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "representation": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "legalResources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "processingTime": {
+          "type": "string",
+          "pattern": "^P(?!$)"
+        },
+        "source": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "PublicOrganisation": {
+      "description": "The agency or office responsible for a service (m8g:PublicOrganisation).",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "identifier",
+        "prefLabel",
+        "spatial",
+        "title"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "PublicOrganisation"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prefLabel": {
+          "type": "string",
+          "minLength": 1
+        },
+        "spatial": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "federalRegisterAgency": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "page": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          },
+          "minItems": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "LifeEvent": {
+      "description": "A life event grouping services (m8g:LifeEvent).",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "identifier",
+        "title",
+        "category"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "LifeEvent"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "BusinessEvent": {
+      "description": "A business event grouping services (m8g:BusinessEvent).",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "identifier",
+        "title",
+        "category"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "BusinessEvent"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "Requirement": {
+      "description": "Something the user must meet or have (m8g:Requirement).",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "identifier",
+        "title"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "Requirement"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "supportingEvidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "fulfils": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "Criterion": {
+      "description": "A requirement made of sub-requirements (m8g:Criterion, CCCEV 2.1). See SPEC.md section 5.10.",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "identifier",
+        "title",
+        "subRequirements"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "Criterion"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "supportingEvidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "fulfils": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "subRequirements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "combination": {
+          "enum": [
+            "usv:combination/all-of",
+            "usv:combination/any-of"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "Constraint": {
+      "description": "A machine-checkable condition on one variable (m8g:Constraint, CCCEV 2.1). See SPEC.md section 5.10.",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "identifier",
+        "title",
+        "constrains",
+        "operator"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "Constraint"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "supportingEvidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "fulfils": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "constrains": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1,
+          "maxItems": 1
+        },
+        "operator": {
+          "enum": [
+            "usv:comparison-operator/eq",
+            "usv:comparison-operator/ne",
+            "usv:comparison-operator/lt",
+            "usv:comparison-operator/le",
+            "usv:comparison-operator/gt",
+            "usv:comparison-operator/ge",
+            "usv:comparison-operator/in",
+            "usv:comparison-operator/not-in"
+          ]
+        },
+        "threshold": {
+          "type": "number"
+        },
+        "allowedValue": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "operator": {
+                "enum": [
+                  "usv:comparison-operator/in",
+                  "usv:comparison-operator/not-in"
+                ]
+              }
+            },
+            "required": [
+              "operator"
+            ]
+          },
+          "then": {
+            "required": [
+              "allowedValue"
+            ],
+            "not": {
+              "required": [
+                "threshold"
+              ]
+            }
+          },
+          "else": {
+            "required": [
+              "threshold"
+            ],
+            "not": {
+              "required": [
+                "allowedValue"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "InformationConcept": {
+      "description": "The piece of information a constraint tests (m8g:InformationConcept, CCCEV 2.1), typed with a usv:eligibility-variable concept.",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "category"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "InformationConcept"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1,
+          "maxItems": 1
+        },
+        "expectedValue": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prefLabel": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "Rule": {
+      "description": "A rule the service follows (cpsv:Rule).",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "identifier",
+        "title",
+        "description",
+        "implements"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "Rule"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "implements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "computableRule": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          },
+          "minItems": 1
+        },
+        "language": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "Evidence": {
+      "description": "An input the user provides: a form, document or piece of evidence (m8g:Evidence).",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "identifier",
+        "title"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "Evidence"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "formNumber": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ombControlNumber": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{4}$"
+        },
+        "page": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          },
+          "minItems": 1
+        },
+        "supportsRequirement": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "language": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "Output": {
+      "description": "What the service produces (m8g:Output).",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "identifier",
+        "title"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "Output"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "formNumber": {
+          "type": "string",
+          "minLength": 1
+        },
+        "page": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          },
+          "minItems": 1
+        },
+        "language": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "Cost": {
+      "description": "A fee (m8g:Cost). Use value 0 for free services.",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "identifier",
+        "value",
+        "currency"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "Cost"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "type": "number",
+          "minimum": 0
+        },
+        "currency": {
+          "$ref": "#/$defs/ref"
+        },
+        "ifAccessedThrough": {
+          "$ref": "#/$defs/ref"
+        },
+        "definedBy": {
+          "$ref": "#/$defs/ref"
+        }
+      },
+      "additionalProperties": false
+    },
+    "Channel": {
+      "description": "A way to reach the service (m8g:Channel).",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "identifier",
+        "category"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "Channel"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1,
+          "maxItems": 1
+        },
+        "endpointURL": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "apiSpecification": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "identityProvider": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "identityAssurance": {
+          "$ref": "#/$defs/ref"
+        },
+        "processingTime": {
+          "type": "string",
+          "pattern": "^P(?!$)"
+        },
+        "inputs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        },
+        "ownedBy": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "ContactPoint": {
+      "description": "A contact point (m8g:ContactPoint).",
+      "type": "object",
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "ContactPoint"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "email": {
+          "type": "string",
+          "minLength": 1
+        },
+        "telephone": {
+          "type": "string",
+          "minLength": 1
+        },
+        "contactPage": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        }
+      },
+      "additionalProperties": false
+    },
+    "LegalResource": {
+      "description": "A statute or regulation (eli:LegalResource).",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "page"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "LegalResource"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uscCitation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cfrCitation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publicLaw": {
+          "type": "string",
+          "minLength": 1
+        },
+        "page": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          },
+          "minItems": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false,
+      "anyOf": [
+        {
+          "required": [
+            "uscCitation"
+          ]
+        },
+        {
+          "required": [
+            "cfrCitation"
+          ]
+        },
+        {
+          "required": [
+            "publicLaw"
+          ]
+        }
+      ]
+    },
+    "Representation": {
+      "description": "A recognised way for someone else to act for the beneficiary (cpsvus:Representation).",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "representativeType",
+        "description"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref"
+        },
+        "type": {
+          "const": "Representation"
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "representativeType": {
+          "$ref": "#/$defs/ref"
+        },
+        "authorizationForm": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "node": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/PublicService"
+        },
+        {
+          "$ref": "#/$defs/DraftPublicService"
+        },
+        {
+          "$ref": "#/$defs/PublicOrganisation"
+        },
+        {
+          "$ref": "#/$defs/LifeEvent"
+        },
+        {
+          "$ref": "#/$defs/BusinessEvent"
+        },
+        {
+          "$ref": "#/$defs/Requirement"
+        },
+        {
+          "$ref": "#/$defs/Criterion"
+        },
+        {
+          "$ref": "#/$defs/Constraint"
+        },
+        {
+          "$ref": "#/$defs/InformationConcept"
+        },
+        {
+          "$ref": "#/$defs/Rule"
+        },
+        {
+          "$ref": "#/$defs/Evidence"
+        },
+        {
+          "$ref": "#/$defs/Output"
+        },
+        {
+          "$ref": "#/$defs/Cost"
+        },
+        {
+          "$ref": "#/$defs/Channel"
+        },
+        {
+          "$ref": "#/$defs/ContactPoint"
+        },
+        {
+          "$ref": "#/$defs/LegalResource"
+        },
+        {
+          "$ref": "#/$defs/Representation"
+        }
+      ]
+    }
+  }
+}

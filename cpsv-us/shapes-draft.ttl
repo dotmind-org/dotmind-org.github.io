@@ -1,0 +1,73 @@
+@prefix sh:     <http://www.w3.org/ns/shacl#> .
+@prefix cpsvus: <https://w3id.org/cpsv-us#> .
+@prefix usv:    <https://w3id.org/cpsv-us/vocab/> .
+@prefix usvsh:  <https://w3id.org/cpsv-us/shapes#> .
+@prefix cpsv:   <http://purl.org/vocab/cpsv#> .
+@prefix m8g:    <http://data.europa.eu/m8g/> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix adms:   <http://www.w3.org/ns/adms#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+
+# ---------------------------------------------------------------------------
+# CPSV-US draft profile.
+#
+# Drafts are machine-generated descriptions (for example from the SAM.gov
+# Assistance Listings importer) that have not been checked by a person.
+#
+# Load this file TOGETHER WITH the CPSV-AP 3.2.0 shapes and
+# shapes/cpsv-us.shacl.ttl. It switches off the full PublicServiceShape and
+# replaces it with DraftPublicServiceShape below. Every other CPSV-US shape
+# (channels, costs, legal resources, organisations, representation...) and
+# every CPSV-AP shape still applies unchanged, so a draft is always valid
+# CPSV-AP 3.2.0.
+#
+# Compared with the full profile, a draft:
+#   - must carry status usv:record-status/draft;
+#   - must not carry lastVerified (nobody has verified it);
+#   - may leave out serviceKind, deliveryModel, audience and channels, which
+#     source systems often cannot supply without guessing;
+#   - must carry an Assistance Listing number (drafts currently come only
+#     from SAM.gov Assistance Listings);
+#   - must still cite at least one source, and every value it does give is
+#     checked exactly as in the full profile.
+# ---------------------------------------------------------------------------
+
+usvsh:PublicServiceShape sh:deactivated true .
+
+usvsh:DraftPublicServiceShape a sh:NodeShape ;
+    sh:targetClass cpsv:PublicService ;
+    sh:property [
+        sh:path adms:status ;
+        sh:minCount 1 ; sh:hasValue usv:record-status\/draft ;
+        sh:message "A draft must have status usv:record-status/draft." ] ;
+    sh:property [
+        sh:path cpsvus:lastVerified ;
+        sh:maxCount 0 ;
+        sh:message "A draft must not carry lastVerified. Remove the draft status once the description has been verified." ] ;
+    sh:property [
+        sh:path dct:source ;
+        sh:nodeKind sh:IRI ; sh:minCount 1 ;
+        sh:message "A draft must cite the source record it was generated from." ] ;
+    sh:property [
+        sh:path cpsvus:serviceKind ;
+        sh:node usvsh:InServiceKindScheme ] ;
+    sh:property [
+        sh:path cpsvus:deliveryModel ;
+        sh:maxCount 1 ; sh:node usvsh:InDeliveryModelScheme ] ;
+    sh:property [
+        sh:path dct:audience ;
+        sh:node usvsh:InAudienceScheme ] ;
+    sh:property [
+        sh:path m8g:hasChannel ;
+        sh:class m8g:Channel ] ;
+    sh:property [
+        sh:path cpsvus:assistanceListingNumber ;
+        sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:pattern "^[0-9]{2}\\.[0-9]{3}$" ;
+        sh:message "A draft must carry exactly one Assistance Listing number, like 96.002." ] ;
+    sh:property [
+        sh:path cpsvus:providedByHISP ;
+        sh:datatype xsd:boolean ; sh:maxCount 1 ] ;
+    sh:property [
+        sh:path cpsvus:allowsRepresentation ;
+        sh:class cpsvus:Representation ] .

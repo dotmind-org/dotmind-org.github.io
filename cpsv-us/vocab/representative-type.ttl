@@ -1,0 +1,27 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix usv: <https://w3id.org/cpsv-us/vocab/> .
+
+<https://w3id.org/cpsv-us/vocab/representative-type/appointed-representative> a skos:Concept ;
+    skos:inScheme usv:representative-type ;
+    skos:prefLabel "Appointed representative (attorney or non-attorney)"@en .
+
+<https://w3id.org/cpsv-us/vocab/representative-type/power-of-attorney> a skos:Concept ;
+    skos:inScheme usv:representative-type ;
+    skos:prefLabel "Power of attorney"@en .
+
+<https://w3id.org/cpsv-us/vocab/representative-type/representative-payee> a skos:Concept ;
+    skos:inScheme usv:representative-type ;
+    skos:prefLabel "Representative payee"@en .
+
+<https://w3id.org/cpsv-us/vocab/representative-type/software-agent> a skos:Concept ;
+    skos:inScheme usv:representative-type ;
+    skos:prefLabel "Software agent acting for the user"@en ;
+    skos:scopeNote "Forward-looking. Use only where the competent authority explicitly recognises delegated access by software (for example a published API with delegated consent). Do not infer it from the existence of an online channel."@en .
+
+<https://w3id.org/cpsv-us/vocab/representative-type/third-party-designee> a skos:Concept ;
+    skos:inScheme usv:representative-type ;
+    skos:prefLabel "Third-party designee"@en .
+
+usv:representative-type a skos:ConceptScheme ;
+    skos:prefLabel "Representative types"@en .
+

@@ -1,0 +1,26 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix usv: <https://w3id.org/cpsv-us/vocab/> .
+
+<https://w3id.org/cpsv-us/vocab/delivery-model/contractor-delivered> a skos:Concept ;
+    skos:inScheme usv:delivery-model ;
+    skos:prefLabel "Delivered by contractors"@en .
+
+<https://w3id.org/cpsv-us/vocab/delivery-model/federal-direct> a skos:Concept ;
+    skos:inScheme usv:delivery-model ;
+    skos:prefLabel "Delivered directly by a federal agency"@en .
+
+<https://w3id.org/cpsv-us/vocab/delivery-model/grantee-delivered> a skos:Concept ;
+    skos:inScheme usv:delivery-model ;
+    skos:prefLabel "Delivered by grantees"@en .
+
+<https://w3id.org/cpsv-us/vocab/delivery-model/state-administered> a skos:Concept ;
+    skos:inScheme usv:delivery-model ;
+    skos:prefLabel "Federally funded, administered by states"@en .
+
+<https://w3id.org/cpsv-us/vocab/delivery-model/tribal-administered> a skos:Concept ;
+    skos:inScheme usv:delivery-model ;
+    skos:prefLabel "Federally funded, administered by tribal governments"@en .
+
+usv:delivery-model a skos:ConceptScheme ;
+    skos:prefLabel "Delivery models"@en .
+

@@ -1,0 +1,18 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix usv: <https://w3id.org/cpsv-us/vocab/> .
+
+<https://w3id.org/cpsv-us/vocab/identity-provider/agency-account> a skos:Concept ;
+    skos:inScheme usv:identity-provider ;
+    skos:prefLabel "Agency-specific account"@en .
+
+<https://w3id.org/cpsv-us/vocab/identity-provider/id-me> a skos:Concept ;
+    skos:inScheme usv:identity-provider ;
+    skos:prefLabel "ID.me"@en .
+
+<https://w3id.org/cpsv-us/vocab/identity-provider/login-gov> a skos:Concept ;
+    skos:inScheme usv:identity-provider ;
+    skos:prefLabel "Login.gov"@en .
+
+usv:identity-provider a skos:ConceptScheme ;
+    skos:prefLabel "Identity providers"@en .
+

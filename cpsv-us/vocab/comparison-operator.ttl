@@ -1,0 +1,46 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix usv: <https://w3id.org/cpsv-us/vocab/> .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/eq> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation "=" ;
+    skos:prefLabel "equal to"@en .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/ge> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation ">=" ;
+    skos:prefLabel "greater than or equal to"@en .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/gt> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation ">" ;
+    skos:prefLabel "greater than"@en .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/in> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation "in" ;
+    skos:prefLabel "one of"@en .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/le> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation "<=" ;
+    skos:prefLabel "less than or equal to"@en .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/lt> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation "<" ;
+    skos:prefLabel "less than"@en .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/ne> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation "!=" ;
+    skos:prefLabel "not equal to"@en .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/not-in> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation "not in" ;
+    skos:prefLabel "none of"@en .
+
+usv:comparison-operator a skos:ConceptScheme ;
+    skos:prefLabel "Comparison operators"@en .
+

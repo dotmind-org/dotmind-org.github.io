@@ -1,0 +1,244 @@
+@prefix sh:     <http://www.w3.org/ns/shacl#> .
+@prefix cpsvus: <https://w3id.org/cpsv-us#> .
+@prefix usv:    <https://w3id.org/cpsv-us/vocab/> .
+@prefix usvsh:  <https://w3id.org/cpsv-us/shapes#> .
+@prefix cpsv:   <http://purl.org/vocab/cpsv#> .
+@prefix m8g:    <http://data.europa.eu/m8g/> .
+@prefix eli:    <http://data.europa.eu/eli/ontology#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix foaf:   <http://xmlns.com/foaf/0.1/> .
+@prefix adms:   <http://www.w3.org/ns/adms#> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+
+# ---------------------------------------------------------------------------
+# CPSV-US shapes.
+#
+# These shapes are layered ON TOP of the CPSV-AP 3.2.0 shapes
+# (vendor/cpsv-ap-3.2.0/cpsv-ap-SHACL.ttl). A conformant CPSV-US description
+# passes both sets. Concept-scheme checks need vocab/cpsv-us-vocab.ttl loaded
+# into the data graph.
+# ---------------------------------------------------------------------------
+
+# --- Reusable node shapes: "is a concept from scheme X" --------------------
+
+usvsh:InLifeEventScheme a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue usv:life-event ;
+                  sh:message "Value must be a concept from the cpsv-us life-event scheme." ] .
+usvsh:InBusinessEventScheme a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue usv:business-event ;
+                  sh:message "Value must be a concept from the cpsv-us business-event scheme." ] .
+usvsh:InServiceKindScheme a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue usv:service-kind ;
+                  sh:message "Value must be a concept from the cpsv-us service-kind scheme." ] .
+usvsh:InDeliveryModelScheme a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue usv:delivery-model ;
+                  sh:message "Value must be a concept from the cpsv-us delivery-model scheme." ] .
+usvsh:InAudienceScheme a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue usv:audience ;
+                  sh:message "Value must be a concept from the cpsv-us audience scheme." ] .
+usvsh:InChannelTypeScheme a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue usv:channel-type ;
+                  sh:message "Value must be a concept from the cpsv-us channel-type scheme." ] .
+usvsh:InIALScheme a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue usv:ial ;
+                  sh:message "Value must be a NIST SP 800-63 IAL concept." ] .
+usvsh:InIdentityProviderScheme a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue usv:identity-provider ;
+                  sh:message "Value must be a concept from the cpsv-us identity-provider scheme." ] .
+usvsh:InRepresentativeTypeScheme a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue usv:representative-type ;
+                  sh:message "Value must be a concept from the cpsv-us representative-type scheme." ] .
+
+# --- PublicService ---------------------------------------------------------
+
+usvsh:PublicServiceShape a sh:NodeShape ;
+    sh:targetClass cpsv:PublicService ;
+    sh:property [
+        sh:path cpsvus:lastVerified ;
+        sh:datatype xsd:date ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:message "A CPSV-US service must say when it was last verified (exactly one xsd:date)." ] ;
+    sh:property [
+        sh:path dct:source ;
+        sh:nodeKind sh:IRI ; sh:minCount 1 ;
+        sh:message "A CPSV-US service must cite at least one authoritative source URL." ] ;
+    sh:property [
+        sh:path cpsvus:serviceKind ;
+        sh:minCount 1 ; sh:node usvsh:InServiceKindScheme ] ;
+    sh:property [
+        sh:path cpsvus:deliveryModel ;
+        sh:minCount 1 ; sh:maxCount 1 ; sh:node usvsh:InDeliveryModelScheme ] ;
+    sh:property [
+        sh:path dct:audience ;
+        sh:minCount 1 ; sh:node usvsh:InAudienceScheme ] ;
+    sh:property [
+        sh:path m8g:hasChannel ;
+        sh:minCount 1 ; sh:class m8g:Channel ;
+        sh:message "A CPSV-US service must say how it can be reached (at least one Channel)." ] ;
+    sh:property [
+        sh:path cpsvus:assistanceListingNumber ;
+        sh:datatype xsd:string ; sh:maxCount 1 ;
+        sh:pattern "^[0-9]{2}\\.[0-9]{3}$" ;
+        sh:message "Assistance Listing numbers look like 96.002." ] ;
+    sh:property [
+        sh:path cpsvus:providedByHISP ;
+        sh:datatype xsd:boolean ; sh:maxCount 1 ] ;
+    sh:property [
+        sh:path cpsvus:allowsRepresentation ;
+        sh:class cpsvus:Representation ] ;
+    sh:property [
+        sh:path adms:status ;
+        sh:not [ sh:in ( usv:record-status\/draft ) ] ;
+        sh:message "This description is a draft (status record-status/draft). Validate it with the draft profile (validate.py --draft); it is not a conformant CPSV-US description until reviewed." ] .
+
+# --- Events ----------------------------------------------------------------
+
+usvsh:LifeEventShape a sh:NodeShape ;
+    sh:targetClass m8g:LifeEvent ;
+    sh:property [ sh:path dct:type ; sh:minCount 1 ; sh:node usvsh:InLifeEventScheme ] .
+
+usvsh:BusinessEventShape a sh:NodeShape ;
+    sh:targetClass m8g:BusinessEvent ;
+    sh:property [ sh:path dct:type ; sh:minCount 1 ; sh:node usvsh:InBusinessEventScheme ] .
+
+# --- Channel ---------------------------------------------------------------
+
+usvsh:ChannelShape a sh:NodeShape ;
+    sh:targetClass m8g:Channel ;
+    sh:property [
+        sh:path dct:type ;
+        sh:minCount 1 ; sh:maxCount 1 ; sh:node usvsh:InChannelTypeScheme ;
+        sh:message "Each channel needs exactly one channel type from the cpsv-us channel-type scheme." ] ;
+    sh:property [ sh:path cpsvus:endpointURL ; sh:datatype xsd:anyURI ; sh:maxCount 1 ] ;
+    sh:property [ sh:path cpsvus:identityProvider ; sh:node usvsh:InIdentityProviderScheme ] ;
+    sh:property [ sh:path cpsvus:identityAssurance ; sh:maxCount 1 ; sh:node usvsh:InIALScheme ] .
+
+# Online and API channels must say where they live.
+usvsh:DigitalChannelShape a sh:NodeShape ;
+    sh:targetClass m8g:Channel ;
+    sh:or (
+        [ sh:not [ sh:property [ sh:path dct:type ; sh:in ( usv:channel-type\/online usv:channel-type\/api ) ; sh:minCount 1 ] ] ]
+        [ sh:property [ sh:path cpsvus:endpointURL ; sh:minCount 1 ] ]
+    ) ;
+    sh:message "Online and API channels must give an endpointURL." .
+
+# API channels must point at a machine-readable specification.
+usvsh:ApiChannelShape a sh:NodeShape ;
+    sh:targetClass m8g:Channel ;
+    sh:or (
+        [ sh:not [ sh:property [ sh:path dct:type ; sh:hasValue usv:channel-type\/api ] ] ]
+        [ sh:property [ sh:path cpsvus:apiSpecification ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ]
+    ) ;
+    sh:message "API channels must link an apiSpecification (OpenAPI document, MCP manifest...)." .
+
+# --- Cost ------------------------------------------------------------------
+
+usvsh:CostShape a sh:NodeShape ;
+    sh:targetClass m8g:Cost ;
+    sh:property [
+        sh:path m8g:hasValue ;
+        sh:minCount 1 ; sh:maxCount 1 ; sh:minInclusive 0 ;
+        sh:message "Each cost needs exactly one non-negative value (use 0 for free services)." ] ;
+    sh:property [
+        sh:path m8g:currency ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:message "Each cost needs a currency (normally currency:USD)." ] .
+
+# --- Evidence and Output ---------------------------------------------------
+
+usvsh:EvidenceShape a sh:NodeShape ;
+    sh:targetClass m8g:Evidence ;
+    sh:property [ sh:path cpsvus:formNumber ; sh:datatype xsd:string ; sh:maxCount 1 ] ;
+    sh:property [
+        sh:path cpsvus:ombControlNumber ;
+        sh:datatype xsd:string ; sh:maxCount 1 ;
+        sh:pattern "^[0-9]{4}-[0-9]{4}$" ;
+        sh:message "OMB control numbers look like 1545-0003." ] .
+
+# --- LegalResource ---------------------------------------------------------
+
+usvsh:LegalResourceShape a sh:NodeShape ;
+    sh:targetClass eli:LegalResource ;
+    sh:or (
+        [ sh:property [ sh:path cpsvus:uscCitation ; sh:minCount 1 ] ]
+        [ sh:property [ sh:path cpsvus:cfrCitation ; sh:minCount 1 ] ]
+        [ sh:property [ sh:path cpsvus:publicLaw ; sh:minCount 1 ] ]
+    ) ;
+    sh:message "A legal resource must carry at least one of uscCitation, cfrCitation or publicLaw." ;
+    sh:property [
+        sh:path foaf:page ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
+        sh:message "A legal resource must link to its text (govinfo.gov, ecfr.gov...)." ] .
+
+# --- PublicOrganisation ----------------------------------------------------
+
+usvsh:PublicOrganisationShape a sh:NodeShape ;
+    sh:targetClass m8g:PublicOrganisation ;
+    sh:property [ sh:path cpsvus:federalRegisterAgency ; sh:datatype xsd:string ; sh:maxCount 1 ;
+                  sh:pattern "^[a-z0-9-]+$" ] .
+
+# --- Representation --------------------------------------------------------
+
+usvsh:RepresentationShape a sh:NodeShape ;
+    sh:targetClass cpsvus:Representation ;
+    sh:property [ sh:path cpsvus:representativeType ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:node usvsh:InRepresentativeTypeScheme ] ;
+    sh:property [ sh:path dct:description ; sh:minCount 1 ] ;
+    sh:property [ sh:path cpsvus:authorizationForm ; sh:class m8g:Evidence ] .
+
+# --- Rule ------------------------------------------------------------------
+
+usvsh:RuleShape a sh:NodeShape ;
+    sh:targetClass cpsv:Rule ;
+    sh:property [ sh:path cpsv:implements ; sh:minCount 1 ;
+                  sh:message "A rule should name the legal resource it implements." ] ;
+    sh:property [ sh:path cpsvus:computableRule ; sh:nodeKind sh:IRI ] .
+
+# --- Eligibility: Criterion, Constraint, InformationConcept (SPEC 5.10) ----
+
+usvsh:InEligibilityVariableScheme a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue usv:eligibility-variable ;
+                  sh:message "Value must be a concept from the cpsv-us eligibility-variable scheme." ] .
+usvsh:InComparisonOperatorScheme a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue usv:comparison-operator ;
+                  sh:message "Value must be a concept from the cpsv-us comparison-operator scheme." ] .
+usvsh:InCombinationScheme a sh:NodeShape ;
+    sh:property [ sh:path skos:inScheme ; sh:hasValue usv:combination ;
+                  sh:message "Value must be a concept from the cpsv-us combination scheme." ] .
+
+usvsh:InformationConceptShape a sh:NodeShape ;
+    sh:targetClass m8g:InformationConcept ;
+    sh:property [
+        sh:path dct:type ;
+        sh:minCount 1 ; sh:maxCount 1 ; sh:node usvsh:InEligibilityVariableScheme ;
+        sh:message "An information concept needs exactly one variable from the cpsv-us eligibility-variable scheme (category)." ] .
+
+usvsh:CriterionShape a sh:NodeShape ;
+    sh:targetClass m8g:Criterion ;
+    sh:property [
+        sh:path m8g:hasRequirement ;
+        sh:minCount 1 ; sh:class m8g:Requirement ;
+        sh:message "A criterion must list its sub-requirements (subRequirements)." ] ;
+    sh:property [ sh:path cpsvus:combination ; sh:maxCount 1 ; sh:node usvsh:InCombinationScheme ] .
+
+usvsh:ConstraintShape a sh:NodeShape ;
+    sh:targetClass m8g:Constraint ;
+    sh:property [
+        sh:path m8g:constrains ;
+        sh:minCount 1 ; sh:maxCount 1 ; sh:class m8g:InformationConcept ;
+        sh:message "A constraint must constrain exactly one information concept." ] ;
+    sh:property [
+        sh:path cpsvus:operator ;
+        sh:minCount 1 ; sh:maxCount 1 ; sh:node usvsh:InComparisonOperatorScheme ;
+        sh:message "A constraint needs exactly one operator from the cpsv-us comparison-operator scheme." ] ;
+    sh:property [ sh:path cpsvus:threshold ; sh:maxCount 1 ; sh:nodeKind sh:Literal ] ;
+    sh:property [ sh:path cpsvus:allowedValue ; sh:nodeKind sh:IRI ] ;
+    sh:or (
+        [ sh:property [ sh:path cpsvus:operator ; sh:in ( usv:comparison-operator\/in usv:comparison-operator\/not-in ) ] ;
+          sh:property [ sh:path cpsvus:allowedValue ; sh:minCount 1 ] ;
+          sh:property [ sh:path cpsvus:threshold ; sh:maxCount 0 ] ]
+        [ sh:property [ sh:path cpsvus:operator ; sh:in ( usv:comparison-operator\/eq usv:comparison-operator\/ne usv:comparison-operator\/lt
+                                                           usv:comparison-operator\/le usv:comparison-operator\/gt usv:comparison-operator\/ge ) ] ;
+          sh:property [ sh:path cpsvus:threshold ; sh:minCount 1 ] ;
+          sh:property [ sh:path cpsvus:allowedValue ; sh:maxCount 0 ] ]
+    ) ;
+    sh:message "'in' and 'not-in' constraints need allowedValue (and no threshold); the other operators need a threshold (and no allowedValue)." .

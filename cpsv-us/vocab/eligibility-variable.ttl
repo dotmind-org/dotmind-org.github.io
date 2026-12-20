@@ -1,0 +1,28 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix usv: <https://w3id.org/cpsv-us/vocab/> .
+
+<https://w3id.org/cpsv-us/vocab/eligibility-variable/age> a skos:Concept ;
+    skos:definition "The person's age in completed years. Numeric; compare with threshold."@en ;
+    skos:inScheme usv:eligibility-variable ;
+    skos:prefLabel "Age"@en .
+
+<https://w3id.org/cpsv-us/vocab/eligibility-variable/citizenship-status> a skos:Concept ;
+    skos:definition "The person's US citizenship or immigration status, as a concept from usv:citizenship-status. Compare with allowedValue."@en ;
+    skos:inScheme usv:eligibility-variable ;
+    skos:prefLabel "Citizenship or immigration status"@en .
+
+<https://w3id.org/cpsv-us/vocab/eligibility-variable/country-of-residence> a skos:Concept ;
+    skos:definition "The country where the person lives, as an EU country authority-table IRI (for example country:USA). Compare with allowedValue."@en ;
+    skos:inScheme usv:eligibility-variable ;
+    skos:prefLabel "Country of residence"@en .
+
+<https://w3id.org/cpsv-us/vocab/eligibility-variable/household-income-percent-fpg> a skos:Concept ;
+    dct:source <https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines> ;
+    skos:definition "Household income divided by the HHS poverty guideline for the household's size, times 100. Numeric; compare with threshold. The programme's own rules say which income counts and which year's guideline applies."@en ;
+    skos:inScheme usv:eligibility-variable ;
+    skos:prefLabel "Household income as a percentage of the federal poverty guideline"@en .
+
+usv:eligibility-variable a skos:ConceptScheme ;
+    skos:prefLabel "Eligibility variables"@en .
+

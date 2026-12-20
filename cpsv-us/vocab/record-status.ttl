@@ -1,0 +1,11 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix usv: <https://w3id.org/cpsv-us/vocab/> .
+
+<https://w3id.org/cpsv-us/vocab/record-status/draft> a skos:Concept ;
+    skos:inScheme usv:record-status ;
+    skos:prefLabel "Draft: generated from a source system, not yet verified"@en ;
+    skos:scopeNote "Machine-generated description (for example by scripts/import_sam.py). Its facts come only from the cited source record and have not been checked by a person. It carries no lastVerified date and is not a conformant CPSV-US description until a reviewer completes it and removes this status."@en .
+
+usv:record-status a skos:ConceptScheme ;
+    skos:prefLabel "Record status"@en .
+

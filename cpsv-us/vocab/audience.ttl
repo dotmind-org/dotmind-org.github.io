@@ -1,0 +1,26 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix usv: <https://w3id.org/cpsv-us/vocab/> .
+
+<https://w3id.org/cpsv-us/vocab/audience/business> a skos:Concept ;
+    skos:inScheme usv:audience ;
+    skos:prefLabel "Businesses"@en .
+
+<https://w3id.org/cpsv-us/vocab/audience/individual> a skos:Concept ;
+    skos:inScheme usv:audience ;
+    skos:prefLabel "Individuals and households"@en .
+
+<https://w3id.org/cpsv-us/vocab/audience/nonprofit> a skos:Concept ;
+    skos:inScheme usv:audience ;
+    skos:prefLabel "Nonprofit organisations"@en .
+
+<https://w3id.org/cpsv-us/vocab/audience/state-local-government> a skos:Concept ;
+    skos:inScheme usv:audience ;
+    skos:prefLabel "State and local governments"@en .
+
+<https://w3id.org/cpsv-us/vocab/audience/tribal-government> a skos:Concept ;
+    skos:inScheme usv:audience ;
+    skos:prefLabel "Tribal governments"@en .
+
+usv:audience a skos:ConceptScheme ;
+    skos:prefLabel "Audiences"@en .
+

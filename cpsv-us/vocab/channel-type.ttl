@@ -1,0 +1,34 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix usv: <https://w3id.org/cpsv-us/vocab/> .
+
+<https://w3id.org/cpsv-us/vocab/channel-type/api> a skos:Concept ;
+    skos:inScheme usv:channel-type ;
+    skos:prefLabel "API (machine-to-machine)"@en .
+
+<https://w3id.org/cpsv-us/vocab/channel-type/email> a skos:Concept ;
+    skos:inScheme usv:channel-type ;
+    skos:prefLabel "Email"@en .
+
+<https://w3id.org/cpsv-us/vocab/channel-type/fax> a skos:Concept ;
+    skos:inScheme usv:channel-type ;
+    skos:prefLabel "Fax"@en .
+
+<https://w3id.org/cpsv-us/vocab/channel-type/in-person> a skos:Concept ;
+    skos:inScheme usv:channel-type ;
+    skos:prefLabel "In person"@en .
+
+<https://w3id.org/cpsv-us/vocab/channel-type/mail> a skos:Concept ;
+    skos:inScheme usv:channel-type ;
+    skos:prefLabel "Mail"@en .
+
+<https://w3id.org/cpsv-us/vocab/channel-type/online> a skos:Concept ;
+    skos:inScheme usv:channel-type ;
+    skos:prefLabel "Online (website)"@en .
+
+<https://w3id.org/cpsv-us/vocab/channel-type/phone> a skos:Concept ;
+    skos:inScheme usv:channel-type ;
+    skos:prefLabel "Phone"@en .
+
+usv:channel-type a skos:ConceptScheme ;
+    skos:prefLabel "Channel types"@en .
+

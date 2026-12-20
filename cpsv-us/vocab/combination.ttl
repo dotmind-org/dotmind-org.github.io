@@ -1,0 +1,16 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix usv: <https://w3id.org/cpsv-us/vocab/> .
+
+<https://w3id.org/cpsv-us/vocab/combination/all-of> a skos:Concept ;
+    skos:definition "Met when every sub-requirement is met. The default."@en ;
+    skos:inScheme usv:combination ;
+    skos:prefLabel "all of"@en .
+
+<https://w3id.org/cpsv-us/vocab/combination/any-of> a skos:Concept ;
+    skos:definition "Met when at least one sub-requirement is met."@en ;
+    skos:inScheme usv:combination ;
+    skos:prefLabel "any of"@en .
+
+usv:combination a skos:ConceptScheme ;
+    skos:prefLabel "Ways to combine requirements"@en .
+

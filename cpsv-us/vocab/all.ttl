@@ -1,0 +1,359 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix usv: <https://w3id.org/cpsv-us/vocab/> .
+
+<https://w3id.org/cpsv-us/vocab/audience/business> a skos:Concept ;
+    skos:inScheme usv:audience ;
+    skos:prefLabel "Businesses"@en .
+
+<https://w3id.org/cpsv-us/vocab/audience/individual> a skos:Concept ;
+    skos:inScheme usv:audience ;
+    skos:prefLabel "Individuals and households"@en .
+
+<https://w3id.org/cpsv-us/vocab/audience/nonprofit> a skos:Concept ;
+    skos:inScheme usv:audience ;
+    skos:prefLabel "Nonprofit organisations"@en .
+
+<https://w3id.org/cpsv-us/vocab/audience/state-local-government> a skos:Concept ;
+    skos:inScheme usv:audience ;
+    skos:prefLabel "State and local governments"@en .
+
+<https://w3id.org/cpsv-us/vocab/audience/tribal-government> a skos:Concept ;
+    skos:inScheme usv:audience ;
+    skos:prefLabel "Tribal governments"@en .
+
+<https://w3id.org/cpsv-us/vocab/business-event/closing-a-business> a skos:Concept ;
+    skos:inScheme usv:business-event ;
+    skos:prefLabel "Closing a business"@en .
+
+<https://w3id.org/cpsv-us/vocab/business-event/contracting-with-government> a skos:Concept ;
+    skos:inScheme usv:business-event ;
+    skos:prefLabel "Selling to the government"@en .
+
+<https://w3id.org/cpsv-us/vocab/business-event/hiring-employees> a skos:Concept ;
+    skos:inScheme usv:business-event ;
+    skos:prefLabel "Hiring employees"@en .
+
+<https://w3id.org/cpsv-us/vocab/business-event/importing-exporting> a skos:Concept ;
+    skos:inScheme usv:business-event ;
+    skos:prefLabel "Importing or exporting"@en .
+
+<https://w3id.org/cpsv-us/vocab/business-event/starting-a-business> a skos:Concept ;
+    skos:inScheme usv:business-event ;
+    skos:prefLabel "Starting a business"@en .
+
+<https://w3id.org/cpsv-us/vocab/channel-type/api> a skos:Concept ;
+    skos:inScheme usv:channel-type ;
+    skos:prefLabel "API (machine-to-machine)"@en .
+
+<https://w3id.org/cpsv-us/vocab/channel-type/email> a skos:Concept ;
+    skos:inScheme usv:channel-type ;
+    skos:prefLabel "Email"@en .
+
+<https://w3id.org/cpsv-us/vocab/channel-type/fax> a skos:Concept ;
+    skos:inScheme usv:channel-type ;
+    skos:prefLabel "Fax"@en .
+
+<https://w3id.org/cpsv-us/vocab/channel-type/in-person> a skos:Concept ;
+    skos:inScheme usv:channel-type ;
+    skos:prefLabel "In person"@en .
+
+<https://w3id.org/cpsv-us/vocab/channel-type/mail> a skos:Concept ;
+    skos:inScheme usv:channel-type ;
+    skos:prefLabel "Mail"@en .
+
+<https://w3id.org/cpsv-us/vocab/channel-type/online> a skos:Concept ;
+    skos:inScheme usv:channel-type ;
+    skos:prefLabel "Online (website)"@en .
+
+<https://w3id.org/cpsv-us/vocab/channel-type/phone> a skos:Concept ;
+    skos:inScheme usv:channel-type ;
+    skos:prefLabel "Phone"@en .
+
+<https://w3id.org/cpsv-us/vocab/citizenship-status/lawful-permanent-resident> a skos:Concept ;
+    skos:definition "Lawfully admitted for permanent residence, as defined in 8 U.S.C. 1101(a)(20)."@en ;
+    skos:inScheme usv:citizenship-status ;
+    skos:prefLabel "Lawful permanent resident"@en .
+
+<https://w3id.org/cpsv-us/vocab/citizenship-status/qualified-alien> a skos:Concept ;
+    skos:definition "Any of the categories listed as a qualified alien in 8 U.S.C. 1641(b), for federal public benefits."@en ;
+    skos:inScheme usv:citizenship-status ;
+    skos:prefLabel "Qualified alien"@en .
+
+<https://w3id.org/cpsv-us/vocab/citizenship-status/us-citizen> a skos:Concept ;
+    skos:inScheme usv:citizenship-status ;
+    skos:prefLabel "U.S. citizen"@en .
+
+<https://w3id.org/cpsv-us/vocab/citizenship-status/us-national> a skos:Concept ;
+    skos:definition "A national of the United States as defined in 8 U.S.C. 1101(a)(22): a citizen, or a non-citizen who owes permanent allegiance to the United States. Use us-citizen for citizens."@en ;
+    skos:inScheme usv:citizenship-status ;
+    skos:prefLabel "U.S. national"@en .
+
+<https://w3id.org/cpsv-us/vocab/combination/all-of> a skos:Concept ;
+    skos:definition "Met when every sub-requirement is met. The default."@en ;
+    skos:inScheme usv:combination ;
+    skos:prefLabel "all of"@en .
+
+<https://w3id.org/cpsv-us/vocab/combination/any-of> a skos:Concept ;
+    skos:definition "Met when at least one sub-requirement is met."@en ;
+    skos:inScheme usv:combination ;
+    skos:prefLabel "any of"@en .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/eq> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation "=" ;
+    skos:prefLabel "equal to"@en .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/ge> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation ">=" ;
+    skos:prefLabel "greater than or equal to"@en .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/gt> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation ">" ;
+    skos:prefLabel "greater than"@en .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/in> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation "in" ;
+    skos:prefLabel "one of"@en .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/le> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation "<=" ;
+    skos:prefLabel "less than or equal to"@en .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/lt> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation "<" ;
+    skos:prefLabel "less than"@en .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/ne> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation "!=" ;
+    skos:prefLabel "not equal to"@en .
+
+<https://w3id.org/cpsv-us/vocab/comparison-operator/not-in> a skos:Concept ;
+    skos:inScheme usv:comparison-operator ;
+    skos:notation "not in" ;
+    skos:prefLabel "none of"@en .
+
+<https://w3id.org/cpsv-us/vocab/delivery-model/contractor-delivered> a skos:Concept ;
+    skos:inScheme usv:delivery-model ;
+    skos:prefLabel "Delivered by contractors"@en .
+
+<https://w3id.org/cpsv-us/vocab/delivery-model/federal-direct> a skos:Concept ;
+    skos:inScheme usv:delivery-model ;
+    skos:prefLabel "Delivered directly by a federal agency"@en .
+
+<https://w3id.org/cpsv-us/vocab/delivery-model/grantee-delivered> a skos:Concept ;
+    skos:inScheme usv:delivery-model ;
+    skos:prefLabel "Delivered by grantees"@en .
+
+<https://w3id.org/cpsv-us/vocab/delivery-model/state-administered> a skos:Concept ;
+    skos:inScheme usv:delivery-model ;
+    skos:prefLabel "Federally funded, administered by states"@en .
+
+<https://w3id.org/cpsv-us/vocab/delivery-model/tribal-administered> a skos:Concept ;
+    skos:inScheme usv:delivery-model ;
+    skos:prefLabel "Federally funded, administered by tribal governments"@en .
+
+<https://w3id.org/cpsv-us/vocab/eligibility-variable/age> a skos:Concept ;
+    skos:definition "The person's age in completed years. Numeric; compare with threshold."@en ;
+    skos:inScheme usv:eligibility-variable ;
+    skos:prefLabel "Age"@en .
+
+<https://w3id.org/cpsv-us/vocab/eligibility-variable/citizenship-status> a skos:Concept ;
+    skos:definition "The person's US citizenship or immigration status, as a concept from usv:citizenship-status. Compare with allowedValue."@en ;
+    skos:inScheme usv:eligibility-variable ;
+    skos:prefLabel "Citizenship or immigration status"@en .
+
+<https://w3id.org/cpsv-us/vocab/eligibility-variable/country-of-residence> a skos:Concept ;
+    skos:definition "The country where the person lives, as an EU country authority-table IRI (for example country:USA). Compare with allowedValue."@en ;
+    skos:inScheme usv:eligibility-variable ;
+    skos:prefLabel "Country of residence"@en .
+
+<https://w3id.org/cpsv-us/vocab/eligibility-variable/household-income-percent-fpg> a skos:Concept ;
+    dct:source <https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines> ;
+    skos:definition "Household income divided by the HHS poverty guideline for the household's size, times 100. Numeric; compare with threshold. The programme's own rules say which income counts and which year's guideline applies."@en ;
+    skos:inScheme usv:eligibility-variable ;
+    skos:prefLabel "Household income as a percentage of the federal poverty guideline"@en .
+
+<https://w3id.org/cpsv-us/vocab/ial/1> a skos:Concept ;
+    skos:inScheme usv:ial ;
+    skos:prefLabel "IAL1"@en .
+
+<https://w3id.org/cpsv-us/vocab/ial/2> a skos:Concept ;
+    skos:inScheme usv:ial ;
+    skos:prefLabel "IAL2"@en .
+
+<https://w3id.org/cpsv-us/vocab/ial/3> a skos:Concept ;
+    skos:inScheme usv:ial ;
+    skos:prefLabel "IAL3"@en .
+
+<https://w3id.org/cpsv-us/vocab/identity-provider/agency-account> a skos:Concept ;
+    skos:inScheme usv:identity-provider ;
+    skos:prefLabel "Agency-specific account"@en .
+
+<https://w3id.org/cpsv-us/vocab/identity-provider/id-me> a skos:Concept ;
+    skos:inScheme usv:identity-provider ;
+    skos:prefLabel "ID.me"@en .
+
+<https://w3id.org/cpsv-us/vocab/identity-provider/login-gov> a skos:Concept ;
+    skos:inScheme usv:identity-provider ;
+    skos:prefLabel "Login.gov"@en .
+
+<https://w3id.org/cpsv-us/vocab/life-event/approaching-retirement> a skos:Concept ;
+    skos:inScheme usv:life-event ;
+    skos:prefLabel "Approaching retirement"@en .
+
+<https://w3id.org/cpsv-us/vocab/life-event/death-of-a-loved-one> a skos:Concept ;
+    skos:inScheme usv:life-event ;
+    skos:prefLabel "Death of a loved one"@en .
+
+<https://w3id.org/cpsv-us/vocab/life-event/facing-financial-shock> a skos:Concept ;
+    skos:inScheme usv:life-event ;
+    skos:prefLabel "Facing a financial shock"@en .
+
+<https://w3id.org/cpsv-us/vocab/life-event/going-to-college> a skos:Concept ;
+    skos:inScheme usv:life-event ;
+    skos:prefLabel "Going to college"@en .
+
+<https://w3id.org/cpsv-us/vocab/life-event/having-a-child> a skos:Concept ;
+    skos:inScheme usv:life-event ;
+    skos:prefLabel "Having a child and early childhood"@en .
+
+<https://w3id.org/cpsv-us/vocab/life-event/leaving-military-service> a skos:Concept ;
+    skos:inScheme usv:life-event ;
+    skos:prefLabel "Transitioning from military to civilian life"@en .
+
+<https://w3id.org/cpsv-us/vocab/life-event/living-with-a-disability> a skos:Concept ;
+    skos:inScheme usv:life-event ;
+    skos:prefLabel "Living with a disability"@en .
+
+<https://w3id.org/cpsv-us/vocab/life-event/moving> a skos:Concept ;
+    skos:inScheme usv:life-event ;
+    skos:prefLabel "Moving"@en .
+
+<https://w3id.org/cpsv-us/vocab/life-event/recovering-from-disaster> a skos:Concept ;
+    skos:inScheme usv:life-event ;
+    skos:prefLabel "Recovering from a disaster"@en .
+
+<https://w3id.org/cpsv-us/vocab/life-event/traveling-abroad> a skos:Concept ;
+    skos:inScheme usv:life-event ;
+    skos:prefLabel "Traveling abroad"@en .
+
+<https://w3id.org/cpsv-us/vocab/record-status/draft> a skos:Concept ;
+    skos:inScheme usv:record-status ;
+    skos:prefLabel "Draft: generated from a source system, not yet verified"@en ;
+    skos:scopeNote "Machine-generated description (for example by scripts/import_sam.py). Its facts come only from the cited source record and have not been checked by a person. It carries no lastVerified date and is not a conformant CPSV-US description until a reviewer completes it and removes this status."@en .
+
+<https://w3id.org/cpsv-us/vocab/representative-type/appointed-representative> a skos:Concept ;
+    skos:inScheme usv:representative-type ;
+    skos:prefLabel "Appointed representative (attorney or non-attorney)"@en .
+
+<https://w3id.org/cpsv-us/vocab/representative-type/power-of-attorney> a skos:Concept ;
+    skos:inScheme usv:representative-type ;
+    skos:prefLabel "Power of attorney"@en .
+
+<https://w3id.org/cpsv-us/vocab/representative-type/representative-payee> a skos:Concept ;
+    skos:inScheme usv:representative-type ;
+    skos:prefLabel "Representative payee"@en .
+
+<https://w3id.org/cpsv-us/vocab/representative-type/software-agent> a skos:Concept ;
+    skos:inScheme usv:representative-type ;
+    skos:prefLabel "Software agent acting for the user"@en ;
+    skos:scopeNote "Forward-looking. Use only where the competent authority explicitly recognises delegated access by software (for example a published API with delegated consent). Do not infer it from the existence of an online channel."@en .
+
+<https://w3id.org/cpsv-us/vocab/representative-type/third-party-designee> a skos:Concept ;
+    skos:inScheme usv:representative-type ;
+    skos:prefLabel "Third-party designee"@en .
+
+<https://w3id.org/cpsv-us/vocab/service-kind/benefit> a skos:Concept ;
+    skos:inScheme usv:service-kind ;
+    skos:prefLabel "Benefit or entitlement payment"@en .
+
+<https://w3id.org/cpsv-us/vocab/service-kind/document-issuance> a skos:Concept ;
+    skos:inScheme usv:service-kind ;
+    skos:prefLabel "Document issuance"@en .
+
+<https://w3id.org/cpsv-us/vocab/service-kind/filing> a skos:Concept ;
+    skos:inScheme usv:service-kind ;
+    skos:prefLabel "Filing or reporting obligation"@en .
+
+<https://w3id.org/cpsv-us/vocab/service-kind/grant> a skos:Concept ;
+    skos:inScheme usv:service-kind ;
+    skos:prefLabel "Grant or cooperative agreement"@en .
+
+<https://w3id.org/cpsv-us/vocab/service-kind/identifier> a skos:Concept ;
+    skos:inScheme usv:service-kind ;
+    skos:prefLabel "Identifier or registration"@en .
+
+<https://w3id.org/cpsv-us/vocab/service-kind/information> a skos:Concept ;
+    skos:inScheme usv:service-kind ;
+    skos:prefLabel "Information or advice"@en .
+
+<https://w3id.org/cpsv-us/vocab/service-kind/inspection> a skos:Concept ;
+    skos:inScheme usv:service-kind ;
+    skos:prefLabel "Inspection or certification"@en .
+
+<https://w3id.org/cpsv-us/vocab/service-kind/insurance> a skos:Concept ;
+    skos:inScheme usv:service-kind ;
+    skos:prefLabel "Insurance"@en .
+
+<https://w3id.org/cpsv-us/vocab/service-kind/license-permit> a skos:Concept ;
+    skos:inScheme usv:service-kind ;
+    skos:prefLabel "Licence or permit"@en .
+
+<https://w3id.org/cpsv-us/vocab/service-kind/loan> a skos:Concept ;
+    skos:inScheme usv:service-kind ;
+    skos:prefLabel "Loan or loan guarantee"@en .
+
+<https://w3id.org/cpsv-us/vocab/service-kind/records-request> a skos:Concept ;
+    skos:inScheme usv:service-kind ;
+    skos:prefLabel "Records request"@en .
+
+usv:record-status a skos:ConceptScheme ;
+    skos:prefLabel "Record status"@en .
+
+usv:combination a skos:ConceptScheme ;
+    skos:prefLabel "Ways to combine requirements"@en .
+
+usv:ial a skos:ConceptScheme ;
+    skos:prefLabel "NIST SP 800-63 identity assurance levels"@en .
+
+usv:identity-provider a skos:ConceptScheme ;
+    skos:prefLabel "Identity providers"@en .
+
+usv:citizenship-status a skos:ConceptScheme ;
+    skos:prefLabel "Citizenship and immigration statuses"@en .
+
+usv:eligibility-variable a skos:ConceptScheme ;
+    skos:prefLabel "Eligibility variables"@en .
+
+usv:audience a skos:ConceptScheme ;
+    skos:prefLabel "Audiences"@en .
+
+usv:business-event a skos:ConceptScheme ;
+    skos:prefLabel "US business events"@en .
+
+usv:delivery-model a skos:ConceptScheme ;
+    skos:prefLabel "Delivery models"@en .
+
+usv:representative-type a skos:ConceptScheme ;
+    skos:prefLabel "Representative types"@en .
+
+usv:channel-type a skos:ConceptScheme ;
+    skos:prefLabel "Channel types"@en .
+
+usv:comparison-operator a skos:ConceptScheme ;
+    skos:prefLabel "Comparison operators"@en .
+
+usv:life-event a skos:ConceptScheme ;
+    dct:source <https://www.performance.gov/cx/projects/> ;
+    skos:prefLabel "US life events"@en .
+
+usv:service-kind a skos:ConceptScheme ;
+    skos:prefLabel "Service kinds"@en .
+

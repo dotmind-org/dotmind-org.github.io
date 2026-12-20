@@ -1,0 +1,26 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix usv: <https://w3id.org/cpsv-us/vocab/> .
+
+<https://w3id.org/cpsv-us/vocab/business-event/closing-a-business> a skos:Concept ;
+    skos:inScheme usv:business-event ;
+    skos:prefLabel "Closing a business"@en .
+
+<https://w3id.org/cpsv-us/vocab/business-event/contracting-with-government> a skos:Concept ;
+    skos:inScheme usv:business-event ;
+    skos:prefLabel "Selling to the government"@en .
+
+<https://w3id.org/cpsv-us/vocab/business-event/hiring-employees> a skos:Concept ;
+    skos:inScheme usv:business-event ;
+    skos:prefLabel "Hiring employees"@en .
+
+<https://w3id.org/cpsv-us/vocab/business-event/importing-exporting> a skos:Concept ;
+    skos:inScheme usv:business-event ;
+    skos:prefLabel "Importing or exporting"@en .
+
+<https://w3id.org/cpsv-us/vocab/business-event/starting-a-business> a skos:Concept ;
+    skos:inScheme usv:business-event ;
+    skos:prefLabel "Starting a business"@en .
+
+usv:business-event a skos:ConceptScheme ;
+    skos:prefLabel "US business events"@en .
+
