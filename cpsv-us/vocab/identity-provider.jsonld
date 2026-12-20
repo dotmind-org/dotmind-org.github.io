@@ -1,13 +1,18 @@
 [
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/identity-provider",
+    "@id": "https://w3id.org/cpsv-us/vocab/identity-provider/id-me",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/identity-provider"
+      }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Identity providers"
+        "@value": "ID.me"
       }
     ]
   },
@@ -29,19 +34,14 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/identity-provider/id-me",
+    "@id": "https://w3id.org/cpsv-us/vocab/identity-provider",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/identity-provider"
-      }
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "ID.me"
+        "@value": "Identity providers"
       }
     ]
   },

@@ -22,45 +22,6 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/business-event",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
-    ],
-    "http://www.w3.org/2004/02/skos/core#closeMatch": [
-      {
-        "@id": "http://data.europa.eu/m58/business-event/BE"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "US business events"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/business-event/hiring-employees",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#closeMatch": [
-      {
-        "@id": "http://data.europa.eu/m58/business-event/HIEM"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/business-event"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Hiring employees"
-      }
-    ]
-  },
-  {
     "@id": "https://w3id.org/cpsv-us/vocab/business-event/closing-a-business",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
@@ -79,6 +40,23 @@
       {
         "@language": "en",
         "@value": "Closing a business"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/business-event/importing-exporting",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/business-event"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Importing or exporting"
       }
     ]
   },
@@ -105,9 +83,14 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/business-event/importing-exporting",
+    "@id": "https://w3id.org/cpsv-us/vocab/business-event/hiring-employees",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://data.europa.eu/m58/business-event/HIEM"
+      }
     ],
     "http://www.w3.org/2004/02/skos/core#inScheme": [
       {
@@ -117,7 +100,24 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Importing or exporting"
+        "@value": "Hiring employees"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/business-event",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://data.europa.eu/m58/business-event/BE"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "US business events"
       }
     ]
   }
