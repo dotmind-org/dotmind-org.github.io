@@ -1,5 +1,22 @@
 [
   {
+    "@id": "https://w3id.org/cpsv-us/vocab/channel-type",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://data.europa.eu/snb/com-channel/25831c2"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Channel types"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/cpsv-us/vocab/channel-type/phone",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
@@ -18,23 +35,6 @@
       {
         "@language": "en",
         "@value": "Phone"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/channel-type/api",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/channel-type"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "API (machine-to-machine)"
       }
     ]
   },
@@ -61,19 +61,41 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/channel-type",
+    "@id": "https://w3id.org/cpsv-us/vocab/channel-type/email",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+      "http://www.w3.org/2004/02/skos/core#Concept"
     ],
     "http://www.w3.org/2004/02/skos/core#closeMatch": [
       {
-        "@id": "http://data.europa.eu/snb/com-channel/25831c2"
+        "@id": "http://data.europa.eu/snb/com-channel/1fc1caefa8"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/channel-type"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Channel types"
+        "@value": "Email"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/channel-type/api",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/channel-type"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "API (machine-to-machine)"
       }
     ]
   },
@@ -96,28 +118,6 @@
       {
         "@language": "en",
         "@value": "Mail"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/channel-type/email",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#closeMatch": [
-      {
-        "@id": "http://data.europa.eu/snb/com-channel/1fc1caefa8"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/channel-type"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Email"
       }
     ]
   },

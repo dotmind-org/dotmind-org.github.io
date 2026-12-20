@@ -1,6 +1,6 @@
 [
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/lt",
+    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/not-in",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
     ],
@@ -11,35 +11,13 @@
     ],
     "http://www.w3.org/2004/02/skos/core#notation": [
       {
-        "@value": "<"
+        "@value": "not in"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "less than"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/in",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#notation": [
-      {
-        "@value": "in"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "one of"
+        "@value": "none of"
       }
     ]
   },
@@ -66,7 +44,7 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/not-in",
+    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/le",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
     ],
@@ -77,25 +55,35 @@
     ],
     "http://www.w3.org/2004/02/skos/core#notation": [
       {
-        "@value": "not in"
+        "@value": "<="
       }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "none of"
+        "@value": "less than or equal to"
       }
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator",
+    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/in",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "in"
+      }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Comparison operators"
+        "@value": "one of"
       }
     ]
   },
@@ -122,6 +110,18 @@
     ]
   },
   {
+    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Comparison operators"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/ge",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
@@ -144,7 +144,7 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/le",
+    "@id": "https://w3id.org/cpsv-us/vocab/comparison-operator/lt",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
     ],
@@ -155,13 +155,13 @@
     ],
     "http://www.w3.org/2004/02/skos/core#notation": [
       {
-        "@value": "<="
+        "@value": "<"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "less than or equal to"
+        "@value": "less than"
       }
     ]
   },

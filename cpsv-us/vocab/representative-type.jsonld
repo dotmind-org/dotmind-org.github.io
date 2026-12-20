@@ -1,28 +1,5 @@
 [
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/representative-type/software-agent",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/representative-type"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Software agent acting for the user"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#scopeNote": [
-      {
-        "@language": "en",
-        "@value": "Forward-looking. Use only where the competent authority explicitly recognises delegated access by software (for example a published API with delegated consent). Do not infer it from the existence of an online channel."
-      }
-    ]
-  },
-  {
     "@id": "https://w3id.org/cpsv-us/vocab/representative-type/representative-payee",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
@@ -36,6 +13,18 @@
       {
         "@language": "en",
         "@value": "Representative payee"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/representative-type",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Representative types"
       }
     ]
   },
@@ -57,14 +46,19 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/representative-type",
+    "@id": "https://w3id.org/cpsv-us/vocab/representative-type/third-party-designee",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/representative-type"
+      }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Representative types"
+        "@value": "Third-party designee"
       }
     ]
   },
@@ -86,7 +80,7 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/representative-type/third-party-designee",
+    "@id": "https://w3id.org/cpsv-us/vocab/representative-type/software-agent",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
     ],
@@ -98,7 +92,13 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Third-party designee"
+        "@value": "Software agent acting for the user"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Forward-looking. Use only where the competent authority explicitly recognises delegated access by software (for example a published API with delegated consent). Do not infer it from the existence of an online channel."
       }
     ]
   }

@@ -1,35 +1,30 @@
 [
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/life-event/approaching-retirement",
+    "@id": "https://w3id.org/cpsv-us/vocab/life-event",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.performance.gov/cx/projects/"
+      }
     ],
     "http://www.w3.org/2004/02/skos/core#closeMatch": [
       {
-        "@id": "http://data.europa.eu/ox8/life-event/RET"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/life-event"
+        "@id": "http://data.europa.eu/ox8/life-event/LE"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Approaching retirement"
+        "@value": "US life events"
       }
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/life-event/going-to-college",
+    "@id": "https://w3id.org/cpsv-us/vocab/life-event/living-with-a-disability",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#broadMatch": [
-      {
-        "@id": "http://data.europa.eu/ox8/life-event/STU"
-      }
     ],
     "http://www.w3.org/2004/02/skos/core#inScheme": [
       {
@@ -39,19 +34,14 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Going to college"
+        "@value": "Living with a disability"
       }
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/life-event/recovering-from-disaster",
+    "@id": "https://w3id.org/cpsv-us/vocab/life-event/traveling-abroad",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#broadMatch": [
-      {
-        "@id": "http://data.europa.eu/ox8/life-event/FEHP"
-      }
     ],
     "http://www.w3.org/2004/02/skos/core#inScheme": [
       {
@@ -61,7 +51,7 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Recovering from a disaster"
+        "@value": "Traveling abroad"
       }
     ]
   },
@@ -88,7 +78,7 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/life-event/living-with-a-disability",
+    "@id": "https://w3id.org/cpsv-us/vocab/life-event/facing-financial-shock",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
     ],
@@ -100,7 +90,29 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Living with a disability"
+        "@value": "Facing a financial shock"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/life-event/recovering-from-disaster",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://data.europa.eu/ox8/life-event/FEHP"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/life-event"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Recovering from a disaster"
       }
     ]
   },
@@ -127,58 +139,46 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/life-event/traveling-abroad",
+    "@id": "https://w3id.org/cpsv-us/vocab/life-event/death-of-a-loved-one",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/life-event"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Traveling abroad"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/life-event/facing-financial-shock",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://w3id.org/cpsv-us/vocab/life-event"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Facing a financial shock"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/cpsv-us/vocab/life-event",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
-    ],
-    "http://purl.org/dc/terms/source": [
-      {
-        "@id": "https://www.performance.gov/cx/projects/"
-      }
     ],
     "http://www.w3.org/2004/02/skos/core#closeMatch": [
       {
-        "@id": "http://data.europa.eu/ox8/life-event/LE"
+        "@id": "http://data.europa.eu/ox8/life-event/DRE"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/life-event"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "US life events"
+        "@value": "Death of a loved one"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/cpsv-us/vocab/life-event/going-to-college",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://data.europa.eu/ox8/life-event/STU"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://w3id.org/cpsv-us/vocab/life-event"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Going to college"
       }
     ]
   },
@@ -205,13 +205,13 @@
     ]
   },
   {
-    "@id": "https://w3id.org/cpsv-us/vocab/life-event/death-of-a-loved-one",
+    "@id": "https://w3id.org/cpsv-us/vocab/life-event/approaching-retirement",
     "@type": [
       "http://www.w3.org/2004/02/skos/core#Concept"
     ],
     "http://www.w3.org/2004/02/skos/core#closeMatch": [
       {
-        "@id": "http://data.europa.eu/ox8/life-event/DRE"
+        "@id": "http://data.europa.eu/ox8/life-event/RET"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#inScheme": [
@@ -222,7 +222,7 @@
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Death of a loved one"
+        "@value": "Approaching retirement"
       }
     ]
   }
